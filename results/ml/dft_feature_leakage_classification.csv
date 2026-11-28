@@ -1,0 +1,44 @@
+descriptor,feature_block,availability_pct,use_as_predictor_now,leakage_risk,classification_reason
+feat_mobile_ion_Na,A. predictive pre-target,100.0,True,low if groups remain intact,"Identity, not a local structural descriptor"
+feat_hop_length_A,A. predictive pre-target,100.0,True,low if groups remain intact,"Endpoint coordinates are absent, so independent recomputation is impossible"
+feat_cell_volume_A3,A. predictive pre-target,100.0,True,low if groups remain intact,"Absolute supercell size; retain for provenance, not recommended"
+feat_mobile_ion_count_in_cell,A. predictive pre-target,100.0,True,low if groups remain intact,Supercell-size dependent
+feat_mobile_ion_density_1e22_cm3,A. predictive pre-target,100.0,True,low if groups remain intact,"Occupied-ion density, not vacancy or mobile-carrier density"
+feat_mobile_ion_atomic_fraction,A. predictive pre-target,100.0,True,low if groups remain intact,Redundant with composition and often correlated with density
+feat_total_atom_count_in_cell,A. predictive pre-target,100.0,True,low if groups remain intact,Supercell-size proxy
+feat_host_atom_count_in_cell,A. predictive pre-target,100.0,True,low if groups remain intact,Supercell-size proxy
+feat_volume_per_atom_A3,A. predictive pre-target,100.0,True,low if groups remain intact,Bulk packing only; no local bottleneck information
+feat_volume_per_host_atom_A3,A. predictive pre-target,100.0,True,low if groups remain intact,Closely related to volume per atom
+feat_mobile_ion_mean_spacing_proxy_A,A. predictive pre-target,100.0,True,low if groups remain intact,Deterministic transform of density
+feat_cell_length_scale_A,A. predictive pre-target,100.0,True,low if groups remain intact,Deterministic supercell-size transform
+feat_hop_to_cell_scale_ratio,A. predictive pre-target,100.0,True,low if groups remain intact,Inherits arbitrary supercell-size dependence
+feat_host_fraction_Al,A. predictive pre-target,100.0,True,low if groups remain intact,Composition cannot distinguish polymorphs or local paths
+feat_host_fraction_B,A. predictive pre-target,100.0,True,low if groups remain intact,Composition cannot distinguish polymorphs or local paths
+feat_host_fraction_C,A. predictive pre-target,100.0,True,low if groups remain intact,Composition cannot distinguish polymorphs or local paths
+feat_host_fraction_Co,A. predictive pre-target,100.0,True,low if groups remain intact,Composition cannot distinguish polymorphs or local paths
+feat_host_fraction_Cr,A. predictive pre-target,100.0,True,low if groups remain intact,Composition cannot distinguish polymorphs or local paths
+feat_host_fraction_F,A. predictive pre-target,100.0,True,low if groups remain intact,Composition cannot distinguish polymorphs or local paths
+feat_host_fraction_Fe,A. predictive pre-target,100.0,True,low if groups remain intact,Composition cannot distinguish polymorphs or local paths
+feat_host_fraction_Mn,A. predictive pre-target,100.0,True,low if groups remain intact,Composition cannot distinguish polymorphs or local paths
+feat_host_fraction_Ni,A. predictive pre-target,100.0,True,low if groups remain intact,Composition cannot distinguish polymorphs or local paths
+feat_host_fraction_O,A. predictive pre-target,100.0,True,low if groups remain intact,Composition cannot distinguish polymorphs or local paths
+feat_host_fraction_P,A. predictive pre-target,100.0,True,low if groups remain intact,Composition cannot distinguish polymorphs or local paths
+feat_host_fraction_S,A. predictive pre-target,100.0,True,low if groups remain intact,Composition cannot distinguish polymorphs or local paths
+feat_host_fraction_Si,A. predictive pre-target,100.0,True,low if groups remain intact,Composition cannot distinguish polymorphs or local paths
+feat_host_fraction_V,A. predictive pre-target,100.0,True,low if groups remain intact,Composition cannot distinguish polymorphs or local paths
+initial_site_coordination_number,A. predictive pre-target,0.0,False,not available,Unavailable: no exact record-linked DFT endpoints; formula-matched MP and UMA structures are prohibited substitutes
+final_site_coordination_number,A. predictive pre-target,0.0,False,not available,Unavailable: no exact record-linked DFT endpoints; formula-matched MP and UMA structures are prohibited substitutes
+coordination_change_final_minus_initial,A. predictive pre-target,0.0,False,not available,Unavailable: no exact record-linked DFT endpoints; formula-matched MP and UMA structures are prohibited substitutes
+initial_mobile_to_anion_min_distance_A,A. predictive pre-target,0.0,False,not available,Unavailable: no exact record-linked DFT endpoints; formula-matched MP and UMA structures are prohibited substitutes
+final_mobile_to_anion_min_distance_A,A. predictive pre-target,0.0,False,not available,Unavailable: no exact record-linked DFT endpoints; formula-matched MP and UMA structures are prohibited substitutes
+endpoint_anion_distance_asymmetry_A,A. predictive pre-target,0.0,False,not available,Unavailable: no exact record-linked DFT endpoints; formula-matched MP and UMA structures are prohibited substitutes
+endpoint_geometric_bottleneck_distance_A,A. predictive pre-target,0.0,False,not available,Unavailable: no exact record-linked DFT endpoints; formula-matched MP and UMA structures are prohibited substitutes
+endpoint_local_voronoi_volume_A3,A. predictive pre-target,0.0,False,not available,Unavailable: no exact record-linked DFT endpoints; formula-matched MP and UMA structures are prohibited substitutes
+independent_UMA_path_minimum_anion_distance_A,B. independent low-fidelity,0.0,False,unmatched fidelity/identity,Would require a separately generated and exactly path-matched UMA trajectory; the five pilots do not match these DFT records
+independent_BVSE_path_barrier_eV,B. independent low-fidelity,0.0,False,requires exact path pairing and grouped generation,May be usable only after independent candidate-time computation and exact path matching
+DFT_highest_energy_image_coordination,C. post-target mechanistic,0.0,False,prohibited target leakage,Requires the same target DFT-NEB pathway
+DFT_transition_state_bottleneck_distance_A,C. post-target mechanistic,0.0,False,prohibited target leakage,Requires the target transition-state image
+DFT_path_minimum_anion_distance_A,C. post-target mechanistic,0.0,False,prohibited target leakage,Requires completed target DFT-NEB images
+migration_barrier_eV,target only,100.0,False,target,Prediction label only
+source_record_id / source paper / connected_group,metadata and validation,100.0,False,identity leakage,Retain for provenance and grouped splitting; never encode as model inputs
+largest_mobile_displacement_fractional / displacement_margin_fractional,excluded diagnostic,100.0,False,candidate-time provenance unresolved,Checkpoint 3 exclusion retained until extraction meaning and deployment-time availability are verified
