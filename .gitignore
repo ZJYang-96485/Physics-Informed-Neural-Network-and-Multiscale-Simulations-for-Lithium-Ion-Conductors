@@ -6,3 +6,15 @@ data/raw/*.json
 data/processed/*.csv
 figures/*
 !figures/.gitkeep
+
+# Keep lightweight supplemental evidence used to review the transport audit.
+!data/processed/cathode_migration_barrier_leads.csv
+!data/raw/computational_transport/figshare_32221506_metadata.json
+!data/raw/computational_transport/umaneb_selected_paths/
+!data/raw/computational_transport/umaneb_selected_paths/**
+!results/**/*.md
+!results/**/*.csv
+!results/**/*.py
+
+# Full source bundles remain local; commit only selected reviewable extracts.
+data/raw/**/*.zip
