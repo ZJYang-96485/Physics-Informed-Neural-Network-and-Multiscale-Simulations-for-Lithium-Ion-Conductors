@@ -1,0 +1,298 @@
+connected_group,descriptor,n_paths,n_unique_feature_values,pearson_r,pearson_p_unadjusted,spearman_rho,spearman_p_unadjusted,kendall_tau,kendall_p_unadjusted,interpretability
+A-C01,feat_mobile_ion_Na,32,2,0.42393453393473324,0.015606102848766545,0.40253583383218,0.02236669941158677,0.3337650813735476,0.0250115255940394,Descriptive only
+A-C01,feat_hop_length_A,32,32,0.19977874960629316,0.2729677032232758,0.3416422287390029,0.05565068872724361,0.22177419354838715,0.07700092741196966,Descriptive only
+A-C01,feat_cell_volume_A3,32,13,-0.18241520962703275,0.3176698418690224,-0.21021963994858894,0.24815989331892319,-0.12365304931184815,0.335077342272465,Descriptive only
+A-C01,feat_mobile_ion_count_in_cell,32,4,0.04059007036436976,0.8254292214557308,0.1019632305197643,0.5786938520970621,0.05592549133297228,0.6885047228765597,Descriptive only
+A-C01,feat_mobile_ion_density_1e22_cm3,32,13,0.11466461440425321,0.53203619310941,0.19620499728534965,0.28181608943968967,0.15299445084347316,0.23299933151965257,Descriptive only
+A-C01,feat_mobile_ion_atomic_fraction,32,7,0.10389636159663677,0.571476425451187,0.17007881707446126,0.3520410397622632,0.12418103076892388,0.34988831419907296,Descriptive only
+A-C01,feat_total_atom_count_in_cell,32,7,-0.14653187314520655,0.42355782759238886,-0.11363673176214006,0.5357436697597258,-0.09313577307669291,0.4832378270059201,Descriptive only
+A-C01,feat_host_atom_count_in_cell,32,4,-0.1671803834677471,0.3604287749074876,-0.1588784415399424,0.38510416591646657,-0.13359831642674685,0.3306366873853207,Descriptive only
+A-C01,feat_volume_per_atom_A3,32,13,-0.34200837856000205,0.055372037167006866,-0.22681592731295125,0.21189793469512658,-0.16556933721416958,0.1968091958423298,Descriptive only
+A-C01,feat_volume_per_host_atom_A3,32,13,-0.3528935460261771,0.047579866353890284,-0.16485645448599867,0.3672391420917356,-0.09431164778022318,0.46221377448569023,Descriptive only
+A-C01,feat_mobile_ion_mean_spacing_proxy_A,32,13,-0.1822170713049242,0.31820479696239495,-0.19620499728534965,0.28181608943968967,-0.15299445084347316,0.23299933151965257,Descriptive only
+A-C01,feat_cell_length_scale_A,32,13,-0.11920900832375392,0.5157942935461116,-0.21021963994858894,0.24815989331892319,-0.12365304931184815,0.335077342272465,Descriptive only
+A-C01,feat_hop_to_cell_scale_ratio,32,32,0.17295154143771801,0.34384451142521244,0.38746334310850433,0.02845088631938103,0.25000000000000006,0.045447189689692934,Descriptive only
+A-C01,feat_host_fraction_Al,32,1,,,,,,,Descriptive only
+A-C01,feat_host_fraction_B,32,1,,,,,,,Descriptive only
+A-C01,feat_host_fraction_C,32,1,,,,,,,Descriptive only
+A-C01,feat_host_fraction_Co,32,1,,,,,,,Descriptive only
+A-C01,feat_host_fraction_Cr,32,1,,,,,,,Descriptive only
+A-C01,feat_host_fraction_F,32,1,,,,,,,Descriptive only
+A-C01,feat_host_fraction_Fe,32,1,,,,,,,Descriptive only
+A-C01,feat_host_fraction_Mn,32,1,,,,,,,Descriptive only
+A-C01,feat_host_fraction_Ni,32,1,,,,,,,Descriptive only
+A-C01,feat_host_fraction_O,32,1,,,,,,,Descriptive only
+A-C01,feat_host_fraction_P,32,1,,,,,,,Descriptive only
+A-C01,feat_host_fraction_S,32,1,,,,,,,Descriptive only
+A-C01,feat_host_fraction_Si,32,1,,,,,,,Descriptive only
+A-C01,feat_host_fraction_V,32,1,,,,,,,Descriptive only
+A-C02,feat_mobile_ion_Na,10,1,,,,,,,Descriptive only
+A-C02,feat_hop_length_A,10,10,-0.11143616031514814,0.7592380096549483,-0.17575757575757575,0.6271883447764844,-0.19999999999999998,0.4843127204585538,Descriptive only
+A-C02,feat_cell_volume_A3,10,9,0.23666610807761404,0.5103286029309424,0.08510677611520903,0.815171544541529,0.13483997249264842,0.590013887163346,Descriptive only
+A-C02,feat_mobile_ion_count_in_cell,10,4,0.7924667162788877,0.006264201613953627,0.3059763552713941,0.3898982876880577,0.2335496832484569,0.38277970560478847,Descriptive only
+A-C02,feat_mobile_ion_density_1e22_cm3,10,9,0.6573966361584506,0.038859471117869936,0.41337576970244394,0.23506197663269415,0.26967994498529685,0.2811980995641792,Descriptive only
+A-C02,feat_mobile_ion_atomic_fraction,10,6,0.6874037706750286,0.028054232390759597,0.4136511808386218,0.23471873217754655,0.282842712474619,0.2719858877865362,Descriptive only
+A-C02,feat_total_atom_count_in_cell,10,6,0.15481354378107162,0.6693459338290042,-0.006173898221471968,0.9864951124144387,0.0,1.0,Descriptive only
+A-C02,feat_host_atom_count_in_cell,10,3,-0.08195714498105788,0.821918127314064,0.06030226891555272,0.8685674182241456,0.08304547985373996,0.763794840443074,Descriptive only
+A-C02,feat_volume_per_atom_A3,10,9,0.31984099329507687,0.3676349406374105,0.5592731001856595,0.09278876749399557,0.35957325998039574,0.15076277502664528,Descriptive only
+A-C02,feat_volume_per_host_atom_A3,10,9,0.9016300977014693,0.0003632592464691544,0.5592731001856595,0.09278876749399557,0.49441323247304414,0.048193488293190756,Descriptive only
+A-C02,feat_mobile_ion_mean_spacing_proxy_A,10,9,-0.5178298932348275,0.1252431771733066,-0.41337576970244394,0.23506197663269415,-0.26967994498529685,0.2811980995641792,Descriptive only
+A-C02,feat_cell_length_scale_A,10,9,0.2647199837494036,0.45982693679679165,0.08510677611520903,0.815171544541529,0.13483997249264842,0.590013887163346,Descriptive only
+A-C02,feat_hop_to_cell_scale_ratio,10,10,-0.24908043059713664,0.48770071371063084,-0.19999999999999998,0.5795840000000001,-0.24444444444444444,0.38071979717813054,Descriptive only
+A-C02,feat_host_fraction_Al,10,1,,,,,,,Descriptive only
+A-C02,feat_host_fraction_B,10,1,,,,,,,Descriptive only
+A-C02,feat_host_fraction_C,10,1,,,,,,,Descriptive only
+A-C02,feat_host_fraction_Co,10,2,-0.1170569737328131,0.7474177671690261,0.0,1.0,0.0,1.0,Descriptive only
+A-C02,feat_host_fraction_Cr,10,2,-0.44602743439571885,0.19634667125595928,-0.43519413988924455,0.20874863008758823,-0.37267799624996495,0.19169460205188804,Descriptive only
+A-C02,feat_host_fraction_F,10,1,,,,,,,Descriptive only
+A-C02,feat_host_fraction_Fe,10,2,0.881963750366195,0.0007347825650730419,0.6963106238227913,0.025293249585455497,0.5962847939999439,0.0367138563627041,Descriptive only
+A-C02,feat_host_fraction_Mn,10,2,-0.07164694081922178,0.8440743697927404,0.0,1.0,0.0,1.0,Descriptive only
+A-C02,feat_host_fraction_Ni,10,2,-0.24723240141844138,0.4910414802616172,-0.2611164839335467,0.4661852835040309,-0.22360679774997896,0.4334219309560736,Descriptive only
+A-C02,feat_host_fraction_O,10,1,,,,,,,Descriptive only
+A-C02,feat_host_fraction_P,10,1,,,,,,,Descriptive only
+A-C02,feat_host_fraction_S,10,1,,,,,,,Descriptive only
+A-C02,feat_host_fraction_Si,10,2,0.881963750366195,0.0007347825650730419,0.6963106238227913,0.025293249585455497,0.5962847939999439,0.0367138563627041,Descriptive only
+A-C02,feat_host_fraction_V,10,1,,,,,,,Descriptive only
+A-C03,feat_mobile_ion_Na,6,1,,,,,,,Descriptive only
+A-C03,feat_hop_length_A,6,6,0.840033868110711,0.036337045287611135,0.6,0.20799999999999982,0.3333333333333333,0.46944444444444444,Descriptive only
+A-C03,feat_cell_volume_A3,6,2,-0.23754099906731052,0.6503902130908584,-0.20701966780270628,0.6939066340345699,-0.18257418583505536,0.6434288435636205,Descriptive only
+A-C03,feat_mobile_ion_count_in_cell,6,1,,,,,,,Descriptive only
+A-C03,feat_mobile_ion_density_1e22_cm3,6,2,0.23754099906731052,0.6503902130908584,0.20701966780270628,0.6939066340345699,0.18257418583505536,0.6434288435636205,Descriptive only
+A-C03,feat_mobile_ion_atomic_fraction,6,1,,,,,,,Descriptive only
+A-C03,feat_total_atom_count_in_cell,6,1,,,,,,,Descriptive only
+A-C03,feat_host_atom_count_in_cell,6,1,,,,,,,Descriptive only
+A-C03,feat_volume_per_atom_A3,6,2,-0.23754099906731052,0.6503902130908584,-0.20701966780270628,0.6939066340345699,-0.18257418583505536,0.6434288435636205,Descriptive only
+A-C03,feat_volume_per_host_atom_A3,6,2,-0.23754099906731055,0.6503902130908584,-0.20701966780270628,0.6939066340345699,-0.18257418583505536,0.6434288435636205,Descriptive only
+A-C03,feat_mobile_ion_mean_spacing_proxy_A,6,2,-0.23754099906731055,0.6503902130908584,-0.20701966780270628,0.6939066340345699,-0.18257418583505536,0.6434288435636205,Descriptive only
+A-C03,feat_cell_length_scale_A,6,2,-0.23754099906731052,0.6503902130908584,-0.20701966780270628,0.6939066340345699,-0.18257418583505536,0.6434288435636205,Descriptive only
+A-C03,feat_hop_to_cell_scale_ratio,6,5,0.8453114361836889,0.03404209100914718,0.7247137945655605,0.10324280462370763,0.5520524474738834,0.1259711630772311,Descriptive only
+A-C03,feat_host_fraction_Al,6,1,,,,,,,Descriptive only
+A-C03,feat_host_fraction_B,6,1,,,,,,,Descriptive only
+A-C03,feat_host_fraction_C,6,1,,,,,,,Descriptive only
+A-C03,feat_host_fraction_Co,6,2,0.23754099906731055,0.6503902130908584,0.20701966780270628,0.6939066340345699,0.18257418583505536,0.6434288435636205,Descriptive only
+A-C03,feat_host_fraction_Cr,6,1,,,,,,,Descriptive only
+A-C03,feat_host_fraction_F,6,1,,,,,,,Descriptive only
+A-C03,feat_host_fraction_Fe,6,2,-0.4789549492063708,0.3365031923999355,-0.41403933560541256,0.4144300825009167,-0.3651483716701107,0.3545394797735013,Descriptive only
+A-C03,feat_host_fraction_Mn,6,2,0.24141395013906022,0.6449139612286463,0.20701966780270628,0.6939066340345699,0.18257418583505536,0.6434288435636205,Descriptive only
+A-C03,feat_host_fraction_Ni,6,1,,,,,,,Descriptive only
+A-C03,feat_host_fraction_O,6,1,,,,,,,Descriptive only
+A-C03,feat_host_fraction_P,6,1,,,,,,,Descriptive only
+A-C03,feat_host_fraction_S,6,1,,,,,,,Descriptive only
+A-C03,feat_host_fraction_Si,6,1,,,,,,,Descriptive only
+A-C03,feat_host_fraction_V,6,1,,,,,,,Descriptive only
+A-C04,feat_mobile_ion_Na,5,1,,,,,,,Descriptive only
+A-C04,feat_hop_length_A,5,5,0.8048142651659242,0.10042999487568084,0.7999999999999999,0.10408803866182788,0.6,0.23333333333333334,Descriptive only
+A-C04,feat_cell_volume_A3,5,4,-0.5656647774030982,0.3202770486817801,-0.35909242322980395,0.5528147466433505,-0.31622776601683794,0.44848886103153174,Descriptive only
+A-C04,feat_mobile_ion_count_in_cell,5,3,-0.6748261132932971,0.21139677592908748,-0.6708203932499368,0.21516994256955005,-0.5976143046671968,0.16551785869746993,Descriptive only
+A-C04,feat_mobile_ion_density_1e22_cm3,5,4,-0.38861179462877954,0.5179565940493599,-0.5642880936468347,0.32172333582430024,-0.31622776601683794,0.44848886103153174,Descriptive only
+A-C04,feat_mobile_ion_atomic_fraction,5,4,-0.3752677638348943,0.5336585116043381,-0.5642880936468347,0.32172333582430024,-0.31622776601683794,0.44848886103153174,Descriptive only
+A-C04,feat_total_atom_count_in_cell,5,4,-0.5815652877035058,0.30369412093623,-0.35909242322980395,0.5528147466433505,-0.31622776601683794,0.44848886103153174,Descriptive only
+A-C04,feat_host_atom_count_in_cell,5,4,-0.5598633750155189,0.32638290290966426,-0.35909242322980395,0.5528147466433505,-0.31622776601683794,0.44848886103153174,Descriptive only
+A-C04,feat_volume_per_atom_A3,5,4,0.2905115370300016,0.635380103112579,0.15389675281277312,0.8048288166080632,0.10540925533894596,0.8005421074231263,Descriptive only
+A-C04,feat_volume_per_host_atom_A3,5,4,0.1548789765509666,0.8035932049252329,-0.35909242322980395,0.5528147466433505,-0.31622776601683794,0.44848886103153174,Descriptive only
+A-C04,feat_mobile_ion_mean_spacing_proxy_A,5,4,0.3530893791109739,0.5599570366532294,0.5642880936468347,0.32172333582430024,0.31622776601683794,0.44848886103153174,Descriptive only
+A-C04,feat_cell_length_scale_A,5,4,-0.6125457802447114,0.2720539301528022,-0.35909242322980395,0.5528147466433505,-0.31622776601683794,0.44848886103153174,Descriptive only
+A-C04,feat_hop_to_cell_scale_ratio,5,5,0.7063888753858693,0.18233678400677583,0.3,0.6238376647810728,0.19999999999999998,0.8166666666666667,Descriptive only
+A-C04,feat_host_fraction_Al,5,1,,,,,,,Descriptive only
+A-C04,feat_host_fraction_B,5,1,,,,,,,Descriptive only
+A-C04,feat_host_fraction_C,5,1,,,,,,,Descriptive only
+A-C04,feat_host_fraction_Co,5,1,,,,,,,Descriptive only
+A-C04,feat_host_fraction_Cr,5,1,,,,,,,Descriptive only
+A-C04,feat_host_fraction_F,5,1,,,,,,,Descriptive only
+A-C04,feat_host_fraction_Fe,5,2,-0.22395787915019819,0.7172499700647282,-0.28867513459481287,0.6376180914006018,-0.25819888974716115,0.5637028616507731,Descriptive only
+A-C04,feat_host_fraction_Mn,5,2,0.22395787915019819,0.7172499700647282,0.28867513459481287,0.6376180914006018,0.25819888974716115,0.5637028616507731,Descriptive only
+A-C04,feat_host_fraction_Ni,5,1,,,,,,,Descriptive only
+A-C04,feat_host_fraction_O,5,1,,,,,,,Descriptive only
+A-C04,feat_host_fraction_P,5,2,-0.22395787915019819,0.7172499700647282,-0.28867513459481287,0.6376180914006018,-0.25819888974716115,0.5637028616507731,Descriptive only
+A-C04,feat_host_fraction_S,5,1,,,,,,,Descriptive only
+A-C04,feat_host_fraction_Si,5,1,,,,,,,Descriptive only
+A-C04,feat_host_fraction_V,5,1,,,,,,,Descriptive only
+A-C05,feat_mobile_ion_Na,5,1,,,,,,,Descriptive only
+A-C05,feat_hop_length_A,5,5,-0.7902969769667179,0.11157963479275408,-0.8999999999999998,0.03738607346849875,-0.7999999999999999,0.08333333333333333,Descriptive only
+A-C05,feat_cell_volume_A3,5,1,,,,,,,Descriptive only
+A-C05,feat_mobile_ion_count_in_cell,5,1,,,,,,,Descriptive only
+A-C05,feat_mobile_ion_density_1e22_cm3,5,1,,,,,,,Descriptive only
+A-C05,feat_mobile_ion_atomic_fraction,5,1,,,,,,,Descriptive only
+A-C05,feat_total_atom_count_in_cell,5,1,,,,,,,Descriptive only
+A-C05,feat_host_atom_count_in_cell,5,1,,,,,,,Descriptive only
+A-C05,feat_volume_per_atom_A3,5,1,,,,,,,Descriptive only
+A-C05,feat_volume_per_host_atom_A3,5,1,,,,,,,Descriptive only
+A-C05,feat_mobile_ion_mean_spacing_proxy_A,5,1,,,,,,,Descriptive only
+A-C05,feat_cell_length_scale_A,5,1,,,,,,,Descriptive only
+A-C05,feat_hop_to_cell_scale_ratio,5,5,-0.7902969769667174,0.11157963479275444,-0.8999999999999998,0.03738607346849875,-0.7999999999999999,0.08333333333333333,Descriptive only
+A-C05,feat_host_fraction_Al,5,1,,,,,,,Descriptive only
+A-C05,feat_host_fraction_B,5,1,,,,,,,Descriptive only
+A-C05,feat_host_fraction_C,5,1,,,,,,,Descriptive only
+A-C05,feat_host_fraction_Co,5,1,,,,,,,Descriptive only
+A-C05,feat_host_fraction_Cr,5,1,,,,,,,Descriptive only
+A-C05,feat_host_fraction_F,5,1,,,,,,,Descriptive only
+A-C05,feat_host_fraction_Fe,5,1,,,,,,,Descriptive only
+A-C05,feat_host_fraction_Mn,5,1,,,,,,,Descriptive only
+A-C05,feat_host_fraction_Ni,5,1,,,,,,,Descriptive only
+A-C05,feat_host_fraction_O,5,1,,,,,,,Descriptive only
+A-C05,feat_host_fraction_P,5,1,,,,,,,Descriptive only
+A-C05,feat_host_fraction_S,5,1,,,,,,,Descriptive only
+A-C05,feat_host_fraction_Si,5,1,,,,,,,Descriptive only
+A-C05,feat_host_fraction_V,5,1,,,,,,,Descriptive only
+A-C06,feat_mobile_ion_Na,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C06,feat_hop_length_A,3,3,0.4447901334902475,0.7065565294378054,0.5,0.6666666666666667,0.33333333333333337,1.0,Too few paths for stable group-specific inference
+A-C06,feat_cell_volume_A3,3,3,0.9837831232834826,0.11480674116191161,1.0,0.0,1.0,0.3333333333333333,Too few paths for stable group-specific inference
+A-C06,feat_mobile_ion_count_in_cell,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C06,feat_mobile_ion_density_1e22_cm3,3,3,-0.9837887590575866,0.11478673607578384,-1.0,0.0,-1.0,0.3333333333333333,Too few paths for stable group-specific inference
+A-C06,feat_mobile_ion_atomic_fraction,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C06,feat_total_atom_count_in_cell,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C06,feat_host_atom_count_in_cell,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C06,feat_volume_per_atom_A3,3,3,0.9837831232834973,0.1148067411618596,1.0,0.0,1.0,0.3333333333333333,Too few paths for stable group-specific inference
+A-C06,feat_volume_per_host_atom_A3,3,3,0.9837831232834852,0.11480674116190297,1.0,0.0,1.0,0.3333333333333333,Too few paths for stable group-specific inference
+A-C06,feat_mobile_ion_mean_spacing_proxy_A,3,3,0.9837850019806625,0.11480007280741979,1.0,0.0,1.0,0.3333333333333333,Too few paths for stable group-specific inference
+A-C06,feat_cell_length_scale_A,3,3,0.9837850019802296,0.11480007280895671,1.0,0.0,1.0,0.3333333333333333,Too few paths for stable group-specific inference
+A-C06,feat_hop_to_cell_scale_ratio,3,3,0.44474560420272474,0.7065881805909185,0.5,0.6666666666666667,0.33333333333333337,1.0,Too few paths for stable group-specific inference
+A-C06,feat_host_fraction_Al,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C06,feat_host_fraction_B,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C06,feat_host_fraction_C,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C06,feat_host_fraction_Co,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C06,feat_host_fraction_Cr,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C06,feat_host_fraction_F,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C06,feat_host_fraction_Fe,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C06,feat_host_fraction_Mn,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C06,feat_host_fraction_Ni,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C06,feat_host_fraction_O,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C06,feat_host_fraction_P,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C06,feat_host_fraction_S,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C06,feat_host_fraction_Si,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C06,feat_host_fraction_V,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C07,feat_mobile_ion_Na,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C07,feat_hop_length_A,3,3,0.9995685476938502,0.01870152982281391,1.0,0.0,1.0,0.3333333333333333,Too few paths for stable group-specific inference
+A-C07,feat_cell_volume_A3,3,2,0.4671925486678112,0.6905309714245451,0.0,1.0,0.0,1.0,Too few paths for stable group-specific inference
+A-C07,feat_mobile_ion_count_in_cell,3,2,0.46719254866781124,0.6905309714245451,0.0,1.0,0.0,1.0,Too few paths for stable group-specific inference
+A-C07,feat_mobile_ion_density_1e22_cm3,3,2,0.4671925486678112,0.6905309714245451,0.0,1.0,0.0,1.0,Too few paths for stable group-specific inference
+A-C07,feat_mobile_ion_atomic_fraction,3,2,0.4671925486678111,0.6905309714245452,0.0,1.0,0.0,1.0,Too few paths for stable group-specific inference
+A-C07,feat_total_atom_count_in_cell,3,2,0.46719254866781124,0.6905309714245451,0.0,1.0,0.0,1.0,Too few paths for stable group-specific inference
+A-C07,feat_host_atom_count_in_cell,3,2,0.4671925486678112,0.6905309714245451,0.0,1.0,0.0,1.0,Too few paths for stable group-specific inference
+A-C07,feat_volume_per_atom_A3,3,2,-0.46719254866781124,0.6905309714245451,0.0,1.0,0.0,1.0,Too few paths for stable group-specific inference
+A-C07,feat_volume_per_host_atom_A3,3,2,0.4648270015759101,0.6922330392865543,0.0,1.0,0.0,1.0,Too few paths for stable group-specific inference
+A-C07,feat_mobile_ion_mean_spacing_proxy_A,3,2,-0.4671925486678111,0.6905309714245452,0.0,1.0,0.0,1.0,Too few paths for stable group-specific inference
+A-C07,feat_cell_length_scale_A,3,2,0.4671925486678112,0.6905309714245451,0.0,1.0,0.0,1.0,Too few paths for stable group-specific inference
+A-C07,feat_hop_to_cell_scale_ratio,3,3,-0.07520982865818643,0.9520746816363743,0.5,0.6666666666666667,0.33333333333333337,1.0,Too few paths for stable group-specific inference
+A-C07,feat_host_fraction_Al,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C07,feat_host_fraction_B,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C07,feat_host_fraction_C,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C07,feat_host_fraction_Co,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C07,feat_host_fraction_Cr,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C07,feat_host_fraction_F,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C07,feat_host_fraction_Fe,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C07,feat_host_fraction_Mn,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C07,feat_host_fraction_Ni,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C07,feat_host_fraction_O,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C07,feat_host_fraction_P,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C07,feat_host_fraction_S,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C07,feat_host_fraction_Si,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C07,feat_host_fraction_V,3,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_mobile_ion_Na,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_hop_length_A,2,2,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_cell_volume_A3,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_mobile_ion_count_in_cell,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_mobile_ion_density_1e22_cm3,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_mobile_ion_atomic_fraction,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_total_atom_count_in_cell,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_host_atom_count_in_cell,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_volume_per_atom_A3,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_volume_per_host_atom_A3,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_mobile_ion_mean_spacing_proxy_A,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_cell_length_scale_A,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_hop_to_cell_scale_ratio,2,2,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_host_fraction_Al,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_host_fraction_B,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_host_fraction_C,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_host_fraction_Co,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_host_fraction_Cr,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_host_fraction_F,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_host_fraction_Fe,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_host_fraction_Mn,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_host_fraction_Ni,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_host_fraction_O,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_host_fraction_P,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_host_fraction_S,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_host_fraction_Si,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C08,feat_host_fraction_V,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_mobile_ion_Na,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_hop_length_A,2,2,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_cell_volume_A3,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_mobile_ion_count_in_cell,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_mobile_ion_density_1e22_cm3,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_mobile_ion_atomic_fraction,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_total_atom_count_in_cell,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_host_atom_count_in_cell,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_volume_per_atom_A3,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_volume_per_host_atom_A3,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_mobile_ion_mean_spacing_proxy_A,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_cell_length_scale_A,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_hop_to_cell_scale_ratio,2,2,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_host_fraction_Al,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_host_fraction_B,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_host_fraction_C,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_host_fraction_Co,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_host_fraction_Cr,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_host_fraction_F,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_host_fraction_Fe,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_host_fraction_Mn,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_host_fraction_Ni,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_host_fraction_O,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_host_fraction_P,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_host_fraction_S,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_host_fraction_Si,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C09,feat_host_fraction_V,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_mobile_ion_Na,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_hop_length_A,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_cell_volume_A3,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_mobile_ion_count_in_cell,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_mobile_ion_density_1e22_cm3,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_mobile_ion_atomic_fraction,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_total_atom_count_in_cell,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_host_atom_count_in_cell,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_volume_per_atom_A3,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_volume_per_host_atom_A3,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_mobile_ion_mean_spacing_proxy_A,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_cell_length_scale_A,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_hop_to_cell_scale_ratio,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_host_fraction_Al,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_host_fraction_B,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_host_fraction_C,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_host_fraction_Co,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_host_fraction_Cr,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_host_fraction_F,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_host_fraction_Fe,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_host_fraction_Mn,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_host_fraction_Ni,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_host_fraction_O,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_host_fraction_P,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_host_fraction_S,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_host_fraction_Si,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C10,feat_host_fraction_V,2,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_mobile_ion_Na,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_hop_length_A,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_cell_volume_A3,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_mobile_ion_count_in_cell,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_mobile_ion_density_1e22_cm3,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_mobile_ion_atomic_fraction,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_total_atom_count_in_cell,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_host_atom_count_in_cell,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_volume_per_atom_A3,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_volume_per_host_atom_A3,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_mobile_ion_mean_spacing_proxy_A,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_cell_length_scale_A,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_hop_to_cell_scale_ratio,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_host_fraction_Al,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_host_fraction_B,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_host_fraction_C,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_host_fraction_Co,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_host_fraction_Cr,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_host_fraction_F,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_host_fraction_Fe,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_host_fraction_Mn,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_host_fraction_Ni,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_host_fraction_O,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_host_fraction_P,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_host_fraction_S,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_host_fraction_Si,1,1,,,,,,,Too few paths for stable group-specific inference
+A-C11,feat_host_fraction_V,1,1,,,,,,,Too few paths for stable group-specific inference
