@@ -1,0 +1,396 @@
+{
+  "checkpoint": 16,
+  "execution_status": "success",
+  "feature_sets": {
+    "M0": [],
+    "M1": [
+      "feat_mobile_ion_Na",
+      "feat_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_host_fraction_Al",
+      "feat_host_fraction_B",
+      "feat_host_fraction_C",
+      "feat_host_fraction_Co",
+      "feat_host_fraction_Cr",
+      "feat_host_fraction_F",
+      "feat_host_fraction_Fe",
+      "feat_host_fraction_Mn",
+      "feat_host_fraction_Ni",
+      "feat_host_fraction_O",
+      "feat_host_fraction_P",
+      "feat_host_fraction_S",
+      "feat_host_fraction_Si",
+      "feat_host_fraction_V"
+    ],
+    "M2": [
+      "feat_mobile_ion_Na",
+      "feat_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_volume_per_atom_A3",
+      "feat_host_fraction_Al",
+      "feat_host_fraction_B",
+      "feat_host_fraction_C",
+      "feat_host_fraction_Co",
+      "feat_host_fraction_Cr",
+      "feat_host_fraction_F",
+      "feat_host_fraction_Fe",
+      "feat_host_fraction_Mn",
+      "feat_host_fraction_Ni",
+      "feat_host_fraction_O",
+      "feat_host_fraction_P",
+      "feat_host_fraction_S",
+      "feat_host_fraction_Si",
+      "feat_host_fraction_V"
+    ],
+    "M3": [
+      "feat_mobile_ion_Na",
+      "feat_hop_length_A",
+      "feat_cell_volume_A3",
+      "feat_mobile_ion_count_in_cell",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_mobile_ion_atomic_fraction",
+      "feat_total_atom_count_in_cell",
+      "feat_host_atom_count_in_cell",
+      "feat_volume_per_atom_A3",
+      "feat_volume_per_host_atom_A3",
+      "feat_mobile_ion_mean_spacing_proxy_A",
+      "feat_cell_length_scale_A",
+      "feat_hop_to_cell_scale_ratio",
+      "feat_host_fraction_Al",
+      "feat_host_fraction_B",
+      "feat_host_fraction_C",
+      "feat_host_fraction_Co",
+      "feat_host_fraction_Cr",
+      "feat_host_fraction_F",
+      "feat_host_fraction_Fe",
+      "feat_host_fraction_Mn",
+      "feat_host_fraction_Ni",
+      "feat_host_fraction_O",
+      "feat_host_fraction_P",
+      "feat_host_fraction_S",
+      "feat_host_fraction_Si",
+      "feat_host_fraction_V"
+    ],
+    "M4": [
+      "feat_mobile_ion_Na",
+      "feat_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_volume_per_atom_A3",
+      "feat_host_fraction_Al",
+      "feat_host_fraction_B",
+      "feat_host_fraction_C",
+      "feat_host_fraction_Co",
+      "feat_host_fraction_Cr",
+      "feat_host_fraction_F",
+      "feat_host_fraction_Fe",
+      "feat_host_fraction_Mn",
+      "feat_host_fraction_Ni",
+      "feat_host_fraction_O",
+      "feat_host_fraction_P",
+      "feat_host_fraction_S",
+      "feat_host_fraction_Si",
+      "feat_host_fraction_V",
+      "initial_nearest_4_anion_distance_mean_A",
+      "change_nearest_4_anion_distance_mean_A",
+      "initial_anion_count_within_3p00_A",
+      "change_anion_count_within_3p00_A",
+      "change_nearest_framework_cation_distance_A"
+    ],
+    "M5": [
+      "feat_mobile_ion_Na",
+      "feat_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_volume_per_atom_A3",
+      "feat_host_fraction_Al",
+      "feat_host_fraction_B",
+      "feat_host_fraction_C",
+      "feat_host_fraction_Co",
+      "feat_host_fraction_Cr",
+      "feat_host_fraction_F",
+      "feat_host_fraction_Fe",
+      "feat_host_fraction_Mn",
+      "feat_host_fraction_Ni",
+      "feat_host_fraction_O",
+      "feat_host_fraction_P",
+      "feat_host_fraction_S",
+      "feat_host_fraction_Si",
+      "feat_host_fraction_V",
+      "initial_anion_pair_cosine_mean",
+      "initial_anion_pair_cosine_std",
+      "change_anion_pair_cosine_mean",
+      "change_anion_pair_cosine_std"
+    ],
+    "M6": [
+      "feat_mobile_ion_Na",
+      "feat_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_volume_per_atom_A3",
+      "feat_host_fraction_Al",
+      "feat_host_fraction_B",
+      "feat_host_fraction_C",
+      "feat_host_fraction_Co",
+      "feat_host_fraction_Cr",
+      "feat_host_fraction_F",
+      "feat_host_fraction_Fe",
+      "feat_host_fraction_Mn",
+      "feat_host_fraction_Ni",
+      "feat_host_fraction_O",
+      "feat_host_fraction_P",
+      "feat_host_fraction_S",
+      "feat_host_fraction_Si",
+      "feat_host_fraction_V",
+      "hop_direction_cosine_mean",
+      "hop_direction_cosine_std",
+      "hop_direction_max_absolute_cosine",
+      "straight_line_path_min_anion_clearance_A",
+      "straight_line_path_min_anion_clearance_fraction"
+    ],
+    "M7": [
+      "feat_mobile_ion_Na",
+      "feat_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_volume_per_atom_A3",
+      "feat_host_fraction_Al",
+      "feat_host_fraction_B",
+      "feat_host_fraction_C",
+      "feat_host_fraction_Co",
+      "feat_host_fraction_Cr",
+      "feat_host_fraction_F",
+      "feat_host_fraction_Fe",
+      "feat_host_fraction_Mn",
+      "feat_host_fraction_Ni",
+      "feat_host_fraction_O",
+      "feat_host_fraction_P",
+      "feat_host_fraction_S",
+      "feat_host_fraction_Si",
+      "feat_host_fraction_V",
+      "initial_nearest_4_anion_distance_mean_A",
+      "change_nearest_4_anion_distance_mean_A",
+      "initial_anion_count_within_3p00_A",
+      "change_anion_count_within_3p00_A",
+      "change_nearest_framework_cation_distance_A",
+      "initial_anion_pair_cosine_mean",
+      "initial_anion_pair_cosine_std",
+      "change_anion_pair_cosine_mean",
+      "change_anion_pair_cosine_std",
+      "hop_direction_cosine_mean",
+      "hop_direction_cosine_std",
+      "hop_direction_max_absolute_cosine",
+      "straight_line_path_min_anion_clearance_A",
+      "straight_line_path_min_anion_clearance_fraction"
+    ]
+  },
+  "figures": [
+    {
+      "base": "Figure_01_Model_Ablation_MAE",
+      "figure": 1,
+      "pdf": "9ec12990c74b6de5810526044f32c61862b448949da93a2001aca525509061db",
+      "png": "e5317092a2fdacffa951c4f53eb06d4dd44ab3e82b46f0cb1b5103a7d15007f6",
+      "svg": "ea6dded41850dc00a00040427969980d8a1bb78d280da46467de18698e0b2351"
+    },
+    {
+      "base": "Figure_02_Group_Balanced_Performance",
+      "figure": 2,
+      "pdf": "96e6b87e5939fa603d1f2ac6a4216538a1436d30fd25c3f484ef64d44ef6b8ca",
+      "png": "c7b0c689c8865b164889b51c5c9c1f5cb6090c14bffda3692375f7a0d99684d6",
+      "svg": "2cfb51e7d488ee7da8c14580d1e8153a45c4fad4404e5a18d5282c5c1d10984b"
+    },
+    {
+      "base": "Figure_03_Groupwise_MAE_Comparison",
+      "figure": 3,
+      "pdf": "993b7bf90bd5f8fc31e93b523ef20ba085609d7bd182f459ec39bacc696be983",
+      "png": "224aeccd45e998e4b548e3a14571515f0c4ebd8defb76a6da9a4b3cbb6930f33",
+      "svg": "4d527a79e32548fbccd2b549af379f6f752859904f128980cc826e967502fa79"
+    },
+    {
+      "base": "Figure_04_Physics_Block_Contribution",
+      "figure": 4,
+      "pdf": "4aa240cf2aa5e5ddba86d34abe6857fae56fbdcf2cd0ad85e7abad2a4db65fb0",
+      "png": "90b04cf52e1515bd6e85b1c6a7d9165b77f183c49ac1227466f83db6bf526558",
+      "svg": "0428e8f9e37b7113640a72c903df7e573831b8b1d2c22879bb7679354ac7b01f"
+    },
+    {
+      "base": "Figure_05_Population_Sensitivity",
+      "figure": 5,
+      "pdf": "f98dbc1535b9a91e4143716c1e5eec8006248c960e63139043190740837236ee",
+      "png": "6c3f21656bf1126030dd4c0681ca828444c89180031c040e95de8a809d6ced66",
+      "svg": "d5dd57319b63984a017d2a74da4f928989b77a23b40c84f7bcb47ec0ce69694a"
+    }
+  ],
+  "git_commit_sha": "e6b273fa9ff41f569740dacd1213a9741271cb1c",
+  "input_files": {
+    "results/ml/Day12_XGBoost_Data_Readiness_Audit.md": {
+      "sha256_after": "4407ca95620067b9ff9ac126a12b2a214859f7e341ad8e5abef646f908086e80",
+      "sha256_before": "4407ca95620067b9ff9ac126a12b2a214859f7e341ad8e5abef646f908086e80"
+    },
+    "results/ml/Day13_Endpoint_Structure_Descriptor_Engineering.md": {
+      "sha256_after": "a078ae5e95085cbc7b2052519d9963fac29081bfcba218f17510f6e656f29c6e",
+      "sha256_before": "a078ae5e95085cbc7b2052519d9963fac29081bfcba218f17510f6e656f29c6e"
+    },
+    "results/ml/checkpoint14_xgboost_readiness_audit.py": {
+      "sha256_after": "1876dbc2bcbdd30b1da48ee6cf241e93c58a2a571b116ce8481c02ed4c3c3bb5",
+      "sha256_before": "1876dbc2bcbdd30b1da48ee6cf241e93c58a2a571b116ce8481c02ed4c3c3bb5"
+    },
+    "results/ml/checkpoint15_endpoint_descriptor_dataset_v1.csv": {
+      "sha256_after": "00d0328826a5697b665e62effe556fdb58f8bf7970bae9d13391d9e307d0537d",
+      "sha256_before": "00d0328826a5697b665e62effe556fdb58f8bf7970bae9d13391d9e307d0537d"
+    },
+    "results/ml/checkpoint15_endpoint_descriptor_engineering.py": {
+      "sha256_after": "2514683984b7493288e78128d4e3617b0f9268174c50b02a3db40f231e2cbec1",
+      "sha256_before": "2514683984b7493288e78128d4e3617b0f9268174c50b02a3db40f231e2cbec1"
+    },
+    "results/ml/checkpoint15_endpoint_descriptor_registry_v2.csv": {
+      "sha256_after": "53993a7bc3141a6b9c5506b99bcc3fb7ea9779d33b279783e2badb6709be88dd",
+      "sha256_before": "53993a7bc3141a6b9c5506b99bcc3fb7ea9779d33b279783e2badb6709be88dd"
+    },
+    "results/ml/checkpoint15_feature_availability_matrix.csv": {
+      "sha256_after": "553fea2cdbf460f39a15ab949459e6872bacc84eed59958fb06108f937b62429",
+      "sha256_before": "553fea2cdbf460f39a15ab949459e6872bacc84eed59958fb06108f937b62429"
+    },
+    "results/ml/checkpoint15_population_manifest.csv": {
+      "sha256_after": "9dc2c466df955ecef26a8e6691a1f23ba8841099ec90fa58125356e0314c012c",
+      "sha256_before": "9dc2c466df955ecef26a8e6691a1f23ba8841099ec90fa58125356e0314c012c"
+    },
+    "results/ml/checkpoint15_record_role_review_v2.csv": {
+      "sha256_after": "87ebc427f3ad1251e0123cffb25ec00e6b93677cb818fafe0824542438b5ece4",
+      "sha256_before": "87ebc427f3ad1251e0123cffb25ec00e6b93677cb818fafe0824542438b5ece4"
+    },
+    "results/ml/checkpoint4_cross_validated_predictions.csv": {
+      "sha256_after": "53674f5f38360b65c37420b4f450fb817b68a53380ac90e2221e4ece26b774c0",
+      "sha256_before": "53674f5f38360b65c37420b4f450fb817b68a53380ac90e2221e4ece26b774c0"
+    },
+    "results/ml/checkpoint4_xgboost_baseline.py": {
+      "sha256_after": "cd874d7362f01c67a5792a428f314faa0bacfd87e779deccad03b705d3812b49",
+      "sha256_before": "cd874d7362f01c67a5792a428f314faa0bacfd87e779deccad03b705d3812b49"
+    },
+    "results/ml/dft_cathode_feature_registry_v1.csv": {
+      "sha256_after": "3300f37c6cde352f337ceeb2072eb48436ff95807dab7a53cfb1b4e9116715a0",
+      "sha256_before": "3300f37c6cde352f337ceeb2072eb48436ff95807dab7a53cfb1b4e9116715a0"
+    },
+    "results/ml/dft_cathode_group_manifest_v1.csv": {
+      "sha256_after": "f844b01c7172f38a073a62918c2e43218890613f778b6b387440eee077d4753e",
+      "sha256_before": "f844b01c7172f38a073a62918c2e43218890613f778b6b387440eee077d4753e"
+    },
+    "results/ml/dft_cathode_modeling_dataset_v1.csv": {
+      "sha256_after": "b8d18afc5f93fef63e3a8c4d74e1f42146390421c6c46c4d1e58d1a74ff936cc",
+      "sha256_before": "b8d18afc5f93fef63e3a8c4d74e1f42146390421c6c46c4d1e58d1a74ff936cc"
+    }
+  },
+  "output_files": {
+    "results/ml/Day14_Physics_Informed_XGBoost_Ablation.md": "af934a08ca1c4793ba6f584f49cadd1ceecd5cb2bac1ac0616f4db0e1c6f9651",
+    "results/ml/checkpoint16_descriptor_taxonomy_v3.csv": "25bebf2756a2bc90eb635146601723c4d1adede7c5d6e4cbf0cfbfffc17febae",
+    "results/ml/checkpoint16_feature_set_manifest.csv": "4d81009f2d62a6fc0606a29c7058006a640a3e5c3b640ecba8de24f6b865d6b1",
+    "results/ml/checkpoint16_group_error_summary.csv": "ebc3c4f21c8d23f33cb87b0c2a2be597f739232e0982928f9bb76f028642d2d6",
+    "results/ml/checkpoint16_grouped_ablation_results.csv": "bd9d17c0c20fdf93b9e1eff9f40f7bb9b2e5aca106a4caa62075e4320ac7e334",
+    "results/ml/checkpoint16_hop_sensitivity.csv": "5f761cc04a0687f6908f03cf80327f04da694c38591911e41ef978b73250fa2d",
+    "results/ml/checkpoint16_oof_predictions.csv": "07f0930a82396b83cbb9d2e5a5c5d6b4c32155beac9f3f3b456b8350d490db79",
+    "results/ml/checkpoint16_physics_informed_xgboost_ablation.py": "b076ad2c6da6d39f513d063aee7a6f4ec5ab66e467006097839e07b919fc2527",
+    "results/ml/checkpoint16_population_fold_manifest.csv": "657fbfbc315dccb63d980841822c609e881d0ee5505b78c1fcbcb9415c39e747",
+    "results/ml/checkpoint16_population_sensitivity.csv": "f56a8ca9a09fd1861265be97847f395b96144d0767186ddd7fbfceaac61d2045"
+  },
+  "package_versions": {
+    "matplotlib": "3.11.0",
+    "numpy": "2.5.1",
+    "pandas": "3.0.3",
+    "scikit_learn": "1.9.0",
+    "xgboost": "3.4.1"
+  },
+  "population_definitions": {
+    "A": {
+      "n_groups": 11,
+      "n_paths": 71
+    },
+    "B": {
+      "n_groups": 10,
+      "n_paths": 61
+    },
+    "B_sensitivity": {
+      "n_groups": 9,
+      "n_paths": 59
+    }
+  },
+  "python_version": "3.12.7",
+  "random_seed": 404,
+  "script_version": "1.0.0",
+  "validation_assignments": {
+    "LOGO": "original connected_group; each group held out once",
+    "threefold_original_groups": {
+      "A": {
+        "1": [
+          "A-C01"
+        ],
+        "2": [
+          "A-C02",
+          "A-C04",
+          "A-C09",
+          "A-C10",
+          "A-C11"
+        ],
+        "3": [
+          "A-C03",
+          "A-C05",
+          "A-C06",
+          "A-C07",
+          "A-C08"
+        ]
+      },
+      "B": {
+        "1": [
+          "A-C01"
+        ],
+        "2": [
+          "A-C04",
+          "A-C09",
+          "A-C10",
+          "A-C11"
+        ],
+        "3": [
+          "A-C03",
+          "A-C05",
+          "A-C06",
+          "A-C07",
+          "A-C08"
+        ]
+      },
+      "B_sensitivity": {
+        "1": [
+          "A-C01"
+        ],
+        "2": [
+          "A-C04",
+          "A-C09",
+          "A-C11"
+        ],
+        "3": [
+          "A-C03",
+          "A-C05",
+          "A-C06",
+          "A-C07",
+          "A-C08"
+        ]
+      }
+    }
+  },
+  "warnings": [
+    "Small number of independent connected groups (9-11).",
+    "Endpoint/path descriptors are unavailable for composition-only screening.",
+    "Straight-line clearance is not a true transition-state bottleneck."
+  ],
+  "xgboost_parameters": {
+    "colsample_bytree": 0.8,
+    "gamma": 0.0,
+    "importance_type": "gain",
+    "learning_rate": 0.03,
+    "max_depth": 2,
+    "min_child_weight": 3,
+    "n_estimators": 120,
+    "n_jobs": 1,
+    "objective": "reg:squarederror",
+    "random_state": 404,
+    "reg_alpha": 0.1,
+    "reg_lambda": 5.0,
+    "subsample": 0.8,
+    "tree_method": "hist",
+    "verbosity": 0
+  }
+}
