@@ -1,0 +1,62 @@
+row_type,representation,collision_type,feature_count,collision_pair_count,record_1,record_2,target_1_eV,target_2_eV,absolute_target_difference_eV,maximum_absolute_feature_difference,na_vp2o7_pair,interpretation,absolute_tolerance,relative_tolerance
+summary,CP4_17,exact,17,1.0,,,,,,,False,summary of all 71 choose 2 comparisons,1e-08,1e-08
+pair,CP4_17,exact,17,,Devi2025:110,Devi2025:488,0.25,0.17,0.07999999999999999,0.0,True,endpoint-local representation remains unable to distinguish the two verified β-NaVP2O7 hops,1e-08,1e-08
+summary,CP4_17,tolerance,17,1.0,,,,,,,False,summary of all 71 choose 2 comparisons,1e-08,1e-08
+pair,CP4_17,tolerance,17,,Devi2025:110,Devi2025:488,0.25,0.17,0.07999999999999999,0.0,True,endpoint-local representation remains unable to distinguish the two verified β-NaVP2O7 hops,1e-08,1e-08
+summary,CP11_18,exact,18,1.0,,,,,,,False,summary of all 71 choose 2 comparisons,1e-08,1e-08
+pair,CP11_18,exact,18,,Devi2025:110,Devi2025:488,0.25,0.17,0.07999999999999999,0.0,True,endpoint-local representation remains unable to distinguish the two verified β-NaVP2O7 hops,1e-08,1e-08
+summary,CP11_18,tolerance,18,1.0,,,,,,,False,summary of all 71 choose 2 comparisons,1e-08,1e-08
+pair,CP11_18,tolerance,18,,Devi2025:110,Devi2025:488,0.25,0.17,0.07999999999999999,0.0,True,endpoint-local representation remains unable to distinguish the two verified β-NaVP2O7 hops,1e-08,1e-08
+summary,CP12_27,exact,27,1.0,,,,,,,False,summary of all 71 choose 2 comparisons,1e-08,1e-08
+pair,CP12_27,exact,27,,Devi2025:110,Devi2025:488,0.25,0.17,0.07999999999999999,0.0,True,endpoint-local representation remains unable to distinguish the two verified β-NaVP2O7 hops,1e-08,1e-08
+summary,CP12_27,tolerance,27,1.0,,,,,,,False,summary of all 71 choose 2 comparisons,1e-08,1e-08
+pair,CP12_27,tolerance,27,,Devi2025:110,Devi2025:488,0.25,0.17,0.07999999999999999,0.0,True,endpoint-local representation remains unable to distinguish the two verified β-NaVP2O7 hops,1e-08,1e-08
+summary,endpoint_radial,exact,40,0.0,,,,,,,False,summary of all 71 choose 2 comparisons,1e-08,1e-08
+summary,endpoint_radial,tolerance,40,13.0,,,,,,,False,summary of all 71 choose 2 comparisons,1e-08,1e-08
+pair,endpoint_radial,tolerance,40,,Devi2025:18,Devi2025:153,1.431,1.547,0.11599999999999988,8.881784197001252e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,endpoint_radial,tolerance,40,,Devi2025:18,Devi2025:205,1.431,1.039,0.3920000000000001,8.881784197001252e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,endpoint_radial,tolerance,40,,Devi2025:84,Devi2025:484,0.815,1.199,0.3840000000000001,1.3322676295501878e-15,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,endpoint_radial,tolerance,40,,Devi2025:85,Devi2025:372,0.366,0.479,0.11299999999999999,2.6645352591003757e-15,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,endpoint_radial,tolerance,40,,Devi2025:110,Devi2025:488,0.25,0.17,0.07999999999999999,8.881784197001252e-16,True,endpoint-local representation remains unable to distinguish the two verified β-NaVP2O7 hops,1e-08,1e-08
+pair,endpoint_radial,tolerance,40,,Devi2025:121,Devi2025:287,0.491,0.223,0.268,2.6645352591003757e-15,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,endpoint_radial,tolerance,40,,Devi2025:121,Devi2025:436,0.491,0.355,0.136,2.6645352591003757e-15,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,endpoint_radial,tolerance,40,,Devi2025:121,Devi2025:618,0.491,0.437,0.05399999999999999,8.881784197001252e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,endpoint_radial,tolerance,40,,Devi2025:153,Devi2025:205,1.547,1.039,0.508,1.3322676295501878e-15,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,endpoint_radial,tolerance,40,,Devi2025:287,Devi2025:436,0.223,0.355,0.13199999999999998,8.881784197001252e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,endpoint_radial,tolerance,40,,Devi2025:287,Devi2025:618,0.223,0.437,0.214,2.6645352591003757e-15,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,endpoint_radial,tolerance,40,,Devi2025:436,Devi2025:618,0.355,0.437,0.08200000000000002,3.1086244689504383e-15,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,endpoint_radial,tolerance,40,,Devi2025:456,Devi2025:485,0.263,1.409,1.146,1.1102230246251565e-15,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+summary,angular,exact,40,0.0,,,,,,,False,summary of all 71 choose 2 comparisons,1e-08,1e-08
+summary,angular,tolerance,40,21.0,,,,,,,False,summary of all 71 choose 2 comparisons,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:18,Devi2025:153,1.431,1.547,0.11599999999999988,3.3306690738754696e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:18,Devi2025:205,1.431,1.039,0.3920000000000001,4.996003610813204e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:84,Devi2025:484,0.815,1.199,0.3840000000000001,4.718447854656915e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:85,Devi2025:121,0.366,0.491,0.125,1.942890293094024e-15,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:85,Devi2025:287,0.366,0.223,0.143,2.220446049250313e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:85,Devi2025:372,0.366,0.479,0.11299999999999999,1.7208456881689926e-15,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:85,Devi2025:436,0.366,0.355,0.01100000000000001,2.220446049250313e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:85,Devi2025:618,0.366,0.437,0.07100000000000001,1.942890293094024e-15,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:110,Devi2025:488,0.25,0.17,0.07999999999999999,2.220446049250313e-16,True,endpoint-local representation remains unable to distinguish the two verified β-NaVP2O7 hops,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:121,Devi2025:287,0.491,0.223,0.268,1.887379141862766e-15,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:121,Devi2025:372,0.491,0.479,0.01200000000000001,2.220446049250313e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:121,Devi2025:436,0.491,0.355,0.136,1.8318679906315083e-15,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:121,Devi2025:618,0.491,0.437,0.05399999999999999,2.220446049250313e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:153,Devi2025:205,1.547,1.039,0.508,5.551115123125783e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:287,Devi2025:372,0.223,0.479,0.256,1.6653345369377348e-15,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:287,Devi2025:436,0.223,0.355,0.13199999999999998,2.220446049250313e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:287,Devi2025:618,0.223,0.437,0.214,1.887379141862766e-15,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:372,Devi2025:436,0.479,0.355,0.124,1.609823385706477e-15,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:372,Devi2025:618,0.479,0.437,0.04199999999999998,2.220446049250313e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:436,Devi2025:618,0.355,0.437,0.08200000000000002,1.8318679906315083e-15,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,angular,tolerance,40,,Devi2025:456,Devi2025:485,0.263,1.409,1.146,4.718447854656915e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+summary,path_geometry,exact,14,1.0,,,,,,,False,summary of all 71 choose 2 comparisons,1e-08,1e-08
+pair,path_geometry,exact,14,,Devi2025:110,Devi2025:488,0.25,0.17,0.07999999999999999,0.0,True,endpoint-local representation remains unable to distinguish the two verified β-NaVP2O7 hops,1e-08,1e-08
+summary,path_geometry,tolerance,14,3.0,,,,,,,False,summary of all 71 choose 2 comparisons,1e-08,1e-08
+pair,path_geometry,tolerance,14,,Devi2025:110,Devi2025:488,0.25,0.17,0.07999999999999999,0.0,True,endpoint-local representation remains unable to distinguish the two verified β-NaVP2O7 hops,1e-08,1e-08
+pair,path_geometry,tolerance,14,,Devi2025:121,Devi2025:618,0.491,0.437,0.05399999999999999,8.881784197001252e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,path_geometry,tolerance,14,,Devi2025:287,Devi2025:436,0.223,0.355,0.13199999999999998,4.440892098500626e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+summary,combined_endpoint,exact,94,0.0,,,,,,,False,summary of all 71 choose 2 comparisons,1e-08,1e-08
+summary,combined_endpoint,tolerance,94,3.0,,,,,,,False,summary of all 71 choose 2 comparisons,1e-08,1e-08
+pair,combined_endpoint,tolerance,94,,Devi2025:110,Devi2025:488,0.25,0.17,0.07999999999999999,8.881784197001252e-16,True,endpoint-local representation remains unable to distinguish the two verified β-NaVP2O7 hops,1e-08,1e-08
+pair,combined_endpoint,tolerance,94,,Devi2025:121,Devi2025:618,0.491,0.437,0.05399999999999999,8.881784197001252e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08
+pair,combined_endpoint,tolerance,94,,Devi2025:287,Devi2025:436,0.223,0.355,0.13199999999999998,8.881784197001252e-16,False,feature collision retained; no target averaging or record removal,1e-08,1e-08

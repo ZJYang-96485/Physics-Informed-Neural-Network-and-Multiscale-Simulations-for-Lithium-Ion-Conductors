@@ -1,0 +1,147 @@
+descriptor,feature_family,coverage_pct_population_A,coverage_pct_population_B,composition_only_available,known_path_endpoint_available,requires_exact_endpoints,requires_target_neb_or_transition_state,predictive_feature_allowed_checkpoint16,identifier_or_metadata,leakage_risk,missing_reason,inference_scope
+feat_mobile_ion_Na,existing_v1,100.0,100.0,True,True,False,False,True,False,low if groups remain intact,,composition-only and known-path
+feat_hop_length_A,existing_v1,100.0,100.0,False,True,False,False,True,False,low if groups remain intact,,known-path only
+feat_cell_volume_A3,existing_v1,100.0,100.0,False,True,False,False,True,False,low if groups remain intact,,known-path only
+feat_mobile_ion_count_in_cell,existing_v1,100.0,100.0,False,True,False,False,True,False,low if groups remain intact,,known-path only
+feat_mobile_ion_density_1e22_cm3,existing_v1,100.0,100.0,False,True,False,False,True,False,low if groups remain intact,,known-path only
+feat_mobile_ion_atomic_fraction,existing_v1,100.0,100.0,True,True,False,False,True,False,low if groups remain intact,,composition-only and known-path
+feat_total_atom_count_in_cell,existing_v1,100.0,100.0,False,True,False,False,True,False,low if groups remain intact,,known-path only
+feat_host_atom_count_in_cell,existing_v1,100.0,100.0,False,True,False,False,True,False,low if groups remain intact,,known-path only
+feat_volume_per_atom_A3,existing_v1,100.0,100.0,False,True,False,False,True,False,low if groups remain intact,,known-path only
+feat_volume_per_host_atom_A3,existing_v1,100.0,100.0,False,True,False,False,True,False,low if groups remain intact,,known-path only
+feat_mobile_ion_mean_spacing_proxy_A,existing_v1,100.0,100.0,False,True,False,False,True,False,low if groups remain intact,,known-path only
+feat_cell_length_scale_A,existing_v1,100.0,100.0,False,True,False,False,True,False,low if groups remain intact,,known-path only
+feat_hop_to_cell_scale_ratio,existing_v1,100.0,100.0,False,True,False,False,True,False,low if groups remain intact,,known-path only
+feat_host_fraction_Al,composition_only,100.0,100.0,True,True,False,False,True,False,low if groups remain intact,,composition-only and known-path
+feat_host_fraction_B,composition_only,100.0,100.0,True,True,False,False,True,False,low if groups remain intact,,composition-only and known-path
+feat_host_fraction_C,composition_only,100.0,100.0,True,True,False,False,True,False,low if groups remain intact,,composition-only and known-path
+feat_host_fraction_Co,composition_only,100.0,100.0,True,True,False,False,True,False,low if groups remain intact,,composition-only and known-path
+feat_host_fraction_Cr,composition_only,100.0,100.0,True,True,False,False,True,False,low if groups remain intact,,composition-only and known-path
+feat_host_fraction_F,composition_only,100.0,100.0,True,True,False,False,True,False,low if groups remain intact,,composition-only and known-path
+feat_host_fraction_Fe,composition_only,100.0,100.0,True,True,False,False,True,False,low if groups remain intact,,composition-only and known-path
+feat_host_fraction_Mn,composition_only,100.0,100.0,True,True,False,False,True,False,low if groups remain intact,,composition-only and known-path
+feat_host_fraction_Ni,composition_only,100.0,100.0,True,True,False,False,True,False,low if groups remain intact,,composition-only and known-path
+feat_host_fraction_O,composition_only,100.0,100.0,True,True,False,False,True,False,low if groups remain intact,,composition-only and known-path
+feat_host_fraction_P,composition_only,100.0,100.0,True,True,False,False,True,False,low if groups remain intact,,composition-only and known-path
+feat_host_fraction_S,composition_only,100.0,100.0,True,True,False,False,True,False,low if groups remain intact,,composition-only and known-path
+feat_host_fraction_Si,composition_only,100.0,100.0,True,True,False,False,True,False,low if groups remain intact,,composition-only and known-path
+feat_host_fraction_V,composition_only,100.0,100.0,True,True,False,False,True,False,low if groups remain intact,,composition-only and known-path
+initial_site_coordination_number,existing_v1,0.0,0.0,False,False,False,False,False,False,not available,Unavailable: no exact record-linked DFT endpoints; formula-matched MP and UMA structures are prohibited substitutes,not prospectively available
+final_site_coordination_number,existing_v1,0.0,0.0,False,False,False,False,False,False,not available,Unavailable: no exact record-linked DFT endpoints; formula-matched MP and UMA structures are prohibited substitutes,not prospectively available
+coordination_change_final_minus_initial,existing_v1,0.0,0.0,False,False,False,False,False,False,not available,Unavailable: no exact record-linked DFT endpoints; formula-matched MP and UMA structures are prohibited substitutes,not prospectively available
+initial_mobile_to_anion_min_distance_A,known_path_endpoint,100.0,100.0,False,True,False,False,False,False,not available,,known-path only
+final_mobile_to_anion_min_distance_A,known_path_endpoint,100.0,100.0,False,True,False,False,False,False,not available,,known-path only
+endpoint_anion_distance_asymmetry_A,known_path_endpoint,100.0,100.0,False,True,False,False,False,False,not available,,known-path only
+endpoint_geometric_bottleneck_distance_A,existing_v1,0.0,0.0,False,False,False,False,False,False,not available,Unavailable: no exact record-linked DFT endpoints; formula-matched MP and UMA structures are prohibited substitutes,not prospectively available
+endpoint_local_voronoi_volume_A3,existing_v1,0.0,0.0,False,False,False,False,False,False,not available,Unavailable: no exact record-linked DFT endpoints; formula-matched MP and UMA structures are prohibited substitutes,not prospectively available
+independent_UMA_path_minimum_anion_distance_A,existing_v1,0.0,0.0,False,False,False,False,False,False,unmatched fidelity/identity,Would require a separately generated and exactly path-matched UMA trajectory; the five pilots do not match these DFT records,not prospectively available
+independent_BVSE_path_barrier_eV,existing_v1,0.0,0.0,False,False,False,False,False,False,requires exact path pairing and grouped generation,May be usable only after independent candidate-time computation and exact path matching,not prospectively available
+DFT_highest_energy_image_coordination,existing_v1,0.0,0.0,False,False,False,True,False,False,prohibited target leakage,Requires the same target DFT-NEB pathway,not prospectively available
+DFT_transition_state_bottleneck_distance_A,existing_v1,0.0,0.0,False,False,False,True,False,False,prohibited target leakage,Requires the target transition-state image,not prospectively available
+DFT_path_minimum_anion_distance_A,existing_v1,0.0,0.0,False,False,False,True,False,False,prohibited target leakage,Requires completed target DFT-NEB images,not prospectively available
+migration_barrier_eV,existing_v1,100.0,100.0,False,False,False,False,False,True,target,,not prospectively available
+source_record_id / source paper / connected_group,existing_v1,100.0,100.0,False,False,False,False,False,True,identity leakage,,not prospectively available
+largest_mobile_displacement_fractional / displacement_margin_fractional,existing_v1,100.0,100.0,False,False,False,False,False,True,candidate-time provenance unresolved,,not prospectively available
+change_anion_count_within_3p00_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+change_anion_pair_cosine_mean,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+change_anion_pair_cosine_std,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+change_nearest_4_anion_distance_mean_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+change_nearest_anion_distance_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+change_nearest_framework_cation_distance_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+corrected_hop_sensitivity_flag,path_vector_diagnostic,100.0,100.0,False,True,True,False,False,True,diagnostic/basis-dependent; exclude from predictor matrix,,known-path only
+final_anion_count_within_2p50_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_count_within_2p75_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_count_within_3p00_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_count_within_3p25_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_count_within_3p50_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_distance_1_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_distance_2_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_distance_3_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_distance_4_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_distance_5_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_distance_6_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_1_2,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_1_3,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_1_4,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_1_5,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_1_6,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_2_3,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_2_4,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_2_5,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_2_6,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_3_4,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_3_5,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_3_6,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_4_5,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_4_6,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_5_6,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_max,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_mean,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_min,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_anion_pair_cosine_std,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_framework_cation_distance_1_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_framework_cation_distance_2_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_framework_cation_distance_3_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_nearest_4_anion_distance_mean_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_nearest_4_anion_distance_std_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_nearest_6_anion_distance_mean_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+final_nearest_6_anion_distance_std_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+hop_direction_cosine_max,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+hop_direction_cosine_mean,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+hop_direction_cosine_min,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+hop_direction_cosine_std,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+hop_direction_cosine_to_initial_anion_1,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+hop_direction_cosine_to_initial_anion_2,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+hop_direction_cosine_to_initial_anion_3,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+hop_direction_cosine_to_initial_anion_4,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+hop_direction_cosine_to_initial_anion_5,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+hop_direction_cosine_to_initial_anion_6,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+hop_direction_max_absolute_cosine,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_count_within_2p50_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_count_within_2p75_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_count_within_3p00_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_count_within_3p25_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_count_within_3p50_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_distance_1_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_distance_2_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_distance_3_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_distance_4_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_distance_5_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_distance_6_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_1_2,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_1_3,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_1_4,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_1_5,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_1_6,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_2_3,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_2_4,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_2_5,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_2_6,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_3_4,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_3_5,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_3_6,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_4_5,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_4_6,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_5_6,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_max,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_mean,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_min,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_anion_pair_cosine_std,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_framework_cation_distance_1_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_framework_cation_distance_2_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_framework_cation_distance_3_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_nearest_4_anion_distance_mean_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_nearest_4_anion_distance_std_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_nearest_6_anion_distance_mean_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+initial_nearest_6_anion_distance_std_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+original_hop_length_A,path_vector_diagnostic,100.0,100.0,False,True,True,False,False,True,diagnostic/basis-dependent; exclude from predictor matrix,,known-path only
+robust_hop_cartesian_x_A,path_vector_diagnostic,100.0,100.0,False,True,True,False,False,True,diagnostic/basis-dependent; exclude from predictor matrix,,known-path only
+robust_hop_cartesian_y_A,path_vector_diagnostic,100.0,100.0,False,True,True,False,False,True,diagnostic/basis-dependent; exclude from predictor matrix,,known-path only
+robust_hop_cartesian_z_A,path_vector_diagnostic,100.0,100.0,False,True,True,False,False,True,diagnostic/basis-dependent; exclude from predictor matrix,,known-path only
+robust_hop_fractional_a,path_vector_diagnostic,100.0,100.0,False,True,True,False,False,True,diagnostic/basis-dependent; exclude from predictor matrix,,known-path only
+robust_hop_fractional_b,path_vector_diagnostic,100.0,100.0,False,True,True,False,False,True,diagnostic/basis-dependent; exclude from predictor matrix,,known-path only
+robust_hop_fractional_c,path_vector_diagnostic,100.0,100.0,False,True,True,False,False,True,diagnostic/basis-dependent; exclude from predictor matrix,,known-path only
+robust_hop_length_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+robust_minus_original_hop_A,path_vector_diagnostic,100.0,100.0,False,True,True,False,False,True,diagnostic/basis-dependent; exclude from predictor matrix,,known-path only
+straight_line_path_min_anion_clearance_A,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
+straight_line_path_min_anion_clearance_fraction,known_path_radial,100.0,100.0,False,True,True,False,True,False,low for known-path prediction; unavailable for composition-only screening,,known-path only
