@@ -1,0 +1,227 @@
+{
+  "explicitly_validated_identifiers": [
+    "10.1016/0022-3697(57)90059-8",
+    "10.1103/PhysRevB.64.184307",
+    "10.1021/j100540a008",
+    "10.1039/C6CP04802A",
+    "10.1063/1.1329672",
+    "10.1103/PhysRevMaterials.1.025402"
+  ],
+  "batch_size": 6,
+  "results": [
+    {
+      "requested_doi": "10.1016/0022-3697(57)90059-8",
+      "requested_url": "https://api.crossref.org/works/10.1016%2F0022-3697%2857%2990059-8",
+      "batch": "foundations",
+      "checked_UTC": "2026-11-30T05:27:10.147983+00:00",
+      "expected_title_fragment": "frequency factors",
+      "http_status": 200,
+      "doi": "10.1016/0022-3697(57)90059-8",
+      "title": "Frequency factors and isotope effects in solid state rate processes",
+      "authors": "George H. Vineyard",
+      "journal_or_publisher": "Journal of Physics and Chemistry of Solids",
+      "reference_type": "journal-article",
+      "volume": "3",
+      "issue": "1-2",
+      "pages": "121-127",
+      "source_url": "https://doi.org/10.1016/0022-3697(57)90059-8",
+      "published_online": [],
+      "published_print": [
+        [
+          1957,
+          1
+        ]
+      ],
+      "issued": [
+        [
+          1957,
+          1
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1103/PhysRevB.64.184307",
+      "requested_url": "https://api.crossref.org/works/10.1103%2FPhysRevB.64.184307",
+      "batch": "foundations",
+      "checked_UTC": "2026-11-30T05:27:10.580444+00:00",
+      "expected_title_fragment": "nondilute carriers",
+      "http_status": 200,
+      "doi": "10.1103/physrevb.64.184307",
+      "title": "First-principles theory of ionic diffusion with nondilute carriers",
+      "authors": "A. Van der Ven; G. Ceder; M. Asta; P. D. Tepesch",
+      "journal_or_publisher": "Physical Review B",
+      "reference_type": "journal-article",
+      "volume": "64",
+      "issue": "18",
+      "pages": "184307",
+      "source_url": "https://doi.org/10.1103/physrevb.64.184307",
+      "published_online": [
+        [
+          2001,
+          10,
+          25
+        ]
+      ],
+      "published_print": [],
+      "issued": [
+        [
+          2001,
+          10,
+          25
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1021/j100540a008",
+      "requested_url": "https://api.crossref.org/works/10.1021%2Fj100540a008",
+      "batch": "foundations",
+      "checked_UTC": "2026-11-30T05:27:10.998414+00:00",
+      "expected_title_fragment": "stochastic simulation",
+      "http_status": 200,
+      "doi": "10.1021/j100540a008",
+      "title": "Exact stochastic simulation of coupled chemical reactions",
+      "authors": "Daniel T. Gillespie",
+      "journal_or_publisher": "The Journal of Physical Chemistry",
+      "reference_type": "journal-article",
+      "volume": "81",
+      "issue": "25",
+      "pages": "2340-2361",
+      "source_url": "https://doi.org/10.1021/j100540a008",
+      "published_online": [
+        [
+          2002,
+          5,
+          1
+        ]
+      ],
+      "published_print": [
+        [
+          1977,
+          12
+        ]
+      ],
+      "issued": [
+        [
+          1977,
+          12
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1039/C6CP04802A",
+      "requested_url": "https://api.crossref.org/works/10.1039%2FC6CP04802A",
+      "batch": "foundations",
+      "checked_UTC": "2026-11-30T05:27:11.423529+00:00",
+      "expected_title_fragment": "attempt frequency",
+      "http_status": 200,
+      "doi": "10.1039/c6cp04802a",
+      "title": "Ab initio calculation of the attempt frequency of oxygen diffusion in pure and samarium doped ceria",
+      "authors": "Julius Koettgen; Tobias Zacherle; Steffen Grieshammer; Manfred Martin",
+      "journal_or_publisher": "Physical Chemistry Chemical Physics",
+      "reference_type": "journal-article",
+      "volume": "19",
+      "issue": "15",
+      "pages": "9957-9973",
+      "source_url": "https://doi.org/10.1039/c6cp04802a",
+      "published_online": [
+        [
+          2017
+        ]
+      ],
+      "published_print": [],
+      "issued": [
+        [
+          2017
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1063/1.1329672",
+      "requested_url": "https://api.crossref.org/works/10.1063%2F1.1329672",
+      "batch": "foundations",
+      "checked_UTC": "2026-11-30T05:27:11.966199+00:00",
+      "expected_title_fragment": "climbing image",
+      "http_status": 200,
+      "doi": "10.1063/1.1329672",
+      "title": "A climbing image nudged elastic band method for finding saddle points and minimum energy paths",
+      "authors": "Graeme Henkelman; Blas P. Uberuaga; Hannes J\u00f3nsson",
+      "journal_or_publisher": "The Journal of Chemical Physics",
+      "reference_type": "journal-article",
+      "volume": "113",
+      "issue": "22",
+      "pages": "9901-9904",
+      "source_url": "https://doi.org/10.1063/1.1329672",
+      "published_online": [],
+      "published_print": [
+        [
+          2000,
+          12,
+          8
+        ]
+      ],
+      "issued": [
+        [
+          2000,
+          12,
+          8
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1103/PhysRevMaterials.1.025402",
+      "requested_url": "https://api.crossref.org/works/10.1103%2FPhysRevMaterials.1.025402",
+      "batch": "foundations",
+      "checked_UTC": "2026-11-30T05:27:12.423962+00:00",
+      "expected_title_fragment": "ionic correlations",
+      "http_status": 200,
+      "doi": "10.1103/physrevmaterials.1.025402",
+      "title": "Ionic correlations and failure of Nernst-Einstein relation in solid-state electrolytes",
+      "authors": "Aris Marcolongo; Nicola Marzari",
+      "journal_or_publisher": "Physical Review Materials",
+      "reference_type": "journal-article",
+      "volume": "1",
+      "issue": "2",
+      "pages": "025402",
+      "source_url": "https://doi.org/10.1103/physrevmaterials.1.025402",
+      "published_online": [
+        [
+          2017,
+          7,
+          5
+        ]
+      ],
+      "published_print": [],
+      "issued": [
+        [
+          2017,
+          7,
+          5
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    }
+  ]
+}

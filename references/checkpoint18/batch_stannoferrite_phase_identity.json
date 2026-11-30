@@ -1,0 +1,42 @@
+{
+  "explicitly_validated_identifiers": [
+    "10.1016/0022-4596(81)90401-1"
+  ],
+  "batch_size": 1,
+  "results": [
+    {
+      "requested_doi": "10.1016/0022-4596(81)90401-1",
+      "requested_url": "https://api.crossref.org/works/10.1016%2F0022-4596%2881%2990401-1",
+      "batch": "stannoferrite_phase_identity",
+      "checked_UTC": "2026-11-30T08:59:40.910770+00:00",
+      "expected_title_fragment": "polymorphous lithium stannoferrites",
+      "http_status": 200,
+      "doi": "10.1016/0022-4596(81)90401-1",
+      "title": "Two polymorphous lithium stannoferrites LiFeSnO4: A ramsdellite-type and a hexagonal close-packed structure",
+      "authors": "J. Choisnet; M. Hervieu; B. Raveau; P. Tarte",
+      "journal_or_publisher": "Journal of Solid State Chemistry",
+      "reference_type": "journal-article",
+      "volume": "40",
+      "issue": "3",
+      "pages": "344-351",
+      "source_url": "https://doi.org/10.1016/0022-4596(81)90401-1",
+      "published_online": [],
+      "published_print": [
+        [
+          1981,
+          12
+        ]
+      ],
+      "issued": [
+        [
+          1981,
+          12
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    }
+  ]
+}

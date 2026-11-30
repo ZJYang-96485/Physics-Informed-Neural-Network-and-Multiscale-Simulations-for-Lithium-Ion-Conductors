@@ -1,0 +1,21 @@
+{
+  "source_archive_sha256": "b7a99d89337902e9e1da319f57547170fdb132bf15bf6ffef03a0140e2207d7f",
+  "paths": 4,
+  "proposed_radius_A": [
+    3.0,
+    4.0,
+    5.0,
+    6.0
+  ],
+  "proposals": 16,
+  "DFT_jobs_launched": 0,
+  "accepted_local_prefactors": 0,
+  "full_hessian_manifest_unchanged": true,
+  "distinction": "frozen local Hessian is a principal submatrix; it is neither the full dynamical spectrum nor a relaxed-environment effective Hessian",
+  "safety_tests": [
+    "test_checkpoint18_hessian_constraints.py",
+    "test_checkpoint18_balance_graph.py"
+  ],
+  "whole_network_requirement": "one consistent state/configuration free-energy definition; cycle log-affinities must vanish at zero field",
+  "recommendation": "optional convergence benchmark after one exact full IS/TS reference, not a substitute for missing full phonons"
+}

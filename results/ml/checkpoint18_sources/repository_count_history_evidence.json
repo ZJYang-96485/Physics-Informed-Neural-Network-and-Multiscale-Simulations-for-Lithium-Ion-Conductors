@@ -1,0 +1,205 @@
+{
+  "checked_UTC": "2026-11-30 08:10:05 UTC",
+  "source_repository": "AIRI-Institute/LiTraj",
+  "bounded_scope": "Complete returned public commit collection (nine commits, root has no parents); first data upload to current source comparison",
+  "commits": [
+    {
+      "sha": "c3ca5c2afbc13ffc823306f546dcee24486ade2a",
+      "date": "2025-06-05T11:36:24Z",
+      "message": "update images links",
+      "url": "https://github.com/AIRI-Institute/LiTraj/commit/c3ca5c2afbc13ffc823306f546dcee24486ade2a",
+      "parents": [
+        "21b2edfadd76611146eed195fcc560cb5e8cb01d"
+      ]
+    },
+    {
+      "sha": "21b2edfadd76611146eed195fcc560cb5e8cb01d",
+      "date": "2025-05-15T08:21:16Z",
+      "message": "add pip install litraj option",
+      "url": "https://github.com/AIRI-Institute/LiTraj/commit/21b2edfadd76611146eed195fcc560cb5e8cb01d",
+      "parents": [
+        "80818f7334ef0e495eee6d03a685a030ea633146"
+      ]
+    },
+    {
+      "sha": "80818f7334ef0e495eee6d03a685a030ea633146",
+      "date": "2025-05-14T07:53:11Z",
+      "message": "remove duplicate in data.py",
+      "url": "https://github.com/AIRI-Institute/LiTraj/commit/80818f7334ef0e495eee6d03a685a030ea633146",
+      "parents": [
+        "e7d910d9716b3859a9b050b8e4bb9e7b34bd1d05"
+      ]
+    },
+    {
+      "sha": "e7d910d9716b3859a9b050b8e4bb9e7b34bd1d05",
+      "date": "2025-05-13T09:54:24Z",
+      "message": "update citing info",
+      "url": "https://github.com/AIRI-Institute/LiTraj/commit/e7d910d9716b3859a9b050b8e4bb9e7b34bd1d05",
+      "parents": [
+        "f3f86690d6fbe163090204cbe2768cb85d998029"
+      ]
+    },
+    {
+      "sha": "f3f86690d6fbe163090204cbe2768cb85d998029",
+      "date": "2025-04-25T13:34:16Z",
+      "message": "add scripts/ase_run_vasp.py + m3gnet example",
+      "url": "https://github.com/AIRI-Institute/LiTraj/commit/f3f86690d6fbe163090204cbe2768cb85d998029",
+      "parents": [
+        "78708e09560ad1c512793bccf627b994da5e7a13"
+      ]
+    },
+    {
+      "sha": "78708e09560ad1c512793bccf627b994da5e7a13",
+      "date": "2025-04-03T21:50:49Z",
+      "message": "add configs + allegro example, update readme",
+      "url": "https://github.com/AIRI-Institute/LiTraj/commit/78708e09560ad1c512793bccf627b994da5e7a13",
+      "parents": [
+        "23141b6fffb43b23aeb91373a092ea0d614e81e4"
+      ]
+    },
+    {
+      "sha": "23141b6fffb43b23aeb91373a092ea0d614e81e4",
+      "date": "2025-03-11T12:41:58Z",
+      "message": "minor fix",
+      "url": "https://github.com/AIRI-Institute/LiTraj/commit/23141b6fffb43b23aeb91373a092ea0d614e81e4",
+      "parents": [
+        "a195f62feb0b0382d910cfe6b05b32b82ac9df40"
+      ]
+    },
+    {
+      "sha": "a195f62feb0b0382d910cfe6b05b32b82ac9df40",
+      "date": "2025-03-04T14:25:33Z",
+      "message": "upload repo",
+      "url": "https://github.com/AIRI-Institute/LiTraj/commit/a195f62feb0b0382d910cfe6b05b32b82ac9df40",
+      "parents": [
+        "7bacde911ac03294d80db4b4e6da4aa912a58059"
+      ]
+    },
+    {
+      "sha": "7bacde911ac03294d80db4b4e6da4aa912a58059",
+      "date": "2024-10-30T14:10:30Z",
+      "message": "Initial commit",
+      "url": "https://github.com/AIRI-Institute/LiTraj/commit/7bacde911ac03294d80db4b4e6da4aa912a58059",
+      "parents": []
+    }
+  ],
+  "first_upload_to_current": {
+    "status": "ahead",
+    "total_commits": 7,
+    "files": [
+      {
+        "filename": ".gitignore",
+        "status": "modified",
+        "additions": 0,
+        "deletions": 3
+      },
+      {
+        "filename": "README.md",
+        "status": "modified",
+        "additions": 44,
+        "deletions": 28
+      },
+      {
+        "filename": "configs/allegro_BVEL13k_E3D.yaml",
+        "status": "added",
+        "additions": 157,
+        "deletions": 0
+      },
+      {
+        "filename": "configs/nequip_nebBVSE122k.yaml",
+        "status": "added",
+        "additions": 142,
+        "deletions": 0
+      },
+      {
+        "filename": "litraj/README.md",
+        "status": "renamed",
+        "additions": 2,
+        "deletions": 2
+      },
+      {
+        "filename": "litraj/data.py",
+        "status": "modified",
+        "additions": 9,
+        "deletions": 2
+      },
+      {
+        "filename": "notebooks/allegro_BVEL13k.ipynb",
+        "status": "added",
+        "additions": 207,
+        "deletions": 0
+      },
+      {
+        "filename": "notebooks/m3gnet_nebDFT2k_centroids.ipynb",
+        "status": "added",
+        "additions": 357,
+        "deletions": 0
+      },
+      {
+        "filename": "scripts/ase_run_vasp.py",
+        "status": "added",
+        "additions": 122,
+        "deletions": 0
+      },
+      {
+        "filename": "setup.cfg",
+        "status": "modified",
+        "additions": 1,
+        "deletions": 0
+      },
+      {
+        "filename": "setup.py",
+        "status": "added",
+        "additions": 34,
+        "deletions": 0
+      }
+    ]
+  },
+  "reviewed_patches": [
+    {
+      "sha": "80818f7334ef0e495eee6d03a685a030ea633146",
+      "url": "https://github.com/AIRI-Institute/LiTraj/commit/80818f7334ef0e495eee6d03a685a030ea633146",
+      "files": [
+        {
+          "filename": "litraj/data.py",
+          "patch": "@@ -22,7 +22,6 @@ def available_datasets():\n \n     datasets = {\n         \"BVEL13k\": 'https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/BVEL13k.zip',\n-        \"MPLiTrj\": 'https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/MPLiTrj.zip',\n         \"nebDFT2k\": 'https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/nebDFT2k.zip',\n         \"nebBVSE122k\": 'https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/nebBVSE122k.zip',\n         \"MPLiTrj_subsample\": 'https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/MPLiTrj_subsample.zip',"
+        }
+      ]
+    },
+    {
+      "sha": "23141b6fffb43b23aeb91373a092ea0d614e81e4",
+      "url": "https://github.com/AIRI-Institute/LiTraj/commit/23141b6fffb43b23aeb91373a092ea0d614e81e4",
+      "files": [
+        {
+          "filename": "README.md",
+          "patch": "@@ -42,8 +42,8 @@ We provide training, validation, and test data splits for each dataset. See the\n     <td><a href=\"#nebdft2k-dataset\">nebDFT2k</a></td>\n     <td>DFT(PBE)</td>\n     <td>target: migration barrier, geometry <br/> # of samples: 1,681</td>\n-    <td><a href=\"https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/nebDFT2k.zip\">zip</a></td>\n-    <td>65 MB</td>\n+    <td><a href=\"https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/nebDFT2k.zip\">zip</a> (65 MB)</td>\n+    <td>0.7 GB</td>\n   </tr>\n   <tr>\n     <td><a href=\"#nebdft2k-dataset\">nebDFT2k_U</a></td>\n@@ -56,29 +56,29 @@ We provide training, validation, and test data splits for each dataset. See the\n     <td><a href=\"#mplitrj-dataset\">MPLiTrj</a></td>\n     <td>DFT(PBE)</td>\n     <td>target: energy, forces, stress tensor <br/> # of samples: 929,066</td>\n-    <td><a href=\"https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/MPLiTrj.zip\">zip</a></td>\n-    <td>3.8 GB</td>\n+    <td><a href=\"https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/MPLiTrj.zip\">zip</a> (3.8 GB)</td>\n+    <td>16 GB</td>\n   </tr>\n   <tr>\n     <td><a href=\"#mplitrj-dataset\">MPLiTrj_subsample</a></td>\n     <td>DFT(PBE)</td>\n     <td>target: energy, forces, stress tensor <br/> # of samples: 118,024</td>\n-    <td><a href=\"https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/MPLiTrj_subsample.zip\">zip</a></td>\n-    <td>0.5 GB</td>\n+    <td><a href=\"https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/MPLiTrj_subsample.zip\">zip</a> (0.5 GB)</td>\n+    <td>2.1 GB</td>\n   </tr>\n   <tr>\n     <td><a href=\"#bvel13k-dataset\">BVEL13k</a></td>\n     <td>BVSE</td>\n     <td>target: 1-3D percolation barrier <br/> # of samples: 12,807</td>\n-    <td><a href=\"https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/BVEL13k.zip\">zip</a></td>\n-    <td>11 MB</td>\n+    <td><a href=\"https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/BVEL13k.zip\">zip</a> (11 MB)</td>\n+    <td>35 MB</td>\n   </tr>\n   <tr>\n     <td><a href=\"#nebbvse122k-dataset\">nebBVSE122k</a></td>\n     <td>BVSE</td>\n     <td>target: migration barrier <br/> # of samples: 122,421</td>\n-    <td><a href=\"https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/nebBVSE122k.zip\">zip</a></td>\n-    <td>0.2 GB</td>\n+    <td><a href=\"https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/nebBVSE122k.zip\">zip</a> (0.2 GB)</td>\n+    <td>0.9 GB</td>\n   </tr>\n </table>\n \n@@ -94,13 +94,13 @@ pip install .\n ### Download a specific dataset\n ```python\n from litraj.data import download_dataset\n-download_dataset('BVEL13k', folder = '.') # save to the current directory\n+download_dataset('BVEL13k', '.', unzip = True) # save to the current directory and unzip\n ```\n \n ### Read the downloaded dataset \n ```python\n from litraj.data import load_data\n-train, val, text, index = load_data('BVEL13k', folder = '.')\n+train, val, text, index = load_data('BVEL13k', '.')\n \n for atoms in train:\n     mp_id =  atoms.info['material_id']"
+        },
+        {
+          "filename": "litraj/README.md",
+          "patch": "@@ -4,7 +4,7 @@\n \n ```python\n from litraj.data import download_dataset\n-download_dataset('dataset_name', 'folder')\n+download_dataset('dataset_name', 'folder', unzip = True, remove_zip = True)\n ```\n \n \n@@ -13,7 +13,7 @@ download_dataset('dataset_name', 'folder')\n \n ```python\n from litraj.data import download_dataset\n-index = load_data('nebDFT2k', 'folder')\n+index = load_data('dataset_name', 'folder')\n ```\n \n #### Structure of the nebDFT2k dataset"
+        },
+        {
+          "filename": "litraj/data.py",
+          "patch": "@@ -33,7 +33,7 @@ def available_datasets():\n \n \n \n-def download_dataset(dataset_name, folder, unzip = True):\n+def download_dataset(dataset_name, folder, unzip = True, remove_zip = False):\n     \"\"\"\n     Download a specified dataset\n \n@@ -49,6 +49,9 @@ def download_dataset(dataset_name, folder, unzip = True):\n     unzip: boolean, True by default\n         unzip donwloaded .zip\n     \n+    remove_zip: boolean, False by default\n+        delete .zip file\n+    \n     Examples\n     --------\n \n@@ -74,6 +77,11 @@ def download_dataset(dataset_name, folder, unzip = True):\n                 print(f'Folder {pth} already exists')\n             else:\n                 _unzip(pth, folder)\n+        if remove_zip:\n+            if os.path.exists(f'{pth}.zip'):\n+                os.remove(f'{pth}.zip')\n+                print(f\"{pth}.zip has been deleted.\")\n+                \n \n     except KeyboardInterrupt:\n         print('\\nDownload interrupted by user. Cleaning up...')"
+        },
+        {
+          "filename": "setup.cfg",
+          "patch": "@@ -18,6 +18,7 @@ packages = find:\n zip_safe = True\n include_package_data = True\n install_requires =\n+    requests\n     pandas\n     numpy\n     scipy"
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "The May14 remove-duplicate commit removes a duplicate dataset dictionary key for MPLiTrj; it does not remove material rows or nine IDs.",
+    "The first-upload/current comparison contains no scientific index or trajectory archive files: datasets are externally hosted URLs.",
+    "The current README marks nebDFT2k_U in progress; no released count or file exists there to account for nine extra IDs.",
+    "No repository history evidence establishes the cause of the867/876 publication/distribution gap. Do not claim a typo or add materials."
+  ],
+  "crossmark_review": {
+    "url": "https://crossmark.crossref.org/dialog/?doi=10.1038%2Fs41524-025-01571-z",
+    "observed_status": "Document is current; no count correction displayed in the reviewed record",
+    "scope": "Publisher update status does not resolve external archive version history."
+  },
+  "scientific_dataset_downloads": 0
+}
+

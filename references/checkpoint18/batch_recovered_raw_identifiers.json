@@ -1,0 +1,79 @@
+{
+  "explicitly_validated_identifiers": [
+    "10.1002/1521-3765(20020118)8:2<349::aid-chem349>3.0.co;2-5",
+    "10.1002/1521-3749(200208)628:8<1765::AID-ZAAC1765>3.0.CO;2-E"
+  ],
+  "batch_size": 2,
+  "results": [
+    {
+      "requested_doi": "10.1002/1521-3765(20020118)8:2<349::aid-chem349>3.0.co;2-5",
+      "requested_url": "https://api.crossref.org/works/10.1002%2F1521-3765%2820020118%298%3A2%3C349%3A%3Aaid-chem349%3E3.0.co%3B2-5",
+      "batch": "recovered_raw_identifiers",
+      "checked_UTC": "2026-11-30T05:31:53.628457+00:00",
+      "expected_title_fragment": "",
+      "http_status": 200,
+      "doi": "10.1002/1521-3765(20020118)8:2<349::aid-chem349>3.0.co;2-5",
+      "title": "Synthesis, X-ray and Neutron Diffraction Characterization, and Ionic Conduction Properties of a New Oxothiomolybdate Li3[Mo8S8O8(OH)8{HWO5(H2O)}]\u22c518 H2O",
+      "authors": "Anne Dolbecq; Charlotte du Peloux; Anne-Laure Auberty; Sax A. Mason; Philippe Barboux; J\u00e9r\u00f4me Marrot; Emmanuel Cadot; Francis S\u00e9cheresse",
+      "journal_or_publisher": "Chemistry - A European Journal",
+      "reference_type": "journal-article",
+      "volume": "8",
+      "issue": "2",
+      "pages": "349-356",
+      "source_url": "https://doi.org/10.1002/1521-3765(20020118)8:2<349::aid-chem349>3.0.co;2-5",
+      "published_online": [],
+      "published_print": [
+        [
+          2002,
+          1,
+          18
+        ]
+      ],
+      "issued": [
+        [
+          2002,
+          1,
+          18
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1002/1521-3749(200208)628:8<1765::AID-ZAAC1765>3.0.CO;2-E",
+      "requested_url": "https://api.crossref.org/works/10.1002%2F1521-3749%28200208%29628%3A8%3C1765%3A%3AAID-ZAAC1765%3E3.0.CO%3B2-E",
+      "batch": "recovered_raw_identifiers",
+      "checked_UTC": "2026-11-30T05:31:54.081911+00:00",
+      "expected_title_fragment": "",
+      "http_status": 200,
+      "doi": "10.1002/1521-3749(200208)628:8<1765::aid-zaac1765>3.0.co;2-e",
+      "title": "Motive dichtester Kugelpackungen: Die Verbindungen Zn3(PS4)2 und LiZnPS4Professor Dieter Naumann zum 60. Geburtstag gewidmet",
+      "authors": "Stefan J\u00f6rgens; Dirk Johrendt; Albrecht Mewis",
+      "journal_or_publisher": "Zeitschrift f\u00fcr anorganische und allgemeine Chemie",
+      "reference_type": "journal-article",
+      "volume": "628",
+      "issue": "8",
+      "pages": "1765",
+      "source_url": "https://doi.org/10.1002/1521-3749(200208)628:8<1765::aid-zaac1765>3.0.co;2-e",
+      "published_online": [],
+      "published_print": [
+        [
+          2002,
+          8
+        ]
+      ],
+      "issued": [
+        [
+          2002,
+          8
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    }
+  ]
+}

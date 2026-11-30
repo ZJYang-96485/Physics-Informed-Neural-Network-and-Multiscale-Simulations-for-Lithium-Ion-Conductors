@@ -1,0 +1,751 @@
+{
+  "status": "passed",
+  "preliminary": false,
+  "checked_UTC": "2026-11-30T12:56:26.978073+00:00",
+  "elapsed_hours": 7.947493909166666,
+  "checks": [
+    {
+      "check": "692frozen historical files unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "original local source archive hash checkpoint17_nebDFT2k.zip",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "input commit unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no tracked file changes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "required deliverables exist",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "seven separate candidate target-readiness reports verified",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all1681 source labels retain official range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "262internal-minimum discrepancies retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "every source hop exact parent/periodic mapping",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "867/876definitions separately preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "both named energy fields audited across9261images",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "56explicit source-cell vacancy states;8exact directional archive links",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source-cell event vectors verified; all736candidate rates missing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "finite source-cell geometric symmetry audited without kinetic reuse",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cathode symmetry tolerance dependence explicitly retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "14cutoff sensitivity cases without kinetic completeness claim",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "75periodic graphs audited with exact winding-lattice arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "conditional truncation tool creates no real bounds or labels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "conditional truncation implementation hashes current",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "both real-pilot truncation bounds explicitly unavailable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "12relaxed endpoint comparisons without basin/spectrum promotion",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "14commensurate cell shapes independently checked;4unrelaxed controls",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "21planned rows;0valid real targets",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "physical target approximation explicitly unselected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "vacancy configuration identity stays a planned source reference",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no invented strict DFT network values",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no actual model fits/folds with0families",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "legacy ordering-dependent shape excluded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "availability covers every planned row and registered feature",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "optional electronic block separate;63missing values without MP substitution",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "optional electronic registry preserves current primary schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "867parents,4representations,0primary tolerance failures",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "3362endpoint v2 shapes invariant",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique calculation IDs and resolved dependencies",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "calculation dependency graph acyclic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all94downstream requests require the accepted common cell",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "old-cell proposals remain unapproved after dependency refinement",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "rate validation waits for all IS/TS spectra and convergence: mp-1199122",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "rate validation waits for all IS/TS spectra and convergence: mp-2878",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "rate validation waits for all IS/TS spectra and convergence: mp-559240",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all calculation requests remain unlaunched",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "conditional force counts retain unapproved reuse and0launches",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "conditional resource audit bound to current manifest/script",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary-paper arithmetic discrepancies preserved outside targets",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary-paper arithmetic audit implementation current",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "conditional spectral tool retains21blocked real requests",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "spectral-bound scripts/source bound to current manifest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-559240__missing_orbit00__UNRELAXED_linear7.extxyz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-559240__missing_orbit01__UNRELAXED_linear7.extxyz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-559240__missing_orbit02__UNRELAXED_linear7.extxyz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-559240__missing_orbit03__UNRELAXED_linear7.extxyz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-559240__pair031.cif",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-559240__pair010.cif",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-559240__pair014.cif",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-559240__diluted_one_vacancy.cif",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-1199122__pair043.cif",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-1199122__pair085.cif",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-1199122__pair042.cif",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-1199122__diluted_one_vacancy.cif",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-559240__vacancy_class0__UNRELAXED.extxyz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-1199122__vacancy_class0__UNRELAXED.extxyz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-2878__vacancy_class0__UNRELAXED.extxyz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-2878__vacancy_class1__UNRELAXED.extxyz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-559240__index2_shape__one_vacancy_DILUTE_SOC.extxyz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-559240__index2_shape__two_vacancy_EXACT_REPLICATION_CONTROL.extxyz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-1199122__index2_shape__one_vacancy_DILUTE_SOC.extxyz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-1199122__index2_shape__two_vacancy_EXACT_REPLICATION_CONTROL.extxyz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-559240__missing_orbit00__IDPP7_UNRELAXED_ENDPOINTS.extxyz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-559240__missing_orbit01__IDPP7_UNRELAXED_ENDPOINTS.extxyz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-559240__missing_orbit02__IDPP7_UNRELAXED_ENDPOINTS.extxyz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrelaxed proposal hash mp-559240__missing_orbit03__IDPP7_UNRELAXED_ENDPOINTS.extxyz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp559240_vacancyclass0_relax",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp559240_missing0_IS_relax",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp559240_missing0_FS_relax",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp559240_NEB_missing_0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp559240_missing1_IS_relax",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp559240_missing1_FS_relax",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp559240_NEB_missing_1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp559240_missing2_IS_relax",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp559240_missing2_FS_relax",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp559240_NEB_missing_2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp559240_missing3_IS_relax",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp559240_missing3_FS_relax",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp559240_NEB_missing_3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp559240_dilute_cell",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp559240_fixed_SOC_pair031_relax",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp559240_fixed_SOC_pair010_relax",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp559240_fixed_SOC_pair014_relax",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp1199122_vacancyclass0_relax",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp1199122_dilute_cell",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp1199122_fixed_SOC_pair043_relax",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp1199122_fixed_SOC_pair085_relax",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp1199122_fixed_SOC_pair042_relax",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp2878_vacancyclass0_relax",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "linked calculation input hash CP18_mp2878_vacancyclass1_relax",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "optional geometric initializer hash CP18_mp559240_NEB_missing_0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "optional geometric initializer hash CP18_mp559240_NEB_missing_1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "optional geometric initializer hash CP18_mp559240_NEB_missing_2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "optional geometric initializer hash CP18_mp559240_NEB_missing_3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "optional source-cell shape control hash CP18_mp559240_dilute_cell",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "optional source-cell shape control hash CP18_mp1199122_dilute_cell",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "shape proposal is unrelaxed, energy-free and correctly counted one_vacancy_DILUTE_SOCmp-559240",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "shape proposal is unrelaxed, energy-free and correctly counted two_vacancy_EXACT_REPLICATION_CONTROLmp-559240",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "shape proposal is unrelaxed, energy-free and correctly counted one_vacancy_DILUTE_SOCmp-1199122",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "shape proposal is unrelaxed, energy-free and correctly counted two_vacancy_EXACT_REPLICATION_CONTROLmp-1199122",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "IDPP proposal has no physical energies/labels mp-559240__missing_orbit00",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "IDPP proposal has no physical energies/labels mp-559240__missing_orbit01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "IDPP proposal has no physical energies/labels mp-559240__missing_orbit02",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "IDPP proposal has no physical energies/labels mp-559240__missing_orbit03",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all344old seeds deterministically reproduced",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all576prespecified independent confirmation seeds complete",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fresh192seed trapping study complete",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fresh384seed interacting study complete",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "128prespecified harmonic-assembly synthetic seeds complete",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fresh seed namespace and repeated-block views checkpoint18_kmc_extended",
+      "passed": true,
+      "detail": "344unique trajectories; 1720correlated blocking views; not extra material observations"
+    },
+    {
+      "check": "fresh seed namespace and repeated-block views checkpoint18_kmc_confirmation",
+      "passed": true,
+      "detail": "576unique trajectories; 2880correlated blocking views; not extra material observations"
+    },
+    {
+      "check": "fresh seed namespace and repeated-block views checkpoint18_heterogeneous_kmc_clock_v2",
+      "passed": true,
+      "detail": "192unique trajectories; 768correlated blocking views; not extra material observations"
+    },
+    {
+      "check": "fresh seed namespace and repeated-block views checkpoint18_interacting_kmc_extended",
+      "passed": true,
+      "detail": "384unique trajectories; 1152correlated blocking views; not extra material observations"
+    },
+    {
+      "check": "fresh seed namespace and repeated-block views checkpoint18_harmonic_network",
+      "passed": true,
+      "detail": "128unique trajectories; 384correlated blocking views; not extra material observations"
+    },
+    {
+      "check": "1624disjoint seed IDs; replay/failed partial cohort excluded",
+      "passed": true,
+      "detail": "distinct seeds are a bookkeeping check, not a proof of PRNG independence or permission to pool different synthetic processes"
+    },
+    {
+      "check": "replay original-study and implementation hashes still current",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "launch source hashes current checkpoint18_heterogeneous_kmc_clock_v2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "raw replica CSV matches verified summary checkpoint18_heterogeneous_kmc_clock_v2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "launch source hashes current checkpoint18_interacting_kmc_extended",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "raw replica CSV matches verified summary checkpoint18_interacting_kmc_extended",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "launch source hashes current checkpoint18_harmonic_network",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "raw replica CSV matches verified summary checkpoint18_harmonic_network",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "independent confirmation launch script/core hashes retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "harmonic verification scope limitation documented",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all27synthetic rate ranges pass event-resolution policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "full tests passed for every CURRENT source/test file",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "clean notebook:14cells,0errors/no fitting calls",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "notebook uses guarded event-selection entry",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "notebook runtime closure verified without raw archive dependencies",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "isolated archive-free clean-kernel review passed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "full original history audited outside both notebook kernels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "actual three-row cathode-only handoff remains blocked",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "4current figure sets visually inspected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "figure reviewed checkpoint18_01_barrier_reconciliation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "figure reviewed checkpoint18_02_periodic_candidate_networks",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "figure reviewed checkpoint18_03_synthetic_kmc_validation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "figure reviewed checkpoint18_04_feature_and_target_readiness",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "external context not converted to training/holdout targets",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all1030raw original reference identifiers preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "serialization/syntax/local-link review passed without CSV truncation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all CP18 review artifacts/figures/supplements visible to git",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "approximately8hour preparation window completed",
+      "passed": true,
+      "detail": "elapsed_hours=7.9475; requested approximate work window met"
+    }
+  ],
+  "passed_checks": 147,
+  "total_checks": 147,
+  "scientific_training_readiness": "NOT_READY_TARGET_GENERATION_INCOMPLETE",
+  "valid_real_material_targets": 0,
+  "no_ML_training": true,
+  "no_DFT_jobs": true,
+  "no_commit_or_push": true,
+  "interpretation": "artifact/software preparation integrity only; never a claim of material mobility-target readiness"
+}

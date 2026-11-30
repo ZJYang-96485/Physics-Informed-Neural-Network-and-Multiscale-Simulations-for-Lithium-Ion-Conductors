@@ -1,0 +1,42 @@
+{
+  "current_synthetic_cases": 27,
+  "all_current_rate_ranges_certified": true,
+  "maximum_conservative_relative_resolution_bound": 5.4087635996846176e-11,
+  "declared_relative_numerical_tolerance": 1e-08,
+  "numerical_counterexample": {
+    "status": "unsupported_event_probability_resolution",
+    "representable": false,
+    "positive_events": 3,
+    "total_rate_s": 2e+20,
+    "collapsed_positive_event_indices": [
+      1
+    ],
+    "minimum_positive_event_probability": 5e-21,
+    "conservative_relative_resolution_bound": 177635.68394002516,
+    "actual_largest_CDF_increment_relative_error": 1.0,
+    "tolerance": 1e-08,
+    "positive_sum_relative_error_envelope": 6.661338147750944e-16,
+    "no_rate_clipping": true,
+    "no_material_label": true
+  },
+  "probability_grid_counterexample": {
+    "status": "unsupported_event_probability_resolution",
+    "representable": false,
+    "positive_events": 2,
+    "total_rate_s": 1e+20,
+    "collapsed_positive_event_indices": [],
+    "minimum_positive_event_probability": 1e-20,
+    "conservative_relative_resolution_bound": 88817.84197001257,
+    "actual_largest_CDF_increment_relative_error": 0.0,
+    "tolerance": 1e-08,
+    "positive_sum_relative_error_envelope": 4.440892098500628e-16,
+    "no_rate_clipping": true,
+    "no_material_label": true
+  },
+  "original_v1_v2_sources_or_cohorts_changed": false,
+  "new_stochastic_trajectories_generated": 0,
+  "material_labels_generated": 0,
+  "current_study_scope": "certificates explain why the new v3 guard leaves current safe-range synthetic results unchanged; not a claim about unavailable real-material rates",
+  "future_material_use": "run the v3 guard with actual accepted rates; unsupported contrast needs a justified numerical/rare-event method, never rate dropping or a fabricated blocked direction",
+  "guard_source_sha256": "02a9fd9d5eaf74d092538c9461e6fe1ef523d4337a018e77506ad7e9cdcdb7f2"
+}

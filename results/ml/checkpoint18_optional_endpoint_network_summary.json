@@ -1,0 +1,21 @@
+{
+  "paths_evaluated": 9,
+  "geometric_proposal_rows": 72,
+  "failures": [],
+  "cutoff_A": [
+    3.0,
+    3.25,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    6.0,
+    8.0
+  ],
+  "target_labels_created": 0,
+  "strict_network_missing_values_filled": 0,
+  "material_structure_files_exported": 0,
+  "caution": "hybrid IS geometry and aligned FS occupied-site coordinate; not an independently relaxed full-site equilibrium structure or proof of an empty metastable basin",
+  "selection": "all existing paths of the seven prespecified pilots; no target-value selection",
+  "next_step": "independent full-site geometry relaxation and stable vacancy-site verification on the selected protocol; compare this conditional ablation only if new-candidate endpoints are generated independently"
+}

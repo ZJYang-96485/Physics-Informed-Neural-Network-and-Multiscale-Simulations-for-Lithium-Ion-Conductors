@@ -1,0 +1,87 @@
+{
+  "explicitly_validated_identifiers": [
+    "10.1021/jp905611s",
+    "10.1038/srep03452"
+  ],
+  "batch_size": 2,
+  "results": [
+    {
+      "requested_doi": "10.1021/jp905611s",
+      "requested_url": "https://api.crossref.org/works/10.1021%2Fjp905611s",
+      "batch": "cathode_magnetic_protocol",
+      "checked_UTC": "2026-11-30T09:14:29.305158+00:00",
+      "expected_title_fragment": "structural and electrochemical",
+      "http_status": 200,
+      "doi": "10.1021/jp905611s",
+      "title": "Structural and Electrochemical Characterization of Li<sub>2</sub>MnSiO<sub>4</sub> Cathode Material",
+      "authors": "Ilias Belharouak; A. Abouimrane; K. Amine",
+      "journal_or_publisher": "The Journal of Physical Chemistry C",
+      "reference_type": "journal-article",
+      "volume": "113",
+      "issue": "48",
+      "pages": "20733-20737",
+      "source_url": "https://doi.org/10.1021/jp905611s",
+      "published_online": [
+        [
+          2009,
+          11,
+          9
+        ]
+      ],
+      "published_print": [
+        [
+          2009,
+          12,
+          3
+        ]
+      ],
+      "issued": [
+        [
+          2009,
+          11,
+          9
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1038/srep03452",
+      "requested_url": "https://api.crossref.org/works/10.1038%2Fsrep03452",
+      "batch": "cathode_magnetic_protocol",
+      "checked_UTC": "2026-11-30T09:14:29.728646+00:00",
+      "expected_title_fragment": "polymorphism and magnetic",
+      "http_status": 200,
+      "doi": "10.1038/srep03452",
+      "title": "Polymorphism and magnetic properties of Li2MSiO4 (M = Fe, Mn) cathode materials",
+      "authors": "Marcella Bini; Stefania Ferrari; Chiara Ferrara; Maria Cristina Mozzati; Doretta Capsoni; Andrew J. Pell; Guido Pintacuda; Patrizia Canton; Piercarlo Mustarelli",
+      "journal_or_publisher": "Scientific Reports",
+      "reference_type": "journal-article",
+      "volume": "3",
+      "issue": "1",
+      "pages": "3452",
+      "source_url": "https://doi.org/10.1038/srep03452",
+      "published_online": [
+        [
+          2013,
+          12,
+          9
+        ]
+      ],
+      "published_print": [],
+      "issued": [
+        [
+          2013,
+          12,
+          9
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    }
+  ]
+}

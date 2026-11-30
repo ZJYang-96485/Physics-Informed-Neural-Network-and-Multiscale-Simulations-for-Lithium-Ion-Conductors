@@ -1,0 +1,32 @@
+{
+  "source_repository": "https://github.com/sai-mat-group/migration-barrier-dataset",
+  "checked_UTC": "2026-11-30 06:22:39 UTC",
+  "head_commit": "9e85526f75bd836f1ca1bc6ee12e923ed25c4785",
+  "head_commit_date": "2025-12-05T17:07:55Z",
+  "existing_local_snapshot": "/tmp/EM-COMPLETE-DATASET.json",
+  "published_path_count": 621,
+  "local_path_count": 619,
+  "local_calc_metadata_fields": 0,
+  "remote_file_metadata": [
+    {
+      "path": "EM-COMPLETE-DATASET.json",
+      "size": 8874202,
+      "git_blob_sha1": "b6b48342c50227d74ca9bd82e9e2a9ba4c288af8"
+    },
+    {
+      "path": "README.md",
+      "size": 4220,
+      "git_blob_sha1": "7e1c674b95019bef6eb6db85984425a9110447ad"
+    },
+    {
+      "path": "TABULATION-GIT-HUB.xlsx",
+      "size": 151786,
+      "git_blob_sha1": "b6ae5ccda68a43af029f13f046788910c287e6f7"
+    }
+  ],
+  "local_git_blob_sha1": "b6b48342c50227d74ca9bd82e9e2a9ba4c288af8",
+  "local_snapshot_is_current_remote_blob": true,
+  "additional_dataset_downloaded": false,
+  "count_cause": "unresolved; current exact remote blob agrees with local619, not the paper621",
+  "warning": "DO NOT infer two missing records or download another dataset to alter frozen cohorts"
+}

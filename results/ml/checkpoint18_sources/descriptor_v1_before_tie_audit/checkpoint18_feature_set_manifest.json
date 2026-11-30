@@ -1,0 +1,249 @@
+{
+  "target": {
+    "primary": "log10(mu_charge_cm2_Vs)",
+    "units": "cm^2/(V*s)",
+    "conversion": "mu_charge_cm2_Vs = abs(q)*D_charge_m2_s/(kB*T)*1e4",
+    "carrier_basis": "all modeled Li+ or Na+ ions; same N as collective Einstein expression",
+    "scalarization": "trace(mu_tensor)/3 in full 3D Cartesian space, including nonpercolating zero directions; directional tensors retained",
+    "incomplete_graph_directions": "unknown, never set to zero merely because paths are missing; true blocked directions require a validated network",
+    "zero_mobility": "log target undefined; retain censored/bounded status rather than inserting an arbitrary floor",
+    "missing_target_imputation": "forbidden"
+  },
+  "feature_sets": {
+    "composition_core": [
+      "f_mobile_is_Na",
+      "f_mobile_count_per_host_atom",
+      "f_vacancy_fraction",
+      "f_host_fraction_O",
+      "f_host_fraction_F",
+      "f_host_fraction_S",
+      "f_host_fraction_P",
+      "f_host_fraction_Si",
+      "f_host_transition_metal_fraction",
+      "f_TM_atomic_number_mean"
+    ],
+    "composition_full_ablation": [
+      "f_TM_atomic_number_mean",
+      "f_host_anion_proxy_fraction",
+      "f_host_fraction_Ag",
+      "f_host_fraction_Al",
+      "f_host_fraction_As",
+      "f_host_fraction_B",
+      "f_host_fraction_Ba",
+      "f_host_fraction_Be",
+      "f_host_fraction_Bi",
+      "f_host_fraction_Br",
+      "f_host_fraction_C",
+      "f_host_fraction_Ca",
+      "f_host_fraction_Cl",
+      "f_host_fraction_Co",
+      "f_host_fraction_Cr",
+      "f_host_fraction_Cu",
+      "f_host_fraction_Eu",
+      "f_host_fraction_F",
+      "f_host_fraction_Fe",
+      "f_host_fraction_Ga",
+      "f_host_fraction_Ge",
+      "f_host_fraction_Hf",
+      "f_host_fraction_I",
+      "f_host_fraction_In",
+      "f_host_fraction_K",
+      "f_host_fraction_La",
+      "f_host_fraction_Mg",
+      "f_host_fraction_Mn",
+      "f_host_fraction_Mo",
+      "f_host_fraction_N",
+      "f_host_fraction_Na",
+      "f_host_fraction_Nb",
+      "f_host_fraction_Ni",
+      "f_host_fraction_O",
+      "f_host_fraction_P",
+      "f_host_fraction_S",
+      "f_host_fraction_Sc",
+      "f_host_fraction_Si",
+      "f_host_fraction_Sn",
+      "f_host_fraction_Sr",
+      "f_host_fraction_Ta",
+      "f_host_fraction_Ti",
+      "f_host_fraction_V",
+      "f_host_fraction_Y",
+      "f_host_fraction_Zn",
+      "f_host_fraction_Zr",
+      "f_host_polyanion_center_fraction",
+      "f_host_transition_metal_fraction",
+      "f_mobile_atom_fraction",
+      "f_mobile_count_per_host_atom",
+      "f_mobile_is_Na"
+    ],
+    "global_structure_addition": [
+      "f_mass_density_g_cm3",
+      "f_mobile_number_density_cm3",
+      "f_volume_per_atom_A3"
+    ],
+    "mobile_sublattice_addition": [
+      "f_vacancy_fraction"
+    ],
+    "local_geometry_addition": [
+      "f_Li_point_Voronoi_volume_mean_A3",
+      "f_Li_point_Voronoi_volume_std_A3",
+      "f_anion_CN_2p5A_mean",
+      "f_anion_CN_3A_mean",
+      "f_anion_CN_3A_std",
+      "f_anion_CN_3p5A_mean",
+      "f_four_nearest_anion_radial_CV_mean",
+      "f_four_nearest_anion_tetra_angle_variance_deg2_mean",
+      "f_framework_cation_CN_3A_mean",
+      "f_nearest_anion_distance_mean_A",
+      "f_nearest_anion_distance_min_A",
+      "f_nearest_occupied_mobile_distance_mean_A"
+    ],
+    "network_topology_PLANNED_NOT_AVAILABLE": [
+      "f_network_degree_mean_DFT_aligned",
+      "f_network_dimension_DFT_aligned",
+      "f_network_straight_line_clearance_mean_A"
+    ],
+    "operating_conditions_raw_T_ablation": [
+      "f_temperature_K"
+    ],
+    "operating_conditions_Arrhenius_coordinates": [
+      "f_inverse_temperature_Kinv",
+      "f_log10_temperature_K"
+    ],
+    "combined_available_structural_proposal": [
+      "f_Li_point_Voronoi_volume_mean_A3",
+      "f_Li_point_Voronoi_volume_std_A3",
+      "f_TM_atomic_number_mean",
+      "f_anion_CN_2p5A_mean",
+      "f_anion_CN_3A_mean",
+      "f_anion_CN_3A_std",
+      "f_anion_CN_3p5A_mean",
+      "f_four_nearest_anion_radial_CV_mean",
+      "f_four_nearest_anion_tetra_angle_variance_deg2_mean",
+      "f_framework_cation_CN_3A_mean",
+      "f_host_fraction_F",
+      "f_host_fraction_O",
+      "f_host_fraction_P",
+      "f_host_fraction_S",
+      "f_host_fraction_Si",
+      "f_host_transition_metal_fraction",
+      "f_inverse_temperature_Kinv",
+      "f_log10_temperature_K",
+      "f_mass_density_g_cm3",
+      "f_mobile_count_per_host_atom",
+      "f_mobile_is_Na",
+      "f_mobile_number_density_cm3",
+      "f_nearest_anion_distance_mean_A",
+      "f_nearest_anion_distance_min_A",
+      "f_nearest_occupied_mobile_distance_mean_A",
+      "f_vacancy_fraction",
+      "f_volume_per_atom_A3"
+    ]
+  },
+  "optional_electronic_block": {
+    "feature_names": [
+      "optional_DFT_band_gap_eV",
+      "optional_DFT_DOS_at_Fermi",
+      "optional_DFT_charge_redistribution"
+    ],
+    "status": "not available in archived cohort; separate calculation/protocol block",
+    "Materials_Project_values": "external annotations only; not silently mixed with primary DFT feature cohort"
+  },
+  "preprocessing": {
+    "fit_scope": "training fold only",
+    "numeric_imputation": "training-fold median if scientifically acceptable; no target imputation",
+    "scaling": "training-fold StandardScaler for Ridge only",
+    "categorical_encoding": "training-fold one-hot with unknown categories handled explicitly",
+    "missingness": "scientific missingness audited; no source-specific acquisition indicators used as proxy targets",
+    "constants": "remove using training-fold variance only; Li/Na identity currently constant in LiTraj",
+    "selection": "no target-driven global feature selection; elemental closure and algebraic duplicates handled in declared ablations"
+  },
+  "validation": {
+    "primary": "three-fold structural-family GroupKFold; all SOC/T observations grouped",
+    "sensitivity": "leave-one-family-out where feasible",
+    "structural_family_rule": "union related polymorphs/SOC and verified prototype-equivalent substituted compositions; MP ID alone is insufficient",
+    "source_family_proposal": "checkpoint18_structural_family_proposal.csv:305 conservative grouping proposals across867 parents; none counted as a family with accepted mobility labels",
+    "current_assignments": "none: zero eligible labels; no fictitious material folds generated",
+    "nested_selection": "outer grouped evaluation; inner grouped selection only when family gate permits",
+    "group_bootstrap": "2000 bootstrap resamples of held-out families; aggregate family-level MAE with uncertainty; not row bootstrap",
+    "aggregation": "report pooled OOF MAE/RMSE/R2 and equal-family MAE; all log10 mobility units",
+    "external_holdout": "prospective independent phase/SOC/T-matched literature set; none currently conversion-ready; reviewed values are context, not a blind test"
+  },
+  "models_to_compare": {
+    "training_fold_median": {
+      "strategy": "median"
+    },
+    "Ridge": {
+      "alphas": [
+        0.1,
+        1.0,
+        10.0,
+        100.0
+      ],
+      "fit_scope": "training folds only; not executed"
+    },
+    "XGBoost": {
+      "objective": "reg:squarederror",
+      "learning_rate": 0.03,
+      "max_depth": 2,
+      "n_estimators": 200,
+      "min_child_weight": 5,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.0,
+      "reg_lambda": 10.0,
+      "random_state": 404,
+      "n_jobs": 1,
+      "tree_method": "hist",
+      "not_executed": true
+    }
+  },
+  "search_design": {
+    "families_under_10": "blocked",
+    "families_10_19": "one fixed configuration; exploratory only",
+    "families_20_29": {
+      "n_estimators": [
+        100,
+        200
+      ],
+      "max_depth": [
+        2,
+        3
+      ],
+      "max_trials": 4
+    },
+    "families_30_plus": {
+      "n_estimators": [
+        100,
+        200
+      ],
+      "max_depth": [
+        2,
+        3
+      ],
+      "min_child_weight": [
+        3,
+        5
+      ],
+      "max_trials": 8
+    },
+    "caveat": "planning thresholds, not guarantees of accuracy or statistical power"
+  },
+  "thermal_representation": {
+    "reason": "log(mu) has both activated-rate 1/T and Einstein -log(T) terms under fixed-phase harmonic assumptions",
+    "caveat": "known condition transforms, not learned activation-energy inputs or a hard physical constraint; phases, rates and prefactors can depend on temperature",
+    "experiment": "compare raw T against 1/T + log10(T) with identical grouped folds; do not optimize temperature representations against an external holdout"
+  },
+  "ablations": [
+    "composition",
+    "+global",
+    "+sublattice",
+    "+local",
+    "+DFT-aligned geometric network when available",
+    "combined geometry without raw supercell axes",
+    "optional electronic block evaluated separately"
+  ],
+  "training_executed": false,
+  "valid_target_rows": 0,
+  "independent_valid_families": 0,
+  "status": "NOT_READY_TARGET_GENERATION_INCOMPLETE"
+}

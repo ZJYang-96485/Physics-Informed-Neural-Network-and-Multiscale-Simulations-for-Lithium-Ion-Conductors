@@ -1,0 +1,12 @@
+{
+  "paths": 4,
+  "all_fixed_endpoints": true,
+  "converged_geometric_initializations": 4,
+  "DFT_jobs_launched": 0,
+  "physical_barriers_or_material_labels_created": 0,
+  "surrogate_objective_warning": "IDPP pair-distance objective and optimizer metric are not physical electronic energy/force or a converged transition state",
+  "source_data_or_original_initializers_modified": false,
+  "primary_features_changed": false,
+  "source_reference": "10.1063/1.4878664; installed ASE3.29.0 ase.mep.neb.idpp_interpolate/IDPP",
+  "force_objective_units": "ASE analytic geometric surrogate units; never compared to DFT eV/angstrom tolerances"
+}

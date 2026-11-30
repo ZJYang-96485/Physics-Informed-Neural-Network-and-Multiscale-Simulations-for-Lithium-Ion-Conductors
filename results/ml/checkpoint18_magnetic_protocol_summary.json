@@ -1,0 +1,17 @@
+{
+  "source_parent_atoms": 32,
+  "Mn_sites": 4,
+  "raw_sign_patterns": 16,
+  "spatial_Mn_permutations": 8,
+  "collinear_initialization_classes": 4,
+  "source_parent_sha256": "f27d22adc302301e20514ae81be4bb9f09a05636bced425176b33d8993f2082c",
+  "DFT_jobs_launched": 0,
+  "ground_state_assigned": false,
+  "Hubbard_U_chosen": false,
+  "experimental_scope": "high-spin Mn and low-temperature AFM behavior motivate spin benchmarking; the exact magnetic ground-state pattern of this source vacancy phase is not assigned",
+  "high_temperature_scope": "300-500K paramagnetism is not represented by nonspin ISPIN1 or proved by one FM/AFM0K calculation; assess local-moment/disorder assumptions",
+  "vacancy_scope": "neutral Li removal changes electron count and possible Mn redox/polaron localization; bulk seed results cannot be assigned automatically to every defect endpoint/saddle",
+  "effective_moment_warning": "Curie effective moment g*sqrt(S*(S+1)) differs from initial spin-only saturation g*S; neither is an automatic DFT magnetic moment",
+  "phase_matching_warning": "same space group in a new sample is insufficient to establish exact experimental phase/occupancy or vacancy SOC",
+  "source_2014_monoclinic_magnetism": "10.1016/j.jssc.2014.04.028 concerns a different P21/n Mn polymorph; its propagation vector is not transferred"
+}

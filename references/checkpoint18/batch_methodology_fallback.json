@@ -1,0 +1,242 @@
+{
+  "explicitly_validated_identifiers": [
+    "10.1002/ejic.201000671",
+    "10.1016/j.jssc.2014.04.028",
+    "10.1016/0167-2738(82)90050-9",
+    "10.1103/PhysRevB.76.174302",
+    "10.1002/jcc.26418",
+    "10.1021/acs.chemmater.8b01504"
+  ],
+  "batch_size": 6,
+  "results": [
+    {
+      "requested_doi": "10.1002/ejic.201000671",
+      "requested_url": "https://api.crossref.org/works/10.1002%2Fejic.201000671",
+      "batch": "methodology_fallback",
+      "checked_UTC": "2026-11-30T05:56:44.567715+00:00",
+      "expected_title_fragment": "nitridosilicates",
+      "http_status": 200,
+      "doi": "10.1002/ejic.201000671",
+      "title": "Li<sub>2</sub>CaSi<sub>2</sub>N<sub>4</sub> and Li<sub>2</sub>SrSi<sub>2</sub>N<sub>4</sub> \u2013 a Synthetic Approach to Three\u2010Dimensional Lithium Nitridosilicates",
+      "authors": "Martin Zeuner; Sandro Pagano; Stephan Hug; Philipp Pust; Sebastian Schmiechen; Christina Scheu; Wolfgang Schnick",
+      "journal_or_publisher": "European Journal of Inorganic Chemistry",
+      "reference_type": "journal-article",
+      "volume": "2010",
+      "issue": "31",
+      "pages": "4945-4951",
+      "source_url": "https://doi.org/10.1002/ejic.201000671",
+      "published_online": [
+        [
+          2010,
+          9,
+          13
+        ]
+      ],
+      "published_print": [
+        [
+          2010,
+          11
+        ]
+      ],
+      "issued": [
+        [
+          2010,
+          9,
+          13
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1016/j.jssc.2014.04.028",
+      "requested_url": "https://api.crossref.org/works/10.1016%2Fj.jssc.2014.04.028",
+      "batch": "methodology_fallback",
+      "checked_UTC": "2026-11-30T05:56:45.030428+00:00",
+      "expected_title_fragment": "magnetic topology",
+      "http_status": 200,
+      "doi": "10.1016/j.jssc.2014.04.028",
+      "title": "Magnetic structures of \u03b2I-Li2CoSiO4 and \u03b30-Li2MnSiO4: Crystal structure type vs. magnetic topology",
+      "authors": "Maxim Avdeev; Zakiah Mohamed; Chris D. Ling",
+      "journal_or_publisher": "Journal of Solid State Chemistry",
+      "reference_type": "journal-article",
+      "volume": "216",
+      "issue": "",
+      "pages": "42-48",
+      "source_url": "https://doi.org/10.1016/j.jssc.2014.04.028",
+      "published_online": [],
+      "published_print": [
+        [
+          2014,
+          8
+        ]
+      ],
+      "issued": [
+        [
+          2014,
+          8
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1016/0167-2738(82)90050-9",
+      "requested_url": "https://api.crossref.org/works/10.1016%2F0167-2738%2882%2990050-9",
+      "batch": "methodology_fallback",
+      "checked_UTC": "2026-11-30T05:56:45.420605+00:00",
+      "expected_title_fragment": "haven ratio",
+      "http_status": 200,
+      "doi": "10.1016/0167-2738(82)90050-9",
+      "title": "The haven ratio in fast ionic conductors",
+      "authors": "G MURCH",
+      "journal_or_publisher": "Solid State Ionics",
+      "reference_type": "journal-article",
+      "volume": "7",
+      "issue": "3",
+      "pages": "177-198",
+      "source_url": "https://doi.org/10.1016/0167-2738(82)90050-9",
+      "published_online": [],
+      "published_print": [
+        [
+          1982,
+          10
+        ]
+      ],
+      "issued": [
+        [
+          1982,
+          10
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1103/PhysRevB.76.174302",
+      "requested_url": "https://api.crossref.org/works/10.1103%2FPhysRevB.76.174302",
+      "batch": "methodology_fallback",
+      "checked_UTC": "2026-11-30T05:56:45.802502+00:00",
+      "expected_title_fragment": "mechanisms",
+      "http_status": 200,
+      "doi": "10.1103/physrevb.76.174302",
+      "title": "Mechanisms of\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:msup>\n                        <mml:mi mathvariant=\"normal\">Li</mml:mi>\n                        <mml:mo>+</mml:mo>\n                      </mml:msup>\n                    </mml:math>\n                    diffusion in crystalline\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:mi>\u03b3</mml:mi>\n                    </mml:math>\n                    - and\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:mrow>\n                        <mml:mi>\u03b2</mml:mi>\n                        <mml:mtext>\u2212</mml:mtext>\n                        <mml:msub>\n                          <mml:mi mathvariant=\"normal\">Li</mml:mi>\n                          <mml:mn>3</mml:mn>\n                        </mml:msub>\n                        <mml:mi mathvariant=\"normal\">P</mml:mi>\n                        <mml:msub>\n                          <mml:mi mathvariant=\"normal\">O</mml:mi>\n                          <mml:mn>4</mml:mn>\n                        </mml:msub>\n                      </mml:mrow>\n                    </mml:math>\n                    electrolytes from first principles",
+      "authors": "Yaojun A. Du; N. A. W. Holzwarth",
+      "journal_or_publisher": "Physical Review B",
+      "reference_type": "journal-article",
+      "volume": "76",
+      "issue": "17",
+      "pages": "174302",
+      "source_url": "https://doi.org/10.1103/physrevb.76.174302",
+      "published_online": [
+        [
+          2007,
+          11,
+          15
+        ]
+      ],
+      "published_print": [],
+      "issued": [
+        [
+          2007,
+          11,
+          15
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1002/jcc.26418",
+      "requested_url": "https://api.crossref.org/works/10.1002%2Fjcc.26418",
+      "batch": "methodology_fallback",
+      "checked_UTC": "2026-11-30T05:56:46.205282+00:00",
+      "expected_title_fragment": "mocassin",
+      "http_status": 200,
+      "doi": "10.1002/jcc.26418",
+      "title": "<scp>MOCASSIN</scp>\n                    : Metropolis and kinetic\n                    <scp>Monte Carlo</scp>\n                    for solid electrolytes",
+      "authors": "Sebastian Eisele; Steffen Grieshammer",
+      "journal_or_publisher": "Journal of Computational Chemistry",
+      "reference_type": "journal-article",
+      "volume": "41",
+      "issue": "31",
+      "pages": "2663-2677",
+      "source_url": "https://doi.org/10.1002/jcc.26418",
+      "published_online": [
+        [
+          2020,
+          9,
+          24
+        ]
+      ],
+      "published_print": [
+        [
+          2020,
+          12,
+          5
+        ]
+      ],
+      "issued": [
+        [
+          2020,
+          9,
+          24
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1021/acs.chemmater.8b01504",
+      "requested_url": "https://api.crossref.org/works/10.1021%2Facs.chemmater.8b01504",
+      "batch": "methodology_fallback",
+      "checked_UTC": "2026-11-30T05:56:46.574798+00:00",
+      "expected_title_fragment": "meyer",
+      "http_status": 200,
+      "doi": "10.1021/acs.chemmater.8b01504",
+      "title": "Lithium Conductivity and Meyer-Neldel Rule in Li\n                    <sub>3</sub>\n                    PO\n                    <sub>4</sub>\n                    \u2013Li\n                    <sub>3</sub>\n                    VO\n                    <sub>4</sub>\n                    \u2013Li\n                    <sub>4</sub>\n                    GeO\n                    <sub>4</sub>\n                    Lithium Superionic Conductors",
+      "authors": "Sokseiha Muy; John C. Bachman; Hao-Hsun Chang; Livia Giordano; Filippo Maglia; Saskia Lupart; Peter Lamp; Wolfgang G. Zeier; Yang Shao-Horn",
+      "journal_or_publisher": "Chemistry of Materials",
+      "reference_type": "journal-article",
+      "volume": "30",
+      "issue": "16",
+      "pages": "5573-5582",
+      "source_url": "https://doi.org/10.1021/acs.chemmater.8b01504",
+      "published_online": [
+        [
+          2018,
+          7,
+          26
+        ]
+      ],
+      "published_print": [
+        [
+          2018,
+          8,
+          28
+        ]
+      ],
+      "issued": [
+        [
+          2018,
+          7,
+          26
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    }
+  ]
+}

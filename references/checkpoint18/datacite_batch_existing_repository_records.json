@@ -1,0 +1,415 @@
+{
+  "explicitly_validated_identifiers": [
+    "10.5281/zenodo.15537285",
+    "10.5281/zenodo.15537295",
+    "10.5281/zenodo.15537299",
+    "10.5281/zenodo.6967238",
+    "10.6084/m9.figshare.32221506",
+    "10.6084/m9.figshare.32221506.v1"
+  ],
+  "batch_size": 6,
+  "metadata_only": true,
+  "results": [
+    {
+      "requested_doi": "10.5281/zenodo.15537285",
+      "requested_url": "https://api.datacite.org/dois/10.5281%2Fzenodo.15537285",
+      "batch": "existing_repository_records",
+      "metadata_provider": "DataCite",
+      "checked_UTC": "2026-11-30T07:10:31.169491+00:00",
+      "scientific_dataset_file_downloaded": false,
+      "http_status": 200,
+      "doi": "10.5281/zenodo.15537285",
+      "title": "INR18650-LG-3500-MJ1 Cathode GITT+EIS Structured Data",
+      "authors": "Kuhn, Yannick; Rana, Bhawna; Philipp, Micha; Schmitt, Christina; Scipioni, Roberto; Flores, Eibar; Kopljar, Dennis; Clark, Simon; Latz, Arnulf; Horstmann, Birger",
+      "journal_or_publisher": "Zenodo",
+      "reference_type": "Dataset",
+      "resource_type_description": "",
+      "source_url": "https://zenodo.org/doi/10.5281/zenodo.15537285",
+      "issued": [
+        [
+          2025
+        ]
+      ],
+      "published_online": [],
+      "published_print": [],
+      "registration_state": "findable",
+      "DOI_identity_verified": true,
+      "version": "1.0.0",
+      "related_identifiers": [
+        {
+          "relationType": "IsSupplementedBy",
+          "relatedIdentifier": "10.5281/zenodo.6967238",
+          "resourceTypeGeneral": "Software",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "IsPartOf",
+          "relatedIdentifier": "10.5281/zenodo.15537299",
+          "resourceTypeGeneral": "Dataset",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "Continues",
+          "relatedIdentifier": "10.5281/zenodo.15536942",
+          "resourceTypeGeneral": "Dataset",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "Continues",
+          "relatedIdentifier": "10.5281/zenodo.15535240",
+          "resourceTypeGeneral": "Workflow",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.15537284",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "relationship_field_extracted": true,
+      "original_local_title": "INR18650-LG-3500-MJ1 Cathode GITT+EIS Structured Data",
+      "local_title_crosschecked": true,
+      "expected_title_verified": true,
+      "rights": [
+        "Creative Commons Attribution 4.0 International"
+      ],
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "registration/type verified only; no conductivity, mobility, specimen or transport-conversion claim"
+    },
+    {
+      "requested_doi": "10.5281/zenodo.15537295",
+      "requested_url": "https://api.datacite.org/dois/10.5281%2Fzenodo.15537295",
+      "batch": "existing_repository_records",
+      "metadata_provider": "DataCite",
+      "checked_UTC": "2026-11-30T07:10:32.302043+00:00",
+      "scientific_dataset_file_downloaded": false,
+      "http_status": 200,
+      "doi": "10.5281/zenodo.15537295",
+      "title": "INR18650-LG-3500-MJ1 Cathode GITT Structured Data",
+      "authors": "Kuhn, Yannick; Rana, Bhawna; Philipp, Micha; Schmitt, Christina; Scipioni, Roberto; Flores, Eibar; Kopljar, Dennis; Clark, Simon; Latz, Arnulf; Horstmann, Birger",
+      "journal_or_publisher": "Zenodo",
+      "reference_type": "Dataset",
+      "resource_type_description": "",
+      "source_url": "https://zenodo.org/doi/10.5281/zenodo.15537295",
+      "issued": [
+        [
+          2025
+        ]
+      ],
+      "published_online": [],
+      "published_print": [],
+      "registration_state": "findable",
+      "DOI_identity_verified": true,
+      "version": "1.0.0",
+      "related_identifiers": [
+        {
+          "relationType": "IsSupplementedBy",
+          "relatedIdentifier": "10.5281/zenodo.6967238",
+          "resourceTypeGeneral": "Software",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "IsPartOf",
+          "relatedIdentifier": "10.5281/zenodo.15537299",
+          "resourceTypeGeneral": "Dataset",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "Continues",
+          "relatedIdentifier": "10.5281/zenodo.15536952",
+          "resourceTypeGeneral": "Dataset",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "Continues",
+          "relatedIdentifier": "10.5281/zenodo.15535256",
+          "resourceTypeGeneral": "Workflow",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "IsContinuedBy",
+          "relatedIdentifier": "10.5281/zenodo.15537438",
+          "resourceTypeGeneral": "Workflow",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "IsContinuedBy",
+          "relatedIdentifier": "10.5281/zenodo.15537435",
+          "resourceTypeGeneral": "Dataset",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "IsContinuedBy",
+          "relatedIdentifier": "10.5281/zenodo.15544516",
+          "resourceTypeGeneral": "Workflow",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "IsContinuedBy",
+          "relatedIdentifier": "10.5281/zenodo.15544458",
+          "resourceTypeGeneral": "Dataset",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "IsContinuedBy",
+          "relatedIdentifier": "10.5281/zenodo.15538195",
+          "resourceTypeGeneral": "Dataset",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "IsPartOf",
+          "relatedIdentifier": "10.5281/zenodo.15537299",
+          "resourceTypeGeneral": "Dataset",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.15537294",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "relationship_field_extracted": true,
+      "original_local_title": null,
+      "local_title_crosschecked": false,
+      "expected_title_verified": true,
+      "rights": [
+        "Creative Commons Attribution 4.0 International"
+      ],
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "registration/type verified only; no conductivity, mobility, specimen or transport-conversion claim"
+    },
+    {
+      "requested_doi": "10.5281/zenodo.15537299",
+      "requested_url": "https://api.datacite.org/dois/10.5281%2Fzenodo.15537299",
+      "batch": "existing_repository_records",
+      "metadata_provider": "DataCite",
+      "checked_UTC": "2026-11-30T07:10:33.293904+00:00",
+      "scientific_dataset_file_downloaded": false,
+      "http_status": 200,
+      "doi": "10.5281/zenodo.15537299",
+      "title": "INR18650-LG-3500-MJ1 Cathode Structured Data Collection",
+      "authors": "Kuhn, Yannick; Rana, Bhawna; Philipp, Micha; Schmitt, Christina; Scipioni, Roberto; Flores, Eibar; Kopljar, Dennis; Clark, Simon; Latz, Arnulf; Horstmann, Birger",
+      "journal_or_publisher": "Zenodo",
+      "reference_type": "Dataset",
+      "resource_type_description": "",
+      "source_url": "https://zenodo.org/doi/10.5281/zenodo.15537299",
+      "issued": [
+        [
+          2025
+        ]
+      ],
+      "published_online": [],
+      "published_print": [],
+      "registration_state": "findable",
+      "DOI_identity_verified": true,
+      "version": "1.0.0",
+      "related_identifiers": [
+        {
+          "relationType": "IsSupplementedBy",
+          "relatedIdentifier": "10.5281/zenodo.6967238",
+          "resourceTypeGeneral": "Software",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasPart",
+          "relatedIdentifier": "10.5281/zenodo.15537295",
+          "resourceTypeGeneral": "Dataset",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasPart",
+          "relatedIdentifier": "10.5281/zenodo.15537285",
+          "resourceTypeGeneral": "Dataset",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasPart",
+          "relatedIdentifier": "10.5281/zenodo.15537281",
+          "resourceTypeGeneral": "Dataset",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "IsPartOf",
+          "relatedIdentifier": "10.5281/zenodo.15537477",
+          "resourceTypeGeneral": "Dataset",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.15537298",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "relationship_field_extracted": true,
+      "original_local_title": null,
+      "local_title_crosschecked": false,
+      "expected_title_verified": true,
+      "rights": [
+        "Creative Commons Attribution 4.0 International"
+      ],
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "registration/type verified only; no conductivity, mobility, specimen or transport-conversion claim"
+    },
+    {
+      "requested_doi": "10.5281/zenodo.6967238",
+      "requested_url": "https://api.datacite.org/dois/10.5281%2Fzenodo.6967238",
+      "batch": "existing_repository_records",
+      "metadata_provider": "DataCite",
+      "checked_UTC": "2026-11-30T07:10:34.209934+00:00",
+      "scientific_dataset_file_downloaded": false,
+      "http_status": 200,
+      "doi": "10.5281/zenodo.6967238",
+      "title": "YannickNoelStephanKuhn/EP-BOLFI: Automatization suite for the preprocessing, analysis, and parameterization of battery data",
+      "authors": "Yannick Kuhn",
+      "journal_or_publisher": "Zenodo",
+      "reference_type": "Software",
+      "resource_type_description": "",
+      "source_url": "https://zenodo.org/doi/10.5281/zenodo.6967238",
+      "issued": [
+        [
+          2025
+        ]
+      ],
+      "published_online": [],
+      "published_print": [],
+      "registration_state": "findable",
+      "DOI_identity_verified": true,
+      "version": "v3.0",
+      "related_identifiers": [
+        {
+          "relationType": "IsSupplementTo",
+          "relatedIdentifier": "https://github.com/YannickNoelStephanKuhn/EP-BOLFI/tree/v3.0",
+          "resourceTypeGeneral": "Software",
+          "relatedIdentifierType": "URL"
+        },
+        {
+          "relationType": "HasVersion",
+          "relatedIdentifier": "10.5281/zenodo.14732531",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasVersion",
+          "relatedIdentifier": "10.5281/zenodo.7478267",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasVersion",
+          "relatedIdentifier": "10.5281/zenodo.7014571",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasVersion",
+          "relatedIdentifier": "10.5281/zenodo.10592908",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasVersion",
+          "relatedIdentifier": "10.5281/zenodo.10654973",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasVersion",
+          "relatedIdentifier": "10.5281/zenodo.10843260",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasVersion",
+          "relatedIdentifier": "10.5281/zenodo.6967239",
+          "relatedIdentifierType": "DOI"
+        },
+        {
+          "relationType": "HasVersion",
+          "relatedIdentifier": "10.5281/zenodo.10591906",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "relationship_field_extracted": true,
+      "original_local_title": null,
+      "local_title_crosschecked": false,
+      "expected_title_verified": true,
+      "rights": [
+        "GNU General Public License v3.0 only"
+      ],
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "registration/type verified only; no conductivity, mobility, specimen or transport-conversion claim"
+    },
+    {
+      "requested_doi": "10.6084/m9.figshare.32221506",
+      "requested_url": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.32221506",
+      "batch": "existing_repository_records",
+      "metadata_provider": "DataCite",
+      "checked_UTC": "2026-11-30T07:10:35.167334+00:00",
+      "scientific_dataset_file_downloaded": false,
+      "http_status": 200,
+      "doi": "10.6084/m9.figshare.32221506",
+      "title": "UMA-NEB Structures and Energies for Ion Migration in Solid-State Ionic Conductors",
+      "authors": "Saravanan, Ramanuja Srinivasan; Mo, Yifei",
+      "journal_or_publisher": "figshare",
+      "reference_type": "Dataset",
+      "resource_type_description": "Dataset",
+      "source_url": "https://figshare.com/articles/dataset/UMA-NEB_Structures_and_Energies_for_Ion_Migration_in_Solid-State_Ionic_Conductors/32221506",
+      "issued": [
+        [
+          2026
+        ]
+      ],
+      "published_online": [],
+      "published_print": [],
+      "registration_state": "findable",
+      "DOI_identity_verified": true,
+      "version": null,
+      "related_identifiers": [],
+      "relationship_field_extracted": true,
+      "original_local_title": null,
+      "local_title_crosschecked": false,
+      "expected_title_verified": true,
+      "rights": [
+        "Creative Commons Attribution 4.0 International"
+      ],
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "registration/type verified only; no conductivity, mobility, specimen or transport-conversion claim"
+    },
+    {
+      "requested_doi": "10.6084/m9.figshare.32221506.v1",
+      "requested_url": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.32221506.v1",
+      "batch": "existing_repository_records",
+      "metadata_provider": "DataCite",
+      "checked_UTC": "2026-11-30T07:10:35.927930+00:00",
+      "scientific_dataset_file_downloaded": false,
+      "http_status": 200,
+      "doi": "10.6084/m9.figshare.32221506.v1",
+      "title": "UMA-NEB Structures and Energies for Ion Migration in Solid-State Ionic Conductors",
+      "authors": "Saravanan, Ramanuja Srinivasan; Mo, Yifei",
+      "journal_or_publisher": "figshare",
+      "reference_type": "Dataset",
+      "resource_type_description": "Dataset",
+      "source_url": "https://figshare.com/articles/dataset/UMA-NEB_Structures_and_Energies_for_Ion_Migration_in_Solid-State_Ionic_Conductors/32221506/1",
+      "issued": [
+        [
+          2026
+        ]
+      ],
+      "published_online": [],
+      "published_print": [],
+      "registration_state": "findable",
+      "DOI_identity_verified": true,
+      "version": "1",
+      "related_identifiers": [
+        {
+          "relationType": "IsIdenticalTo",
+          "relatedIdentifier": "10.6084/m9.figshare.32221506",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "relationship_field_extracted": true,
+      "original_local_title": null,
+      "local_title_crosschecked": false,
+      "expected_title_verified": true,
+      "rights": [
+        "Creative Commons Attribution 4.0 International"
+      ],
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "registration/type verified only; no conductivity, mobility, specimen or transport-conversion claim"
+    }
+  ]
+}

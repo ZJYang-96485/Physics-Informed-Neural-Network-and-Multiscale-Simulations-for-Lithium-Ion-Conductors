@@ -1,0 +1,24 @@
+{
+  "relationship_rows": 41,
+  "unique_source_identifiers": 6,
+  "relation_counts": {
+    "HasVersion": 8,
+    "IsVersionOf": 5,
+    "IsContinuedBy": 5,
+    "Continues": 4,
+    "continues": 4,
+    "IsSupplementedBy": 3,
+    "IsPartOf": 3,
+    "HasPart": 3,
+    "isSupplementedBy": 2,
+    "isPartOf": 2,
+    "IsSupplementTo": 1,
+    "IsIdenticalTo": 1
+  },
+  "explicit_version_identity_components": 6,
+  "scientific_data_files_downloaded": 0,
+  "administrative_endpoints_invoked": 0,
+  "metadata_requests_sent": 0,
+  "caveat": "Resource versions, figure files, inverse-model workflows and software are not additional independent material observations.",
+  "completeness": "Only already cached relationships retained; absent relatedIdentifier metadata is not evidence of independence."
+}

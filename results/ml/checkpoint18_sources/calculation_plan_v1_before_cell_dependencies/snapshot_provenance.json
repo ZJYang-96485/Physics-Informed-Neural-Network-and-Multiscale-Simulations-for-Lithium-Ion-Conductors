@@ -1,0 +1,131 @@
+{
+  "reason": "preserve original CP18 plan before making cell/geometry cohort ordering explicit; no source calculation or scientific label changed",
+  "files": {
+    "checkpoint18_phonon_error_summary.json": "c17648598fef8e26532607fbc521de951aa050b883f3c73e384c238afba3a8ea",
+    "checkpoint18_calculation_manifest.csv": "9c019dbd420478092ed2f79c8823d0b9ce38777f08b6495e433fd56230cc0f6b",
+    "checkpoint18_calculation_resource_summary.json": "dee3ede777cd471d3f6be68d3c551318f8eed0e64319e05428df5f8b8c70fc5d",
+    "checkpoint18_calculation_preparation.py": "2672eb845f294f93c871f6a1d5e767eafa73901f88f76eb383e061d55ddb9d05"
+  },
+  "original_dependency_audit": [
+    {
+      "calculation_id": "CP18_mp1199122_0_5_0_0_1_IS",
+      "kind": "existing_endpoint_refinement",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp1199122_0_5_0_0_1_FS",
+      "kind": "existing_endpoint_refinement",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp1199122_0_18_0_0_0_IS",
+      "kind": "existing_endpoint_refinement",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp1199122_0_18_0_0_0_FS",
+      "kind": "existing_endpoint_refinement",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp1199122_dilute_cell",
+      "kind": "dilute_defect_supercell_check",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp1199122_fixed_SOC_cell",
+      "kind": "fixed_concentration_vacancy_configuration_check",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp2878_1_10_0_0_0_IS",
+      "kind": "existing_endpoint_refinement",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp2878_1_10_0_0_0_FS",
+      "kind": "existing_endpoint_refinement",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp2878_dilute_cell",
+      "kind": "dilute_defect_supercell_check",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp2878_fixed_SOC_cell",
+      "kind": "fixed_concentration_vacancy_configuration_check",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp559240_3_5_0_0_0_IS",
+      "kind": "existing_endpoint_refinement",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp559240_3_5_0_0_0_FS",
+      "kind": "existing_endpoint_refinement",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp559240_4_6_0_0_0_IS",
+      "kind": "existing_endpoint_refinement",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp559240_4_6_0_0_0_FS",
+      "kind": "existing_endpoint_refinement",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp559240_missing0_IS_relax",
+      "kind": "proposed_missing_path_endpoint_relaxation",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp559240_missing0_FS_relax",
+      "kind": "proposed_missing_path_endpoint_relaxation",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp559240_missing1_IS_relax",
+      "kind": "proposed_missing_path_endpoint_relaxation",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp559240_missing1_FS_relax",
+      "kind": "proposed_missing_path_endpoint_relaxation",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp559240_missing2_IS_relax",
+      "kind": "proposed_missing_path_endpoint_relaxation",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp559240_missing2_FS_relax",
+      "kind": "proposed_missing_path_endpoint_relaxation",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp559240_missing3_IS_relax",
+      "kind": "proposed_missing_path_endpoint_relaxation",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp559240_missing3_FS_relax",
+      "kind": "proposed_missing_path_endpoint_relaxation",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp559240_dilute_cell",
+      "kind": "dilute_defect_supercell_check",
+      "independent_equilibrium_is_ancestor": false
+    },
+    {
+      "calculation_id": "CP18_mp559240_fixed_SOC_cell",
+      "kind": "fixed_concentration_vacancy_configuration_check",
+      "independent_equilibrium_is_ancestor": false
+    }
+  ]
+}

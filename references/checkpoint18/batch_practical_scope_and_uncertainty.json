@@ -1,0 +1,130 @@
+{
+  "explicitly_validated_identifiers": [
+    "10.1021/nl1023595",
+    "10.1038/s41524-022-00837-0",
+    "10.1002/jcc.27090"
+  ],
+  "batch_size": 3,
+  "results": [
+    {
+      "requested_doi": "10.1021/nl1023595",
+      "requested_url": "https://api.crossref.org/works/10.1021%2Fnl1023595",
+      "batch": "practical_scope_and_uncertainty",
+      "checked_UTC": "2026-11-30T07:57:56.538659+00:00",
+      "expected_title_fragment": "particle size",
+      "http_status": 200,
+      "doi": "10.1021/nl1023595",
+      "title": "Particle Size Dependence of the Ionic Diffusivity",
+      "authors": "Rahul Malik; Damian Burch; Martin Bazant; Gerbrand Ceder",
+      "journal_or_publisher": "Nano Letters",
+      "reference_type": "journal-article",
+      "volume": "10",
+      "issue": "10",
+      "pages": "4123-4127",
+      "source_url": "https://doi.org/10.1021/nl1023595",
+      "published_online": [
+        [
+          2010,
+          8,
+          26
+        ]
+      ],
+      "published_print": [
+        [
+          2010,
+          10,
+          13
+        ]
+      ],
+      "issued": [
+        [
+          2010,
+          8,
+          26
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1038/s41524-022-00837-0",
+      "requested_url": "https://api.crossref.org/works/10.1038%2Fs41524-022-00837-0",
+      "batch": "practical_scope_and_uncertainty",
+      "checked_UTC": "2026-11-30T07:57:56.972780+00:00",
+      "expected_title_fragment": "exchange-correlation",
+      "http_status": 200,
+      "doi": "10.1038/s41524-022-00837-0",
+      "title": "Effect of exchange-correlation functionals on the estimation of migration barriers in battery materials",
+      "authors": "Reshma Devi; Baltej Singh; Pieremanuele Canepa; Gopalakrishnan Sai Gautam",
+      "journal_or_publisher": "npj Computational Materials",
+      "reference_type": "journal-article",
+      "volume": "8",
+      "issue": "1",
+      "pages": "160",
+      "source_url": "https://doi.org/10.1038/s41524-022-00837-0",
+      "published_online": [
+        [
+          2022,
+          7,
+          22
+        ]
+      ],
+      "published_print": [],
+      "issued": [
+        [
+          2022,
+          7,
+          22
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1002/jcc.27090",
+      "requested_url": "https://api.crossref.org/works/10.1002%2Fjcc.27090",
+      "batch": "practical_scope_and_uncertainty",
+      "checked_UTC": "2026-11-30T07:57:57.408703+00:00",
+      "expected_title_fragment": "statistical error",
+      "http_status": 200,
+      "doi": "10.1002/jcc.27090",
+      "title": "A general expression for the statistical error in a diffusion coefficient obtained from a solid\u2010state\n                    <scp>molecular\u2010dynamics</scp>\n                    simulation",
+      "authors": "Adrian L. Usler; Dennis Kemp; Alexander Bonkowski; Roger A. De Souza",
+      "journal_or_publisher": "Journal of Computational Chemistry",
+      "reference_type": "journal-article",
+      "volume": "44",
+      "issue": "14",
+      "pages": "1347-1359",
+      "source_url": "https://doi.org/10.1002/jcc.27090",
+      "published_online": [
+        [
+          2023,
+          2,
+          22
+        ]
+      ],
+      "published_print": [
+        [
+          2023,
+          5,
+          30
+        ]
+      ],
+      "issued": [
+        [
+          2023,
+          2,
+          22
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    }
+  ]
+}

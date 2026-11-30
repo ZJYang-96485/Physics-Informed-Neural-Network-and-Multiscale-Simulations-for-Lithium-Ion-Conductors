@@ -1,0 +1,14 @@
+{
+  "status": "preparation_counts_only",
+  "materials": 3,
+  "conditional_Hessian_requests": 21,
+  "conditional_displaced_force_evaluations": 31284,
+  "completed_DFT_jobs": 0,
+  "completed_displaced_force_evaluations": 0,
+  "hardware_timing_available": false,
+  "force_evaluations_are_not_SCF_iterations": true,
+  "scientific_equivalence_and_spectrum_reuse_approved": false,
+  "source_manifest_sha256": "9c019dbd420478092ed2f79c8823d0b9ce38777f08b6495e433fd56230cc0f6b",
+  "script_sha256": "d87ee2bfe2287839c039be5fd7ef147b43fde31523b092bd5f384910d97abc78",
+  "warning": "These are conditional unreduced force-grid counts, not an approved computational budget or number of independent mobility labels"
+}

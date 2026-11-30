@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "study_complete": true,
+  "synthetic_only": true,
+  "independent_seeds": 128,
+  "case_counts": {
+    "classical_300K": 32,
+    "classical_500K": 32,
+    "quantum_harmonic_300K": 32,
+    "quantum_harmonic_500K": 32
+  },
+  "total_unique_events": 256091101,
+  "primary_blocks": 100,
+  "primary_axis_checks": 12,
+  "primary_CI_coverage_vs_finite_time": 1.0,
+  "primary_CI_coverage_vs_asymptote": 1.0,
+  "primary_maximum_absolute_relative_error_to_finite_time": 0.02027396269713544,
+  "primary_maximum_exact_finite_time_bias_fraction": 4.6629367034256575e-15,
+  "primary_maximum_absolute_z_score_to_finite_time": 0.8696806530223293,
+  "maximum_field_response_reference_disagreement": 4.501201085003052e-10,
+  "mean_maximum_site_residence_absolute_error": 0.0011991135816442468,
+  "raw_replicas_sha256": "ec530f36cac4f8dca81aaf446c19eecafb37fb45b3dcb1a41475fccb29f82a5d",
+  "specification_sha256": "574a70b58a8b6c995bee66342479a87634401456eaf0a9581934c72eef44dcbe",
+  "statistical_scope": "nominal95% independent-seed intervals, correlated diagnostics; retain all unfavorable outcomes",
+  "material_targets_created": 0,
+  "ML_fitting": false,
+  "DFT_jobs": 0
+}

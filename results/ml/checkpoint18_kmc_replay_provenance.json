@@ -1,0 +1,25 @@
+{
+  "original_study": "checkpoint18_kmc_extended_specification.json",
+  "original_specification_included_code_hashes": false,
+  "original_study_input_sha256": {
+    "results/ml/checkpoint18_kmc_extended_specification.json": "a89a0a6f465ade0ede7f90b76d23fd44161a8053ca4e342eb5e29735e3a7d356",
+    "results/ml/checkpoint18_kmc_extended_replicas.csv": "33926cb6f480a457261b4a534c8834f1f0f4c65b30aae25c89e16d3ff87be237"
+  },
+  "current_code_sha256": {
+    "src/transport/checkpoint18_kmc.py": "6646d3ce71be0fbd0baabb18f7e158a98045cd3c39ca853dfd6fd15ff4a789cd",
+    "results/ml/checkpoint18_kmc_replay_audit.py": "84ddda65fce5bd6f4ed83f17407f1cd81b324c1757512d53c62d4183c9d22946"
+  },
+  "initial_implementation_hash": "not recorded at that initial launch; not inferred retroactively",
+  "frozen_current_implementation_snapshot": "results/ml/checkpoint18_sources/physics_replay_snapshot",
+  "proof_scope": "deterministic reproduction of saved event counts and all charge/tracer tensor block estimates under the specified current implementation",
+  "new_independent_samples_created": 0,
+  "synthetic_only": true,
+  "numerical_comparison": "relative2e-12, absolute2e-32m2/s to allow CSV round-trip representation; exact integer event-count equality",
+  "status": "complete",
+  "original_independent_replicas": 344,
+  "replayed_replicas": 344,
+  "all_event_counts_match": true,
+  "all_saved_tensor_estimates_match": true,
+  "replay_event_count": 609334188,
+  "original_study_files_unchanged": true
+}

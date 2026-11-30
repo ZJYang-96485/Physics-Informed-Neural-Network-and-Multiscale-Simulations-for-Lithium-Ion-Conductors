@@ -1,0 +1,8 @@
+{
+  "geometric_orbit_scenarios": 275,
+  "energy_or_rate_assumptions": 0,
+  "priority_rule": "10*new winding dimensions + 2*dimension loss on removal + quotient components connected; geometry only, prespecified",
+  "cannot_conclude": "A non-critical topological edge may still dominate kinetics; a dimension-raising geometric edge may have a prohibitive barrier.",
+  "preferred_cathode": "Within4.5A, test both short-hop closure and cross-layer routes before calling trace(mu)/3 a complete 3D target.",
+  "source_orbit_transfer": "Parent symmetry and archived path coverage are not proof of equivalent finite-vacancy configuration rates."
+}

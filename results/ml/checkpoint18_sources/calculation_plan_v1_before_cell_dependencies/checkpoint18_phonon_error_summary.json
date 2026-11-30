@@ -1,0 +1,30 @@
+{
+  "status": "conditional_classical_budget_prepared",
+  "synthetic_demonstration": {
+    "log_prefactor_nominal_s": 29.48731910629417,
+    "log_prefactor_lower_s": 29.41446740952293,
+    "log_prefactor_upper_s": 29.559710779740872,
+    "maximum_absolute_log_prefactor_error": 0.07285169677123804,
+    "initial_projected_modes": 3,
+    "saddle_stable_modes": 2,
+    "eigenvalue_convention": "mass-weighted angular-frequency squared, s^-2",
+    "provenance": "hypothetical supplied projected-matrix operator bounds; synthetic algebra only",
+    "numerical_scope": "conditional analytic perturbation bounds evaluated in floating point; not interval arithmetic",
+    "actual_material_bound_established_by_this_function": false,
+    "physical_saddle_or_harmonic_convergence_established": false,
+    "quantum_harmonic_error_bound": false,
+    "predictive_feature_eligible_for_same_target": false
+  },
+  "synthetic_only": true,
+  "conditional_Hessian_requests": 21,
+  "accepted_material_spectral_intervals": 0,
+  "material_mobility_labels_created": 0,
+  "physical_matrix_error_bounds_inferred": 0,
+  "quantum_error_budget_implemented": false,
+  "source_calculation_manifest_sha256": "9c019dbd420478092ed2f79c8823d0b9ce38777f08b6495e433fd56230cc0f6b",
+  "code_sha256": {
+    "src/transport/checkpoint18_phonon_error_budget.py": "6950bd843f1a14581d432be27d52c949e6d5d8434d809f8cd0d2de3194d00640",
+    "results/ml/checkpoint18_phonon_error_readiness.py": "694ea34c9e750ea39dbfa3459c319be5a30e850363182783d62b7dca00121307"
+  },
+  "caution": "force-noise-only bound excludes displacement truncation; a supplied total bound and physical projection must be independently justified; no actual uncertainty number assigned"
+}

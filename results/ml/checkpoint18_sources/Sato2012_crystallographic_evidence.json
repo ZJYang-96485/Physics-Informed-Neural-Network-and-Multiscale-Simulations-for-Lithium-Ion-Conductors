@@ -1,0 +1,387 @@
+{
+  "doi": "10.1107/S1600536812035040",
+  "source_url": "https://journals.iucr.org/e/issues/2012/09/00/wm2658/index.html",
+  "location": "Crystal data and Fractional atomic coordinates table; 295 K; Pmn21; full central values",
+  "authors": [
+    "Mineo Sato",
+    "Tadashi Ishigaki",
+    "Kazuyoshi Uematsu",
+    "Kenji Toda",
+    "Hirokazu Okawa"
+  ],
+  "reference_type": "experimental single-crystal XRD; structure reconstruction only",
+  "cif_download_status": "publisher download returned HTTP 403; reconstructed from openly displayed numeric tables",
+  "lattice_A": [
+    6.3133,
+    5.3677,
+    4.9685
+  ],
+  "lattice_standard_uncertainties_A": [
+    0.0016,
+    0.0014,
+    0.0012
+  ],
+  "temperature_K": 295,
+  "spacegroup_number": 31,
+  "Z": 2,
+  "source_structure": {
+    "@module": "pymatgen.core.structure",
+    "@class": "Structure",
+    "charge": 0.0,
+    "lattice": {
+      "matrix": [
+        [
+          6.3133,
+          0.0,
+          3.8657813185284923e-16
+        ],
+        [
+          -3.286768311891624e-16,
+          5.3677,
+          3.286768311891624e-16
+        ],
+        [
+          0.0,
+          0.0,
+          4.9685
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "a": 6.3133,
+      "b": 5.3677,
+      "c": 4.9685,
+      "alpha": 90.0,
+      "beta": 90.0,
+      "gamma": 90.0,
+      "volume": 168.37203318708498
+    },
+    "properties": {},
+    "sites": [
+      {
+        "species": [
+          {
+            "element": "Li",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.25029999999999997,
+          0.1688,
+          0.4950000000000001
+        ],
+        "properties": {},
+        "label": "Li",
+        "xyz": [
+          1.5802189899999999,
+          0.90606776,
+          2.4594075000000006
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Li",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.7497,
+          0.1688,
+          0.4950000000000001
+        ],
+        "properties": {},
+        "label": "Li",
+        "xyz": [
+          4.73308101,
+          0.90606776,
+          2.4594075000000006
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Li",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.24970000000000003,
+          0.8311999999999999,
+          0.995
+        ],
+        "properties": {},
+        "label": "Li",
+        "xyz": [
+          1.5764310099999999,
+          4.46163224,
+          4.9436575000000005
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Li",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.7503,
+          0.8311999999999999,
+          0.995
+        ],
+        "properties": {},
+        "label": "Li",
+        "xyz": [
+          4.73686899,
+          4.46163224,
+          4.9436575000000005
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Mn",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.0,
+          0.66828,
+          0.4967999999999999
+        ],
+        "properties": {},
+        "label": "Mn",
+        "xyz": [
+          -2.1964815274709344e-16,
+          3.587126556,
+          2.4683507999999996
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Mn",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.5,
+          0.33172,
+          0.9968
+        ],
+        "properties": {},
+        "label": "Mn",
+        "xyz": [
+          3.15665,
+          1.780573444,
+          4.9526008
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.5,
+          0.6791,
+          0.4851000000000001
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          3.1566499999999995,
+          3.6452050700000003,
+          2.4102193500000006
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.0,
+          0.3209,
+          0.9851
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          -1.0547239512860222e-16,
+          1.72249493,
+          4.89446935
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.0,
+          0.31320000000000003,
+          0.6569
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          -1.0294158352844567e-16,
+          1.6811636400000003,
+          3.26380765
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.5,
+          0.6868,
+          0.15690000000000004
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          3.1566499999999995,
+          3.68653636,
+          0.7795576500000005
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.0,
+          0.6133,
+          0.08040000000000003
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          -2.0157750056831326e-16,
+          3.29201041,
+          0.3994674000000003
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.5,
+          0.3867,
+          0.5804
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          3.15665,
+          2.07568959,
+          2.8837174
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.28869999999999996,
+          0.8201,
+          0.5979000000000001
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          1.8226497099999994,
+          4.402050770000001,
+          2.970666150000001
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.7113,
+          0.8201,
+          0.5979000000000001
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          4.4906502900000005,
+          4.402050770000001,
+          2.970666150000001
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.21130000000000004,
+          0.1799,
+          0.0979000000000001
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          1.3340002900000003,
+          0.96564923,
+          0.4864161500000006
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.7887,
+          0.1799,
+          0.0979000000000001
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          4.979299709999999,
+          0.96564923,
+          0.4864161500000008
+        ]
+      }
+    ]
+  },
+  "structure_use": "identity benchmark only; not mixed into DFT structural features or labels"
+}

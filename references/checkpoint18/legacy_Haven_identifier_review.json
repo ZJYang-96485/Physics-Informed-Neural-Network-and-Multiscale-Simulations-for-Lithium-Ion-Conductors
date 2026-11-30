@@ -1,0 +1,43 @@
+{
+  "frozen_legacy_citation_key": "HavenVerkerk1980",
+  "original_raw_DOI": "10.1016/0022-3697(80)90144-5",
+  "original_raw_DOI_or_CP17_files_modified": false,
+  "cached_registration_result": "HTTP404; preserved pending_resolution; no repeated resend",
+  "related_historical_citation_lead": {
+    "authors": "Y. Haven; B. Verkerk",
+    "title": "Diffusion and Electrical Conductivity of Sodium Ions in Sodium Silicate Glasses",
+    "journal": "Physics and Chemistry of Glasses",
+    "year": 1965,
+    "volume": 6,
+    "issue": 2,
+    "pages": "38-45",
+    "DOI": null,
+    "primary_text_reviewed": false,
+    "verification_scope": "Reference2 in the original1975 Engel-Tomozawa publisher article gives these bibliographic details; this does not verify the intended identity of the frozen1980 seed or establish a replacement DOI",
+    "corroborating_primary_source_DOI": "10.1111/j.1151-2916.1975.tb11438.x",
+    "source_url": "https://ceramics.onlinelibrary.wiley.com/doi/abs/10.1111/j.1151-2916.1975.tb11438.x"
+  },
+  "reviewed_primary_methodology_experiment": {
+    "DOI": "10.1111/j.1151-2916.1975.tb11438.x",
+    "authors": "John R. Engel; Minoru Tomozawa",
+    "title": "Nernst-Einstein Relation in Sodium Silicate Glass",
+    "year": 1975,
+    "journal": "Journal of the American Ceramic Society",
+    "volume": 58,
+    "issue": "5-6",
+    "pages": "183-185",
+    "review_scope": "Original publisher abstract and reference list; not full article",
+    "material": "25mol%Na2O sodium silicate glass; NON-CATHODE",
+    "temperature_K": 573.15,
+    "original_temperature": "300degC in reviewed abstract; converted to kelvin with+273.15",
+    "method": "simultaneous22Na tracer diffusion and electrical drift mobility under a constant dc field",
+    "reported_quantity": "correlation factor in the paper's Nernst-Einstein relation",
+    "reported_value": 0.5,
+    "reported_uncertainty": 0.05,
+    "uncertainty_type": "not specified in reviewed abstract; no confidence level assigned",
+    "quantity_convention_caution": "Abstract value retained in its own wording; full equation convention not independently reviewed; no universal Haven factor or cathode conversion adopted",
+    "absolute_mobility_or_diffusivity_extracted": false,
+    "primary_training_or_external_cathode_target": false
+  },
+  "conclusion": "The legacy seed remains unresolved; a1965 related citation is documented without inventing a DOI or silently replacing the1980 string. The1975 experiment supplies methodological context only."
+}

@@ -1,0 +1,27 @@
+{
+  "status": "primary_paper_formula_audit_complete",
+  "source_DOI": "10.1039/D1RA00642H",
+  "source_PDF_sha256": "9b03b49a727022fc44589b71d1bfa65798fb68fc85f0cd418364431f1f6b7667",
+  "source_review": "primary article identity checked against publisher metadata; rendered PDF pages4and8 (printed9724,9728) reviewed",
+  "review_copy_url": "https://pdfs.semanticscholar.org/e841/cc1a1b2da3a8a439cbeb06bfe0cb320465de.pdf",
+  "publisher_PDF_and_HTML_attempt": "403; landing record and rehosted primary PDF available",
+  "table_rows": 10,
+  "table_rate_formula_disagreements_under_display_rounding": 5,
+  "flagged_bulk_paths": [
+    "AB",
+    "BC",
+    "AE",
+    "EF",
+    "AG"
+  ],
+  "rounding_assumption": "nearest rounding of displayed barriers at0.01eV and rate last digit; not a recovered unrounded dataset",
+  "additional_primary_text_conflict": "bulkGH D is3.10e-34cm2/s in Table3, but3.12e-32 in the first SectionD paragraph; both source statements preserved",
+  "physical_scope": "GPAW spin-polarized PBE+U, U3eV, bulk and slab calculations; assumed1e13/s prefactor, not harmonic prefactors or complete collective rate-network targets",
+  "exact_LiTraj_path_correspondence_verified": false,
+  "material_labels_created": 0,
+  "experimental_rows_added": 0,
+  "training_rows_added": 0,
+  "source_values_corrected": false,
+  "conclusion": "do not import these estimates as charge mobility or copy their assumed prefactor; use context and explicit arithmetic flags only",
+  "script_sha256": "ebd10cfa6dbd8bb54c6850f1262f3cc80c4c4b1020ebdd54eba9186e3b1bce40"
+}

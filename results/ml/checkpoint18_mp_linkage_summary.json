@@ -1,0 +1,38 @@
+{
+  "existing_MP_electrode_rows": 3190,
+  "source_database_versions": {
+    "2026.04.13": 2774,
+    "2026.09.28": 416
+  },
+  "raw_string_links": 0,
+  "canonical_identifier_links": 180,
+  "unique_LiTraj_parent_IDs_linked": 180,
+  "endpoint_counts": {
+    "charge": {
+      "endpoint_links": 42,
+      "unique_LiTraj_parents": 42
+    },
+    "discharge": {
+      "endpoint_links": 138,
+      "unique_LiTraj_parents": 138
+    }
+  },
+  "ID_method": "official AlphaID numeric/base26 representation, formatted using installed legacy cutoff; no inferred aliases",
+  "emmet_core_version": "0.87.1",
+  "installed_mpid_module_sha256": "1e0d6094e4f55d39ccaeba2cd08507123a959262d2e357b372ac31e6bb0a46ba",
+  "official_source_url": "https://github.com/materialsproject/emmet/blob/main/emmet-core/emmet/core/mpid.py",
+  "selected_cathode_MP_annotations": [
+    {
+      "mp_row": "Li:1071",
+      "endpoint": "discharge",
+      "MP_average_voltage_V": 4.175312823333319,
+      "MP_capacity_mAh_g": 83.28451611484627,
+      "MP_stability_charge_eV_atom": 0.089174198361104,
+      "MP_stability_discharge_eV_atom": 0.0
+    }
+  ],
+  "original_source_datasets_modified": false,
+  "primary_feature_matrix_changed": false,
+  "additional_dataset_downloaded": false,
+  "caveat": "Computed endpoint stability does not determine finite-temperature or Li1.9375MnSiO4 vacancy-state stability; average voltage/capacity refer to the archived electrode composition interval"
+}

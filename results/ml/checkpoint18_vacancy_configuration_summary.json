@@ -1,0 +1,139 @@
+{
+  "pilots": [
+    {
+      "material_id": "mp-559240",
+      "source_supercell_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "proposed_supercell_matrix": [
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "doubled_source_axis": 0,
+      "new_full_lattice_lengths_A": [
+        20.194888,
+        10.88291,
+        12.754115
+      ],
+      "source_lattice_lengths_A": [
+        10.097444,
+        10.88291,
+        12.754115
+      ],
+      "doubling_rule": "shortest input source vector, ties rounded to1e-8A then first axis; not an experimental-axis assignment or isotropic size-convergence claim",
+      "Li_sites": 64,
+      "all_unordered_pairs": 2016,
+      "symmetry_unique_pairs": 39,
+      "symmetry_operations": 64,
+      "pair_multiplicity_sum": 2016,
+      "proposed_pair_benchmarks": 3,
+      "all_pairs_independently_MIC_certified": true,
+      "independent_MIC_metadata": {
+        "certified_complete": true,
+        "integer_shell": 1,
+        "candidate_images_per_displacement": 27,
+        "displacements": 2016,
+        "original_lattice_sigma_min_A": 10.882909971272335,
+        "incumbent_maximum_fractional_radius": 1.2059104827775882
+      },
+      "caveat": "Three geometric separations do not establish a converged interacting-vacancy configuration model or its equilibrium ensemble."
+    },
+    {
+      "material_id": "mp-1199122",
+      "source_supercell_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "proposed_supercell_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "doubled_source_axis": 0,
+      "new_full_lattice_lengths_A": [
+        21.27654254,
+        10.63827127,
+        10.63827127
+      ],
+      "source_lattice_lengths_A": [
+        10.63827127,
+        10.63827127,
+        10.63827127
+      ],
+      "doubling_rule": "shortest input source vector, ties rounded to1e-8A then first axis; not an experimental-axis assignment or isotropic size-convergence claim",
+      "Li_sites": 48,
+      "all_unordered_pairs": 1128,
+      "symmetry_unique_pairs": 87,
+      "symmetry_operations": 16,
+      "pair_multiplicity_sum": 1128,
+      "proposed_pair_benchmarks": 3,
+      "all_pairs_independently_MIC_certified": true,
+      "independent_MIC_metadata": {
+        "certified_complete": true,
+        "integer_shell": 1,
+        "candidate_images_per_displacement": 27,
+        "displacements": 1128,
+        "original_lattice_sigma_min_A": 10.63827127,
+        "incumbent_maximum_fractional_radius": 1.1890350220661865
+      },
+      "caveat": "Three geometric separations do not establish a converged interacting-vacancy configuration model or its equilibrium ensemble."
+    }
+  ],
+  "proposed_unrelaxed_structure_files": 8,
+  "new_DFT_results": 0,
+  "source_datasets_modified": false,
+  "new_geometry_feature_rows_added": 0,
+  "scientific_status": "proposal only; separately relax under selected coherent protocol before any physical use"
+}

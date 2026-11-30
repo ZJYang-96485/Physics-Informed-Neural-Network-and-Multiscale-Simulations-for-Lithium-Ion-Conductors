@@ -1,0 +1,121 @@
+{
+  "explicitly_validated_identifiers": [
+    "10.1149/1.1633511",
+    "10.1038/nmat2251",
+    "10.1149/2.029305jes"
+  ],
+  "batch_size": 3,
+  "results": [
+    {
+      "requested_doi": "10.1149/1.1633511",
+      "requested_url": "https://api.crossref.org/works/10.1149%2F1.1633511",
+      "batch": "olivine_provenance",
+      "checked_UTC": "2026-11-30T06:16:04.528597+00:00",
+      "expected_title_fragment": "olivine",
+      "http_status": 200,
+      "doi": "10.1149/1.1633511",
+      "title": "Li Conductivity in Li[sub x]MPO[sub 4] (M\u2002=\u2002Mn,\u2009Fe,\u2009Co,\u2009Ni) Olivine Materials",
+      "authors": "D. Morgan; A. Van der Ven; G. Ceder",
+      "journal_or_publisher": "Electrochemical and Solid-State Letters",
+      "reference_type": "journal-article",
+      "volume": "7",
+      "issue": "2",
+      "pages": "A30",
+      "source_url": "https://doi.org/10.1149/1.1633511",
+      "published_online": [],
+      "published_print": [
+        [
+          2004
+        ]
+      ],
+      "issued": [
+        [
+          2004
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1038/nmat2251",
+      "requested_url": "https://api.crossref.org/works/10.1038%2Fnmat2251",
+      "batch": "olivine_provenance",
+      "checked_UTC": "2026-11-30T06:16:04.932701+00:00",
+      "expected_title_fragment": "diffusion",
+      "http_status": 200,
+      "doi": "10.1038/nmat2251",
+      "title": "Experimental visualization of lithium diffusion in LixFePO4",
+      "authors": "Shin-ichi Nishimura; Genki Kobayashi; Kenji Ohoyama; Ryoji Kanno; Masatomo Yashima; Atsuo Yamada",
+      "journal_or_publisher": "Nature Materials",
+      "reference_type": "journal-article",
+      "volume": "7",
+      "issue": "9",
+      "pages": "707-711",
+      "source_url": "https://doi.org/10.1038/nmat2251",
+      "published_online": [
+        [
+          2008,
+          8,
+          10
+        ]
+      ],
+      "published_print": [
+        [
+          2008,
+          9
+        ]
+      ],
+      "issued": [
+        [
+          2008,
+          8,
+          10
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1149/2.029305jes",
+      "requested_url": "https://api.crossref.org/works/10.1149%2F2.029305jes",
+      "batch": "olivine_provenance",
+      "checked_UTC": "2026-11-30T06:16:05.426326+00:00",
+      "expected_title_fragment": "insertion",
+      "http_status": 200,
+      "doi": "10.1149/2.029305jes",
+      "title": "A Critical Review of the Li Insertion Mechanisms in LiFePO\n                    <sub>4</sub>\n                    Electrodes",
+      "authors": "Rahul Malik; Aziz Abdellahi; Gerbrand Ceder",
+      "journal_or_publisher": "Journal of The Electrochemical Society",
+      "reference_type": "journal-article",
+      "volume": "160",
+      "issue": "5",
+      "pages": "A3179-A3197",
+      "source_url": "https://doi.org/10.1149/2.029305jes",
+      "published_online": [
+        [
+          2013,
+          5,
+          8
+        ]
+      ],
+      "published_print": [
+        [
+          2013
+        ]
+      ],
+      "issued": [
+        [
+          2013
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    }
+  ]
+}

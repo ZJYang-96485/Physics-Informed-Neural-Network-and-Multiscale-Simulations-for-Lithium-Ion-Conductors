@@ -1,0 +1,48 @@
+{
+  "explicitly_validated_identifiers": [
+    "10.1111/j.1151-2916.1975.tb11438.x"
+  ],
+  "batch_size": 1,
+  "results": [
+    {
+      "requested_doi": "10.1111/j.1151-2916.1975.tb11438.x",
+      "requested_url": "https://api.crossref.org/works/10.1111%2Fj.1151-2916.1975.tb11438.x",
+      "batch": "tracer_drift_experiment",
+      "checked_UTC": "2026-11-30T10:37:19.919750+00:00",
+      "expected_title_fragment": "sodium silicate glass",
+      "http_status": 200,
+      "doi": "10.1111/j.1151-2916.1975.tb11438.x",
+      "title": "Nernst\u2010Einstein Relation in Sodium Silicate Glass",
+      "authors": "JOHN R. ENGEL; MINORU TOMOZAWA",
+      "journal_or_publisher": "Journal of the American Ceramic Society",
+      "reference_type": "journal-article",
+      "volume": "58",
+      "issue": "5-6",
+      "pages": "183-185",
+      "source_url": "https://doi.org/10.1111/j.1151-2916.1975.tb11438.x",
+      "published_online": [
+        [
+          2006,
+          6,
+          2
+        ]
+      ],
+      "published_print": [
+        [
+          1975,
+          5
+        ]
+      ],
+      "issued": [
+        [
+          1975,
+          5
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    }
+  ]
+}

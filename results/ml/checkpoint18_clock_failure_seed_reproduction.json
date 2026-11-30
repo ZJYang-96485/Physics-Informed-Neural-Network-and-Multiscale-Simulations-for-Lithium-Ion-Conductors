@@ -1,0 +1,29 @@
+{
+  "original_failed_case": "ring12_trap6kBT",
+  "original_failed_seed": 1802005,
+  "original_prespecified_expected_events": 5000000,
+  "events": 4994920,
+  "wall_seconds": 57.53147149994038,
+  "physical_horizon_s": 20650783.495372396,
+  "stopping_rule": "fixed physical time; compensated clock and censored final waiting interval",
+  "clock_version": "CP18_compensated_binary64_pair_v2",
+  "sub_binary64_ULP_waits_preserved": 1,
+  "first_sub_binary64_ULP_wait": {
+    "event_index": 3598817,
+    "clock_high_s": 14900929.573199522,
+    "clock_low_s": -3.403488531621903e-11,
+    "waiting_time_s": 3.6842787398849194e-10
+  },
+  "completed_without_event_dropping": true,
+  "initial_vacancy": 0,
+  "new_independent_replica": false,
+  "primary_fresh_study_sample": false,
+  "code_sha256": {
+    "results/ml/checkpoint18_heterogeneous_kmc_clock_v2_validation.py": "8328f60391a33113cd0b4a6c0676d5d80db9588960f59c779568299f3482ed70",
+    "src/transport/checkpoint18_kmc_clock_v2.py": "867c55c7ae7df05b603057b1f35f7fb6c66b73cc4b6fbfb0ed0c349ad46df2b7",
+    "src/transport/checkpoint18_kmc.py": "6646d3ce71be0fbd0baabb18f7e158a98045cd3c39ca853dfd6fd15ff4a789cd",
+    "results/ml/checkpoint18_heterogeneous_kmc_validation.py": "282b446cd2d3f76698f87726dd94b1bfbf9059839421be413abb0bca7d987e9d",
+    "src/transport/checkpoint18_markov_validation.py": "556b58107264a35e2f6172c0992fc64b824d5dfbea4cc86980a249eefe7282bb"
+  },
+  "material_labels_created": 0
+}

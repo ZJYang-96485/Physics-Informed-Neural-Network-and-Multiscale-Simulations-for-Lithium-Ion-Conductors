@@ -1,0 +1,16 @@
+{
+  "state_rows": 56,
+  "candidate_event_rows_across_cutoffs": 736,
+  "exact_directional_source_references": 8,
+  "material_ids": [
+    "mp-559240",
+    "mp-1199122"
+  ],
+  "accepted_free_energies_or_rates": 0,
+  "material_targets_generated": 0,
+  "parent_graph_does_not_replace_actual_source_cell": true,
+  "source_datasets_or_primary_features_modified": false,
+  "state_space_limit": "one-vacancy ideal-site quotient; geometry cannot establish unique relaxed or electronic basins",
+  "current_normalization": "sum(dr_Li)=-dr_vacancy event by event; Dcharge_Li=Dvacancy/N_Li for this exact one-vacancy configuration process",
+  "source_parent_sha256": "f27d22adc302301e20514ae81be4bb9f09a05636bced425176b33d8993f2082c"
+}

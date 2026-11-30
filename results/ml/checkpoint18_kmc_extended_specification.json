@@ -1,0 +1,223 @@
+{
+  "tier": "extended",
+  "synthetic_only": true,
+  "seed_rule": "200000 + 1000*case_index + replica_index; independent occupancy generator seed + 900000",
+  "observation_grid": "1001 equally spaced physical times; fixed terminal horizon",
+  "blocks": [
+    5,
+    10,
+    20,
+    50,
+    100
+  ],
+  "cases": [
+    {
+      "case": "ring4_one_vacancy",
+      "shape": [
+        4,
+        1,
+        1
+      ],
+      "N": 3,
+      "T": 250000.0,
+      "rates": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replicas": 32
+    },
+    {
+      "case": "ring8_one_vacancy",
+      "shape": [
+        8,
+        1,
+        1
+      ],
+      "N": 7,
+      "T": 1000000.0,
+      "rates": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replicas": 32
+    },
+    {
+      "case": "ring12_one_vacancy",
+      "shape": [
+        12,
+        1,
+        1
+      ],
+      "N": 11,
+      "T": 2250000.0,
+      "rates": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replicas": 32
+    },
+    {
+      "case": "ring16_one_vacancy",
+      "shape": [
+        16,
+        1,
+        1
+      ],
+      "N": 15,
+      "T": 4000000.0,
+      "rates": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replicas": 32
+    },
+    {
+      "case": "cubic3_vac1",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "N": 26,
+      "T": 5000.0,
+      "rates": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "replicas": 24
+    },
+    {
+      "case": "cubic3_vac3",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "N": 24,
+      "T": 5000.0,
+      "rates": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "replicas": 24
+    },
+    {
+      "case": "cubic3_vac13",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "N": 14,
+      "T": 5000.0,
+      "rates": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "replicas": 24
+    },
+    {
+      "case": "cubic4_vac1",
+      "shape": [
+        4,
+        4,
+        4
+      ],
+      "N": 63,
+      "T": 5000.0,
+      "rates": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "replicas": 24
+    },
+    {
+      "case": "cubic4_vac6",
+      "shape": [
+        4,
+        4,
+        4
+      ],
+      "N": 58,
+      "T": 5000.0,
+      "rates": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "replicas": 24
+    },
+    {
+      "case": "cubic4_vac32",
+      "shape": [
+        4,
+        4,
+        4
+      ],
+      "N": 32,
+      "T": 5000.0,
+      "rates": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "replicas": 24
+    },
+    {
+      "case": "cubic5_vac1",
+      "shape": [
+        5,
+        5,
+        5
+      ],
+      "N": 124,
+      "T": 5000.0,
+      "rates": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "replicas": 24
+    },
+    {
+      "case": "cubic5_vac12",
+      "shape": [
+        5,
+        5,
+        5
+      ],
+      "N": 113,
+      "T": 5000.0,
+      "rates": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "replicas": 24
+    },
+    {
+      "case": "cubic5_vac62",
+      "shape": [
+        5,
+        5,
+        5
+      ],
+      "N": 63,
+      "T": 5000.0,
+      "rates": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "replicas": 24
+    }
+  ]
+}

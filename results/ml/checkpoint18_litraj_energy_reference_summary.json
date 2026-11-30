@@ -1,0 +1,23 @@
+{
+  "paths": 1681,
+  "images": 9261,
+  "paths_with_both_named_fields": 1681,
+  "maximum_absolute_forward_barrier_difference_eV": 0.23668566000003466,
+  "median_absolute_forward_barrier_difference_eV": 0.0026144199999862394,
+  "paths_absolute_forward_difference_above_0p01eV": 303,
+  "paths_absolute_forward_difference_above_0p05eV": 32,
+  "paths_absolute_forward_difference_above_0p1eV": 2,
+  "maximum_image_sets_disjoint_paths": 16,
+  "original_archive_sha256": "b7a99d89337902e9e1da319f57547170fdb132bf15bf6ffef03a0140e2207d7f",
+  "original_source_labels_changed": 0,
+  "physical_mobility_labels_created": 0,
+  "interpretation": "energy-reference/smearing-sensitivity diagnostic; neither proof of source error nor a corrected barrier dataset",
+  "current_ASE_reader_scope": "Vasp.read_energy returns energy_free from TOTEN and energy_zero from the last energy-without-entropy/energy-sigma-to-zero field; source parser release still unverified",
+  "primary_documentation": [
+    "https://vasp.at/wiki/index.php/Smearing_technique",
+    "https://docs.ase-lib.org/_modules/ase/calculators/vasp/vasp.html"
+  ],
+  "force_consistency": "VASP documents forces/stress as derivatives of the smearing free energy, not automatically of the extrapolated sigma-to-zero energy",
+  "physical_temperature": "ISMEAR0 Gaussian width0.1eV is not a Fermi-Dirac electronic temperature or the ionic KMC temperature",
+  "required_followup": "benchmark k-point and smearing convergence, explicitly preserve both energy fields and source ASE/VASP versions; do not replace archived labels or use free_energy as node Gibbs energy"
+}

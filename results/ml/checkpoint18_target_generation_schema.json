@@ -1,0 +1,70 @@
+{
+  "schema_version": "CP18_physical_target_handoff_v3",
+  "intended_unit": "one accepted material phase and exact vacancy/SOC at one temperature",
+  "identity_fields": [
+    "observation_id",
+    "material_id",
+    "phase_identity",
+    "formula",
+    "mobile_ion",
+    "protocol_id",
+    "structural_family",
+    "configuration_or_ensemble_id",
+    "target_physics_model_id",
+    "target_harmonic_approximation"
+  ],
+  "target_physics_identity": {
+    "target_physics_model_id": "one accepted common physical generation model, separate from electronic DFT protocol; unselected placeholders forbidden",
+    "target_harmonic_approximation": "classical OR quantum_harmonic; no silent mixing in one modeling population",
+    "pending_dataset_status": "all21 rows explicitly UNSELECTED_REQUIRES_PHYSICAL_PROTOCOL_REVIEW; no physical label inferred"
+  },
+  "condition_fields": {
+    "temperature_K": "positive kelvin, exactly matches feature row",
+    "configuration_or_ensemble_id": "explicit accepted defect ordering or independently justified physical ensemble; phase/formula/SOC alone are insufficient; planned placeholders forbidden",
+    "vacancy_fraction": "strictly between0and1 for current vacancy model, matches feature row",
+    "modeled_mobile_ion_count": "integer, matches feature-structure composition",
+    "charge_number": 1
+  },
+  "physical_fields": {
+    "fidelity": "DFT",
+    "synthetic_only": false,
+    "carrier_basis": "all explicitly modeled mobile ions; collective Einstein normalization",
+    "D_charge_tensor_m2_s": "finite symmetric positive-semidefinite3x3 collective tensor in all-modeled-ion convention",
+    "target_log10_mobility_cm2_Vs": "recomputed as log10(trace(e*D/kBT*1e4)/3); true zero retains bounded status",
+    "statistical_uncertainty": "confidence_level, log10_lower, log10_upper, method; independent-seed/time-convergence evidence",
+    "physical_systematic_limitations": "state separately from statistical interval"
+  },
+  "required_acceptance_flags": [
+    "phase_verified",
+    "protocol_verified",
+    "structural_family_verified",
+    "complete_rate_network_verified",
+    "endpoint_minima_verified",
+    "saddle_modes_verified",
+    "phonon_convergence_verified",
+    "detailed_balance_verified",
+    "configuration_model_verified",
+    "KMC_converged",
+    "strict_DFT_feature_geometry_accepted"
+  ],
+  "evidence_artifacts": {
+    "required_roles": [
+      "DFT_protocol",
+      "phase_and_configuration",
+      "complete_rate_network",
+      "IS_TS_modes_and_rates",
+      "KMC_convergence_and_uncertainty",
+      "independent_features"
+    ],
+    "per_artifact_fields": [
+      "relative_path",
+      "sha256",
+      "role"
+    ],
+    "caveat": "file hashes establish identity, not physical correctness; scientific flags require independent review"
+  },
+  "import_procedure": "explicitly select/report a same-protocol verified cathode population; validate each physical record; apply family gate; then prepare arrays/folds",
+  "automatic_label_conversion": false,
+  "synthetic_targets_allowed": false,
+  "missing_target_imputation": false
+}

@@ -1,0 +1,112 @@
+{
+  "tier": "extended",
+  "synthetic_only": true,
+  "cases": [
+    {
+      "case": "ring12_trap2kBT",
+      "shape": [
+        12,
+        1,
+        1
+      ],
+      "depth_kBT": 2.0,
+      "replicas": 24,
+      "expected_events": 5000000
+    },
+    {
+      "case": "ring12_trap4kBT",
+      "shape": [
+        12,
+        1,
+        1
+      ],
+      "depth_kBT": 4.0,
+      "replicas": 24,
+      "expected_events": 5000000
+    },
+    {
+      "case": "ring12_trap6kBT",
+      "shape": [
+        12,
+        1,
+        1
+      ],
+      "depth_kBT": 6.0,
+      "replicas": 24,
+      "expected_events": 5000000
+    },
+    {
+      "case": "ring12_trap8kBT",
+      "shape": [
+        12,
+        1,
+        1
+      ],
+      "depth_kBT": 8.0,
+      "replicas": 24,
+      "expected_events": 5000000
+    },
+    {
+      "case": "cubic3_trap2kBT",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "depth_kBT": 2.0,
+      "replicas": 24,
+      "expected_events": 5000000
+    },
+    {
+      "case": "cubic3_trap4kBT",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "depth_kBT": 4.0,
+      "replicas": 24,
+      "expected_events": 5000000
+    },
+    {
+      "case": "cubic3_trap6kBT",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "depth_kBT": 6.0,
+      "replicas": 24,
+      "expected_events": 5000000
+    },
+    {
+      "case": "cubic3_trap8kBT",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "depth_kBT": 8.0,
+      "replicas": 24,
+      "expected_events": 5000000
+    }
+  ],
+  "code_sha256": {
+    "results/ml/checkpoint18_heterogeneous_kmc_validation.py": "282b446cd2d3f76698f87726dd94b1bfbf9059839421be413abb0bca7d987e9d",
+    "src/transport/checkpoint18_kmc.py": "6646d3ce71be0fbd0baabb18f7e158a98045cd3c39ca853dfd6fd15ff4a789cd",
+    "src/transport/checkpoint18_markov_validation.py": "556b58107264a35e2f6172c0992fc64b824d5dfbea4cc86980a249eefe7282bb"
+  },
+  "seed_rule": "1800000 + 1000*case_index + replica; occupancy seed + 400000",
+  "initial_state": "exact equilibrium one-vacancy distribution; no guessed burn-in",
+  "stopping": "fixed physical time = prespecified expected event count / exact equilibrium mean exit rate; NOT event-count stopping",
+  "blockings": [
+    5,
+    20,
+    100,
+    500
+  ],
+  "primary_blocking": 100,
+  "uncertainty": "Student-t intervals across independent seed estimates; do not count blocks as independent replicas",
+  "purpose": "heterogeneous drift and trap residence checks missing from homogeneous-only validation",
+  "material_labels_generated": 0
+}

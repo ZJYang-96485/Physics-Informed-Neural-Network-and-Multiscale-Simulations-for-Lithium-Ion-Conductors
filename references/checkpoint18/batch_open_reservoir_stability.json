@@ -1,0 +1,50 @@
+{
+  "explicitly_validated_identifiers": [
+    "10.1021/cm702327g"
+  ],
+  "batch_size": 1,
+  "results": [
+    {
+      "requested_doi": "10.1021/cm702327g",
+      "requested_url": "https://api.crossref.org/works/10.1021%2Fcm702327g",
+      "batch": "open_reservoir_stability",
+      "checked_UTC": "2026-11-30T10:12:09.522893+00:00",
+      "expected_title_fragment": "phase diagram from first principles",
+      "http_status": 200,
+      "doi": "10.1021/cm702327g",
+      "title": "Li\u2212Fe\u2212P\u2212O\n                    <sub>2</sub>\n                    Phase Diagram from First Principles Calculations",
+      "authors": "Shyue Ping Ong; Lei Wang; Byoungwoo Kang; Gerbrand Ceder",
+      "journal_or_publisher": "Chemistry of Materials",
+      "reference_type": "journal-article",
+      "volume": "20",
+      "issue": "5",
+      "pages": "1798-1807",
+      "source_url": "https://doi.org/10.1021/cm702327g",
+      "published_online": [
+        [
+          2008,
+          2,
+          7
+        ]
+      ],
+      "published_print": [
+        [
+          2008,
+          3,
+          11
+        ]
+      ],
+      "issued": [
+        [
+          2008,
+          2,
+          7
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    }
+  ]
+}

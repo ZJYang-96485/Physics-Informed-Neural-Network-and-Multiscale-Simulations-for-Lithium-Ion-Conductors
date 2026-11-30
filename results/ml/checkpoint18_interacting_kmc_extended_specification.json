@@ -1,0 +1,100 @@
+{
+  "cases": [
+    {
+      "case": "ring8_ions4_J-1",
+      "shape": [
+        8,
+        1,
+        1
+      ],
+      "ion_count": 4,
+      "pair_J_kBT": -1.0,
+      "replicas": 64,
+      "expected_events": 500000
+    },
+    {
+      "case": "ring8_ions4_J+1",
+      "shape": [
+        8,
+        1,
+        1
+      ],
+      "ion_count": 4,
+      "pair_J_kBT": 1.0,
+      "replicas": 64,
+      "expected_events": 500000
+    },
+    {
+      "case": "cubic3_ions2_J-1",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "ion_count": 2,
+      "pair_J_kBT": -1.0,
+      "replicas": 64,
+      "expected_events": 500000
+    },
+    {
+      "case": "cubic3_ions2_J+1",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "ion_count": 2,
+      "pair_J_kBT": 1.0,
+      "replicas": 64,
+      "expected_events": 500000
+    },
+    {
+      "case": "cubic3_ions25_J-1",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "ion_count": 25,
+      "pair_J_kBT": -1.0,
+      "replicas": 64,
+      "expected_events": 500000
+    },
+    {
+      "case": "cubic3_ions25_J+1",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "ion_count": 25,
+      "pair_J_kBT": 1.0,
+      "replicas": 64,
+      "expected_events": 500000
+    }
+  ],
+  "code_sha256": {
+    "results/ml/checkpoint18_interacting_kmc_validation.py": "62d31e4c7fdd70bc5d2129f36010abb13927209ebf844fce9b5db38b12def9c7",
+    "src/transport/checkpoint18_kmc.py": "6646d3ce71be0fbd0baabb18f7e158a98045cd3c39ca853dfd6fd15ff4a789cd",
+    "src/transport/checkpoint18_kmc_clock_v2.py": "867c55c7ae7df05b603057b1f35f7fb6c66b73cc4b6fbfb0ed0c349ad46df2b7",
+    "src/transport/checkpoint18_configuration_kmc.py": "a5f241ba010c63285f45c6299be696d996fc78e0060da1f1d477720ced0ea27d",
+    "src/transport/checkpoint18_configuration_table.py": "688e055997c8f72f8981999ff914ce2809c6e2efa8977c4ae10b19fc93d2bddb",
+    "src/transport/checkpoint18_markov_validation.py": "556b58107264a35e2f6172c0992fc64b824d5dfbea4cc86980a249eefe7282bb",
+    "src/transport/checkpoint18_reversible_moments.py": "f57dd5cf14342c27142192e5dfcb405caed454d64ed5dc9c4e5a92b9dbb93dfb"
+  },
+  "synthetic_only": true,
+  "seed_rule": "3800000 +1000*case_index +replica; occupancy seed+500000",
+  "primary_blocks": 100,
+  "blockings": [
+    20,
+    100,
+    500
+  ],
+  "horizon_rule": "fixed physical time = specified expected events / exact equilibrium mean exit",
+  "initial_state": "exact canonical equilibrium with random ion labels; no burn-in guess",
+  "endpoint_energy": "explicit global site+pair Hamiltonian; shared forward/reverse KRA, no barrier clipping",
+  "statistics": "nominal Student-t intervals across independent seeds; blockings correlated, no optional stopping",
+  "material_targets_created": 0,
+  "ML_fitting_executed": false,
+  "DFT_jobs_launched": false
+}

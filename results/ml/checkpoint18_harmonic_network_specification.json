@@ -1,0 +1,59 @@
+{
+  "synthetic_only": true,
+  "cases": [
+    {
+      "case": "classical_300K",
+      "approximation": "classical",
+      "temperature_K": 300.0,
+      "replicas": 32,
+      "expected_events": 2000000
+    },
+    {
+      "case": "classical_500K",
+      "approximation": "classical",
+      "temperature_K": 500.0,
+      "replicas": 32,
+      "expected_events": 2000000
+    },
+    {
+      "case": "quantum_harmonic_300K",
+      "approximation": "quantum_harmonic",
+      "temperature_K": 300.0,
+      "replicas": 32,
+      "expected_events": 2000000
+    },
+    {
+      "case": "quantum_harmonic_500K",
+      "approximation": "quantum_harmonic",
+      "temperature_K": 500.0,
+      "replicas": 32,
+      "expected_events": 2000000
+    }
+  ],
+  "code_sha256": {
+    "results/ml/checkpoint18_harmonic_network_validation.py": "967cef829af0faf557f8bd83c60a2233bffd471a4b46c90c8cfdaeadc33cc39d",
+    "src/transport/checkpoint18_tst.py": "f68b12f68d785ec4e1049067a1552970386f91554216f9630fd57bd3f48a8a4b",
+    "src/transport/checkpoint18_harmonic_network.py": "6451f8b8617f5d7ad63157ddd2579a781614dc69dd3f4c5d881542f9f8ed8f08",
+    "src/transport/checkpoint18_kmc.py": "6646d3ce71be0fbd0baabb18f7e158a98045cd3c39ca853dfd6fd15ff4a789cd",
+    "src/transport/checkpoint18_kmc_clock_v2.py": "867c55c7ae7df05b603057b1f35f7fb6c66b73cc4b6fbfb0ed0c349ad46df2b7",
+    "src/transport/checkpoint18_kmc_numeric_v3.py": "02a9fd9d5eaf74d092538c9461e6fe1ef523d4337a018e77506ad7e9cdcdb7f2",
+    "src/transport/checkpoint18_configuration_table.py": "688e055997c8f72f8981999ff914ce2809c6e2efa8977c4ae10b19fc93d2bddb",
+    "src/transport/checkpoint18_configuration_kmc.py": "a5f241ba010c63285f45c6299be696d996fc78e0060da1f1d477720ced0ea27d",
+    "src/transport/checkpoint18_periodic_corrector.py": "1851cafe080e2fe37c656febe195bfb22a2175bf885f52b0c71163ecc42ab5cc",
+    "src/transport/checkpoint18_balance_graph.py": "f145ef89243fa1ae072bf13a8afce64b7dad0dee7c3aca60ee57448d7b13742a",
+    "src/transport/checkpoint18_geometry.py": "e1b27d30fddd002e1b439d284ce6269d86d612c7d7e490f0117a8cc908472677",
+    "src/transport/checkpoint18_reversible_moments.py": "f57dd5cf14342c27142192e5dfcb405caed454d64ed5dc9c4e5a92b9dbb93dfb",
+    "src/transport/checkpoint18_linear_response.py": "6120207bdb5c674cc90d776cf4f1cdfdf0a8be1fda42670da007ecf03928b299"
+  },
+  "primary_blocks": 100,
+  "blockings": [
+    20,
+    100,
+    500
+  ],
+  "seed_rule": "4800000+1000*case_index+replica; equilibrium vacancy RNG seed+600000",
+  "stopping_rule": "fixed physical horizon=2million expected events/exact stationary mean exit, not event-count stopping",
+  "cohort_reason": "new coherent harmonic network assembly has unequal Vineyard prefactors and classical/quantum state free energies; independently check its direction and collective normalization",
+  "no_optional_stopping_or_favorable_case_selection": true,
+  "real_material_labels_created": 0
+}

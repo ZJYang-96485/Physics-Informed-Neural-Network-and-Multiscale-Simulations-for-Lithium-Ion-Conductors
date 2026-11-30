@@ -1,0 +1,4538 @@
+{
+  "classical_300K": {
+    "approximation": "classical",
+    "temperature_K": 300.0,
+    "modeled_ions": 26,
+    "sites": 27,
+    "supplied_modes_per_state": 78,
+    "physical_horizon_s": 0.0021431129515749633,
+    "expected_events": 2000000,
+    "equilibrium_vacancy_probability": [
+      0.6105824140948528,
+      0.012393153660597211,
+      0.012393153660597211,
+      0.014257130236233692,
+      0.01656442211149458,
+      0.01656442211149458,
+      0.014257130236233692,
+      0.01656442211149458,
+      0.01656442211149458,
+      0.008159226146875236,
+      0.00947966833160447,
+      0.00947966833160447,
+      0.010905445837381157,
+      0.012670320406089196,
+      0.012670320406089196,
+      0.010905445837381168,
+      0.012670320406089201,
+      0.012670320406089201,
+      0.013945251589050205,
+      0.016202070819621002,
+      0.016202070819621002,
+      0.018638922755105005,
+      0.02165533870445037,
+      0.02165533870445037,
+      0.018638922755105005,
+      0.02165533870445037,
+      0.02165533870445037
+    ],
+    "exact_charge_tensor_m2_s": [
+      [
+        3.8918218900288066e-13,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        2.1253975803527519e-13,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.1614107428833628e-13
+      ]
+    ],
+    "finite_time_charge_tensors_m2_s": [
+      [
+        [
+          3.891821890028803e-13,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.1253975803527498e-13,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.161410742883363e-13
+        ]
+      ],
+      [
+        [
+          3.891821890028803e-13,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.1253975803527498e-13,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.161410742883363e-13
+        ]
+      ],
+      [
+        [
+          3.891821890028803e-13,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.1253975803527498e-13,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.161410742883363e-13
+        ]
+      ]
+    ],
+    "blockings": [
+      20,
+      100,
+      500
+    ],
+    "field_response_charge_tensor_m2_s": [
+      [
+        3.8918218917788914e-13,
+        1.623391366634125e-26,
+        -3.43031767324594e-26
+      ],
+      [
+        3.77313945823308e-27,
+        2.1253975813059447e-13,
+        -9.490146928053074e-27
+      ],
+      [
+        -7.032967943453328e-27,
+        -1.3731900948824459e-27,
+        1.1614107434042983e-13
+      ]
+    ],
+    "field_response_relative_disagreement": 4.496826453628483e-10,
+    "full_state_balance": {
+      "rate_ratios_integrable": true,
+      "maximum_cycle_log_affinity": 7.105427357601002e-15,
+      "log_tolerance": 1e-08,
+      "matches_provided_node_free_energies": true,
+      "maximum_provided_free_energy_log_residual": 3.0531133177191805e-15,
+      "connected_components": 1,
+      "geometric_max_component_dimension": 3,
+      "explicit_undirected_event_pairs": 81,
+      "fundamental_graph_cycle_count": 55,
+      "pair_audit": [
+        {
+          "source": 0,
+          "target": 18,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -3.77927421642163,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.3322676295501878e-15
+        },
+        {
+          "source": 0,
+          "target": 9,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -4.3152639493250575,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 0,
+          "target": 6,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": -3.7571561298345912,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 8.881784197001252e-16
+        },
+        {
+          "source": 0,
+          "target": 3,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -3.7571561298345912,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 8.881784197001252e-16
+        },
+        {
+          "source": 0,
+          "target": 2,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": -3.897269082873253,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 4.440892098500626e-16
+        },
+        {
+          "source": 0,
+          "target": 1,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -3.897269082873253,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 4.440892098500626e-16
+        },
+        {
+          "source": 1,
+          "target": 19,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.267994866451712,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -8.881784197001252e-16
+        },
+        {
+          "source": 1,
+          "target": 10,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -2.6645352591003757e-15
+        },
+        {
+          "source": 1,
+          "target": 7,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.2901129530387543,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.55351295663786e-15
+        },
+        {
+          "source": 1,
+          "target": 4,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.2901129530387543,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.55351295663786e-15
+        },
+        {
+          "source": 1,
+          "target": 2,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 2,
+          "target": 20,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.267994866451712,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -8.881784197001252e-16
+        },
+        {
+          "source": 2,
+          "target": 11,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -2.6645352591003757e-15
+        },
+        {
+          "source": 2,
+          "target": 8,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.2901129530387543,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.55351295663786e-15
+        },
+        {
+          "source": 2,
+          "target": 5,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.2901129530387543,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.55351295663786e-15
+        },
+        {
+          "source": 3,
+          "target": 21,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.6645352591003757e-15
+        },
+        {
+          "source": 3,
+          "target": 12,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.267994866451712,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.3877787807814457e-15
+        },
+        {
+          "source": 3,
+          "target": 6,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 3,
+          "target": 5,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": -1.7763568394002505e-15,
+          "provided_free_energy_balance_residual": 8.326672684688674e-17
+        },
+        {
+          "source": 3,
+          "target": 4,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": -1.7763568394002505e-15,
+          "provided_free_energy_balance_residual": 8.326672684688674e-17
+        },
+        {
+          "source": 4,
+          "target": 22,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.1649348980190553e-15
+        },
+        {
+          "source": 4,
+          "target": 13,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.267994866451712,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.3877787807814457e-15
+        },
+        {
+          "source": 4,
+          "target": 7,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 4,
+          "target": 5,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 5,
+          "target": 23,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.1649348980190553e-15
+        },
+        {
+          "source": 5,
+          "target": 14,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.267994866451712,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.3877787807814457e-15
+        },
+        {
+          "source": 5,
+          "target": 8,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 6,
+          "target": 24,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.6645352591003757e-15
+        },
+        {
+          "source": 6,
+          "target": 15,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.267994866451712,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 8.881784197001252e-16
+        },
+        {
+          "source": 6,
+          "target": 8,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": -1.7763568394002505e-15,
+          "provided_free_energy_balance_residual": 8.326672684688674e-17
+        },
+        {
+          "source": 6,
+          "target": 7,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": -1.7763568394002505e-15,
+          "provided_free_energy_balance_residual": 8.326672684688674e-17
+        },
+        {
+          "source": 7,
+          "target": 25,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.1649348980190553e-15
+        },
+        {
+          "source": 7,
+          "target": 16,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.267994866451712,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 8.881784197001252e-16
+        },
+        {
+          "source": 7,
+          "target": 8,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 8,
+          "target": 26,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.1649348980190553e-15
+        },
+        {
+          "source": 8,
+          "target": 17,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.267994866451712,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 8.881784197001252e-16
+        },
+        {
+          "source": 9,
+          "target": 18,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.5359897329034276,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.2212453270876722e-15
+        },
+        {
+          "source": 9,
+          "target": 15,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.2901129530387543,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.9984014443252818e-15
+        },
+        {
+          "source": 9,
+          "target": 12,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.2901129530387543,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.55351295663786e-15
+        },
+        {
+          "source": 9,
+          "target": 11,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 1.7763568394002505e-15,
+          "provided_free_energy_balance_residual": -4.440892098500626e-16
+        },
+        {
+          "source": 9,
+          "target": 10,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 1.7763568394002505e-15,
+          "provided_free_energy_balance_residual": -4.440892098500626e-16
+        },
+        {
+          "source": 10,
+          "target": 19,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.5359897329034276,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.7763568394002505e-15
+        },
+        {
+          "source": 10,
+          "target": 16,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.2901129530387543,
+          "cycle_consistency_residual": -3.552713678800501e-15,
+          "provided_free_energy_balance_residual": 2.55351295663786e-15
+        },
+        {
+          "source": 10,
+          "target": 13,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.2901129530387543,
+          "cycle_consistency_residual": -3.552713678800501e-15,
+          "provided_free_energy_balance_residual": 3.0531133177191805e-15
+        },
+        {
+          "source": 10,
+          "target": 11,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 11,
+          "target": 20,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.5359897329034276,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.7763568394002505e-15
+        },
+        {
+          "source": 11,
+          "target": 17,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.2901129530387543,
+          "cycle_consistency_residual": -3.552713678800501e-15,
+          "provided_free_energy_balance_residual": 2.55351295663786e-15
+        },
+        {
+          "source": 11,
+          "target": 14,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.2901129530387543,
+          "cycle_consistency_residual": -3.552713678800501e-15,
+          "provided_free_energy_balance_residual": 3.0531133177191805e-15
+        },
+        {
+          "source": 12,
+          "target": 21,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.5359897329034276,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.2212453270876722e-15
+        },
+        {
+          "source": 12,
+          "target": 15,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.368168003426988e-16
+        },
+        {
+          "source": 12,
+          "target": 14,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": -1.7763568394002505e-15,
+          "provided_free_energy_balance_residual": 8.326672684688674e-17
+        },
+        {
+          "source": 12,
+          "target": 13,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": -1.7763568394002505e-15,
+          "provided_free_energy_balance_residual": 8.326672684688674e-17
+        },
+        {
+          "source": 13,
+          "target": 22,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.5359897329034276,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 7.771561172376096e-16
+        },
+        {
+          "source": 13,
+          "target": 16,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.368168003426988e-16
+        },
+        {
+          "source": 13,
+          "target": 14,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 14,
+          "target": 23,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.5359897329034276,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 7.771561172376096e-16
+        },
+        {
+          "source": 14,
+          "target": 17,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.368168003426988e-16
+        },
+        {
+          "source": 15,
+          "target": 24,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.5359897329034276,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.7763568394002505e-15
+        },
+        {
+          "source": 15,
+          "target": 17,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": -1.7763568394002505e-15,
+          "provided_free_energy_balance_residual": 8.326672684688674e-17
+        },
+        {
+          "source": 15,
+          "target": 16,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": -1.7763568394002505e-15,
+          "provided_free_energy_balance_residual": 8.326672684688674e-17
+        },
+        {
+          "source": 16,
+          "target": 25,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.5359897329034276,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.2212453270876722e-15
+        },
+        {
+          "source": 16,
+          "target": 17,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 17,
+          "target": 26,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.5359897329034276,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.2212453270876722e-15
+        },
+        {
+          "source": 18,
+          "target": 24,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875073,
+          "cycle_consistency_residual": -3.552713678800501e-15,
+          "provided_free_energy_balance_residual": -9.992007221626409e-16
+        },
+        {
+          "source": 18,
+          "target": 21,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875073,
+          "cycle_consistency_residual": -3.552713678800501e-15,
+          "provided_free_energy_balance_residual": -9.992007221626409e-16
+        },
+        {
+          "source": 18,
+          "target": 20,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 1.7763568394002505e-15,
+          "provided_free_energy_balance_residual": 8.326672684688674e-17
+        },
+        {
+          "source": 18,
+          "target": 19,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 1.7763568394002505e-15,
+          "provided_free_energy_balance_residual": 8.326672684688674e-17
+        },
+        {
+          "source": 19,
+          "target": 25,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875073,
+          "cycle_consistency_residual": -7.105427357601002e-15,
+          "provided_free_energy_balance_residual": -1.5543122344752192e-15
+        },
+        {
+          "source": 19,
+          "target": 22,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875073,
+          "cycle_consistency_residual": -7.105427357601002e-15,
+          "provided_free_energy_balance_residual": -1.5543122344752192e-15
+        },
+        {
+          "source": 19,
+          "target": 20,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 20,
+          "target": 26,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875073,
+          "cycle_consistency_residual": -7.105427357601002e-15,
+          "provided_free_energy_balance_residual": -1.5543122344752192e-15
+        },
+        {
+          "source": 20,
+          "target": 23,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875073,
+          "cycle_consistency_residual": -7.105427357601002e-15,
+          "provided_free_energy_balance_residual": -1.5543122344752192e-15
+        },
+        {
+          "source": 21,
+          "target": 24,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 21,
+          "target": 23,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": -1.7763568394002505e-15,
+          "provided_free_energy_balance_residual": -4.440892098500626e-16
+        },
+        {
+          "source": 21,
+          "target": 22,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": -1.7763568394002505e-15,
+          "provided_free_energy_balance_residual": -4.440892098500626e-16
+        },
+        {
+          "source": 22,
+          "target": 25,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 22,
+          "target": 23,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 23,
+          "target": 26,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 24,
+          "target": 26,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": -1.7763568394002505e-15,
+          "provided_free_energy_balance_residual": -4.440892098500626e-16
+        },
+        {
+          "source": 24,
+          "target": 25,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": -1.7763568394002505e-15,
+          "provided_free_energy_balance_residual": -4.440892098500626e-16
+        },
+        {
+          "source": 25,
+          "target": 26,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        }
+      ],
+      "interpretation": "equilibrium cycle/nodal balance check only; no kinetic-completeness, lumpability, phonon-convergence or material-mobility certification"
+    },
+    "event_resolution_certificate": {
+      "status": "supported_at_declared_numerical_tolerance",
+      "representable": true,
+      "positive_events": 162,
+      "total_rate_s": 64446754822.89737,
+      "collapsed_positive_event_indices": [],
+      "minimum_positive_event_probability": 7.105425432030345e-05,
+      "conservative_relative_resolution_bound": 1.2535974613498948e-11,
+      "actual_largest_CDF_increment_relative_error": 1.3896041813431052e-14,
+      "tolerance": 1e-08,
+      "positive_sum_relative_error_envelope": 3.5971225997856366e-14,
+      "no_rate_clipping": true,
+      "no_material_label": true
+    },
+    "hypothesis": "supplied mathematical spectra, common saddles and electronic energies; not physical Hessians or material rates",
+    "synthetic_only": true,
+    "material_labels_created": 0
+  },
+  "classical_500K": {
+    "approximation": "classical",
+    "temperature_K": 500.0,
+    "modeled_ions": 26,
+    "sites": 27,
+    "supplied_modes_per_state": 78,
+    "physical_horizon_s": 6.087573561981212e-05,
+    "expected_events": 2000000,
+    "equilibrium_vacancy_probability": [
+      0.4830016398417121,
+      0.018204314001427267,
+      0.018204314001427267,
+      0.018647766325800577,
+      0.021665613467712473,
+      0.021665613467712473,
+      0.018647766325800577,
+      0.021665613467712473,
+      0.021665613467712473,
+      0.013341262539755667,
+      0.015500335659917654,
+      0.015500335659917654,
+      0.015877919779616865,
+      0.01844751090325326,
+      0.01844751090325326,
+      0.015877919779616865,
+      0.01844751090325326,
+      0.01844751090325326,
+      0.018401929420204292,
+      0.021379991732664305,
+      0.021379991732664305,
+      0.02190080273538535,
+      0.025445102561210266,
+      0.025445102561210266,
+      0.02190080273538535,
+      0.025445102561210266,
+      0.025445102561210266
+    ],
+    "exact_charge_tensor_m2_s": [
+      [
+        1.16812082935591e-11,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        8.045824535359387e-12,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.545130583934702e-12
+      ]
+    ],
+    "finite_time_charge_tensors_m2_s": [
+      [
+        [
+          1.168120829355909e-11,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          8.045824535359377e-12,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          5.5451305839346926e-12
+        ]
+      ],
+      [
+        [
+          1.168120829355909e-11,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          8.045824535359377e-12,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          5.5451305839346926e-12
+        ]
+      ],
+      [
+        [
+          1.168120829355909e-11,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          8.045824535359377e-12,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          5.5451305839346926e-12
+        ]
+      ]
+    ],
+    "blockings": [
+      20,
+      100,
+      500
+    ],
+    "field_response_charge_tensor_m2_s": [
+      [
+        1.1681208298810908e-11,
+        5.959915182442785e-25,
+        -6.718557992483489e-25
+      ],
+      [
+        -4.617410113336206e-26,
+        8.045824538977817e-12,
+        1.859597051662899e-24
+      ],
+      [
+        -4.617410113336206e-26,
+        1.1118769714104797e-25,
+        5.545130586430982e-12
+      ]
+    ],
+    "field_response_relative_disagreement": 4.4959462678926634e-10,
+    "full_state_balance": {
+      "rate_ratios_integrable": true,
+      "maximum_cycle_log_affinity": 3.552713678800501e-15,
+      "log_tolerance": 1e-08,
+      "matches_provided_node_free_energies": true,
+      "maximum_provided_free_energy_log_residual": 2.9698465908722937e-15,
+      "connected_components": 1,
+      "geometric_max_component_dimension": 3,
+      "explicit_undirected_event_pairs": 81,
+      "fundamental_graph_cycle_count": 55,
+      "pair_audit": [
+        {
+          "source": 0,
+          "target": 18,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -3.267564529852976,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.220446049250313e-15
+        },
+        {
+          "source": 0,
+          "target": 9,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -3.589158369595033,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.3322676295501878e-15
+        },
+        {
+          "source": 0,
+          "target": 6,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": -3.2542936779007547,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 8.881784197001252e-16
+        },
+        {
+          "source": 0,
+          "target": 3,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -3.2542936779007547,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 8.881784197001252e-16
+        },
+        {
+          "source": 0,
+          "target": 2,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": -3.278361449723917,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.3322676295501878e-15
+        },
+        {
+          "source": 0,
+          "target": 1,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -3.278361449723917,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.3322676295501878e-15
+        },
+        {
+          "source": 1,
+          "target": 19,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.16079691987102862,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 5.828670879282072e-16
+        },
+        {
+          "source": 1,
+          "target": 10,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.16079691987102862,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.2212453270876722e-15
+        },
+        {
+          "source": 1,
+          "target": 7,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324973,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.6375789613221059e-15
+        },
+        {
+          "source": 1,
+          "target": 4,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324973,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.6375789613221059e-15
+        },
+        {
+          "source": 1,
+          "target": 2,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 2,
+          "target": 20,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.16079691987102862,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 5.828670879282072e-16
+        },
+        {
+          "source": 2,
+          "target": 11,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.16079691987102862,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.2212453270876722e-15
+        },
+        {
+          "source": 2,
+          "target": 8,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324973,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.6375789613221059e-15
+        },
+        {
+          "source": 2,
+          "target": 5,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324973,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.6375789613221059e-15
+        },
+        {
+          "source": 3,
+          "target": 21,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.16079691987102862,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 5.828670879282072e-16
+        },
+        {
+          "source": 3,
+          "target": 12,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.16079691987102507,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.3314683517128287e-15
+        },
+        {
+          "source": 3,
+          "target": 6,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 3,
+          "target": 5,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 3.552713678800501e-15,
+          "provided_free_energy_balance_residual": -2.498001805406602e-16
+        },
+        {
+          "source": 3,
+          "target": 4,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 3.552713678800501e-15,
+          "provided_free_energy_balance_residual": -2.498001805406602e-16
+        },
+        {
+          "source": 4,
+          "target": 22,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.16079691987102862,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 5.828670879282072e-16
+        },
+        {
+          "source": 4,
+          "target": 13,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.16079691987102507,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.9698465908722937e-15
+        },
+        {
+          "source": 4,
+          "target": 7,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 4,
+          "target": 5,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 5,
+          "target": 23,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.16079691987102862,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 5.828670879282072e-16
+        },
+        {
+          "source": 5,
+          "target": 14,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.16079691987102507,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.9698465908722937e-15
+        },
+        {
+          "source": 5,
+          "target": 8,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 6,
+          "target": 24,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.16079691987102862,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 5.828670879282072e-16
+        },
+        {
+          "source": 6,
+          "target": 15,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.16079691987102507,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.3314683517128287e-15
+        },
+        {
+          "source": 6,
+          "target": 8,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 3.552713678800501e-15,
+          "provided_free_energy_balance_residual": -2.498001805406602e-16
+        },
+        {
+          "source": 6,
+          "target": 7,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 3.552713678800501e-15,
+          "provided_free_energy_balance_residual": -2.498001805406602e-16
+        },
+        {
+          "source": 7,
+          "target": 25,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.16079691987102862,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 5.828670879282072e-16
+        },
+        {
+          "source": 7,
+          "target": 16,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.16079691987102507,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.9698465908722937e-15
+        },
+        {
+          "source": 7,
+          "target": 8,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 8,
+          "target": 26,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.16079691987102862,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 5.828670879282072e-16
+        },
+        {
+          "source": 8,
+          "target": 17,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.16079691987102507,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.9698465908722937e-15
+        },
+        {
+          "source": 9,
+          "target": 18,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.32159383974205724,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.1657341758564144e-15
+        },
+        {
+          "source": 9,
+          "target": 15,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324973,
+          "cycle_consistency_residual": -3.552713678800501e-15,
+          "provided_free_energy_balance_residual": -1.6375789613221059e-15
+        },
+        {
+          "source": 9,
+          "target": 12,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324973,
+          "cycle_consistency_residual": -3.552713678800501e-15,
+          "provided_free_energy_balance_residual": -1.6375789613221059e-15
+        },
+        {
+          "source": 9,
+          "target": 11,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 3.552713678800501e-15,
+          "provided_free_energy_balance_residual": -2.498001805406602e-16
+        },
+        {
+          "source": 9,
+          "target": 10,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 3.552713678800501e-15,
+          "provided_free_energy_balance_residual": -2.498001805406602e-16
+        },
+        {
+          "source": 10,
+          "target": 19,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.32159383974205724,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.7763568394002505e-15
+        },
+        {
+          "source": 10,
+          "target": 16,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324973,
+          "cycle_consistency_residual": -3.552713678800501e-15,
+          "provided_free_energy_balance_residual": -9.992007221626409e-16
+        },
+        {
+          "source": 10,
+          "target": 13,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324973,
+          "cycle_consistency_residual": -3.552713678800501e-15,
+          "provided_free_energy_balance_residual": -9.992007221626409e-16
+        },
+        {
+          "source": 10,
+          "target": 11,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 11,
+          "target": 20,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.32159383974205724,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.7763568394002505e-15
+        },
+        {
+          "source": 11,
+          "target": 17,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324973,
+          "cycle_consistency_residual": -3.552713678800501e-15,
+          "provided_free_energy_balance_residual": -9.992007221626409e-16
+        },
+        {
+          "source": 11,
+          "target": 14,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324973,
+          "cycle_consistency_residual": -3.552713678800501e-15,
+          "provided_free_energy_balance_residual": -9.992007221626409e-16
+        },
+        {
+          "source": 12,
+          "target": 21,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.3215938397420537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.7763568394002505e-15
+        },
+        {
+          "source": 12,
+          "target": 15,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 12,
+          "target": 14,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 3.552713678800501e-15,
+          "provided_free_energy_balance_residual": 3.885780586188048e-16
+        },
+        {
+          "source": 12,
+          "target": 13,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 3.552713678800501e-15,
+          "provided_free_energy_balance_residual": 3.885780586188048e-16
+        },
+        {
+          "source": 13,
+          "target": 22,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.3215938397420537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -2.3869795029440866e-15
+        },
+        {
+          "source": 13,
+          "target": 16,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 13,
+          "target": 14,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 14,
+          "target": 23,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.3215938397420537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -2.3869795029440866e-15
+        },
+        {
+          "source": 14,
+          "target": 17,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 15,
+          "target": 24,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.3215938397420537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.7763568394002505e-15
+        },
+        {
+          "source": 15,
+          "target": 17,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 3.552713678800501e-15,
+          "provided_free_energy_balance_residual": 3.885780586188048e-16
+        },
+        {
+          "source": 15,
+          "target": 16,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 3.552713678800501e-15,
+          "provided_free_energy_balance_residual": 3.885780586188048e-16
+        },
+        {
+          "source": 16,
+          "target": 25,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.3215938397420537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -2.3869795029440866e-15
+        },
+        {
+          "source": 16,
+          "target": 17,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 17,
+          "target": 26,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.3215938397420537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -2.3869795029440866e-15
+        },
+        {
+          "source": 18,
+          "target": 24,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324973,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -9.992007221626409e-16
+        },
+        {
+          "source": 18,
+          "target": 21,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324973,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -9.992007221626409e-16
+        },
+        {
+          "source": 18,
+          "target": 20,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 3.552713678800501e-15,
+          "provided_free_energy_balance_residual": 3.885780586188048e-16
+        },
+        {
+          "source": 18,
+          "target": 19,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 3.552713678800501e-15,
+          "provided_free_energy_balance_residual": 3.885780586188048e-16
+        },
+        {
+          "source": 19,
+          "target": 25,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324973,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.6375789613221059e-15
+        },
+        {
+          "source": 19,
+          "target": 22,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324973,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.6375789613221059e-15
+        },
+        {
+          "source": 19,
+          "target": 20,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 20,
+          "target": 26,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324973,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.6375789613221059e-15
+        },
+        {
+          "source": 20,
+          "target": 23,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324973,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.6375789613221059e-15
+        },
+        {
+          "source": 21,
+          "target": 24,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 21,
+          "target": 23,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 3.552713678800501e-15,
+          "provided_free_energy_balance_residual": -2.498001805406602e-16
+        },
+        {
+          "source": 21,
+          "target": 22,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 3.552713678800501e-15,
+          "provided_free_energy_balance_residual": -2.498001805406602e-16
+        },
+        {
+          "source": 22,
+          "target": 25,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 22,
+          "target": 23,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 23,
+          "target": 26,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 24,
+          "target": 26,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 3.552713678800501e-15,
+          "provided_free_energy_balance_residual": -2.498001805406602e-16
+        },
+        {
+          "source": 24,
+          "target": 25,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15000000000009095,
+          "cycle_consistency_residual": 3.552713678800501e-15,
+          "provided_free_energy_balance_residual": -2.498001805406602e-16
+        },
+        {
+          "source": 25,
+          "target": 26,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        }
+      ],
+      "interpretation": "equilibrium cycle/nodal balance check only; no kinetic-completeness, lumpability, phonon-convergence or material-mobility certification"
+    },
+    "event_resolution_certificate": {
+      "status": "supported_at_declared_numerical_tolerance",
+      "representable": true,
+      "positive_events": 162,
+      "total_rate_s": 1639036816167.1362,
+      "collapsed_positive_event_indices": [],
+      "minimum_positive_event_probability": 0.0001686258129202933,
+      "conservative_relative_resolution_bound": 5.303126973498892e-12,
+      "actual_largest_CDF_increment_relative_error": 2.1995219094004547e-14,
+      "tolerance": 1e-08,
+      "positive_sum_relative_error_envelope": 3.5971225997856366e-14,
+      "no_rate_clipping": true,
+      "no_material_label": true
+    },
+    "hypothesis": "supplied mathematical spectra, common saddles and electronic energies; not physical Hessians or material rates",
+    "synthetic_only": true,
+    "material_labels_created": 0
+  },
+  "quantum_harmonic_300K": {
+    "approximation": "quantum_harmonic",
+    "temperature_K": 300.0,
+    "modeled_ions": 26,
+    "sites": 27,
+    "supplied_modes_per_state": 78,
+    "physical_horizon_s": 0.0021412725343934206,
+    "expected_events": 2000000,
+    "equilibrium_vacancy_probability": [
+      0.6111443432616495,
+      0.012377915186564269,
+      0.012377915186564269,
+      0.014228799733637675,
+      0.01654405469548979,
+      0.01654405469548979,
+      0.014228799733637675,
+      0.01654405469548979,
+      0.01654405469548979,
+      0.008143012857545241,
+      0.009468012244407598,
+      0.009468012244407598,
+      0.010883775504257497,
+      0.012654741131129419,
+      0.012654741131129419,
+      0.010883775504257507,
+      0.012654741131129424,
+      0.012654741131129424,
+      0.013917540823994448,
+      0.01618214894644601,
+      0.01618214894644601,
+      0.018601885143695773,
+      0.021628711558079092,
+      0.021628711558079092,
+      0.018601885143695773,
+      0.021628711558079092,
+      0.021628711558079092
+    ],
+    "exact_charge_tensor_m2_s": [
+      [
+        3.8954805143835695e-13,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        2.127120980251064e-13,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.1621987293002397e-13
+      ]
+    ],
+    "finite_time_charge_tensors_m2_s": [
+      [
+        [
+          3.8954805143835574e-13,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.1271209802510562e-13,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.1621987293002347e-13
+        ]
+      ],
+      [
+        [
+          3.8954805143835574e-13,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.1271209802510562e-13,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.1621987293002347e-13
+        ]
+      ],
+      [
+        [
+          3.8954805143835574e-13,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.1271209802510562e-13,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.1621987293002347e-13
+        ]
+      ]
+    ],
+    "blockings": [
+      20,
+      100,
+      500
+    ],
+    "field_response_charge_tensor_m2_s": [
+      [
+        3.895480516136356e-13,
+        4.813598512141091e-27,
+        -1.5367825190724855e-26
+      ],
+      [
+        1.2157146225873339e-26,
+        2.127120981205908e-13,
+        -7.683912595362427e-27
+      ],
+      [
+        -1.852209872608176e-26,
+        -2.0078871789313802e-27,
+        1.1621987298211982e-13
+      ]
+    ],
+    "field_response_relative_disagreement": 4.4995381723197123e-10,
+    "full_state_balance": {
+      "rate_ratios_integrable": true,
+      "maximum_cycle_log_affinity": 2.842170943040401e-14,
+      "log_tolerance": 1e-08,
+      "matches_provided_node_free_energies": true,
+      "maximum_provided_free_energy_log_residual": 1.4210854715202004e-14,
+      "connected_components": 1,
+      "geometric_max_component_dimension": 3,
+      "explicit_undirected_event_pairs": 81,
+      "fundamental_graph_cycle_count": 55,
+      "pair_audit": [
+        {
+          "source": 0,
+          "target": 18,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -3.782183197932248,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 4.884981308350689e-15
+        },
+        {
+          "source": 0,
+          "target": 9,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -4.318172930835665,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.4210854715202004e-14
+        },
+        {
+          "source": 0,
+          "target": 6,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": -3.76006511134522,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.773159728050814e-15
+        },
+        {
+          "source": 0,
+          "target": 3,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -3.76006511134522,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.773159728050814e-15
+        },
+        {
+          "source": 0,
+          "target": 2,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": -3.899419320944716,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.199040866595169e-14
+        },
+        {
+          "source": 0,
+          "target": 1,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -3.899419320944716,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.199040866595169e-14
+        },
+        {
+          "source": 1,
+          "target": 19,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.26799486645170134,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1546319456101628e-14
+        },
+        {
+          "source": 1,
+          "target": 10,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -2.6645352591003757e-15
+        },
+        {
+          "source": 1,
+          "target": 7,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875784,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 6.106226635438361e-15
+        },
+        {
+          "source": 1,
+          "target": 4,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875784,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 6.106226635438361e-15
+        },
+        {
+          "source": 1,
+          "target": 2,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 2,
+          "target": 20,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.26799486645170134,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1546319456101628e-14
+        },
+        {
+          "source": 2,
+          "target": 11,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -2.6645352591003757e-15
+        },
+        {
+          "source": 2,
+          "target": 8,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875784,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 6.106226635438361e-15
+        },
+        {
+          "source": 2,
+          "target": 5,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875784,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 6.106226635438361e-15
+        },
+        {
+          "source": 3,
+          "target": 21,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.6645352591003757e-15
+        },
+        {
+          "source": 3,
+          "target": 12,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -2.1649348980190553e-15
+        },
+        {
+          "source": 3,
+          "target": 6,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 3,
+          "target": 5,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15075874343926188,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.3877787807814457e-16
+        },
+        {
+          "source": 3,
+          "target": 4,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15075874343926188,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.3877787807814457e-16
+        },
+        {
+          "source": 4,
+          "target": 22,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.1649348980190553e-15
+        },
+        {
+          "source": 4,
+          "target": 13,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -2.1649348980190553e-15
+        },
+        {
+          "source": 4,
+          "target": 7,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 4,
+          "target": 5,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 5,
+          "target": 23,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.1649348980190553e-15
+        },
+        {
+          "source": 5,
+          "target": 14,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -2.1649348980190553e-15
+        },
+        {
+          "source": 5,
+          "target": 8,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 6,
+          "target": 24,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.6645352591003757e-15
+        },
+        {
+          "source": 6,
+          "target": 15,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -2.6645352591003757e-15
+        },
+        {
+          "source": 6,
+          "target": 8,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15075874343926188,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.3877787807814457e-16
+        },
+        {
+          "source": 6,
+          "target": 7,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15075874343926188,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.3877787807814457e-16
+        },
+        {
+          "source": 7,
+          "target": 25,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.1649348980190553e-15
+        },
+        {
+          "source": 7,
+          "target": 16,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -2.6645352591003757e-15
+        },
+        {
+          "source": 7,
+          "target": 8,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 8,
+          "target": 26,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 2.1649348980190553e-15
+        },
+        {
+          "source": 8,
+          "target": 17,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.26799486645171555,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -2.6645352591003757e-15
+        },
+        {
+          "source": 9,
+          "target": 18,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.5359897329034169,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -9.43689570931383e-15
+        },
+        {
+          "source": 9,
+          "target": 15,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875784,
+          "cycle_consistency_residual": 2.842170943040401e-14,
+          "provided_free_energy_balance_residual": 5.551115123125783e-15
+        },
+        {
+          "source": 9,
+          "target": 12,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875784,
+          "cycle_consistency_residual": 2.842170943040401e-14,
+          "provided_free_energy_balance_residual": 6.106226635438361e-15
+        },
+        {
+          "source": 9,
+          "target": 11,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15075874343926188,
+          "cycle_consistency_residual": 2.842170943040401e-14,
+          "provided_free_energy_balance_residual": -4.163336342344337e-16
+        },
+        {
+          "source": 9,
+          "target": 10,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15075874343926188,
+          "cycle_consistency_residual": 2.842170943040401e-14,
+          "provided_free_energy_balance_residual": -4.163336342344337e-16
+        },
+        {
+          "source": 10,
+          "target": 19,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.5359897329034169,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -8.881784197001252e-15
+        },
+        {
+          "source": 10,
+          "target": 16,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875784,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 6.106226635438361e-15
+        },
+        {
+          "source": 10,
+          "target": 13,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875784,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 6.6058269965196814e-15
+        },
+        {
+          "source": 10,
+          "target": 11,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 11,
+          "target": 20,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.5359897329034169,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -8.881784197001252e-15
+        },
+        {
+          "source": 11,
+          "target": 17,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875784,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 6.106226635438361e-15
+        },
+        {
+          "source": 11,
+          "target": 14,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875784,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 6.6058269965196814e-15
+        },
+        {
+          "source": 12,
+          "target": 21,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.5359897329034311,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 4.773959005888173e-15
+        },
+        {
+          "source": 12,
+          "target": 15,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.368168003426988e-16
+        },
+        {
+          "source": 12,
+          "target": 14,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15075874343926188,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.3877787807814457e-16
+        },
+        {
+          "source": 12,
+          "target": 13,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15075874343926188,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.3877787807814457e-16
+        },
+        {
+          "source": 13,
+          "target": 22,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.5359897329034311,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 4.3298697960381105e-15
+        },
+        {
+          "source": 13,
+          "target": 16,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.368168003426988e-16
+        },
+        {
+          "source": 13,
+          "target": 14,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 14,
+          "target": 23,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.5359897329034311,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 4.3298697960381105e-15
+        },
+        {
+          "source": 14,
+          "target": 17,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.368168003426988e-16
+        },
+        {
+          "source": 15,
+          "target": 24,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.5359897329034311,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 5.329070518200751e-15
+        },
+        {
+          "source": 15,
+          "target": 17,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15075874343926188,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.3877787807814457e-16
+        },
+        {
+          "source": 15,
+          "target": 16,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15075874343926188,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 1.3877787807814457e-16
+        },
+        {
+          "source": 16,
+          "target": 25,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.5359897329034311,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 4.773959005888173e-15
+        },
+        {
+          "source": 16,
+          "target": 17,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 17,
+          "target": 26,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.5359897329034311,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 4.773959005888173e-15
+        },
+        {
+          "source": 18,
+          "target": 24,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875784,
+          "cycle_consistency_residual": 1.4210854715202004e-14,
+          "provided_free_energy_balance_residual": 6.106226635438361e-15
+        },
+        {
+          "source": 18,
+          "target": 21,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875784,
+          "cycle_consistency_residual": 1.4210854715202004e-14,
+          "provided_free_energy_balance_residual": 6.106226635438361e-15
+        },
+        {
+          "source": 18,
+          "target": 20,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15075874343926188,
+          "cycle_consistency_residual": 2.842170943040401e-14,
+          "provided_free_energy_balance_residual": 1.3877787807814457e-16
+        },
+        {
+          "source": 18,
+          "target": 19,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15075874343926188,
+          "cycle_consistency_residual": 2.842170943040401e-14,
+          "provided_free_energy_balance_residual": 1.3877787807814457e-16
+        },
+        {
+          "source": 19,
+          "target": 25,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875784,
+          "cycle_consistency_residual": -1.4210854715202004e-14,
+          "provided_free_energy_balance_residual": 5.551115123125783e-15
+        },
+        {
+          "source": 19,
+          "target": 22,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875784,
+          "cycle_consistency_residual": -1.4210854715202004e-14,
+          "provided_free_energy_balance_residual": 5.551115123125783e-15
+        },
+        {
+          "source": 19,
+          "target": 20,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 20,
+          "target": 26,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875784,
+          "cycle_consistency_residual": -1.4210854715202004e-14,
+          "provided_free_energy_balance_residual": 5.551115123125783e-15
+        },
+        {
+          "source": 20,
+          "target": 23,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.29011295303875784,
+          "cycle_consistency_residual": -1.4210854715202004e-14,
+          "provided_free_energy_balance_residual": 5.551115123125783e-15
+        },
+        {
+          "source": 21,
+          "target": 24,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 21,
+          "target": 23,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15075874343926188,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -4.163336342344337e-16
+        },
+        {
+          "source": 21,
+          "target": 22,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15075874343926188,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -4.163336342344337e-16
+        },
+        {
+          "source": 22,
+          "target": 25,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 22,
+          "target": 23,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 23,
+          "target": 26,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 24,
+          "target": 26,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15075874343926188,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -4.163336342344337e-16
+        },
+        {
+          "source": 24,
+          "target": 25,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15075874343926188,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -4.163336342344337e-16
+        },
+        {
+          "source": 25,
+          "target": 26,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        }
+      ],
+      "interpretation": "equilibrium cycle/nodal balance check only; no kinetic-completeness, lumpability, phonon-convergence or material-mobility certification"
+    },
+    "event_resolution_certificate": {
+      "status": "supported_at_declared_numerical_tolerance",
+      "representable": true,
+      "positive_events": 162,
+      "total_rate_s": 64597871143.56319,
+      "collapsed_positive_event_indices": [],
+      "minimum_positive_event_probability": 7.087090630796748e-05,
+      "conservative_relative_resolution_bound": 1.256831300021764e-11,
+      "actual_largest_CDF_increment_relative_error": 1.367181486804885e-14,
+      "tolerance": 1e-08,
+      "positive_sum_relative_error_envelope": 3.5971225997856366e-14,
+      "no_rate_clipping": true,
+      "no_material_label": true
+    },
+    "hypothesis": "supplied mathematical spectra, common saddles and electronic energies; not physical Hessians or material rates",
+    "synthetic_only": true,
+    "material_labels_created": 0
+  },
+  "quantum_harmonic_500K": {
+    "approximation": "quantum_harmonic",
+    "temperature_K": 500.0,
+    "modeled_ions": 26,
+    "sites": 27,
+    "supplied_modes_per_state": 78,
+    "physical_horizon_s": 6.085069765959383e-05,
+    "expected_events": 2000000,
+    "equilibrium_vacancy_probability": [
+      0.48321408207202343,
+      0.018198224551667693,
+      0.018198224551667693,
+      0.01863643402377921,
+      0.021658366192988932,
+      0.021658366192988932,
+      0.01863643402377921,
+      0.021658366192988932,
+      0.021658366192988932,
+      0.013333155015572588,
+      0.015495150706765881,
+      0.015495150706765881,
+      0.015868270721425645,
+      0.01844134010270424,
+      0.01844134010270424,
+      0.015868270721425645,
+      0.01844134010270424,
+      0.01844134010270424,
+      0.01839074651398794,
+      0.021372840000085647,
+      0.021372840000085647,
+      0.021887493553643594,
+      0.02543659102522702,
+      0.02543659102522702,
+      0.021887493553643594,
+      0.02543659102522702,
+      0.02543659102522702
+    ],
+    "exact_charge_tensor_m2_s": [
+      [
+        1.1686429196682493e-11,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        8.049046240615173e-12,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.547086597863739e-12
+      ]
+    ],
+    "finite_time_charge_tensors_m2_s": [
+      [
+        [
+          1.1686429196682546e-11,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          8.049046240615204e-12,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          5.547086597863756e-12
+        ]
+      ],
+      [
+        [
+          1.1686429196682546e-11,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          8.049046240615204e-12,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          5.547086597863756e-12
+        ]
+      ],
+      [
+        [
+          1.1686429196682546e-11,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          8.049046240615204e-12,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          5.547086597863756e-12
+        ]
+      ]
+    ],
+    "blockings": [
+      20,
+      100,
+      500
+    ],
+    "field_response_charge_tensor_m2_s": [
+      [
+        1.168642920194279e-11,
+        -1.763895482442323e-25,
+        -5.084256898691298e-25
+      ],
+      [
+        9.244565668893935e-26,
+        8.049046244238276e-12,
+        -6.513335020511635e-25
+      ],
+      [
+        4.62228283444697e-26,
+        9.881042512097573e-26,
+        5.5470866003621335e-12
+      ]
+    ],
+    "field_response_relative_disagreement": 4.501201085003052e-10,
+    "full_state_balance": {
+      "rate_ratios_integrable": true,
+      "maximum_cycle_log_affinity": 0.0,
+      "log_tolerance": 1e-08,
+      "matches_provided_node_free_energies": true,
+      "maximum_provided_free_energy_log_residual": 1.1546319456101628e-14,
+      "connected_components": 1,
+      "geometric_max_component_dimension": 3,
+      "explicit_undirected_event_pairs": 81,
+      "fundamental_graph_cycle_count": 55,
+      "pair_audit": [
+        {
+          "source": 0,
+          "target": 18,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -3.268612158290537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1546319456101628e-14
+        },
+        {
+          "source": 0,
+          "target": 9,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -3.5902059980325873,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -6.217248937900877e-15
+        },
+        {
+          "source": 0,
+          "target": 6,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": -3.255341306338309,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -6.661338147750939e-15
+        },
+        {
+          "source": 0,
+          "target": 3,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -3.255341306338309,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -6.661338147750939e-15
+        },
+        {
+          "source": 0,
+          "target": 2,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": -3.27913575233886,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.3322676295501878e-15
+        },
+        {
+          "source": 0,
+          "target": 1,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -3.27913575233886,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.3322676295501878e-15
+        },
+        {
+          "source": 1,
+          "target": 19,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.16079691987101796,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.0075273948473296e-14
+        },
+        {
+          "source": 1,
+          "target": 10,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.16079691987103217,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -4.773959005888173e-15
+        },
+        {
+          "source": 1,
+          "target": 7,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324618,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.190292640122607e-15
+        },
+        {
+          "source": 1,
+          "target": 4,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324618,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.190292640122607e-15
+        },
+        {
+          "source": 1,
+          "target": 2,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 2,
+          "target": 20,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.16079691987101796,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.0075273948473296e-14
+        },
+        {
+          "source": 2,
+          "target": 11,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.16079691987103217,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -4.773959005888173e-15
+        },
+        {
+          "source": 2,
+          "target": 8,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324618,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.190292640122607e-15
+        },
+        {
+          "source": 2,
+          "target": 5,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324618,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.190292640122607e-15
+        },
+        {
+          "source": 3,
+          "target": 21,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.16079691987101796,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.0075273948473296e-14
+        },
+        {
+          "source": 3,
+          "target": 12,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.16079691987103217,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -4.135580766728708e-15
+        },
+        {
+          "source": 3,
+          "target": 6,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 3,
+          "target": 5,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15027332582269537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1102230246251565e-16
+        },
+        {
+          "source": 3,
+          "target": 4,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15027332582269537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1102230246251565e-16
+        },
+        {
+          "source": 4,
+          "target": 22,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.16079691987101796,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.0075273948473296e-14
+        },
+        {
+          "source": 4,
+          "target": 13,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.16079691987103217,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -4.135580766728708e-15
+        },
+        {
+          "source": 4,
+          "target": 7,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 4,
+          "target": 5,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 5,
+          "target": 23,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.16079691987101796,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.0075273948473296e-14
+        },
+        {
+          "source": 5,
+          "target": 14,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.16079691987103217,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -4.135580766728708e-15
+        },
+        {
+          "source": 5,
+          "target": 8,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 6,
+          "target": 24,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.16079691987101796,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.0075273948473296e-14
+        },
+        {
+          "source": 6,
+          "target": 15,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.16079691987103217,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -4.135580766728708e-15
+        },
+        {
+          "source": 6,
+          "target": 8,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15027332582269537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1102230246251565e-16
+        },
+        {
+          "source": 6,
+          "target": 7,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15027332582269537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1102230246251565e-16
+        },
+        {
+          "source": 7,
+          "target": 25,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.16079691987101796,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.0075273948473296e-14
+        },
+        {
+          "source": 7,
+          "target": 16,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.16079691987103217,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -4.135580766728708e-15
+        },
+        {
+          "source": 7,
+          "target": 8,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 8,
+          "target": 26,
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.16079691987101796,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.0075273948473296e-14
+        },
+        {
+          "source": 8,
+          "target": 17,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": -0.16079691987103217,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -4.135580766728708e-15
+        },
+        {
+          "source": 9,
+          "target": 18,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.32159383974205014,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.329070518200751e-15
+        },
+        {
+          "source": 9,
+          "target": 15,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324618,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -4.551914400963142e-15
+        },
+        {
+          "source": 9,
+          "target": 12,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324618,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -4.551914400963142e-15
+        },
+        {
+          "source": 9,
+          "target": 11,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15027332582269537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1102230246251565e-16
+        },
+        {
+          "source": 9,
+          "target": 10,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15027332582269537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1102230246251565e-16
+        },
+        {
+          "source": 10,
+          "target": 19,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.32159383974205014,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.329070518200751e-15
+        },
+        {
+          "source": 10,
+          "target": 16,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324618,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -4.551914400963142e-15
+        },
+        {
+          "source": 10,
+          "target": 13,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324618,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -4.551914400963142e-15
+        },
+        {
+          "source": 10,
+          "target": 11,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 11,
+          "target": 20,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.32159383974205014,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.329070518200751e-15
+        },
+        {
+          "source": 11,
+          "target": 17,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324618,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -4.551914400963142e-15
+        },
+        {
+          "source": 11,
+          "target": 14,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324618,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -4.551914400963142e-15
+        },
+        {
+          "source": 12,
+          "target": 21,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.32159383974205014,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.9396931817445875e-15
+        },
+        {
+          "source": 12,
+          "target": 15,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 12,
+          "target": 14,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15027332582269537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1102230246251565e-16
+        },
+        {
+          "source": 12,
+          "target": 13,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15027332582269537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1102230246251565e-16
+        },
+        {
+          "source": 13,
+          "target": 22,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.32159383974205014,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.9396931817445875e-15
+        },
+        {
+          "source": 13,
+          "target": 16,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 13,
+          "target": 14,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 14,
+          "target": 23,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.32159383974205014,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.9396931817445875e-15
+        },
+        {
+          "source": 14,
+          "target": 17,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 15,
+          "target": 24,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.32159383974205014,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.9396931817445875e-15
+        },
+        {
+          "source": 15,
+          "target": 17,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15027332582269537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1102230246251565e-16
+        },
+        {
+          "source": 15,
+          "target": 16,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15027332582269537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1102230246251565e-16
+        },
+        {
+          "source": 16,
+          "target": 25,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.32159383974205014,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.9396931817445875e-15
+        },
+        {
+          "source": 16,
+          "target": 17,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 17,
+          "target": 26,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.32159383974205014,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.9396931817445875e-15
+        },
+        {
+          "source": 18,
+          "target": 24,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324618,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.190292640122607e-15
+        },
+        {
+          "source": 18,
+          "target": 21,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324618,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.190292640122607e-15
+        },
+        {
+          "source": 18,
+          "target": 20,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15027332582269537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1102230246251565e-16
+        },
+        {
+          "source": 18,
+          "target": 19,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15027332582269537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1102230246251565e-16
+        },
+        {
+          "source": 19,
+          "target": 25,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324618,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.190292640122607e-15
+        },
+        {
+          "source": 19,
+          "target": 22,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324618,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.190292640122607e-15
+        },
+        {
+          "source": 19,
+          "target": 20,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 20,
+          "target": 26,
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324618,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.190292640122607e-15
+        },
+        {
+          "source": 20,
+          "target": 23,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.17406777182324618,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -5.190292640122607e-15
+        },
+        {
+          "source": 21,
+          "target": 24,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 21,
+          "target": 23,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15027332582269537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1102230246251565e-16
+        },
+        {
+          "source": 21,
+          "target": 22,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15027332582269537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1102230246251565e-16
+        },
+        {
+          "source": 22,
+          "target": 25,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 22,
+          "target": 23,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 23,
+          "target": 26,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        },
+        {
+          "source": 24,
+          "target": 26,
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "log_forward_reverse_ratio": 0.15027332582269537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1102230246251565e-16
+        },
+        {
+          "source": 24,
+          "target": 25,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.15027332582269537,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": -1.1102230246251565e-16
+        },
+        {
+          "source": 25,
+          "target": 26,
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "log_forward_reverse_ratio": 0.0,
+          "cycle_consistency_residual": 0.0,
+          "provided_free_energy_balance_residual": 0.0
+        }
+      ],
+      "interpretation": "equilibrium cycle/nodal balance check only; no kinetic-completeness, lumpability, phonon-convergence or material-mobility certification"
+    },
+    "event_resolution_certificate": {
+      "status": "supported_at_declared_numerical_tolerance",
+      "representable": true,
+      "positive_events": 162,
+      "total_rate_s": 1640409019030.1511,
+      "collapsed_positive_event_indices": [],
+      "minimum_positive_event_probability": 0.0001684700899516876,
+      "conservative_relative_resolution_bound": 5.307995595159536e-12,
+      "actual_largest_CDF_increment_relative_error": 1.6789604584430936e-14,
+      "tolerance": 1e-08,
+      "positive_sum_relative_error_envelope": 3.5971225997856366e-14,
+      "no_rate_clipping": true,
+      "no_material_label": true
+    },
+    "hypothesis": "supplied mathematical spectra, common saddles and electronic energies; not physical Hessians or material rates",
+    "synthetic_only": true,
+    "material_labels_created": 0
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "explicitly_validated_identifiers": [
+    "10.1039/C2TA01363K"
+  ],
+  "batch_size": 1,
+  "results": [
+    {
+      "requested_doi": "10.1039/C2TA01363K",
+      "requested_url": "https://api.crossref.org/works/10.1039%2FC2TA01363K",
+      "batch": "cathode_phase_SOC_protocol",
+      "checked_UTC": "2026-11-30T10:01:00.609270+00:00",
+      "expected_title_fragment": "theoretical investigation",
+      "http_status": 200,
+      "doi": "10.1039/c2ta01363k",
+      "title": "Theoretical investigation of Li2MnSiO4 as a cathode material for Li-ion batteries: a DFT study",
+      "authors": "Mohammad Mahdi Kalantarian; Sirous Asgari; Piercarlo Mustarelli",
+      "journal_or_publisher": "Journal of Materials Chemistry A",
+      "reference_type": "journal-article",
+      "volume": "1",
+      "issue": "8",
+      "pages": "2847",
+      "source_url": "https://doi.org/10.1039/c2ta01363k",
+      "published_online": [],
+      "published_print": [
+        [
+          2013
+        ]
+      ],
+      "issued": [
+        [
+          2013
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    }
+  ]
+}

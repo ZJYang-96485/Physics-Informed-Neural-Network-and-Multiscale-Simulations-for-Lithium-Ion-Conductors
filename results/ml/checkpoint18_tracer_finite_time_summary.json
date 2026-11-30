@@ -1,0 +1,12 @@
+{
+  "synthetic_only": true,
+  "all_diagnostic_rows": 90,
+  "primary_confirmation_checks": 9,
+  "maximum_theoretical_relative_tracer_block_bias": 0.001403607799011164,
+  "maximum_MC_absolute_relative_error_to_finite_time_reference": 0.0036067700500737043,
+  "finite_time_nominal_CI_coverage": 1.0,
+  "asymptotic_nominal_CI_coverage": 1.0,
+  "caveat": "fixed-time block MSD/(2t) estimates a finite-time coefficient; asymptotic tracer targets require explicit time-convergence assessment",
+  "derivation": "backward moment equations plus spectral reversible relative generator; independently checked against3-site ring closed form and block-matrix exponential",
+  "material_labels_created": 0
+}

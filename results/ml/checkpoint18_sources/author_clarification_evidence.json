@@ -1,0 +1,24 @@
+{
+  "primary_software_source": "https://github.com/AIRI-Institute/LiTraj",
+  "comments": [
+    {
+      "url": "https://github.com/AIRI-Institute/LiTraj/issues/3#issuecomment-3384835834",
+      "author": "dembart",
+      "updated_at": "2025-10-09T08:55:53Z",
+      "fact": "Author confirms path naming, moving-ion identification, and auxiliary freezed mask"
+    },
+    {
+      "url": "https://github.com/AIRI-Institute/LiTraj/issues/3#issuecomment-3385845303",
+      "author": "dembart",
+      "updated_at": "2025-10-09T13:20:14Z",
+      "fact": "Author confirms atomic ordering is retained from initial to optimized images"
+    },
+    {
+      "url": "https://github.com/AIRI-Institute/LiTraj/issues/4#issuecomment-3489688840",
+      "author": "dembart",
+      "updated_at": "2025-11-05T07:13:25Z",
+      "fact": "Author identifies archived optimized paths and intermediate optimization trajectories as outputs of the published VASP script"
+    }
+  ],
+  "scientific_scope": "Supports array/path semantics and source protocol; does not verify archived convergence, prefactors or material counts"
+}

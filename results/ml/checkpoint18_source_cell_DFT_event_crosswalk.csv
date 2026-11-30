@@ -1,0 +1,9 @@
+material_id,source_edge_id,direction,vacancy_initial_state,vacancy_final_state,vacancy_image,initial_vacancy_full_supercell_site,final_vacancy_full_supercell_site,ion_vacancy_opposite_vector_error_A,unrelaxed_source_member,archived_geometry_correspondence_verified,stable_relaxed_basin_correspondence_verified,source_transition_state_verified,accepted_rate_available
+mp-559240,mp-559240_3_5_0_0_0,archived_forward_ion_event,20,12,"[0, 0, 0]",20,12,1.732050795840538e-08,nebDFT2k/mp-559240_3_5_0_0_0_init.xyz,True,False,False,False
+mp-559240,mp-559240_3_5_0_0_0,explicit_reverse_of_archived_event,12,20,"[0, 0, 0]",12,20,1.732050795840538e-08,nebDFT2k/mp-559240_3_5_0_0_0_init.xyz,True,False,False,False
+mp-559240,mp-559240_4_6_0_0_0,archived_forward_ion_event,24,16,"[0, 0, 0]",24,16,1.4142135360313411e-08,nebDFT2k/mp-559240_4_6_0_0_0_init.xyz,True,False,False,False
+mp-559240,mp-559240_4_6_0_0_0,explicit_reverse_of_archived_event,16,24,"[0, 0, 0]",16,24,1.4142135360313411e-08,nebDFT2k/mp-559240_4_6_0_0_0_init.xyz,True,False,False,False
+mp-1199122,mp-1199122_0_18_0_0_0,archived_forward_ion_event,18,0,"[0, 0, 0]",18,0,9.999999273091476e-09,nebDFT2k/mp-1199122_0_18_0_0_0_init.xyz,True,False,False,False
+mp-1199122,mp-1199122_0_18_0_0_0,explicit_reverse_of_archived_event,0,18,"[0, 0, 0]",0,18,9.999999273091476e-09,nebDFT2k/mp-1199122_0_18_0_0_0_init.xyz,True,False,False,False
+mp-1199122,mp-1199122_0_5_0_0_1,archived_forward_ion_event,5,0,"[0, 0, -1]",5,0,4.440892098500626e-16,nebDFT2k/mp-1199122_0_5_0_0_1_init.xyz,True,False,False,False
+mp-1199122,mp-1199122_0_5_0_0_1,explicit_reverse_of_archived_event,0,5,"[0, 0, 1]",0,5,4.440892098500626e-16,nebDFT2k/mp-1199122_0_5_0_0_1_init.xyz,True,False,False,False

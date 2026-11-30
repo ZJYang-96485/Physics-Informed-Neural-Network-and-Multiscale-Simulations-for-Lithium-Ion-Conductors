@@ -1,0 +1,103 @@
+{
+  "materials": [
+    {
+      "material_id": "mp-559240",
+      "source_shortest_self_image_A": 10.097444,
+      "previous_diagonal_index2_self_image_A": 10.88291,
+      "best_of_seven_self_image_A": 14.845684429983088,
+      "improvement_over_previous_diagonal_fraction": 0.364128200084636,
+      "source_cell_HNF_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "combined_parent_matrix": [
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "selected_ties_within1e_m8_A": 1,
+      "dilute_one_vacancy_atoms": 255,
+      "fixed_SOC_replication_atoms": 254
+    },
+    {
+      "material_id": "mp-1199122",
+      "source_shortest_self_image_A": 10.63827127,
+      "previous_diagonal_index2_self_image_A": 10.63827127,
+      "best_of_seven_self_image_A": 15.04478751023805,
+      "improvement_over_previous_diagonal_fraction": 0.4142135623730949,
+      "source_cell_HNF_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "combined_parent_matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "selected_ties_within1e_m8_A": 1,
+      "dilute_one_vacancy_atoms": 215,
+      "fixed_SOC_replication_atoms": 214
+    }
+  ],
+  "commensurate_shape_candidates": 14,
+  "new_unrelaxed_inputs": 4,
+  "independent_Minkowski_checks_passed": true,
+  "original_input_proposals_modified": false,
+  "original_calculation_requests_added": 0,
+  "original_source_data_modified": false,
+  "DFT_jobs_launched": 0,
+  "valid_material_labels": 0,
+  "fixed_SOC_caution": "two exact source-pattern replicas are a numerical/static replication control, not independent vacancy disorder or automatic finite-concentration rates; k-point folding must be converged",
+  "distance_caution": "shortest lattice vector measures a defect and its own periodic image; distinct vacancy-pair separations need separate calculation",
+  "no_global_shape_or_cost_optimality_claim": true
+}

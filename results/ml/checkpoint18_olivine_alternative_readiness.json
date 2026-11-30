@@ -1,0 +1,18 @@
+{
+  "alternative": "Pnma LiFePO4",
+  "status": "practical future cathode alternative, not a primary LiTraj pilot or valid mobility label",
+  "existing_data": "Devi reconstructed coordinates and literature barriers; original8FU versus reconstructed16FU SOC mismatch remains",
+  "geometry_source": "10.1038/nmat2251; SI TableS1 room temperature in air; no numeric temperature inferred",
+  "mechanism_context": "Morgan2004 distinguishes fast b-chain, difficult c crossover and interplane pathways; its assumed-frequency diffusion estimates are not adopted",
+  "defect_context": "Malik2010,10.1021/nl1023595: point-defect blocking and particle size can change effective transport, beyond a perfect bulk graph",
+  "needed_inputs": [
+    "independent protocol-aligned equilibrium/defect structures",
+    "verified SOC and phase stability",
+    "complete relevant path mechanisms including defect bypass if modeling real specimens",
+    "IS/TS phonons and globally balanced rates",
+    "explicit carrier concentration and particle/defect scope"
+  ],
+  "source_values_mixed_into_primary": false,
+  "material_mobility_labels_created": 0,
+  "note": "A larger distance cutoff increases geometric dimensionality; it cannot establish usable kinetic crossover."
+}

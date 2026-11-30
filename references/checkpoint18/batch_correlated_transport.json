@@ -1,0 +1,149 @@
+{
+  "explicitly_validated_identifiers": [
+    "10.1039/TF9565200786",
+    "10.1016/0375-9601(81)90251-6",
+    "10.1103/PhysRev.116.819",
+    "10.1166/jnn.2011.3151"
+  ],
+  "batch_size": 4,
+  "results": [
+    {
+      "requested_doi": "10.1039/TF9565200786",
+      "requested_url": "https://api.crossref.org/works/10.1039%2FTF9565200786",
+      "batch": "correlated_transport",
+      "checked_UTC": "2026-11-30T06:29:15.594049+00:00",
+      "expected_title_fragment": "correlation factors",
+      "http_status": 200,
+      "doi": "10.1039/tf9565200786",
+      "title": "Correlation factors for diffusion in solids",
+      "authors": "K. Compaan; Y. Haven",
+      "journal_or_publisher": "Transactions of the Faraday Society",
+      "reference_type": "journal-article",
+      "volume": "52",
+      "issue": "",
+      "pages": "786",
+      "source_url": "https://doi.org/10.1039/tf9565200786",
+      "published_online": [],
+      "published_print": [
+        [
+          1956
+        ]
+      ],
+      "issued": [
+        [
+          1956
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1016/0375-9601(81)90251-6",
+      "requested_url": "https://api.crossref.org/works/10.1016%2F0375-9601%2881%2990251-6",
+      "batch": "correlated_transport",
+      "checked_UTC": "2026-11-30T06:29:16.041522+00:00",
+      "expected_title_fragment": "chemical diffusion",
+      "http_status": 200,
+      "doi": "10.1016/0375-9601(81)90251-6",
+      "title": "Chemical diffusion in the lattice gas of non-interacting particles",
+      "authors": "R. Kutner",
+      "journal_or_publisher": "Physics Letters A",
+      "reference_type": "journal-article",
+      "volume": "81",
+      "issue": "4",
+      "pages": "239-240",
+      "source_url": "https://doi.org/10.1016/0375-9601(81)90251-6",
+      "published_online": [],
+      "published_print": [
+        [
+          1981,
+          1
+        ]
+      ],
+      "issued": [
+        [
+          1981,
+          1
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1103/PhysRev.116.819",
+      "requested_url": "https://api.crossref.org/works/10.1103%2FPhysRev.116.819",
+      "batch": "correlated_transport",
+      "checked_UTC": "2026-11-30T06:29:16.442774+00:00",
+      "expected_title_fragment": "correlation effects",
+      "http_status": 200,
+      "doi": "10.1103/physrev.116.819",
+      "title": "Correlation Effects in Impurity Diffusion",
+      "authors": "John R. Manning",
+      "journal_or_publisher": "Physical Review",
+      "reference_type": "journal-article",
+      "volume": "116",
+      "issue": "4",
+      "pages": "819-827",
+      "source_url": "https://doi.org/10.1103/physrev.116.819",
+      "published_online": [
+        [
+          1959,
+          11,
+          15
+        ]
+      ],
+      "published_print": [],
+      "issued": [
+        [
+          1959,
+          11,
+          15
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    },
+    {
+      "requested_doi": "10.1166/jnn.2011.3151",
+      "requested_url": "https://api.crossref.org/works/10.1166%2Fjnn.2011.3151",
+      "batch": "correlated_transport",
+      "checked_UTC": "2026-11-30T06:29:16.848972+00:00",
+      "expected_title_fragment": "nanofilms",
+      "http_status": 200,
+      "doi": "10.1166/jnn.2011.3151",
+      "title": "Monte Carlo Simulation of Atom Diffusion via Vacancies in Nanofilms with a Model Simple Cubic Lattice System",
+      "authors": "Yu-Chih Chieh; Fu-Hsing Lu",
+      "journal_or_publisher": "Journal of Nanoscience and Nanotechnology",
+      "reference_type": "journal-article",
+      "volume": "11",
+      "issue": "3",
+      "pages": "2376-2383",
+      "source_url": "https://doi.org/10.1166/jnn.2011.3151",
+      "published_online": [],
+      "published_print": [
+        [
+          2011,
+          3,
+          1
+        ]
+      ],
+      "issued": [
+        [
+          2011,
+          3,
+          1
+        ]
+      ],
+      "DOI_identity_verified": true,
+      "expected_title_verified": true,
+      "registration_status": "metadata_verified",
+      "scientific_claim_status": "not established by DOI registration"
+    }
+  ]
+}

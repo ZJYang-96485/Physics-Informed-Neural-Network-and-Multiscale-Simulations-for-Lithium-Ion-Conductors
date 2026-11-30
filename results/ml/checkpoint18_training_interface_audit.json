@@ -1,0 +1,55 @@
+{
+  "status": "interface_checked_no_training",
+  "planned_rows": 21,
+  "accepted_physical_records": 0,
+  "valid_material_targets": 0,
+  "frozen_checkpoint17_model_module_sha256": "ac349c503fb6548656d6cc34a4b365fd5c32b59b7f10c645e3a3179ae9332c83",
+  "checkpoint17_fit_call_sites_statically_inspected": [
+    74,
+    55
+  ],
+  "checkpoint17_fields_absent_from_new_table": [
+    "log10_mu_charge_cm2_Vs",
+    "temperature_K",
+    "soc",
+    "fidelity",
+    "network_complete",
+    "attempt_frequency_verified",
+    "kmc_converged",
+    "phase_verified",
+    "structural_family_verified",
+    "protocol_verified",
+    "detailed_balance_verified",
+    "physical_tests_passed"
+  ],
+  "old_feature_allowlist_compatible_with_new_f_prefix": false,
+  "direct_automatic_call_of_old_training_workflow": false,
+  "new_pre_fit_entry": "src.transport.checkpoint18_target_contract.prepare_numeric_handoff",
+  "prepared_future_evaluation_entry": "src.transport.checkpoint18_future_modeling.grouped_evaluate_accepted_population",
+  "future_entry_default": "execute_training=False; raises before physical validation or estimator imports",
+  "future_entry_sha256": "f21001cbd920a494dc2f0ef762dc1a7b8a56c3d004a7b06154f2709df1fede45",
+  "future_fit_branch_validation": "statically inspected only; never executed during CP18",
+  "current_expected_block": "Non-cathode or provisional identity excluded from primary handoff",
+  "estimator_imports_or_construction": 0,
+  "model_fit_calls_executed": 0,
+  "actual_population_handoff_checks": [
+    {
+      "population": "all_planned_rows",
+      "rows": 21,
+      "valid_targets": 0,
+      "blocked": true,
+      "block_reason": "Non-cathode or provisional identity excluded from primary handoff",
+      "estimator_imports_or_fits": 0
+    },
+    {
+      "population": "preferred_cathode_only",
+      "rows": 3,
+      "valid_targets": 0,
+      "blocked": true,
+      "block_reason": "Explicit missing or invalid target remains",
+      "estimator_imports_or_fits": 0
+    }
+  ],
+  "future_training_action": "use the CP18 feature-set/configuration manifest after this physical handoff passes; retain frozen CP17 as historical, do not rename new features into its old allowlist",
+  "future_training_scope": "prepared fixed median/Ridge/XGBoost grouped evaluation body exists; actual fitting/evaluation remain disabled during this sprint"
+}

@@ -1,0 +1,33 @@
+{
+  "study_complete": true,
+  "planned_independent_replicas": 344,
+  "completed_independent_replicas": 344,
+  "planned_cases": 13,
+  "completed_case_counts": {
+    "cubic3_vac1": 24,
+    "cubic3_vac13": 24,
+    "cubic3_vac3": 24,
+    "cubic4_vac1": 24,
+    "cubic4_vac32": 24,
+    "cubic4_vac6": 24,
+    "cubic5_vac1": 24,
+    "cubic5_vac12": 24,
+    "cubic5_vac62": 24,
+    "ring12_one_vacancy": 32,
+    "ring16_one_vacancy": 32,
+    "ring4_one_vacancy": 32,
+    "ring8_one_vacancy": 32
+  },
+  "unique_simulated_events": 609334188,
+  "simulation_wall_seconds_sum": 5348.438865670236,
+  "distinct_trajectories_not_raw_CSV_rows": true,
+  "blockings_per_trajectory": 5,
+  "primary_blocks": 100,
+  "primary_nonzero_charge_axis_checks": 31,
+  "primary_largest_absolute_charge_relative_error": 0.09887708333333434,
+  "primary_largest_absolute_charge_z_score": 3.142105354468811,
+  "primary_exact_charge_CI_coverage_fraction": 0.8709677419354839,
+  "CI_caveat": "nominal95percent intervals across many correlated diagnostics; not a simultaneous coverage guarantee or binary correctness test",
+  "Haven_uncertainty": "2000 paired independent-replica percentile bootstrap resamples; randomseed180404",
+  "real_material_labels_created": 0
+}

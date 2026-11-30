@@ -1,0 +1,16 @@
+{
+  "source_parents": 867,
+  "host_composition_keys": 594,
+  "candidate_role_pairs": 20193,
+  "matched_role_pairs": 3373,
+  "grouping_errors": 0,
+  "proposed_conservative_families": 305,
+  "largest_family_parents": 172,
+  "families_spanning_official_splits": 77,
+  "valid_mobility_families": 0,
+  "actual_training_folds_created": false,
+  "role_schema": "Li->mobile; declared anion-proxy elements->anion; other species->framework; no oxidation states inferred",
+  "threshold_note": "prespecified geometric grouping thresholds, never selected against a target",
+  "limitations": "Role matching is not phase proof. Conservative transitive closure may over-group; manual review, defects, substitutions and family definitions remain required before modeling.",
+  "wall_seconds": 202.72002004203387
+}

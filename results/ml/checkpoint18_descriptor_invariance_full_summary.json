@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "physical_scope": "same periodic defect geometry, no new observations",
+  "planned_parent_structures": 867,
+  "representations_per_parent": 4,
+  "code_sha256": {
+    "results/ml/checkpoint18_descriptor_invariance_audit.py": "d8033c6dc5d42a18040a25230b31fbd15e6f2d88f18f508d7552261fdceb82b0",
+    "src/transport/checkpoint18_descriptors_v2.py": "1f3ae1440515ea040c8fb6291f2def689f732ab3733191b19a94e654b52d9894",
+    "src/transport/checkpoint18_descriptors.py": "c4bf6e514b787feabba7a9c1741756eb42ab1cd4e2fd014eac010f3ad629aa4e"
+  },
+  "volume_tolerance": "relative1e-7 certified Voronoi partition; full source neighborhood search retained",
+  "comparison_tolerance": "per-feature abs1e-7 + rel1e-8, with density scaled comparisons",
+  "excluded_raw_lattice_metrics": "intentionally representation dependent, not primary predictors",
+  "no_ML_fitting": true,
+  "no_DFT_jobs": true,
+  "completed_parents": 867,
+  "comparisons": 104280,
+  "primary_comparison_failures": 0,
+  "primary_failed_features": {},
+  "all_Voronoi_certified": true,
+  "source_shape_legacy_differences": 6,
+  "material_labels_created": 0
+}

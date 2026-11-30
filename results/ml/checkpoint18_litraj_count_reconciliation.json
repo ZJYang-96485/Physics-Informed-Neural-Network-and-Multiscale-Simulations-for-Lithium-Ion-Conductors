@@ -1,0 +1,28 @@
+{
+  "archive_length_bytes": 68583182,
+  "archive_sha256": "b7a99d89337902e9e1da319f57547170fdb132bf15bf6ffef03a0140e2207d7f",
+  "centroid_frames": 1681,
+  "centroid_unique_edge_ids": 1681,
+  "centroid_unique_material_ids": 867,
+  "difference_publication_minus_distributed_ids": 9,
+  "index_unique_material_ids": 867,
+  "index_unique_paths": 1681,
+  "initial_filename_material_ids": 867,
+  "material_ids_match_all_archive_views": true,
+  "materials_in_multiple_splits": 0,
+  "publication_reported_structures": 876,
+  "relaxed_filename_material_ids": 867,
+  "split_material_counts": {
+    "test": 136,
+    "train": 607,
+    "val": 124
+  },
+  "split_path_counts": {
+    "test": 220,
+    "train": 1220,
+    "val": 241
+  },
+  "unique_material_and_atom_count": 867,
+  "unique_material_and_lattice": 867,
+  "version_explanation_status": "publication/distribution discrepancy; no evidence of nine omitted IDs or a documented release manifest yet"
+}

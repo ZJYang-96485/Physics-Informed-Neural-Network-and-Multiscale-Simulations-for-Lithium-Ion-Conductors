@@ -1,0 +1,115 @@
+{
+  "synthetic_only": true,
+  "cases": [
+    {
+      "case": "ring12_trap2kBT",
+      "shape": [
+        12,
+        1,
+        1
+      ],
+      "depth_kBT": 2.0,
+      "replicas": 24,
+      "expected_events": 3000000
+    },
+    {
+      "case": "ring12_trap4kBT",
+      "shape": [
+        12,
+        1,
+        1
+      ],
+      "depth_kBT": 4.0,
+      "replicas": 24,
+      "expected_events": 3000000
+    },
+    {
+      "case": "ring12_trap6kBT",
+      "shape": [
+        12,
+        1,
+        1
+      ],
+      "depth_kBT": 6.0,
+      "replicas": 24,
+      "expected_events": 3000000
+    },
+    {
+      "case": "ring12_trap8kBT",
+      "shape": [
+        12,
+        1,
+        1
+      ],
+      "depth_kBT": 8.0,
+      "replicas": 24,
+      "expected_events": 3000000
+    },
+    {
+      "case": "cubic3_trap2kBT",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "depth_kBT": 2.0,
+      "replicas": 24,
+      "expected_events": 3000000
+    },
+    {
+      "case": "cubic3_trap4kBT",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "depth_kBT": 4.0,
+      "replicas": 24,
+      "expected_events": 3000000
+    },
+    {
+      "case": "cubic3_trap6kBT",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "depth_kBT": 6.0,
+      "replicas": 24,
+      "expected_events": 3000000
+    },
+    {
+      "case": "cubic3_trap8kBT",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "depth_kBT": 8.0,
+      "replicas": 24,
+      "expected_events": 3000000
+    }
+  ],
+  "code_sha256": {
+    "results/ml/checkpoint18_heterogeneous_kmc_clock_v2_validation.py": "8328f60391a33113cd0b4a6c0676d5d80db9588960f59c779568299f3482ed70",
+    "src/transport/checkpoint18_kmc_clock_v2.py": "867c55c7ae7df05b603057b1f35f7fb6c66b73cc4b6fbfb0ed0c349ad46df2b7",
+    "src/transport/checkpoint18_kmc.py": "6646d3ce71be0fbd0baabb18f7e158a98045cd3c39ca853dfd6fd15ff4a789cd",
+    "results/ml/checkpoint18_heterogeneous_kmc_validation.py": "282b446cd2d3f76698f87726dd94b1bfbf9059839421be413abb0bca7d987e9d",
+    "src/transport/checkpoint18_markov_validation.py": "556b58107264a35e2f6172c0992fc64b824d5dfbea4cc86980a249eefe7282bb"
+  },
+  "seed_rule": "2800000 +1000*case_index +replica; occupancy seed+400000, fresh independent cohort",
+  "initial_state": "exact equilibrium one-vacancy distribution",
+  "primary_blocks": 100,
+  "blockings": [
+    5,
+    20,
+    100,
+    500
+  ],
+  "horizon_rule": "fixed physical time =3million expected events / exact equilibrium mean exit rate, NOT event-count stopping",
+  "revision_reason": "v1 stopped on a positive wait below accumulated binary64 clock resolution; retain all prior outputs and use a versioned compensated clock",
+  "horizon_revision": "prespecified3million expected events uniformly for all8cases within remaining sprint resources; not selected against errors or intervals",
+  "original_partial_cohort": "53 completed v1 seeds; not pooled with this fresh192-seed cohort",
+  "original_failure_seed_engineering_check": "1802005 at original5million-event-expectation horizon; separate, not an independent fresh-study sample",
+  "material_labels_created": 0
+}

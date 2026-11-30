@@ -1,0 +1,63 @@
+ring12_trap2kBT 1800000 events 4999310 wall 39.1 block_tau 4750.2
+ring12_trap2kBT 1800001 events 4999308 wall 39.04 block_tau 4750.2
+ring12_trap2kBT 1800002 events 4999513 wall 39.16 block_tau 4750.2
+ring12_trap2kBT 1800003 events 4999476 wall 39.48 block_tau 4750.2
+ring12_trap2kBT 1800004 events 5001746 wall 39.39 block_tau 4750.2
+ring12_trap2kBT 1800005 events 5004114 wall 39.38 block_tau 4750.2
+ring12_trap2kBT 1800006 events 5005472 wall 39.06 block_tau 4750.2
+ring12_trap2kBT 1800007 events 5003638 wall 38.63 block_tau 4750.2
+ring12_trap2kBT 1800008 events 4997507 wall 39.36 block_tau 4750.2
+ring12_trap2kBT 1800009 events 5005044 wall 39.19 block_tau 4750.2
+ring12_trap2kBT 1800010 events 5002349 wall 39.33 block_tau 4750.2
+ring12_trap2kBT 1800011 events 5005816 wall 39.12 block_tau 4750.2
+ring12_trap2kBT 1800012 events 4997343 wall 39.02 block_tau 4750.2
+ring12_trap2kBT 1800013 events 4998361 wall 39.2 block_tau 4750.2
+ring12_trap2kBT 1800014 events 5000328 wall 39.57 block_tau 4750.2
+ring12_trap2kBT 1800015 events 4997710 wall 39.12 block_tau 4750.2
+ring12_trap2kBT 1800016 events 4999462 wall 39.47 block_tau 4750.2
+ring12_trap2kBT 1800017 events 5003707 wall 39.12 block_tau 4750.2
+ring12_trap2kBT 1800018 events 4999410 wall 39.05 block_tau 4750.2
+ring12_trap2kBT 1800019 events 4998668 wall 39.65 block_tau 4750.2
+ring12_trap2kBT 1800020 events 4998035 wall 39.19 block_tau 4750.2
+ring12_trap2kBT 1800021 events 4996324 wall 39.28 block_tau 4750.2
+ring12_trap2kBT 1800022 events 4998978 wall 39.21 block_tau 4750.2
+ring12_trap2kBT 1800023 events 4994862 wall 39.77 block_tau 4750.2
+ring12_trap4kBT 1801000 events 5002412 wall 39.54 block_tau 7033.8
+ring12_trap4kBT 1801001 events 5007580 wall 39.53 block_tau 7033.8
+ring12_trap4kBT 1801002 events 4999654 wall 39.42 block_tau 7033.8
+ring12_trap4kBT 1801003 events 5004350 wall 39.17 block_tau 7033.8
+ring12_trap4kBT 1801004 events 5002438 wall 38.96 block_tau 7033.8
+ring12_trap4kBT 1801005 events 5003799 wall 39.26 block_tau 7033.8
+ring12_trap4kBT 1801006 events 4989518 wall 39.46 block_tau 7033.8
+ring12_trap4kBT 1801007 events 4999213 wall 39.17 block_tau 7033.8
+ring12_trap4kBT 1801008 events 5000970 wall 39.67 block_tau 7033.8
+ring12_trap4kBT 1801009 events 4994200 wall 39.57 block_tau 7033.8
+ring12_trap4kBT 1801010 events 4996316 wall 39.24 block_tau 7033.8
+ring12_trap4kBT 1801011 events 4998607 wall 40.01 block_tau 7033.8
+ring12_trap4kBT 1801012 events 5010000 wall 39.26 block_tau 7033.8
+ring12_trap4kBT 1801013 events 4995916 wall 39.56 block_tau 7033.8
+ring12_trap4kBT 1801014 events 5001266 wall 39.34 block_tau 7033.8
+ring12_trap4kBT 1801015 events 5007398 wall 39.14 block_tau 7033.8
+ring12_trap4kBT 1801016 events 4998094 wall 40.48 block_tau 7033.8
+ring12_trap4kBT 1801017 events 5000046 wall 40.35 block_tau 7033.8
+ring12_trap4kBT 1801018 events 4992680 wall 40.09 block_tau 7033.8
+ring12_trap4kBT 1801019 events 4993768 wall 40.53 block_tau 7033.8
+ring12_trap4kBT 1801020 events 5002174 wall 40.3 block_tau 7033.8
+ring12_trap4kBT 1801021 events 5003088 wall 39.88 block_tau 7033.8
+ring12_trap4kBT 1801022 events 4988850 wall 40.19 block_tau 7033.8
+ring12_trap4kBT 1801023 events 5011138 wall 40.15 block_tau 7033.8
+ring12_trap6kBT 1802000 events 5000394 wall 40.18 block_tau 20221.1
+ring12_trap6kBT 1802001 events 5001570 wall 40.09 block_tau 20221.1
+ring12_trap6kBT 1802002 events 5009874 wall 40.2 block_tau 20221.1
+ring12_trap6kBT 1802003 events 4998124 wall 39.73 block_tau 20221.1
+ring12_trap6kBT 1802004 events 4994508 wall 40.04 block_tau 20221.1
+Traceback (most recent call last):
+  File "/Users/zhy/Downloads/battery_ml_starter/results/ml/checkpoint18_heterogeneous_kmc_validation.py", line 119, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/zhy/Downloads/battery_ml_starter/results/ml/checkpoint18_heterogeneous_kmc_validation.py", line 99, in main
+    started=time.monotonic();trajectory=simulate(network,occupancy,np.linspace(0,horizon,1001),seed=seed,max_events=20000000)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/zhy/Downloads/battery_ml_starter/src/transport/checkpoint18_kmc.py", line 135, in simulate
+    raise FloatingPointError('Waiting time below clock resolution; rescale physical time explicitly')
+FloatingPointError: Waiting time below clock resolution; rescale physical time explicitly

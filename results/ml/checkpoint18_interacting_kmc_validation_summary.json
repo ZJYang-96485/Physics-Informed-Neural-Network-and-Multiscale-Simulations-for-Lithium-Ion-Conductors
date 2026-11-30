@@ -1,0 +1,57 @@
+{
+  "status": "complete",
+  "study_complete": true,
+  "synthetic_only": true,
+  "independent_seeds": 384,
+  "case_counts": {
+    "cubic3_ions25_J+1": 64,
+    "cubic3_ions25_J-1": 64,
+    "cubic3_ions2_J+1": 64,
+    "cubic3_ions2_J-1": 64,
+    "ring8_ions4_J+1": 64,
+    "ring8_ions4_J-1": 64
+  },
+  "primary_blocks": 100,
+  "total_unique_events": 192001459,
+  "simulation_wall_seconds_sum": 3915.5346562187187,
+  "primary_nonzero_axis_checks": 14,
+  "primary_CI_coverage_vs_finite_time": 0.9285714285714286,
+  "primary_CI_coverage_vs_asymptote": 0.9285714285714286,
+  "primary_largest_absolute_relative_error_vs_finite_time": 0.0500729531249926,
+  "primary_largest_absolute_relative_error_vs_asymptote": 0.0500729531250025,
+  "primary_largest_exact_finite_time_bias_fraction": 0.0001556755080549,
+  "primary_largest_absolute_z_score_vs_finite_time": 2.5805699501382615,
+  "primary_mean_maximum_site_residence_absolute_error": 0.0035351701588824,
+  "exact_particle_hole_current_checks": [
+    {
+      "pair_J_kBT": -1,
+      "ion_count_A": 2,
+      "ion_count_B": 25,
+      "exact_current_tensor_relative_disagreement": 3.424386476425326e-16,
+      "equality": "N_A*Dcharge_A=N_B*Dcharge_B for uniform-pair,zero-site-energy complementary ensembles; not tracer equality"
+    },
+    {
+      "pair_J_kBT": 1,
+      "ion_count_A": 2,
+      "ion_count_B": 25,
+      "exact_current_tensor_relative_disagreement": 4.723883096429228e-16,
+      "equality": "N_A*Dcharge_A=N_B*Dcharge_B for uniform-pair,zero-site-energy complementary ensembles; not tracer equality"
+    }
+  ],
+  "sub_ULP_positive_waits_preserved": 0,
+  "configurations_per_case": {
+    "ring8_ions4_J-1": 70,
+    "ring8_ions4_J+1": 70,
+    "cubic3_ions2_J-1": 351,
+    "cubic3_ions2_J+1": 351,
+    "cubic3_ions25_J-1": 351,
+    "cubic3_ions25_J+1": 351
+  },
+  "raw_replicas_sha256": "02f2b0eedf2c7a852f0192c5fad0c028a658a0b2d6095814ea7a486f784801c1",
+  "specification_sha256": "c29cac49646f1fd1f3b0e03c57c403d50a9286e9c17d106b140296fceeb20216",
+  "method": "exact global-Hamiltonian canonical state rates, fixed physical horizon, independent equilibrium initial states, compensated SSA clock",
+  "confidence_scope": "nominal95% independent-seed intervals across correlated diagnostics, not simultaneous coverage or selected favorable cases",
+  "real_material_targets_created": 0,
+  "ML_fitting_executed": false,
+  "DFT_jobs_launched": false
+}

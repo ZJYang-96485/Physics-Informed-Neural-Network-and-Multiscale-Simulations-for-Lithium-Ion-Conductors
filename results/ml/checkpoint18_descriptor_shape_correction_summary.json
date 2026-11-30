@@ -1,0 +1,32 @@
+{
+  "source_parents": 867,
+  "source_parents_with_boundary_ties": 28,
+  "source_parents_shape_change_over_1e_m6_deg2": 28,
+  "maximum_absolute_shape_change_deg2": 151.76902989182258,
+  "synthetic_counterexample": [
+    {
+      "representation": "original",
+      "legacy_shape_deg2": 2293.0262339130895,
+      "invariant_shape_deg2": 1557.7973881864214
+    },
+    {
+      "representation": "reversed_atom_order",
+      "legacy_shape_deg2": 1373.9901767547542,
+      "invariant_shape_deg2": 1557.7973881864214
+    },
+    {
+      "representation": "identical_periodic_replication",
+      "legacy_shape_deg2": 1833.508205333922,
+      "invariant_shape_deg2": 1557.7973881864214
+    }
+  ],
+  "source_labels_changed": 0,
+  "physical_targets_created": 0,
+  "versioned_replacement": "f_four_nearest_anion_tie_averaged_angle_variance_deg2_mean",
+  "preserved_original_column": "f_four_nearest_anion_tetra_angle_variance_deg2_mean",
+  "backup_directory": "results/ml/checkpoint18_sources/descriptor_v1_before_tie_audit",
+  "implementation_sha256": "1f3ae1440515ea040c8fb6291f2def689f732ab3733191b19a94e654b52d9894",
+  "archive_sha256": "b7a99d89337902e9e1da319f57547170fdb132bf15bf6ffef03a0140e2207d7f",
+  "wall_seconds": 16.86228283296805,
+  "caveat": "tie-averaged geometric proxy only; cannot establish tetrahedral coordination, free volume or causal control of mobility"
+}

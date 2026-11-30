@@ -1,0 +1,95 @@
+{
+  "status": "conditional_synthetic_demonstration_verified",
+  "synthetic_only": true,
+  "demonstration": {
+    "D_retained_tensor_m2_s": [
+      [
+        1.6e-20,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "D_upper_envelope_tensor_m2_s": [
+      [
+        2.0740740740740742e-20,
+        1.4814814814814812e-20,
+        0.0
+      ],
+      [
+        1.4814814814814815e-20,
+        4.6296296296296304e-20,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "D_trial_upper_tensor_m2_s": [
+      [
+        2.112e-20,
+        1.6e-20,
+        0.0
+      ],
+      [
+        1.6e-20,
+        5e-20,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "trial_omission_budget_tensor_m2_s": [
+      [
+        5.120000000000001e-21,
+        1.6e-20,
+        0.0
+      ],
+      [
+        1.6e-20,
+        5e-20,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "equilibrium_probability": [
+      0.5,
+      0.5
+    ],
+    "omitted_undirected_pairs": 1,
+    "bound_provenance": "hypothetical supplied pi_i*k_ij <=0.2 s^-1; not inferred from any material",
+    "assumptions": "same finite states, fixed equilibrium measure, unchanged retained rates, complete listed missing pairs and independently supported conductance upper bounds",
+    "quantity": "conditional additive-current diffusion bound; carrier interpretation requires separate proof",
+    "independent_material_rates_supplied_by_this_function": false,
+    "physical_network_completeness_verified_by_this_function": false,
+    "predictive_input_eligible_for_same_target": false,
+    "floating_point_scope": "analytic variational inequality evaluated numerically; not a directed-rounding interval certificate"
+  },
+  "real_pilot_truncation_bounds_generated": 0,
+  "material_mobility_labels_generated": 0,
+  "reason": "Neither pilot has an accepted retained rate network, stationary state free energies or independent omitted-conductance bounds; distance alone gives no upper bound",
+  "code_sha256": {
+    "src/transport/checkpoint18_network_truncation.py": "1cd5f6941d32ff967b462b0a76178feec141f7f41af1c463ed45e3145f21fc30",
+    "src/transport/checkpoint18_periodic_corrector.py": "1851cafe080e2fe37c656febe195bfb22a2175bf885f52b0c71163ecc42ab5cc",
+    "results/ml/checkpoint18_network_truncation_readiness.py": "d0c0d542c6349f52044d01c4c212bd316f766090646856eeedeaa7d99f8d8b5e"
+  },
+  "theoretical_support": "project monotonicity/trial-corrector derivation from Trinkle2018 Eq10-12, DOI10.1103/PhysRevLett.121.235901"
+}

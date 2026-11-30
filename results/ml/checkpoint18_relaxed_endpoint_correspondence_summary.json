@@ -1,0 +1,30 @@
+{
+  "source_endpoint_pairs": 12,
+  "materials": 2,
+  "material_summary": {
+    "mp-1199122": {
+      "pairs": 6,
+      "minimum_pair_RMS_A": 0.0014039627733221343,
+      "maximum_pair_RMS_A": 0.0037986520040963704,
+      "maximum_matched_atom_residual_A": 0.014598704566956508,
+      "maximum_absolute_source_energy_difference_eV": 0.003085859999941931
+    },
+    "mp-559240": {
+      "pairs": 6,
+      "minimum_pair_RMS_A": 0.0003249531296600353,
+      "maximum_pair_RMS_A": 0.013616401364054998,
+      "maximum_matched_atom_residual_A": 0.03924311445857728,
+      "maximum_absolute_source_energy_difference_eV": 0.011731629999985671
+    }
+  },
+  "source_trajectory_sha256": {
+    "nebDFT2k/mp-559240_3_5_0_0_0_relaxed.xyz": "2c5e3ce41086c3b87ad83c89a80e930cf16bf0a3ced413d5191efa08608ddbe5",
+    "nebDFT2k/mp-559240_4_6_0_0_0_relaxed.xyz": "46c88810c31868c557bd28d0f33da9ba5247699b2ffdd0ccbcd450fcdc46f38a",
+    "nebDFT2k/mp-1199122_0_5_0_0_1_relaxed.xyz": "5469cb15b6af63789e9ab8bc8e1fc5f95992d1538974a3870ad7f8605d1c41c8",
+    "nebDFT2k/mp-1199122_0_18_0_0_0_relaxed.xyz": "0c3de047b338f8f82dc7947081b6bca23054d3d9b7129476c56d5f9d34154b00"
+  },
+  "input_atom_mapping_sha256": "d991cc6b2009a54b7f62765c64a9019325f9fb90cf280e8309ff5d10c440f3e4",
+  "all_basin_and_spectrum_reuse_approvals_remain_false": true,
+  "real_targets_created": 0,
+  "conclusion": "Species/site-constrained geometric endpoint comparison after declared ideal symmetry and uniform translation; no force convergence, stable basin, electronic branch or phonon equivalence established."
+}

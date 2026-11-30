@@ -1,0 +1,125 @@
+{
+  "status": "passed",
+  "method": "pdftoppm1600px renders independently inspected by assistant, all four current PDFs",
+  "reviewed_UTC": "2026-11-30T09:40:34.543132+00:00",
+  "figures": [
+    {
+      "name": "checkpoint18_01_barrier_reconciliation",
+      "files": {
+        "pdf": {
+          "path": "results/ml/figures/checkpoint18/checkpoint18_01_barrier_reconciliation.pdf",
+          "sha256": "e7d2673e27cf9992d6ffa93f67cd6b9c339a2778b211a6c444916fc6d4a304d7"
+        },
+        "png": {
+          "path": "results/ml/figures/checkpoint18/checkpoint18_01_barrier_reconciliation.png",
+          "sha256": "6ca5188b72bea39acdc4ed5a09a920eae0eb6e7e05a6c10e8fbf4a2c59c5b6d5"
+        },
+        "svg": {
+          "path": "results/ml/figures/checkpoint18/checkpoint18_01_barrier_reconciliation.svg",
+          "sha256": "27e35f2e6b8e587a57fec23d6040edf7d78596a0c7d71d7431675f16a352406f"
+        },
+        "caption": {
+          "path": "results/ml/figures/checkpoint18/checkpoint18_01_barrier_reconciliation_caption.md",
+          "sha256": "47abcbba6e29731b59ad168e89077344b97f268e10d44dfecac2bf70d062c4fe"
+        }
+      },
+      "rendered_page": "/tmp/checkpoint18_figure1_current.png",
+      "visually_inspected": true,
+      "no_clipped_labels_or_overlap": true,
+      "UIUC_navy_orange": true,
+      "caption_spacing_review": {
+        "reviewed_UTC": "2026-11-30T12:43:51.317423+00:00",
+        "previous_caption_sha256": "9a6b7e3b5bc199993defb85caeb124aec2cd20d3c2ca20adf494e1726e6e1f30",
+        "scope": "number/unit spacing only, independently re-read; scientific values and PDF/PNG/SVG bytes unchanged"
+      }
+    },
+    {
+      "name": "checkpoint18_02_periodic_candidate_networks",
+      "files": {
+        "pdf": {
+          "path": "results/ml/figures/checkpoint18/checkpoint18_02_periodic_candidate_networks.pdf",
+          "sha256": "e7adab09210d6b098c0f095b446f79dbd2b1da54069c0d791dcf8fe4b5284763"
+        },
+        "png": {
+          "path": "results/ml/figures/checkpoint18/checkpoint18_02_periodic_candidate_networks.png",
+          "sha256": "4c06622bd0d8a76fbae8cda81f27b773b39d8570ca3806a09712a01fcc1fd994"
+        },
+        "svg": {
+          "path": "results/ml/figures/checkpoint18/checkpoint18_02_periodic_candidate_networks.svg",
+          "sha256": "7086fa7623f2f022085c9d29b88dc96be5be00a84843abed7304c482a9fd8f0b"
+        },
+        "caption": {
+          "path": "results/ml/figures/checkpoint18/checkpoint18_02_periodic_candidate_networks_caption.md",
+          "sha256": "8138bbd1abb8fec674b75bfd65a4df0deebacbf69da0edeff730a416aa1480ad"
+        }
+      },
+      "rendered_page": "/tmp/checkpoint18_figure2_current.png",
+      "visually_inspected": true,
+      "no_clipped_labels_or_overlap": true,
+      "UIUC_navy_orange": true,
+      "caption_spacing_review": {
+        "reviewed_UTC": "2026-11-30T12:43:51.317423+00:00",
+        "previous_caption_sha256": "aad0184e2982fdb8d89f0f25a44999c2c282fe38a1983e34f627484b46bc18a0",
+        "scope": "number/unit spacing only, independently re-read; scientific values and PDF/PNG/SVG bytes unchanged"
+      }
+    },
+    {
+      "name": "checkpoint18_03_synthetic_kmc_validation",
+      "files": {
+        "pdf": {
+          "path": "results/ml/figures/checkpoint18/checkpoint18_03_synthetic_kmc_validation.pdf",
+          "sha256": "52e44ff328da5bf81d11c58bc3c60ad782a02fb368149514676eef3d502e26b1"
+        },
+        "png": {
+          "path": "results/ml/figures/checkpoint18/checkpoint18_03_synthetic_kmc_validation.png",
+          "sha256": "9bfb2463fc9624a9575d4d6246e69fa343e0eca5ad7ca58a427f42117f85aeae"
+        },
+        "svg": {
+          "path": "results/ml/figures/checkpoint18/checkpoint18_03_synthetic_kmc_validation.svg",
+          "sha256": "931db1a41d06f6478786544f47dd72d1bd4d05b93d41f748049dcd47b2cb4e1b"
+        },
+        "caption": {
+          "path": "results/ml/figures/checkpoint18/checkpoint18_03_synthetic_kmc_validation_caption.md",
+          "sha256": "902fb140257586206c6b00275ef06f777e1e7967da5f73c7980d2852e6985d9e"
+        }
+      },
+      "rendered_page": "/tmp/checkpoint18_figure3_current.png",
+      "visually_inspected": true,
+      "no_clipped_labels_or_overlap": true,
+      "UIUC_navy_orange": true,
+      "caption_spacing_review": {
+        "reviewed_UTC": "2026-11-30T12:43:51.317423+00:00",
+        "previous_caption_sha256": "273b2ae7febd0a6b02733f2467bc4fc89add72abb55e51fa8b9161d60e4dd406",
+        "scope": "number/unit spacing only, independently re-read; scientific values and PDF/PNG/SVG bytes unchanged"
+      }
+    },
+    {
+      "name": "checkpoint18_04_feature_and_target_readiness",
+      "files": {
+        "pdf": {
+          "path": "results/ml/figures/checkpoint18/checkpoint18_04_feature_and_target_readiness.pdf",
+          "sha256": "4bd185dc869349b85239a2dae46f2c17a5c27a9d088789abf91f01031814a152"
+        },
+        "png": {
+          "path": "results/ml/figures/checkpoint18/checkpoint18_04_feature_and_target_readiness.png",
+          "sha256": "4a1a004c6fbbf8391b88cdfd398dbb7fa6a693a060ed6a127500f3e0c477692f"
+        },
+        "svg": {
+          "path": "results/ml/figures/checkpoint18/checkpoint18_04_feature_and_target_readiness.svg",
+          "sha256": "39acdcd93de876fd3128d82c82fd79967d1a5a40bd4c7f755fac9a12b396a2f5"
+        },
+        "caption": {
+          "path": "results/ml/figures/checkpoint18/checkpoint18_04_feature_and_target_readiness_caption.md",
+          "sha256": "907a71df07bd85ab42123c2fd8524be1872ac06dff471b6f6cd33df7d61d6189"
+        }
+      },
+      "rendered_page": "/tmp/checkpoint18_figure4_current.png",
+      "visually_inspected": true,
+      "no_clipped_labels_or_overlap": true,
+      "UIUC_navy_orange": true
+    }
+  ],
+  "figure_count": 4,
+  "required_recheck": "rerender and inspect if any PDF/content/layout changes; hashes bind this review to current files",
+  "caption_spacing_review_UTC": "2026-11-30T12:43:51.317423+00:00"
+}
