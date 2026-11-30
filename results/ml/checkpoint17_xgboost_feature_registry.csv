@@ -1,0 +1,48 @@
+feature,block,input_provenance,availability,predictor_eligible,physical_definition,units,target_information_used
+mobile_ion_Na,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,"Indicator: Na=1, Li=0",dimensionless,False
+mobile_fraction,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Occupied Li/Na atom count divided by total atoms in the distributed vacancy cell,dimensionless,False
+volume_per_atom_A3,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Periodic cell volume divided by total atom count,angstrom^3/atom,False
+mass_density_g_cm3,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Sum of ASE standard atomic masses divided by cell volume,g/cm^3,False
+lattice_a_A,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Cell-vector norm,angstrom,False
+lattice_b_A,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Cell-vector norm,angstrom,False
+lattice_c_A,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Cell-vector norm,angstrom,False
+lattice_alpha_deg,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Angle between the named cell vectors,degree,False
+lattice_beta_deg,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Angle between the named cell vectors,degree,False
+lattice_gamma_deg,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Angle between the named cell vectors,degree,False
+lattice_length_anisotropy,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Longest divided by shortest cell-vector norm; basis dependent,dimensionless,False
+mean_mobile_anion_min_A,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Mean over occupied mobile sites of nearest recognized-anion MIC distance; robust ASE triclinic MIC,angstrom,False
+mean_mobile_anion_count_3A,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Mean count of periodic anion images within 3 angstrom of each occupied mobile site,count,False
+temperature_K,operating conditions,user-defined operating condition,required at inference,True,User-specified operating temperature; never DFT-derived,K,False
+soc,operating conditions,user-defined operating condition,required at inference,True,User-defined fractional state of charge with phase-specific charged/discharged reference,dimensionless,False
+host_fraction_Al,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Atom count of Al divided by all non-mobile-ion framework atoms; zero denotes absent element,dimensionless,False
+host_fraction_B,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Atom count of B divided by all non-mobile-ion framework atoms; zero denotes absent element,dimensionless,False
+host_fraction_C,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Atom count of C divided by all non-mobile-ion framework atoms; zero denotes absent element,dimensionless,False
+host_fraction_Co,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Atom count of Co divided by all non-mobile-ion framework atoms; zero denotes absent element,dimensionless,False
+host_fraction_Cr,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Atom count of Cr divided by all non-mobile-ion framework atoms; zero denotes absent element,dimensionless,False
+host_fraction_F,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Atom count of F divided by all non-mobile-ion framework atoms; zero denotes absent element,dimensionless,False
+host_fraction_Fe,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Atom count of Fe divided by all non-mobile-ion framework atoms; zero denotes absent element,dimensionless,False
+host_fraction_Mn,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Atom count of Mn divided by all non-mobile-ion framework atoms; zero denotes absent element,dimensionless,False
+host_fraction_Ni,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Atom count of Ni divided by all non-mobile-ion framework atoms; zero denotes absent element,dimensionless,False
+host_fraction_O,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Atom count of O divided by all non-mobile-ion framework atoms; zero denotes absent element,dimensionless,False
+host_fraction_P,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Atom count of P divided by all non-mobile-ion framework atoms; zero denotes absent element,dimensionless,False
+host_fraction_S,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Atom count of S divided by all non-mobile-ion framework atoms; zero denotes absent element,dimensionless,False
+host_fraction_Si,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Atom count of Si divided by all non-mobile-ion framework atoms; zero denotes absent element,dimensionless,False
+host_fraction_V,DFT stable structure,same-protocol equilibrium endpoint,required at inference,True,Atom count of V divided by all non-mobile-ion framework atoms; zero denotes absent element,dimensionless,False
+NEB_barrier,excluded,target generation or metadata,prohibited,False,target input/output or identifier; excluded,,True
+KRA,excluded,target generation or metadata,prohibited,False,target input/output or identifier; excluded,,True
+TS_energy,excluded,target generation or metadata,prohibited,False,target input/output or identifier; excluded,,True
+TS_coordination,excluded,target generation or metadata,prohibited,False,target input/output or identifier; excluded,,True
+Vineyard_prefactor,excluded,target generation or metadata,prohibited,False,target input/output or identifier; excluded,,True
+phonon_frequency,excluded,target generation or metadata,prohibited,False,target input/output or identifier; excluded,,True
+KMC_rate,excluded,target generation or metadata,prohibited,False,target input/output or identifier; excluded,,True
+KMC_diffusivity,excluded,target generation or metadata,prohibited,False,target input/output or identifier; excluded,,True
+KMC_mobility,excluded,target generation or metadata,prohibited,False,target input/output or identifier; excluded,,True
+source_id,excluded,target generation or metadata,prohibited,False,target input/output or identifier; excluded,,True
+paper_id,excluded,target generation or metadata,prohibited,False,target input/output or identifier; excluded,,True
+group_id,excluded,target generation or metadata,prohibited,False,target input/output or identifier; excluded,,True
+site_multiplicity,deferred,requires validated parent-site mapping or extra calculation,not yet verified,False,candidate for future prespecified ablation; never imputed,,False
+vacancy_fraction,deferred,requires validated parent-site mapping or extra calculation,not yet verified,False,candidate for future prespecified ablation; never imputed,,False
+geometric_network_dimensionality,deferred,requires validated parent-site mapping or extra calculation,not yet verified,False,candidate for future prespecified ablation; never imputed,,False
+Voronoi_volume,deferred,requires validated parent-site mapping or extra calculation,not yet verified,False,candidate for future prespecified ablation; never imputed,,False
+band_gap,deferred,requires validated parent-site mapping or extra calculation,not yet verified,False,candidate for future prespecified ablation; never imputed,,False
+Bader_charge,deferred,requires validated parent-site mapping or extra calculation,not yet verified,False,candidate for future prespecified ablation; never imputed,,False

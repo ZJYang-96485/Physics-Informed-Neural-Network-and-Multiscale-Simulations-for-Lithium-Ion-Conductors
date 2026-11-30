@@ -1,0 +1,657 @@
+{
+  "scope": "all repository text, notebook source cells, local CSV/JSON; excludes environments, generated CP17, binary archives",
+  "files": [
+    {
+      "path": "Ionic_Mobility_XGBoost.ipynb",
+      "sha256": "b45b3f181fb9334a852154b555319cbc82a35940869ba0f58c4ec52eeed59959"
+    },
+    {
+      "path": "README.md",
+      "sha256": "f196030071b8c5fa7060fa92a5f568aad08e382af4c56dc9e9da8b8b56f1af5d"
+    },
+    {
+      "path": "XGBoost_Migration_Barrier_Analysis.ipynb",
+      "sha256": "5e920146fd272a4f823ff922cd2de6652eefcb796da9ff10a3b5d3d9df123269"
+    },
+    {
+      "path": "battery_features.py",
+      "sha256": "1b414adf97d4ac7568c8ea37f6f001b69664f2d677212f3586b1c69506e23cec"
+    },
+    {
+      "path": "battery_materials_project.ipynb",
+      "sha256": "2fa2aa531dd2fda0a461580f1ab5eda988e601535b8378c31bfb847789f8e9a5"
+    },
+    {
+      "path": "data/processed/caltech_obelix_overlap_summary.csv",
+      "sha256": "ac34a18a9395724ae5df9a1d9ede44659111e2ddf6217ce9fe35006202562c29"
+    },
+    {
+      "path": "data/processed/caltech_provisional_external_labels.csv",
+      "sha256": "23a7ce78bcb9db1b8ccef51896c128a0f5c7d235321456a48010211983045371"
+    },
+    {
+      "path": "data/processed/cathode_barrier_mp_framework_matches.csv",
+      "sha256": "901785898b1eab3416625f4e3e5ec1cecaa36d042be3286d3a9b462adf3f74ff"
+    },
+    {
+      "path": "data/processed/cathode_data_dictionary.csv",
+      "sha256": "a1f0f24d633e6aac59fdfd2616078db9cca04398d7f20362a9d14529725e3f1a"
+    },
+    {
+      "path": "data/processed/cathode_data_source_audit.csv",
+      "sha256": "1b3f464b7693cc2cbeb1849cd9c060340fa979b29b7749a0dc25d837a873ce16"
+    },
+    {
+      "path": "data/processed/cathode_migration_barrier_leads.csv",
+      "sha256": "e36fb44a4d05d2d3da14d4553a8503c916367ca016fa954188e020f7de44ad22"
+    },
+    {
+      "path": "data/processed/cathode_mp_design_pool_eda.csv",
+      "sha256": "35f25a14827260a9dc267f4c3bbdb8fad1f66b46ce6156a746065632056b0379"
+    },
+    {
+      "path": "data/processed/cathode_source_provenance.csv",
+      "sha256": "04aeee928d865044de5055c97154bbba5992ab8e47ce3667a0101837e681f189"
+    },
+    {
+      "path": "data/processed/cathode_synthesis_recipe_evidence.csv",
+      "sha256": "130757fbd365484de720bb762aa4299c886f4e965d45e4930583a1ad56ca4de4"
+    },
+    {
+      "path": "data/processed/cathode_transport_eda_associations.csv",
+      "sha256": "5d12314cc69dffcbcf2331483ebffb08093eecafdeeb31ed218b9b5650dd94a8"
+    },
+    {
+      "path": "data/processed/data_quality_model_error_slices.csv",
+      "sha256": "5898394bcbe912c2a6bf84971e43f9e46cbd36b98f7962caf73212168e4d65e0"
+    },
+    {
+      "path": "data/processed/data_quality_review_queue.csv",
+      "sha256": "11accfa441a607e15f63881bd0fcc4977325cbbab6db31dad99794723f6296b8"
+    },
+    {
+      "path": "data/processed/experimental_conductivity_label_inventory.csv",
+      "sha256": "9b07ec57613c2b8e4ee262f0592b9e6aae315a02656b55ff9557d7d562e19c1b"
+    },
+    {
+      "path": "data/processed/experimental_conductivity_quality_audit.csv",
+      "sha256": "8c47f19b3fbcbeec61b0b4161ca932e835ba347c3ed0b2f7e2dfb65150b9f6cb"
+    },
+    {
+      "path": "data/processed/experimental_conductivity_quality_summary.csv",
+      "sha256": "4a85adf510abf770b1375712604327eac166ca45b27ef66d4f27fdf77940487b"
+    },
+    {
+      "path": "data/processed/external_conductivity_source_audit.csv",
+      "sha256": "3cd0ccbba5a8bc69b6eadbd8422de999c8351cb9c4b80dd1040a592536b31d28"
+    },
+    {
+      "path": "data/processed/ionic_conductivity_intake_template.csv",
+      "sha256": "f18daac78f0f3b1e11771186332c1ac5de0094a117a7ed3809fd9398bbd9805b"
+    },
+    {
+      "path": "data/processed/laskowski_provisional_external_labels.csv",
+      "sha256": "ec502edff943001f2bbff62e32e85abc0575e874ccc78a64ebce05eed8054540"
+    },
+    {
+      "path": "data/processed/li_insertion_electrodes_features.csv",
+      "sha256": "c26946c9769f1a5b43bdac9acb1581b647ab6be36bffb8fad7ade147eefef694"
+    },
+    {
+      "path": "data/processed/litraj_bvel13k_coverage_audit.csv",
+      "sha256": "5e2f73b1dc892978647a1adc9230d27771ba7ca8e137d77d91c755d2838f9918"
+    },
+    {
+      "path": "data/processed/litraj_bvel13k_index.csv",
+      "sha256": "c32037ed1bcc52a0019d110181a5af8b85d1af3f2a07c8485c1dba301752e9d5"
+    },
+    {
+      "path": "data/processed/model_input_data_quality_summary.csv",
+      "sha256": "f552bb7d215441bf45c75483e381698530a3e83eb1d6deb39a9bed35b45c011f"
+    },
+    {
+      "path": "data/processed/mp_li_na_insertion_electrode_summary.csv",
+      "sha256": "f9d6c07ceb09dd1a89f7fddbdfc0548f0302f445640ac6a9c4d263efa1af0637"
+    },
+    {
+      "path": "data/processed/mp_li_solid_electrolyte_candidates.csv",
+      "sha256": "6c29e9aff59de1adf6e57cff5545a4377f9db9053b7324f66acea594efc77df5"
+    },
+    {
+      "path": "data/processed/mp_li_solid_electrolyte_domain_audit.csv",
+      "sha256": "ec022cd60feffdca04349ab43c4d2cb3f1565751d385a209176357f1e4195b60"
+    },
+    {
+      "path": "data/processed/mp_neural_input_contract.csv",
+      "sha256": "c20a9775ca6ef8287da42b0ee8282be54cf210fef3c4b0b320743758a05dc690"
+    },
+    {
+      "path": "data/processed/mp_obelix_descriptor_shift.csv",
+      "sha256": "87d22ec57627d8d471435d1dfb91f94a43e1831c2bae31f4947eb3001e693138"
+    },
+    {
+      "path": "data/processed/mp_obelix_formula_search_metadata.csv",
+      "sha256": "7ebc7cd8142c4d8d651002b82538e1a292080295aeb239326ab3eac9f2743c88"
+    },
+    {
+      "path": "data/processed/mp_review_pool_exploratory_conductivity_predictions.csv",
+      "sha256": "965050680336e2d101134913f585049686b739e07b7922bf6467648250037a15"
+    },
+    {
+      "path": "data/processed/mp_review_pool_structural_inputs.csv",
+      "sha256": "e06fa31e53455bbf69a3de8275f0171e3535584a6453820e519ea4e065e70552"
+    },
+    {
+      "path": "data/processed/mp_senior_design_review_pool.csv",
+      "sha256": "47b0cd2c36dc81b23a947860d3b00eae671eff4eb0435c0a94863e7ebfd701f8"
+    },
+    {
+      "path": "data/processed/na_cathode_transport_literature_review_queue.csv",
+      "sha256": "93a6720729c6b1af5f221a1ca0a40c7af5f1e6bdad196dbb4e664994d8a02112"
+    },
+    {
+      "path": "data/processed/obelix_chemistry_components.csv",
+      "sha256": "fa65690b80a3ee63f445041728ad65f249d57248725050f36b453167f885db65"
+    },
+    {
+      "path": "data/processed/obelix_chgnet_frozen_features.csv",
+      "sha256": "73f1a7989de42e52f1f86d4177c87ce27081e573403d2c41ffaec81c3492c753"
+    },
+    {
+      "path": "data/processed/obelix_chgnet_pilot_cv.csv",
+      "sha256": "5ef336ad74997b0cb6178ddec5850253b1089117a61f21d0d49fb8ecb1db9641"
+    },
+    {
+      "path": "data/processed/obelix_chgnet_pilot_test.csv",
+      "sha256": "a9d1bf24e1b2669b7bb22c4c7bfc78811f09a00194c2fa4dce2f7d0f311dbf33"
+    },
+    {
+      "path": "data/processed/obelix_conductivity_clean.csv",
+      "sha256": "e2034f9f8c403fd7aafd088cb8274012d51b6ed55eef953cf88dcbd9e93dd903"
+    },
+    {
+      "path": "data/processed/obelix_mlp_cv_results.csv",
+      "sha256": "8a1dc2d1b3e863a644fa30a51a986b5c51e1920aa4aac3d56a77e1c0e85519e4"
+    },
+    {
+      "path": "data/processed/obelix_mlp_test_predictions.csv",
+      "sha256": "90546c2733772797d637d6cfca9b045dec6df8433f7a9262a0af9ceb2c241fd4"
+    },
+    {
+      "path": "data/processed/obelix_mp_structure_match_pairs.csv",
+      "sha256": "a4c1949c580cb721fcae7747f5a8ef04505adaf3d24f4fa6f83cce8fc0b46371"
+    },
+    {
+      "path": "data/processed/obelix_mp_structure_match_summary.csv",
+      "sha256": "3cc7a58f21c6ec367d26e90784c969ad2e08fc50736bdbac33ef93eb7dba3c40"
+    },
+    {
+      "path": "data/processed/obelix_mp_wide_match_pairs.csv",
+      "sha256": "322a18d6b7d20c76c3c16fcff04e3862a40ee837022e09563fc2cca890be827d"
+    },
+    {
+      "path": "data/processed/obelix_mp_wide_match_summary.csv",
+      "sha256": "7e8be702f74631da39f5c9140f6d897321c37600246a13d7667b1569830f311a"
+    },
+    {
+      "path": "data/processed/obelix_occupancy_sensitivity.csv",
+      "sha256": "376c39e17bfb6aed5173341cec59ee4d3e39902f611ff936f46168115d277603"
+    },
+    {
+      "path": "data/processed/obelix_occupancy_structural_features.csv",
+      "sha256": "d0c6b77ee27a7edf968f1fe2d687bd9ec2bbaa25ad243c29d41e76c2ba3d0db1"
+    },
+    {
+      "path": "data/processed/obelix_path_proxy_pilot_cv.csv",
+      "sha256": "6920dd72c23461239b2f06377a1cafa9fe86c48599df07bff520faf945db3124"
+    },
+    {
+      "path": "data/processed/obelix_path_proxy_pilot_summary.csv",
+      "sha256": "86df0064aaafd2e2445fa3dbb179644c20d8897d91ed7e7115375cbceae1471e"
+    },
+    {
+      "path": "data/processed/obelix_physics_head_train_cv.csv",
+      "sha256": "6bdca99a6828828bcf1c45a2a15dec67f05c5406ddd8b002367090b3a2950eaa"
+    },
+    {
+      "path": "data/processed/obelix_refinement_summary.csv",
+      "sha256": "6d9761c83eb756398891a11175ffdcd3217e606c2996722225f205f8d72b2829"
+    },
+    {
+      "path": "data/processed/obelix_refinement_train_cv.csv",
+      "sha256": "4db2be99d5755ba548727d5103237f10d17ca44610290e423a4bc7838feef161"
+    },
+    {
+      "path": "data/processed/obelix_retrospective_selection_audit.csv",
+      "sha256": "ac1b3ea29bd0ec640c3b4d7ff7ca106e6c32b6a620ae5ac2c9709175177052b7"
+    },
+    {
+      "path": "data/processed/obelix_structural_mlp_cv.csv",
+      "sha256": "a0d5c9dc7188b00830812ba59203d8e3c6e01f3904fa2641e8a1be497ee0e663"
+    },
+    {
+      "path": "data/processed/obelix_structural_mlp_group_audit.csv",
+      "sha256": "9a8a49ecb87e160c8f1c3607e86c421092645c0c1a105afc4a0a11d0faf556ca"
+    },
+    {
+      "path": "data/processed/obelix_structural_mlp_test.csv",
+      "sha256": "545750bb7d6454683b158ad10edd0d138d78d27951e6851940edb73f7c27f876"
+    },
+    {
+      "path": "data/processed/obelix_structure_manifest.csv",
+      "sha256": "da96aa04fd4e5513a78ace64329837ee314e938e1ac121dcfae8c65718adeb6b"
+    },
+    {
+      "path": "data/processed/obelix_train_li_network_proxy.csv",
+      "sha256": "6dab7e86f6a8a3ebb79ea07de37358def1f565ac081d315f76e21eff4ceab1e7"
+    },
+    {
+      "path": "data/processed/obelix_train_structural_eda.csv",
+      "sha256": "9734018e9848d0dce3a8e9b9cf765d7c569c797bd86a2c8675f78a36db695b92"
+    },
+    {
+      "path": "data/processed/obelix_two_branch_family_audit.csv",
+      "sha256": "17ede66fcd72e849f1339f584ab46b23da5773a3888e5949ff5f01ff8b051b01"
+    },
+    {
+      "path": "data/processed/obelix_two_branch_train_cv.csv",
+      "sha256": "6e65c21b9eefe74b8a2d18e8e3624440e8715e7554c6f80266d0ecc162c229dc"
+    },
+    {
+      "path": "data/processed/transport_dataset_registry.csv",
+      "sha256": "88d8371eb5a69354f546fda2335a3e15068ea4d9ed3d1f50cf8809c09f4937d4"
+    },
+    {
+      "path": "data/raw/caltech_ionic_conductivity_database.csv",
+      "sha256": "868c4bd793d7c31b929787dc69478691b27ced0440d19269075143c98ecd1545"
+    },
+    {
+      "path": "data/raw/computational_transport/UMA_NEB_energy.csv",
+      "sha256": "62bc02f3144516954bf73767a12b11f334e0152fca5961b488b46d9d231d2c59"
+    },
+    {
+      "path": "data/raw/computational_transport/figshare_32221506_metadata.json",
+      "sha256": "c26d675b01970dba58a2f454d97aaff9237fc8873367436ba15b7a7af584445d"
+    },
+    {
+      "path": "data/raw/computational_transport/umaneb_selected_paths/manifest.json",
+      "sha256": "60f280b18c130012ef12ae1c9f112def61d38360ddc172be1c56c146a0d4ac76"
+    },
+    {
+      "path": "data/raw/download_metadata.json",
+      "sha256": "85a3c80ea16322d44e14c4d3f1c3ccc45f69a631b45d8d646224c4fa8b8eee26"
+    },
+    {
+      "path": "data/raw/experimental_cathode_transport/zenodo_15537281_record_metadata.json",
+      "sha256": "65e3e242015ae157774508536ddd1897508d48661bbf01739a4592e31d89c338"
+    },
+    {
+      "path": "data/raw/experimental_cathode_transport/zenodo_15537281_ro-crate-metadata.json",
+      "sha256": "632ecbbb4c38d7ce7fd736f2cf0587d94fc585e5506a5c71ac22681c7c56c5f8"
+    },
+    {
+      "path": "data/raw/experimental_cathode_transport/zenodo_15537285_record_metadata.json",
+      "sha256": "0a9a552e9571ebf2074a1ba319acc802a9fa3530469b61c7e997b974b42bbbd2"
+    },
+    {
+      "path": "data/raw/experimental_cathode_transport/zenodo_15537285_ro-crate-metadata.json",
+      "sha256": "d448a91a02af0dcf1e55e047cd4b35ed676f9396d40a749b739a496484ad719d"
+    },
+    {
+      "path": "data/raw/mp_li_insertion_electrodes.json",
+      "sha256": "0587a26cce71b4dfed5647c73871a79909b4ff600656853382c8138c500f0d6f"
+    },
+    {
+      "path": "data/raw/mp_obelix_match_structures.json",
+      "sha256": "7358eb7a65b941b7c0ba36c16ef925ef7992a9ac5aef49b6a04280eaa4aca7c2"
+    },
+    {
+      "path": "data/raw/mp_obelix_wide_structures.json",
+      "sha256": "118825752a02896d1cd1b83b004f87b9dd34201d655985a21392a14eddb003d2"
+    },
+    {
+      "path": "data/raw/obelix_all.csv",
+      "sha256": "54f6265ef84d16a919d08c6815f14b0fd7465fa00090bee2511c16c042e57f3c"
+    },
+    {
+      "path": "data/raw/obelix_test.csv",
+      "sha256": "b2c266eb74e22f403743d52959bea7c43b1531a850994870a70dd909200e5297"
+    },
+    {
+      "path": "data/raw/obelix_train.csv",
+      "sha256": "01d87779862807e24bc45bb2c759852f892390b99f9340f13906c54805aa8776"
+    },
+    {
+      "path": "results/eda/Day1_Checkpoint2_Migration_Analysis.md",
+      "sha256": "ca6d2d0275d7a16c9e595f7ef2b1d578130346d00dbcabc8a390647ae97be6b2"
+    },
+    {
+      "path": "results/eda/Day1_Checkpoint3_Model_Readiness.md",
+      "sha256": "2f498b8009996b017ca85aba18f24096ea8b5a41b80ec87b664c19d0187301b7"
+    },
+    {
+      "path": "results/eda/checkpoint2_migration_analysis.py",
+      "sha256": "bcaf82a79617486ca640d3bf82559f8a22c211a97cc733d26de0bcc6993abb5c"
+    },
+    {
+      "path": "results/eda/checkpoint3_model_readiness.py",
+      "sha256": "086bb7115d3778521246b4829fa6c3d48f293d917bf4becef7215cbf7924a994"
+    },
+    {
+      "path": "results/ml/Day10_DFT_Data_Consolidation_and_Readiness.md",
+      "sha256": "fd1e13d1ca5dae05ec6a23c6c8ff7cd823e968a1924e97cab0ed31c0f02928b2"
+    },
+    {
+      "path": "results/ml/Day11_Comprehensive_DFT_Cathode_EDA.md",
+      "sha256": "ddb44b4624e7f4d25dc9bcecbca1face997c52f58d5f368cd219f74fe187627c"
+    },
+    {
+      "path": "results/ml/Day11_EDA_Report_Figure_Guide.md",
+      "sha256": "bc8c745b72a9c698540fbb4ba0db66164bce49bd9e1053eb253237d5c723d6ae"
+    },
+    {
+      "path": "results/ml/Day11_EDA_Report_Figure_Guide_v2.md",
+      "sha256": "4951d7b86b9f9eb8babf5ca16c19c71a7138a5d10f9a8890d8f6df1976b0a737"
+    },
+    {
+      "path": "results/ml/Day11_Figure_Layout_QA.md",
+      "sha256": "e0627cbdb1df053cb104bfb9e427affa4b311abc4f05dfe78643a212248b398c"
+    },
+    {
+      "path": "results/ml/Day12_XGBoost_Data_Readiness_Audit.md",
+      "sha256": "4407ca95620067b9ff9ac126a12b2a214859f7e341ad8e5abef646f908086e80"
+    },
+    {
+      "path": "results/ml/Day13_Endpoint_Structure_Descriptor_Engineering.md",
+      "sha256": "a078ae5e95085cbc7b2052519d9963fac29081bfcba218f17510f6e656f29c6e"
+    },
+    {
+      "path": "results/ml/Day14_Physics_Informed_XGBoost_Ablation.md",
+      "sha256": "af934a08ca1c4793ba6f584f49cadd1ceecd5cb2bac1ac0616f4db0e1c6f9651"
+    },
+    {
+      "path": "results/ml/Day15_DFT_Aligned_Ionic_Mobility_XGBoost.md",
+      "sha256": "7540afdceaa535635de05bb485553a752ebbd6ce6cf6aef09711b80bc48ab47d"
+    },
+    {
+      "path": "results/ml/Day3_Model_Diagnosis.md",
+      "sha256": "605cf4721dd26b0bc95c10e17ecf530cd3aa8e550519c92acbec96e1712fdfcf"
+    },
+    {
+      "path": "results/ml/Day4_LiTraj_Feature_Feasibility.md",
+      "sha256": "b4fa42e2103f7020117b96d30419aac46223a5777f268227140c68d9075349fb"
+    },
+    {
+      "path": "results/ml/Day5_Dataset_Expansion_and_Physics_Map.md",
+      "sha256": "1ae32a950287eadba31186559bc17faa179725c27542b499eb3ba628da81647a"
+    },
+    {
+      "path": "results/ml/Day6_Physics_Descriptor_Pilot.md",
+      "sha256": "50e22f434f984db2fe29ae1c4a54e45e4a969a92ce8da42dcf7a08d89b1bf8cd"
+    },
+    {
+      "path": "results/ml/Day7_Structural_Descriptor_Extraction.md",
+      "sha256": "b02331f401ad873cc6e52cf3ca487af6e224bec4c26d298bd5dd39bbefa1edf6"
+    },
+    {
+      "path": "results/ml/Day8_Descriptor_Integrity_and_Linkage_Audit.md",
+      "sha256": "04d9ce5c98c0e6e9501272a7b256e8d91402fc7de812997a884f19bff6ffe04e"
+    },
+    {
+      "path": "results/ml/Day9_DFT_Physics_Feature_Engineering.md",
+      "sha256": "d72298bd0ca41ce49d0b63379207ec51d0391f2b13f20b6ebb8d413c62f812ea"
+    },
+    {
+      "path": "results/ml/checkpoint10_integrity_linkage_audit.py",
+      "sha256": "2ac6b2c60c727030aef7b2d8d762081e1520417c407a527f7c11db371ba6d8ce"
+    },
+    {
+      "path": "results/ml/checkpoint11_dft_physics_feature_engineering.py",
+      "sha256": "a3b6e2f67defe1c221609cedb3ef1bd2b4d370c05a5496682d0baa382abf0cbc"
+    },
+    {
+      "path": "results/ml/checkpoint12_data_consolidation.py",
+      "sha256": "513de522e26d0e237fd585893efcab367dbb0c60947d6fc024acbef756083394"
+    },
+    {
+      "path": "results/ml/checkpoint13_comprehensive_eda.py",
+      "sha256": "6ad6124538a9cb53a594d7fc47c70d623aa69515dc28ac53687dc595ef871352"
+    },
+    {
+      "path": "results/ml/checkpoint13_report_figures.py",
+      "sha256": "f6571d64a2ea174f991dbb95b9e14d0ec7bf7cd3e4f332c182df893422f69dfe"
+    },
+    {
+      "path": "results/ml/checkpoint13_report_figures_v2.py",
+      "sha256": "9343da2d76e7b8aaafb6dfb916da006f322ff8a7d4fb89137bd603ee440b49f8"
+    },
+    {
+      "path": "results/ml/checkpoint14_xgboost_readiness_audit.py",
+      "sha256": "1876dbc2bcbdd30b1da48ee6cf241e93c58a2a571b116ce8481c02ed4c3c3bb5"
+    },
+    {
+      "path": "results/ml/checkpoint15_descriptor_collision_audit.csv",
+      "sha256": "75adf17e7cd297992f6d7fde97316a7c0af71c0254da11975b0ea870fb8565f5"
+    },
+    {
+      "path": "results/ml/checkpoint15_endpoint_descriptor_dataset_v1.csv",
+      "sha256": "00d0328826a5697b665e62effe556fdb58f8bf7970bae9d13391d9e307d0537d"
+    },
+    {
+      "path": "results/ml/checkpoint15_endpoint_descriptor_engineering.py",
+      "sha256": "2514683984b7493288e78128d4e3617b0f9268174c50b02a3db40f231e2cbec1"
+    },
+    {
+      "path": "results/ml/checkpoint15_endpoint_descriptor_registry_v2.csv",
+      "sha256": "53993a7bc3141a6b9c5506b99bcc3fb7ea9779d33b279783e2badb6709be88dd"
+    },
+    {
+      "path": "results/ml/checkpoint15_endpoint_structure_integrity_audit.csv",
+      "sha256": "abd96ef482322a510df040cad5e8ca2a2061c22734023cad44e5eed7c02b9513"
+    },
+    {
+      "path": "results/ml/checkpoint15_feature_availability_matrix.csv",
+      "sha256": "553fea2cdbf460f39a15ab949459e6872bacc84eed59958fb06108f937b62429"
+    },
+    {
+      "path": "results/ml/checkpoint15_population_manifest.csv",
+      "sha256": "9dc2c466df955ecef26a8e6691a1f23ba8841099ec90fa58125356e0314c012c"
+    },
+    {
+      "path": "results/ml/checkpoint15_record_role_review_v2.csv",
+      "sha256": "87ebc427f3ad1251e0123cffb25ec00e6b93677cb818fafe0824542438b5ece4"
+    },
+    {
+      "path": "results/ml/checkpoint15_source_correction_audit.csv",
+      "sha256": "0eb96bbd69d57e81b5f094eb54a77adbfdcd8feffe01f7f882fbea16833993a8"
+    },
+    {
+      "path": "results/ml/checkpoint15_source_paper_review_v2.csv",
+      "sha256": "53ecb2ee2223b76e4c22010a95c95b6c1d7323398819e2a101283dd055f86e89"
+    },
+    {
+      "path": "results/ml/checkpoint16_descriptor_taxonomy_v3.csv",
+      "sha256": "25bebf2756a2bc90eb635146601723c4d1adede7c5d6e4cbf0cfbfffc17febae"
+    },
+    {
+      "path": "results/ml/checkpoint16_feature_set_manifest.csv",
+      "sha256": "4d81009f2d62a6fc0606a29c7058006a640a3e5c3b640ecba8de24f6b865d6b1"
+    },
+    {
+      "path": "results/ml/checkpoint16_group_error_summary.csv",
+      "sha256": "ebc3c4f21c8d23f33cb87b0c2a2be597f739232e0982928f9bb76f028642d2d6"
+    },
+    {
+      "path": "results/ml/checkpoint16_grouped_ablation_results.csv",
+      "sha256": "bd9d17c0c20fdf93b9e1eff9f40f7bb9b2e5aca106a4caa62075e4320ac7e334"
+    },
+    {
+      "path": "results/ml/checkpoint16_hop_sensitivity.csv",
+      "sha256": "5f761cc04a0687f6908f03cf80327f04da694c38591911e41ef978b73250fa2d"
+    },
+    {
+      "path": "results/ml/checkpoint16_oof_predictions.csv",
+      "sha256": "07f0930a82396b83cbb9d2e5a5c5d6b4c32155beac9f3f3b456b8350d490db79"
+    },
+    {
+      "path": "results/ml/checkpoint16_physics_informed_xgboost_ablation.py",
+      "sha256": "b076ad2c6da6d39f513d063aee7a6f4ec5ab66e467006097839e07b919fc2527"
+    },
+    {
+      "path": "results/ml/checkpoint16_population_fold_manifest.csv",
+      "sha256": "657fbfbc315dccb63d980841822c609e881d0ee5505b78c1fcbcb9415c39e747"
+    },
+    {
+      "path": "results/ml/checkpoint16_population_sensitivity.csv",
+      "sha256": "f56a8ca9a09fd1861265be97847f395b96144d0767186ddd7fbfceaac61d2045"
+    },
+    {
+      "path": "results/ml/checkpoint16_run_manifest.json",
+      "sha256": "22daaa85eb441f7a2522711396b43138fd9728f0aed837071cfab8f9cdcea573"
+    },
+    {
+      "path": "results/ml/checkpoint4_cross_validated_predictions.csv",
+      "sha256": "53674f5f38360b65c37420b4f450fb817b68a53380ac90e2221e4ece26b774c0"
+    },
+    {
+      "path": "results/ml/checkpoint4_xgboost_baseline.py",
+      "sha256": "cd874d7362f01c67a5792a428f314faa0bacfd87e779deccad03b705d3812b49"
+    },
+    {
+      "path": "results/ml/checkpoint6_litraj_feature_audit.py",
+      "sha256": "4f8f8bd46d1aa95a11d704e435d711d2e59cfae9320eb489d802adb21942ccee"
+    },
+    {
+      "path": "results/ml/checkpoint8_physics_descriptor_pilot.py",
+      "sha256": "5ac48b647ed101c76e47ac922e266251ce1e9dd936620f35a50129336f4d838d"
+    },
+    {
+      "path": "results/ml/checkpoint9_structural_descriptor_extraction.py",
+      "sha256": "bfcd5983725b7b1eea151507a237b6e7a962c07507e3d1e02bccce6d2c435993"
+    },
+    {
+      "path": "results/ml/dft_cathode_data_quality_audit_v1.csv",
+      "sha256": "609e4ea73476e378c0ed4bcac7dc3b0e8321dd913099f12ac0ea6fb0349f5a18"
+    },
+    {
+      "path": "results/ml/dft_cathode_feature_registry_v1.csv",
+      "sha256": "3300f37c6cde352f337ceeb2072eb48436ff95807dab7a53cfb1b4e9116715a0"
+    },
+    {
+      "path": "results/ml/dft_cathode_group_manifest_v1.csv",
+      "sha256": "f844b01c7172f38a073a62918c2e43218890613f778b6b387440eee077d4753e"
+    },
+    {
+      "path": "results/ml/dft_cathode_modeling_dataset_v1.csv",
+      "sha256": "b8d18afc5f93fef63e3a8c4d74e1f42146390421c6c46c4d1e58d1a74ff936cc"
+    },
+    {
+      "path": "results/ml/dft_cathode_path_manifest_v1.csv",
+      "sha256": "ed616f93f0677e50834fe54e7311ed337e65f56eadf76b159cee5d4f1120ff71"
+    },
+    {
+      "path": "results/ml/dft_cathode_path_physics_descriptors.csv",
+      "sha256": "03f01e5c3c21593fb12fd155fa29a166ecd4143324a4f17a9345f2a50b18e7c6"
+    },
+    {
+      "path": "results/ml/dft_cathode_structure_recovery_status_v1.csv",
+      "sha256": "b5e8a3ccb88c58c6eca00be72eead72ee4fd9ab1e0c955d9954e1b7e58beccfb"
+    },
+    {
+      "path": "results/ml/dft_descriptor_provenance_registry.csv",
+      "sha256": "4376f48546fc07eb1e473f4f37fa1ef95116be466f06810498a3e8141c037644"
+    },
+    {
+      "path": "results/ml/dft_feature_leakage_classification.csv",
+      "sha256": "f8637af0779a544754b7a1778390fdb15e006a7817f9a99e00968c66c451f6e5"
+    },
+    {
+      "path": "results/ml/dft_group_feature_coverage.csv",
+      "sha256": "fd23ef7d7ada0a328fd135934f8db411727604fc6392d6131e94c5da72bbfbbb"
+    },
+    {
+      "path": "results/ml/eda_feature_correlations.csv",
+      "sha256": "b1a9276b5741b65b89b8634177ccae92940a487b69dd8826e958368e4bc58196"
+    },
+    {
+      "path": "results/ml/eda_feature_statistics.csv",
+      "sha256": "d38b9cc3c78ef33e73b17bbcf8c5461d5b3637f6bfb0d1cdd784598e95f13311"
+    },
+    {
+      "path": "results/ml/eda_feature_target_associations.csv",
+      "sha256": "b34bf31876a63414cb939cdef42dba6e549b32dcedcaa6c5b75c34ee30f9e1eb"
+    },
+    {
+      "path": "results/ml/eda_group_feature_summary.csv",
+      "sha256": "73858a6d669921d35c4b522475645e41c18e77c4049594c64c02d7563964f7a5"
+    },
+    {
+      "path": "results/ml/eda_group_feature_target_associations.csv",
+      "sha256": "9f896c8347b8f2bd8a91c373b44f530eeb138c6591d6f2b29871ed0957233f2e"
+    },
+    {
+      "path": "results/ml/eda_group_statistics.csv",
+      "sha256": "329755ef67039abe012ce5c5398725eaf936a8636d6d0656f54b4e95ab82a8be"
+    },
+    {
+      "path": "results/ml/eda_outlier_sensitivity.csv",
+      "sha256": "883651ac650314865b5fe6a46de4529c9145d3cb3809c6d2b772dced9149cf5b"
+    },
+    {
+      "path": "results/ml/eda_physical_hypotheses.csv",
+      "sha256": "06d9c30f815861ad0c5fb18b3a6345bb3cb9586bb210a7e9bdc14e3151e48bb3"
+    },
+    {
+      "path": "results/ml/eda_target_statistics.csv",
+      "sha256": "6769f3d288eb5891e4ad2c632afd8c12f815edc836ad7fc09f76b6082a13779c"
+    },
+    {
+      "path": "results/ml/figure_manifest.csv",
+      "sha256": "8d41b9456b860b4084f7f13cd5894d895a47c14618474ffc1bf135a64ab9ee6f"
+    },
+    {
+      "path": "results/ml/figure_manifest_v2.csv",
+      "sha256": "6833ed53374b15e4694a0fc9133808c5162cbda9e730ec3dea290217de75bcc1"
+    },
+    {
+      "path": "results/ml/physics_descriptor_pilot.csv",
+      "sha256": "fee0e5847559b7623a29f86715894c615813b0d7c3e9fbf35097b63a9a5d12a9"
+    },
+    {
+      "path": "results/ml/physics_descriptor_pilot_v2.csv",
+      "sha256": "2c554050df5377fe3d5ca28630c938b62355356ba6308b0772a8937bdb0dc60c"
+    },
+    {
+      "path": "results/ml/uma_dft_path_crosswalk.csv",
+      "sha256": "e9cbe8f1ec88edbe0297c03ef22413417779279f0edeab644826f626b03b8b78"
+    },
+    {
+      "path": "results/ml/xgboost_dft_protocol_audit.csv",
+      "sha256": "bc959e216f4d005b5c821f0a0acfe3e023b7cfe5ac47f934498ba881c02ffc15"
+    },
+    {
+      "path": "results/ml/xgboost_feature_collision_audit.csv",
+      "sha256": "94f03f4cc252960ec9cbd3af6e4806c4ce2f262b3dca5142d7d608555d44075a"
+    },
+    {
+      "path": "results/ml/xgboost_feature_readiness.csv",
+      "sha256": "4879e49ff7f17ebf6df2b10593607f5336ccf1f7ea7ed4bbab1f5d2df1364c52"
+    },
+    {
+      "path": "results/ml/xgboost_group_coverage.csv",
+      "sha256": "a680099ecb31a281cf3c67d60fcfa24638df4a777c3a572f469bc293c04b7dea"
+    },
+    {
+      "path": "results/ml/xgboost_record_role_review.csv",
+      "sha256": "1118079fe2f23e8baa3a2fb65164ab630c215344fcfb5616d602fe121b862081"
+    },
+    {
+      "path": "results/ml/xgboost_source_paper_review.csv",
+      "sha256": "466ce4b15f7377533be23e95e98f980059a5a72d6886ca04bb7d03c61ecabed9"
+    },
+    {
+      "path": "results/ml/xgboost_source_structure_recovery_audit.csv",
+      "sha256": "16d92309f61302b2f57ffc68c2f250b5c589f3f5ab231946bf8365d4540b1a26"
+    }
+  ]
+}

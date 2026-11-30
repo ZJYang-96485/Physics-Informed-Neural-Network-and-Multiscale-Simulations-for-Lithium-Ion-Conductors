@@ -1,0 +1,11 @@
+# Project reference index
+
+`references_master.csv` is the deduplicated repository-wide index. It includes notebook markdown and code, reports, scripts, CSV source DOI/URL fields and JSON metadata. `scan_manifest.json` records the exact scan scope and file hashes. Environments, secrets, binary archives and generated Checkpoint 17 tables are excluded. Each occurrence is retained by file/cell location; first checkpoint is inferred only when explicit, otherwise marked historical/unknown. This does not establish chronological introduction from Git history.
+
+`metadata_cache.json` records Crossref/DataCite responses for bibliographic fields only. DOI registration is not scientific claim verification. `reference_audit.csv` preserves unresolved metadata, malformed identifiers, URL-only records and unchecked links as pending; these must not be represented as verified. `references.bib` includes only metadata-verified DOI records. Research articles, repositories and dataset releases remain separate records. An unresolved URL may be a documentation link rather than a scientific publication.
+
+`citation_evidence_matrix.csv` contains the physical and methodological claims used in Checkpoint 17, with exact sections where reviewed and explicit derivations/project choices. Historical claims are indexed but not silently revalidated. `source_dataset_registry.csv` covers local source tables and known computational archives, keeping DFT, MLIP, BVSE and experimental targets distinct. Missing version/license/measurement conditions stay pending.
+
+Metadata corrections: Van der Ven's Chem. Rev. article is issue-year 2020, not the DOI's 2019 suffix. Sotoudeh's review was first online in 2023 and published in volume 14 (2024). Vineyard uses a product of ordinary mode frequencies; angular-frequency products require 1/(2 pi). Carvalho Eq. 5 uses tracer diffusion and must be corrected for correlations before identifying charge mobility. Carvalho Table 1 silver-conductor values are method benchmarks only.
+
+Reproduce: `.venv/bin/python references/checkpoint17_reference_audit.py --fetch` with network access, or omit `--fetch` to use cached records. Then run the Checkpoint 17 builder and execute its notebook. No historical file is rewritten.

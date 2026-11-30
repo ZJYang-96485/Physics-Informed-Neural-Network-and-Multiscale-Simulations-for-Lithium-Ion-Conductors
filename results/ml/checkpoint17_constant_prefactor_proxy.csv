@@ -1,0 +1,16 @@
+benchmark,temperature_K,assumed_prefactor_s,barrier_eV,jump_distance_A,total_jump_rate_s,D_jump_cm2_s,proxy_mu_cm2_Vs,target_type,primary_training_eligible
+synthetic_0p5eV_3A_isotropic_walk,250,1000000000000.0,0.5,3,83.26138471369987,1.2489207707054978e-14,5.797249486412897e-13,constant_prefactor_uncorrelated_jump_proxy,False
+synthetic_0p5eV_3A_isotropic_walk,250,10000000000000.0,0.5,3,832.6138471369986,1.2489207707054977e-13,5.797249486412897e-12,constant_prefactor_uncorrelated_jump_proxy,False
+synthetic_0p5eV_3A_isotropic_walk,250,100000000000000.0,0.5,3,8326.138471369986,1.2489207707054977e-12,5.797249486412897e-11,constant_prefactor_uncorrelated_jump_proxy,False
+synthetic_0p5eV_3A_isotropic_walk,300,1000000000000.0,0.5,3,3984.4620166356176,5.976693024953425e-13,2.3118880838338e-11,constant_prefactor_uncorrelated_jump_proxy,False
+synthetic_0p5eV_3A_isotropic_walk,300,10000000000000.0,0.5,3,39844.62016635617,5.976693024953425e-12,2.3118880838337998e-10,constant_prefactor_uncorrelated_jump_proxy,False
+synthetic_0p5eV_3A_isotropic_walk,300,100000000000000.0,0.5,3,398446.20166356175,5.976693024953426e-11,2.3118880838338003e-09,constant_prefactor_uncorrelated_jump_proxy,False
+synthetic_0p5eV_3A_isotropic_walk,400,1000000000000.0,0.5,3,501507.3107231058,7.522609660846585e-11,2.1824065032660476e-09,constant_prefactor_uncorrelated_jump_proxy,False
+synthetic_0p5eV_3A_isotropic_walk,400,10000000000000.0,0.5,3,5015073.107231058,7.522609660846586e-10,2.182406503266048e-08,constant_prefactor_uncorrelated_jump_proxy,False
+synthetic_0p5eV_3A_isotropic_walk,400,100000000000000.0,0.5,3,50150731.07231058,7.522609660846586e-09,2.182406503266048e-07,constant_prefactor_uncorrelated_jump_proxy,False
+synthetic_0p5eV_3A_isotropic_walk,500,1000000000000.0,0.5,3,9124767.652587097,1.3687151478880645e-09,3.176655947381429e-08,constant_prefactor_uncorrelated_jump_proxy,False
+synthetic_0p5eV_3A_isotropic_walk,500,10000000000000.0,0.5,3,91247676.52587098,1.3687151478880645e-08,3.176655947381429e-07,constant_prefactor_uncorrelated_jump_proxy,False
+synthetic_0p5eV_3A_isotropic_walk,500,100000000000000.0,0.5,3,912476765.2587098,1.3687151478880644e-07,3.1766559473814287e-06,constant_prefactor_uncorrelated_jump_proxy,False
+synthetic_0p5eV_3A_isotropic_walk,600,1000000000000.0,0.5,3,63122595.13546333,9.468389270319497e-09,1.8312682478218825e-07,constant_prefactor_uncorrelated_jump_proxy,False
+synthetic_0p5eV_3A_isotropic_walk,600,10000000000000.0,0.5,3,631225951.3546332,9.468389270319497e-08,1.8312682478218825e-06,constant_prefactor_uncorrelated_jump_proxy,False
+synthetic_0p5eV_3A_isotropic_walk,600,100000000000000.0,0.5,3,6312259513.546332,9.468389270319496e-07,1.8312682478218823e-05,constant_prefactor_uncorrelated_jump_proxy,False

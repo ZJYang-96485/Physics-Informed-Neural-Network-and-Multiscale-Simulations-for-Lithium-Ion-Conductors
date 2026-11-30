@@ -1,0 +1,19 @@
+claim_or_equation,supporting_reference,exact_location,direct_support,usage,verification_status
+v_drift=mu E; sigma=n|q|mu,Carvalho2022,Introduction; Results/Electric field response,direct,"notebook 2,24",source_content_reviewed; bibliographic status in master
+mu=|q|D_charge/(kBT); distinguish tracer estimate,Carvalho2022,"Tracer diffusion, Eqs. (3)-(5), Table 2",direct with collective generalization in VanDerVen2001,"notebook 2,11",source_content_reviewed; bibliographic status in master
+D_charge tensor = <sum_i dr_i outer sum_j dr_j>/(2Nt),VanDerVen2001,"Section II.A Eqs. (3)-(6), p.184307-2; tensor generalization","direct scalar plus tensor derivation; paper calls collective coefficient D_J, unlike project uncorrelated D_J proxy","notebook 2,11",source_content_reviewed; bibliographic status in master
+Haven ratio D_star/D_charge,Carvalho2022,"Tracer diffusion, paragraph after Eq. (5); Table 2",direct,"notebook 2,11",source_content_reviewed; bibliographic status in master
+TST rate nu exp(-E/kBT),VanDerVen2001,"Section I Eq. (1), p.184307-1; Section II.B",direct,notebook 9,source_content_reviewed; bibliographic status in master
+Vineyard ratio stable modes; one unstable saddle mode excluded,Vineyard1957,Abstract; harmonic frequency-factor derivation,direct,notebook 9,source_content_reviewed; bibliographic status in master
+"1/(2pi) belongs to angular-frequency products, not Hz products",Vineyard1957,Abstract product ratio; f=omega/(2pi) unit conversion,unit-convention derivation; Koettgen abstract confirms Vineyard/Eyring equivalence,notebook 9,source_content_reviewed; bibliographic status in master
+KRA symmetric; forward-reverse difference equals final-initial energy,VanDerVen2001,"Section II.C Eq. (14), p.184307-4",direct plus algebra,notebook 10,source_content_reviewed; bibliographic status in master
+rate ratio exp(-deltaG/kBT); compatible state partition functions needed,VanDerVen2001,Configuration-dependent transition rates and detailed balance,direct,notebook 10,source_content_reviewed; bibliographic status in master
+"Gillespie dt=-ln(u)/sum rates, weighted event choice",Gillespie1977,"Section III, Eqs. (21a)-(21b), algorithm Steps 1-3",direct,notebook 11,source_content_reviewed; bibliographic status in master
+"LiTraj PBE nonspin, no Hubbard U",Dembitskiy2025,p.4 protocol discussion; Methods DFT pp.8-9,direct,notebook 3,source_content_reviewed; bibliographic status in master
+LiTraj 520 eV Gamma PAW; 0.1 eV/A; random DFT edge subset,Dembitskiy2025,Methods DFT calculations and Sampling Li-ion migration hops pp.8-9,direct,"notebook 3,8",source_content_reviewed; bibliographic status in master
+Collective mobility cannot be recovered from one minimum barrier,VanDerVen2001,Configurational disorder and kinetic Monte Carlo transport formalism,physical inference from full-network theory,report,source_content_reviewed; bibliographic status in master
+AgI 450 K calculated mobility 6.34e-4 cm2/Vs,Carvalho2022,Table 1 (NEMD calculated column),"direct method benchmark, not cathode validation",notebook 24,source_content_reviewed; bibliographic status in master
+XGBoost tree boosting,ChenGuestrin2016,Author arXiv abstract; detailed regularized-objective sections require fulltext review,direct abstract support; detailed objective pending,notebook 18,source_content_reviewed; bibliographic status in master
+Family-grouped validation avoids dependence leakage,Roberts2017,Publisher Abstract and The problem of structured data,methodological support,notebook 21,source_content_reviewed; bibliographic status in master
+Shapley additive feature contributions,Lundberg2017,arXiv v2 Abstract; additive feature importance framework,direct methodological support,notebook 22,source_content_reviewed; bibliographic status in master
+10/20/30 family training thresholds,project_rule,Checkpoint17 instructions section 13.3,"project planning choice, not literature guarantee",notebook 19,project_policy

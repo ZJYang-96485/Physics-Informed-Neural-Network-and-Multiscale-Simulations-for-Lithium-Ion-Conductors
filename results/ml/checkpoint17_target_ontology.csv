@@ -1,0 +1,8 @@
+quantity,definition,units,role,citekey
+D_star,single-ion tracer MSD / (2Nt) tensor,cm2/s,secondary,Carvalho2022
+D_sigma,total ion displacement outer product / (2Nt) tensor,cm2/s,primary intermediate,VanDerVen2001
+D_chem,chemical diffusion under concentration gradient; includes thermodynamic factor,cm2/s,external only,VanDerVen2020
+D_J,uncorrelated jump-rate displacement sum /2,cm2/s,proxy only,VanDerVen2001
+mu_charge,abs(q) D_sigma/(kB T); isotropic trace/3,cm2/(V s),primary log10 target,Carvalho2022
+sigma_ion,n abs(q) mu_charge,S/cm,derived with explicit carrier density,Carvalho2022
+Haven_ratio,D_star / D_sigma,dimensionless,correlation diagnostic,Carvalho2022

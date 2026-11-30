@@ -1,0 +1,14 @@
+gate,status,evidence
+homogeneous_DFT_protocol,conditional,Reported PBE/nonspin/520 eV/Gamma; exact PAW/version and convergence studies incomplete
+exact_endpoint_structures,pass,"All 1681 trajectories parsed; 867 MP IDs, not certified families"
+verified_cathode_phases,blocked,"Cathode role, parent-phase matching, SOC reference not certified"
+complete_migration_networks,blocked,DFT edges randomly subsampled; no demonstrated symmetry-complete rate graph
+attempt_frequencies,blocked,No stable/saddle phonon spectra or Vineyard rates
+detailed_balance,blocked_for_materials,Analytical module tested; no complete material free-energy/rate network
+finite_SOC_configurations,blocked,One vacancy endpoint is not a controlled finite-SOC configuration ensemble
+collective_mobility_targets,blocked,Zero accepted labels; no DFT-network KMC performed
+pretarget_features,conditional,Representative stable DFT endpoint geometry available; complete site/network/SOC features pending
+independent_labeled_families,blocked,Zero labeled families; 867 MP IDs cannot be counted as mobility training examples
+model_comparison,blocked,Executable median/Ridge/XGBoost functions; no valid target for training
+external_mobility_validation,blocked,"Ag benchmark is method-only; GITT is chemical diffusion, not charge mobility"
+reference_coverage,conditional,All extracted references indexed; unresolved metadata/claims explicitly pending
