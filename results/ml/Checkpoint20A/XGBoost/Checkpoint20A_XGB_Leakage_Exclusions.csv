@@ -1,0 +1,6 @@
+field,classification,predictive_eligible,reason
+migration_barrier_eV / forward_barrier_eV / reverse_barrier_eV,target,False,Only supervised labels; never a descriptor.
+highest_energy_image_index / intermediate DFT image geometry,post_target,False,Requires completed target pathway.
+endpoint_energy_difference_eV,post_target_energy,False,Derived from target calculation energies; not geometric endpoint difference.
+source_record_id / source_paper / framework / global_component,metadata_for_grouping,False,Split/provenance only.
+UMA / FP / BVSE / experimental transport labels,different_fidelity_or_target,False,Not merged into the DFT feature matrix.

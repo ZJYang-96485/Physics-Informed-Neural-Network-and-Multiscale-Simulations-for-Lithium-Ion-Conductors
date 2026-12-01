@@ -1,0 +1,34 @@
+{
+  "status": "PREPARED_FOR_NEXT_CONTROLLED_TRAINING_WITH_DATA_GATES",
+  "decision": "D: independent verified data required before improvement can be claimed",
+  "current_CP19_unchanged": true,
+  "preserved_project_inputs": 1319,
+  "preexisting_CP19_bundle_difference": [
+    "XGBoost_Appendix.ipynb"
+  ],
+  "tests_passed": 14,
+  "fresh_notebook_execution": true,
+  "new_model_fits": 0,
+  "new_hyperparameter_selection_runs": 0,
+  "endpoint_paths": 71,
+  "primary_cathode_paths": 61,
+  "primary_connected_groups": 10,
+  "registered_predictor_candidates": 35,
+  "planned_recipes": 10,
+  "planned_feature_blocks": 9,
+  "staged_source_path_records": 773,
+  "new_DFT_reference_paths": 154,
+  "new_pooled_training_paths_admitted": 0,
+  "original_barrier_labels_changed": 0,
+  "broad_scope_mover_gate_passes": 468,
+  "broad_feature_generation_executed": false,
+  "current_scope": "Preparation plus user-authorized, source-separated database expansion; no new model comparisons.",
+  "limitations": [
+    "No measured XGBoost2 improvement.",
+    "Detailed DFT protocol and target-direction alignment incomplete.",
+    "New154 source roles, orientation and duplicate/path correspondence require review.",
+    "Published neural performance is a literature reference; matched grouped project benchmark pending."
+  ],
+  "finished_UTC": "2026-12-01T04:58:06.481487+00:00",
+  "no_commit_push": true
+}

@@ -1,0 +1,13 @@
+validation_protocol,model_id,mobile_ion,paths,groups,mae_eV,bias_eV,interpretation
+LOGO,M0,Li,28,4,0.23232142857142854,-0.023892857142857105,"Ion, source and chemistry are confounded."
+LOGO,M0,Na,33,7,0.34422727272727277,0.19510606060606056,"Ion, source and chemistry are confounded."
+LOGO,M9,Li,28,4,0.2665660104921886,-0.11572492734023501,"Ion, source and chemistry are confounded."
+LOGO,M9,Na,33,7,0.3183911628361904,0.11294658525784808,"Ion, source and chemistry are confounded."
+LOGO,XGB_nested_selection,Li,28,4,0.2481817507403237,-0.07812482517106191,"Ion, source and chemistry are confounded."
+LOGO,XGB_nested_selection,Na,33,7,0.33452717028964646,0.12739259093458,"Ion, source and chemistry are confounded."
+threefold,M0,Li,28,4,0.2116964285714285,0.004589285714285728,"Ion, source and chemistry are confounded."
+threefold,M0,Na,33,7,0.34872727272727266,0.194,"Ion, source and chemistry are confounded."
+threefold,M9,Li,28,4,0.24463742442641934,-0.09678262338468005,"Ion, source and chemistry are confounded."
+threefold,M9,Na,33,7,0.3136490351070057,0.08902836747602982,"Ion, source and chemistry are confounded."
+threefold,XGB_nested_selection,Li,28,4,0.22393713943447377,-0.07864348243815557,"Ion, source and chemistry are confounded."
+threefold,XGB_nested_selection,Na,33,7,0.33655976544004496,0.10606559296810265,"Ion, source and chemistry are confounded."

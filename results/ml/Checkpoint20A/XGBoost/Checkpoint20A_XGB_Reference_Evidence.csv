@@ -1,0 +1,10 @@
+reference,URL,reviewed_evidence,scope_limit
+XGBoostAPI,https://xgboost.readthedocs.io/en/stable/parameter.html,official parameter definitions; installed zero-update API validation,"Current page3.4.2, installed3.4.1; objective and deprecation claims checked locally."
+InteractionConstraints,https://xgboost.readthedocs.io/en/stable/tutorials/feature_interaction_constraint.html,disjoint named feature groups,Restrictions encode a hypothesis; no guaranteed benefit.
+GaussianProcess,https://scikit-learn.org/stable/modules/gaussian_process.html,"fixed kernel, optimizerNone, conditional SD",Official1.9.1 docs; installed1.9.0 constructor checked.
+Devi2022,https://doi.org/10.1038/s41524-022-00837-0,abstract / Migration barriers section,"Primary indexed publisher text supports protocol sensitivity, no universal correction."
+Devi2026,https://doi.org/10.1038/s41524-026-01972-8,dataset and validation scope; inherited verified CP19 reference,Literature neural baseline; unaligned validation scores are not project performance.
+FPDeErr2026,https://arxiv.org/abs/2609.05714,author benchmark and deposited DFT reference,154 active paths; source-specific target/endpoint integrity checked directly.
+FPDeErrData,https://github.com/mogroupumd/FP-DeErr/blob/main/Ion_migration_NEB/data/README.md,file checksum/schema/endpoint separation,Compressed SHAe211dc4a… matched; repo archive and Figshare metadata blocks differ.
+DFT154Deposit,https://doi.org/10.6084/m9.figshare.33332610,author README links this DFT-only deposit,Repository copy acquired; archival license details not independently inspected.
+DeviDataset,https://doi.org/10.1038/s41597-025-06196-x,original literature source,Existing619-row local release retained; paper621 discrepancy not silently repaired.

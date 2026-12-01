@@ -1,0 +1,22 @@
+{
+  "version": "DFT_path_registry_v2_staging",
+  "source_path_records": 773,
+  "old_source": 619,
+  "new_DFT_reference_paths": 154,
+  "new_training_records_claimed": 0,
+  "independent_new_frameworks_claimed": 0,
+  "new_images_verified": 1078,
+  "new_source_ions": {
+    "Li": 109,
+    "Na": 45
+  },
+  "unresolved_source_orientation": 2,
+  "composition_overlap_paths": 2,
+  "potential_structure_overlap_paths": 1,
+  "source_formula_discrepancies": 0,
+  "barrier_labels_modified": 0,
+  "no_fidelity_merge": true,
+  "new_estimator_fits": 0,
+  "interpretation": "773 provenance-separated source records before cross-source de-duplication, role review and target harmonization; not 773 independent training samples.",
+  "intermediate_image_use": "Only label/integrity extraction. New-source predictive endpoint descriptors are deliberately not produced from finalized target-path images."
+}

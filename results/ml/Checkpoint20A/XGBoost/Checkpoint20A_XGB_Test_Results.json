@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "tests": 14,
+  "failures": 0,
+  "errors": 0,
+  "new_estimator_fit_calls": 0,
+  "representative_invariance": "Six real records, rotation and unimodular basis, 23 new descriptors; includes tied-image and strained-cell cases.",
+  "source_sha256": {
+    "checkpoint20a_prepare_broad_features.py": "73067c8ad83824a3d129dc4dc344a6236c1cb7c28fd3053ffd1d219f4fdffb85",
+    "checkpoint20a_features.py": "a7baf527172ec80ad9c1fa73635f477dce1a1bf932a3a639121b7047910fb64d",
+    "checkpoint20a_preflight.py": "8ef4974d3a0a8a25b5815a9fe3fb6fb2ece25bfdb51251ce7199d92b85e9db31",
+    "checkpoint20a_tests.py": "4fa8d250e57005a0dfbba9508f7d09be52e657df0bef5cd91bcb99b9292497fd",
+    "checkpoint20a_acquire_reference.py": "7d2f98f304926c063136eba7984e6d843c8edd22b53cd435cc82c7c4a6ac7b00",
+    "checkpoint20a_write_protocol.py": "459b7859e98248d0499ba338090351846ca045ae45daaa394e025ecea34c06b3",
+    "checkpoint20a_execute_notebook.py": "2c435987adf77dcf10c9f542c597efa8f72d120786bd6bac242d46803a8076f2",
+    "checkpoint20a_prepare.py": "4d50622b11b3c1872d23406879c6cbaae6830a7b58e91c3dccf6d982a502eaa2",
+    "checkpoint20a_training.py": "18caf0f4643a5863f732736702a8bf5415622bd2ff075a6452d34da3a6fc8b8f",
+    "checkpoint20a_documentation.py": "f8a870e99de8c8bf8b5f193b171ea434331c395c2611deaef2ef85ceaf49dd58",
+    "checkpoint20a_curate_database.py": "f8f2820b9f456dde63c85013de4363c60ce5b3354ca7d698a365e2e84f40e1be",
+    "checkpoint20a_verify.py": "29c4acadead9b8931bb1ef159be3db7e68334be853b426c227f70d743987d7a2"
+  }
+}

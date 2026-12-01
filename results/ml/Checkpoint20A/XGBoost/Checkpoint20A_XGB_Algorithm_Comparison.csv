@@ -1,0 +1,48 @@
+model_id,task,validation,status,feature_block,mae_eV,group_balanced_mae_eV,rmse_eV,r2,new_model_fits
+CP19_historical_M0,Cathode,LOGO,existing_saved_result_recomputed,historical CP19 configuration; see model ID,0.292860655737705,0.2670116666666667,0.4149299022371029,-0.0981271143929987,0
+CP19_historical_M9,Cathode,LOGO,existing_saved_result_recomputed,historical CP19 configuration; see model ID,0.2946025683176322,0.270545809053878,0.3998453299160379,-0.019734713099218,0
+CP19_historical_Ridge_M2,Cathode,LOGO,existing_saved_result_recomputed,historical CP19 configuration; see model ID,0.3223833969730703,0.3092666104026732,0.4714216629999033,-0.4174972295133758,0
+CP19_historical_XGB_nested_selection,Cathode,LOGO,existing_saved_result_recomputed,historical CP19 configuration; see model ID,0.2948932072178262,0.2698626681310435,0.4036287816547215,-0.039124062385218,0
+CP19_historical_M0,Cathode,threefold,existing_saved_result_recomputed,historical CP19 configuration; see model ID,0.285827868852459,0.2607116666666666,0.4147133465854041,-0.0969811686553059,0
+CP19_historical_M9,Cathode,threefold,existing_saved_result_recomputed,historical CP19 configuration; see model ID,0.2819715744667366,0.2538810597017407,0.3914855878930036,0.0224596229490475,0
+CP19_historical_Ridge_M2,Cathode,threefold,existing_saved_result_recomputed,historical CP19 configuration; see model ID,0.3233545968880321,0.2937903513699141,0.4705543933527625,-0.4122865164512976,0
+CP19_historical_XGB_nested_selection,Cathode,threefold,existing_saved_result_recomputed,historical CP19 configuration; see model ID,0.2848641338309303,0.2594837776365379,0.3970316228042662,-0.0054334860305955,0
+X0_CP19_fixed,Cathode,nested_threefold_and_LOGO,planned_not_trained,CP19_12,,,,,0
+X1_group_weighted,Cathode,nested_threefold_and_LOGO,planned_not_trained,CP19_12,,,,,0
+X2_endpoint_depth2,Cathode,nested_threefold_and_LOGO,planned_not_trained,Endpoint_compact,,,,,0
+X3_endpoint_depth3,Cathode,nested_threefold_and_LOGO,planned_not_trained,Endpoint_compact,,,,,0
+X4_unweighted_depth2,Cathode,nested_threefold_and_LOGO,planned_not_trained,CP19_12,,,,,0
+X5_absolute,Cathode,nested_threefold_and_LOGO,planned_not_trained,Endpoint_compact,,,,,0
+X6_robust,Cathode,nested_threefold_and_LOGO,planned_not_trained,Endpoint_compact,,,,,0
+X7_interactions,Cathode,nested_threefold_and_LOGO,planned_not_trained,Endpoint_compact,,,,,0
+X8_linear,Cathode,nested_threefold_and_LOGO,planned_not_trained,CP19_12,,,,,0
+X9_crossfit_residual,Cathode,nested_threefold_and_LOGO,planned_not_trained,CP19_12,,,,,0
+Median,Cathode,nested_threefold_and_LOGO,planned_not_trained,CP19_12 (General uses separate ion identity),,,,,0
+Ridge,Cathode,nested_threefold_and_LOGO,planned_not_trained,CP19_12 (General uses separate ion identity),,,,,0
+GP,Cathode,nested_threefold_and_LOGO,planned_not_trained,CP19_12 (General uses separate ion identity),,,,,0
+X0_CP19_fixed,General,nested_threefold_and_LOGO,incompatible_nonLiNa_contract,CP19_12,,,,,0
+X1_group_weighted,General,nested_threefold_and_LOGO,planned_not_trained,CP19_12,,,,,0
+X2_endpoint_depth2,General,nested_threefold_and_LOGO,planned_not_trained,Endpoint_compact,,,,,0
+X3_endpoint_depth3,General,nested_threefold_and_LOGO,planned_not_trained,Endpoint_compact,,,,,0
+X4_unweighted_depth2,General,nested_threefold_and_LOGO,planned_not_trained,CP19_12,,,,,0
+X5_absolute,General,nested_threefold_and_LOGO,planned_not_trained,Endpoint_compact,,,,,0
+X6_robust,General,nested_threefold_and_LOGO,planned_not_trained,Endpoint_compact,,,,,0
+X7_interactions,General,nested_threefold_and_LOGO,planned_not_trained,Endpoint_compact,,,,,0
+X8_linear,General,nested_threefold_and_LOGO,planned_not_trained,CP19_12,,,,,0
+X9_crossfit_residual,General,nested_threefold_and_LOGO,planned_not_trained,CP19_12,,,,,0
+Median,General,nested_threefold_and_LOGO,planned_not_trained,CP19_12 (General uses separate ion identity),,,,,0
+Ridge,General,nested_threefold_and_LOGO,planned_not_trained,CP19_12 (General uses separate ion identity),,,,,0
+GP,General,nested_threefold_and_LOGO,planned_not_trained,CP19_12 (General uses separate ion identity),,,,,0
+X0_CP19_fixed,LiNa,nested_threefold_and_LOGO,planned_not_trained,CP19_12,,,,,0
+X1_group_weighted,LiNa,nested_threefold_and_LOGO,planned_not_trained,CP19_12,,,,,0
+X2_endpoint_depth2,LiNa,nested_threefold_and_LOGO,planned_not_trained,Endpoint_compact,,,,,0
+X3_endpoint_depth3,LiNa,nested_threefold_and_LOGO,planned_not_trained,Endpoint_compact,,,,,0
+X4_unweighted_depth2,LiNa,nested_threefold_and_LOGO,planned_not_trained,CP19_12,,,,,0
+X5_absolute,LiNa,nested_threefold_and_LOGO,planned_not_trained,Endpoint_compact,,,,,0
+X6_robust,LiNa,nested_threefold_and_LOGO,planned_not_trained,Endpoint_compact,,,,,0
+X7_interactions,LiNa,nested_threefold_and_LOGO,planned_not_trained,Endpoint_compact,,,,,0
+X8_linear,LiNa,nested_threefold_and_LOGO,planned_not_trained,CP19_12,,,,,0
+X9_crossfit_residual,LiNa,nested_threefold_and_LOGO,planned_not_trained,CP19_12,,,,,0
+Median,LiNa,nested_threefold_and_LOGO,planned_not_trained,CP19_12 (General uses separate ion identity),,,,,0
+Ridge,LiNa,nested_threefold_and_LOGO,planned_not_trained,CP19_12 (General uses separate ion identity),,,,,0
+GP,LiNa,nested_threefold_and_LOGO,planned_not_trained,CP19_12 (General uses separate ion identity),,,,,0

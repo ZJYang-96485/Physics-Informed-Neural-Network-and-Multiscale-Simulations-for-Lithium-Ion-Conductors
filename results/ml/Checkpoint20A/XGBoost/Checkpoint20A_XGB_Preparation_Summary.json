@@ -1,0 +1,111 @@
+{
+  "status": "audits_and_endpoint_features_complete_new_training_deferred_by_user",
+  "replay": {
+    "serialization_replayed": 61,
+    "outer_model_replay_count": 3,
+    "aggregates_recomputed": 72,
+    "model_fit_calls": 0,
+    "exact_training_reproduction": "Not rerun: this is a preparation checkpoint. Saved models, predictions, parameters and original nested-selection lineage were independently audited.",
+    "feature_names": [
+      "feat_mobile_ion_Na",
+      "robust_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_volume_per_atom_A3",
+      "cp19_host_Z_mean",
+      "cp19_host_Z_std",
+      "feat_host_fraction_O",
+      "feat_host_fraction_F",
+      "feat_host_fraction_P",
+      "cp19_initial_radial_distortion",
+      "cp19_initial_anion_q4",
+      "cp19_initial_point_voronoi_A3"
+    ],
+    "parameters": {
+      "objective": "reg:squarederror",
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.1,
+      "gamma": 0.0,
+      "random_state": 404,
+      "n_jobs": 1,
+      "tree_method": "hist",
+      "verbosity": 0,
+      "n_estimators": 80,
+      "learning_rate": 0.05,
+      "max_depth": 1,
+      "min_child_weight": 5,
+      "reg_lambda": 20.0,
+      "importance_type": "gain"
+    }
+  },
+  "compatibility": {
+    "xgboost": "3.4.1",
+    "sklearn": "1.9.0",
+    "api_checks": [
+      {
+        "component": "reg:squarederror",
+        "status": "configuration validated without boost updates",
+        "fits": 0
+      },
+      {
+        "component": "reg:absoluteerror",
+        "status": "configuration validated without boost updates",
+        "fits": 0
+      },
+      {
+        "component": "reg:pseudohubererror",
+        "status": "configuration validated without boost updates",
+        "fits": 0
+      },
+      {
+        "component": "gblinear",
+        "status": "available, deprecated",
+        "warnings": [
+          "[22:37:09] WARNING: /Users/runner/work/xgboost/xgboost/src/learner.cc:825: `booster=gblinear` is deprecated and support will be removed in a future release."
+        ],
+        "fits": 0
+      },
+      {
+        "component": "GaussianProcessRegressor",
+        "status": "constructor/import verified; fitting deferred",
+        "fits": 0
+      }
+    ],
+    "docs_version_caution": "Official stable docs read at XGBoost 3.4.2 / sklearn 1.9.1; installed 3.4.1 / 1.9.0 were checked locally.",
+    "new_estimator_fit_calls": 0
+  },
+  "primary_B_paths": 61,
+  "primary_B_groups": 10,
+  "source_records": 619,
+  "global_components": 80,
+  "strict_single_mover_verified": 468,
+  "unresolved_source_rows": 151,
+  "mobile_ions": {
+    "Li": 175,
+    "": 114,
+    "Na": 109,
+    "Mg": 88,
+    "Ca": 72,
+    "K": 34,
+    "Zn": 15,
+    "Al": 6,
+    "Rb": 6
+  },
+  "feature_blocks": {
+    "CP19_12": 12,
+    "Coordination": 14,
+    "Radial": 15,
+    "Angular": 13,
+    "Voronoi": 13,
+    "Cation": 14,
+    "Path_proxy": 14,
+    "Host_chemistry": 15,
+    "Endpoint_compact": 19
+  },
+  "feature_dataset_sha256": "ac049a66c6f3de72931294dd802c4205ece2ee36846cf5e4cde9077d7b5b383c",
+  "frozen_CP19_unchanged": true,
+  "new_model_fits": 0,
+  "finished_UTC": "2026-12-01T04:37:09.293376+00:00",
+  "registry_sha256": "f7d97081392550b3f918456c683125191b32c2df3e6904d9c2af58e478ebbb4f",
+  "numerical_cleanup": "Derived magnitudes <1e-10 -> zero, independent of labels; raw values in endpoint geometry audit."
+}
