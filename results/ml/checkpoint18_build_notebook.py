@@ -5,6 +5,7 @@ import nbformat as nbf
 
 ROOT=Path(__file__).resolve().parents[2];R=ROOT/'results/ml';sys.path.insert(0,str(R))
 from checkpoint18_preflight import verify
+from checkpoint18_notebook_documentation import change_log, inventory
 
 
 def main():
@@ -27,6 +28,8 @@ def main():
     full raw-data regeneration uses the accompanying `checkpoint18_*.py` scripts
     and the separately retained source archives. No network access is needed here.
     ''')
+    for entry in change_log():
+        md(entry)
     code('''
     from pathlib import Path
     import json, sys
@@ -474,6 +477,7 @@ def main():
     references are in `references/checkpoint18/`. Detailed source, calculation,
     feature and uncertainty provenance accompanies the CSVs under `results/ml/`.
     ''')
+    md(inventory())
     nb=nbf.v4.new_notebook(cells=cells,metadata={'kernelspec':{'display_name':'Python (project environment)','language':'python','name':'python3'},
         'language_info':{'name':'python'},'checkpoint':18,'ML_training_enabled':False,'preserves_checkpoints':'1–17'})
     banned={'fit','fit_transform','partial_fit','GridSearchCV','RandomizedSearchCV','cross_val_score','cross_validate'}

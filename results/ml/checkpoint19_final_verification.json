@@ -1,0 +1,40 @@
+{
+  "status": "MSE404_SUBMISSION_READY_WITH_GENERALIZATION_LIMITATIONS",
+  "checkpoint": 19,
+  "checks": {
+    "canonical_target_ID_group_fold_preservation": true,
+    "prespecified_input_and_experiment_hashes": true,
+    "all_72_aggregate_metric_recomputations": true,
+    "all_OOF_targets_and_training_only_medians": true,
+    "all_1551_fit_lineages_exclude_outer_groups": true,
+    "prespecified_12_configuration_search_only": true,
+    "current_tests_invariance_serialization_and_SHAP": true,
+    "two_fresh_kernel_executions_and_section_counts": true,
+    "sixteen_PDF_SVG_300dpi_PNG_figures": true,
+    "PDF_visual_review": "All sixteen rendered via pdftoppm and visually inspected; Figure 6 labels shortened and re-rendered. Final exports include captions/provenance.",
+    "reference_identity_and_access_scope_recorded": true,
+    "git_HEAD_unchanged_no_commit": true
+  },
+  "frozen_project_files": 1173,
+  "external_inputs": 3,
+  "actual_start_UTC": "2026-12-01T00:40:10+00:00",
+  "actual_finished_UTC": "2026-12-01T01:52:19.110623+00:00",
+  "actual_elapsed_hours": 1.202530728611111,
+  "duration_note": "Three planned scientific stages completed in the actual elapsed interval above; no claim that three calendar days passed.",
+  "planned_execution_days": 3,
+  "submission_deadline_local": "2026-12-10 America/Chicago",
+  "scientific_result": "Primary nested LOGO MAE 0.29489 eV versus median 0.29286 eV; reliable superiority not established.",
+  "trained_models": {
+    "new_grouped_XGBoost_fits": 1551,
+    "Ridge_fits": 39,
+    "final_XGBoost_fits": 1,
+    "historical_refits": 0
+  },
+  "no_commit_push": true,
+  "model_fit_calls_in_verifier": 0,
+  "reproducibility_limitations": [
+    "Full source regeneration requires the exact pre-existing upstream JSON and pinned project environment.",
+    "No truly untouched external chemistry holdout exists.",
+    "Domain checks and conditional bootstrap ranges are not calibrated predictive uncertainty."
+  ]
+}

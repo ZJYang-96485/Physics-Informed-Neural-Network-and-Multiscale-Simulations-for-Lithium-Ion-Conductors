@@ -1,0 +1,20 @@
+{
+  "status": "ready_for_exploratory_DFT_barrier_discovery",
+  "checked_UTC": "2026-12-01T01:14:33.480796+00:00",
+  "input_sha256": {
+    "checkpoint19_preregistered_protocol.json": "f0c033dccba47ecd4a1186b06a0b1d673f54d715254db5e1faf3af0aedf2c3fb",
+    "checkpoint19_feature_definition_decisions.json": "10ceb00c77689290ed78a28bfc3e8fd4e5677cc11966cfb40104aa45caf2e658",
+    "checkpoint19_modeling_dataset.csv": "ecaf7b14628c157c07bdc751265a3e12e33946798695193d783fdb09ef38c1c8",
+    "checkpoint19_physics_feature_registry.csv": "6b8ad261917dafabd19fc3cf3aec6ac826253d13464a634596d4021954773fbb",
+    "checkpoint19_feature_invariance_summary.json": "b7364c6dbf934ce3f758b87d428e180a824493b1878babd57a699f931b93067e",
+    "checkpoint19_literature_summary.json": "f6bcec39f1c9d3da4b152290af5a005a14832e51639c8f468fbe94a63bab8dc7"
+  },
+  "geometry_code_sha256": "1af1bf3b7472e6315218da3a601003a4713a775fa3c29cc9b1da1f790b25a6b4",
+  "source_geometry_issues_retained_and_not_used_as_predictors": true,
+  "new_predictors_initial_only": true,
+  "all71_paths_preserved": true,
+  "original_targets_groups_folds_preserved": true,
+  "primary_population": "B:61paths/10groups",
+  "no_actual_model_fits_yet": true,
+  "previous_mobility_gate": "CP18 no-mobility-label status is preserved and is a different target. CP19 training is explicitly authorized for individual DFT barriers."
+}

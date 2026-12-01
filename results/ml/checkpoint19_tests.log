@@ -1,0 +1,27 @@
+test_all_eight_tied_neighbors_and_analytic_values (test_checkpoint19_geometry.GeometryTests.test_all_eight_tied_neighbors_and_analytic_values) ... ok
+test_ambiguous_images_and_variable_cell_are_explicit (test_checkpoint19_geometry.GeometryTests.test_ambiguous_images_and_variable_cell_are_explicit) ... ok
+test_invalid_site_and_missing_anions_are_rejected (test_checkpoint19_geometry.GeometryTests.test_invalid_site_and_missing_anions_are_rejected) ... ok
+test_octahedral_analytic_invariants_and_voronoi (test_checkpoint19_geometry.GeometryTests.test_octahedral_analytic_invariants_and_voronoi) ... ok
+test_rotation_translation_permutation_and_skew_basis (test_checkpoint19_geometry.GeometryTests.test_rotation_translation_permutation_and_skew_basis) ... ok
+test_spherical_harmonic_addition_theorem (test_checkpoint19_geometry.GeometryTests.test_spherical_harmonic_addition_theorem) ... ok
+test_all_training_records_roundtrip_through_interface (test_checkpoint19_predictor.PredictorTests.test_all_training_records_roundtrip_through_interface) ... ok
+test_formula_only_is_rejected (test_checkpoint19_predictor.PredictorTests.test_formula_only_is_rejected) ... ok
+test_missing_feature_is_not_imputed (test_checkpoint19_predictor.PredictorTests.test_missing_feature_is_not_imputed) ... ok
+test_nan_boolean_string_and_complex_are_rejected (test_checkpoint19_predictor.PredictorTests.test_nan_boolean_string_and_complex_are_rejected) ... ok
+test_nonstring_keys_and_unsupported_magnitude_are_rejected (test_checkpoint19_predictor.PredictorTests.test_nonstring_keys_and_unsupported_magnitude_are_rejected) ... ok
+test_range_extrapolation_is_flagged_without_imputation (test_checkpoint19_predictor.PredictorTests.test_range_extrapolation_is_flagged_without_imputation) ... ok
+test_real_complete_record_predicts_finite_barrier (test_checkpoint19_predictor.PredictorTests.test_real_complete_record_predicts_finite_barrier) ... ok
+test_unit_mismatch_is_rejected (test_checkpoint19_predictor.PredictorTests.test_unit_mismatch_is_rejected) ... ok
+test_unknown_family_is_an_extrapolation_warning (test_checkpoint19_predictor.PredictorTests.test_unknown_family_is_an_extrapolation_warning) ... ok
+test_version_and_unknown_feature_are_rejected (test_checkpoint19_predictor.PredictorTests.test_version_and_unknown_feature_are_rejected) ... ok
+test_actual_frozen_splits_keep_groups_intact (test_checkpoint19_selection.SelectionTests.test_actual_frozen_splits_keep_groups_intact) ... ok
+test_compact_filter_uses_training_values_only (test_checkpoint19_selection.SelectionTests.test_compact_filter_uses_training_values_only) ... ok
+test_group_balanced_metric_does_not_equal_pooled_metric (test_checkpoint19_selection.SelectionTests.test_group_balanced_metric_does_not_equal_pooled_metric) ... ok
+test_held_out_groups_cannot_enter_selector (test_checkpoint19_selection.SelectionTests.test_held_out_groups_cannot_enter_selector) ... ok
+test_nonfinite_features_are_rejected (test_checkpoint19_selection.SelectionTests.test_nonfinite_features_are_rejected) ... ok
+test_singleton_r2_is_unavailable (test_checkpoint19_selection.SelectionTests.test_singleton_r2_is_unavailable) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.246s
+
+OK

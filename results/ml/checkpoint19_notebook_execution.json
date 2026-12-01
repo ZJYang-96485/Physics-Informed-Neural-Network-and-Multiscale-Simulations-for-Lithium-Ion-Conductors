@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "notebooks": [
+    {
+      "notebook": "XGBoost_Highlights.ipynb",
+      "status": "success",
+      "fresh_kernel": true,
+      "python": "/Users/zhy/Downloads/battery_ml_starter/.venv/bin/python",
+      "code_cells": 11,
+      "error_outputs": 0,
+      "model_fit_calls": 0,
+      "seconds": 2.4466449579922482,
+      "sha256": "618fe8e55cf199aa07f3bd78af74b95a402de4ebeb3b61a337739a70e356a5bf",
+      "finished_UTC": "2026-12-01T01:51:05.221190+00:00"
+    },
+    {
+      "notebook": "XGBoost_Appendix.ipynb",
+      "status": "success",
+      "fresh_kernel": true,
+      "python": "/Users/zhy/Downloads/battery_ml_starter/.venv/bin/python",
+      "code_cells": 22,
+      "error_outputs": 0,
+      "model_fit_calls": 0,
+      "seconds": 2.828525791061111,
+      "sha256": "77f95b1a0249dbe8bc25704e6286c023edc6655c26567c5c5026f084a7e3e81b",
+      "finished_UTC": "2026-12-01T01:51:08.115357+00:00"
+    }
+  ],
+  "experiment_artifacts_unchanged": true,
+  "frozen_history_verified": true,
+  "executor_sha256": "a81d0fa5f65ddf3ed1fcce29fcca6b547ed1f5b0a1c2c3f869e851d1c3179a37"
+}

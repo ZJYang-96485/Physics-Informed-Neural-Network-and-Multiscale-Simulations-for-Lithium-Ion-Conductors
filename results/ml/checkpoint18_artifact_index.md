@@ -2,6 +2,14 @@
 
 Start with [the preparation notebook](../../Checkpoint18_Complete_Network_Preparation.ipynb)
 and [the consolidated report](Day16_Pre_XGBoost_Ionic_Mobility_Preparation.md).
+The notebook contains an expandable change log, the detailed physics
+implementation record and a complete categorized artifact inventory.
+Its [documentation revision record](checkpoint18_notebook_documentation_revision.json)
+preserves the original completed notebook and sprint evidence. To reproduce
+documentation authoring, run `checkpoint18_notebook_documentation.py snapshot`
+once before editing, rebuild the notebook, execute both clean review modes,
+then run its `validate` action, format/final verification, and
+`refresh-manifest`. This follow-up retains the original sprint duration.
 The report and run manifest explicitly distinguish an active sprint from a final
 verified preparation. Scientific training readiness remains
 `NOT_READY_TARGET_GENERATION_INCOMPLETE`: no accepted material mobility labels.

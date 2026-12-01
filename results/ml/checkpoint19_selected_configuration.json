@@ -1,0 +1,58 @@
+{
+  "selected_feature_set": "M9",
+  "selected_parameter_id": "P1_stump",
+  "selection_inner_group_balanced_mae_eV": 0.24198424186930056,
+  "selection_inner_pooled_mae_eV": 0.2844694819606718,
+  "selection_scores_are_not_generalization_performance": true,
+  "feature_candidates": [
+    "feat_mobile_ion_Na",
+    "robust_hop_length_A",
+    "feat_mobile_ion_density_1e22_cm3",
+    "feat_volume_per_atom_A3",
+    "cp19_host_Z_mean",
+    "cp19_host_Z_std",
+    "feat_host_fraction_O",
+    "feat_host_fraction_F",
+    "feat_host_fraction_P",
+    "cp19_initial_radial_distortion",
+    "cp19_initial_anion_q4",
+    "cp19_initial_point_voronoi_A3"
+  ],
+  "parameters": {
+    "objective": "reg:squarederror",
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_alpha": 0.1,
+    "gamma": 0.0,
+    "random_state": 404,
+    "n_jobs": 1,
+    "tree_method": "hist",
+    "verbosity": 0,
+    "n_estimators": 80,
+    "learning_rate": 0.05,
+    "max_depth": 1,
+    "min_child_weight": 5,
+    "reg_lambda": 20.0,
+    "importance_type": "gain"
+  },
+  "population": "B",
+  "training_paths": 61,
+  "training_groups": 10,
+  "training_dataset_sha256": "ecaf7b14628c157c07bdc751265a3e12e33946798695193d783fdb09ef38c1c8",
+  "feature_gate_sha256": "a93c8a1461378e58e978b04613468449165425f2276b1ccac60d00b58cca76b4",
+  "protocol_sha256": "f0c033dccba47ecd4a1186b06a0b1d673f54d715254db5e1faf3af0aedf2c3fb",
+  "selection_rule": {
+    "primary": "mean absolute error equally averaged over inner held-out connected groups",
+    "tie_margin_eV": 0.01,
+    "tie_margin_interpretation": "prespecified practical equivalence band, not a statistical confidence interval",
+    "tie_rule": "Among candidates within 0.01 eV of best inner group-balanced MAE, prefer fewer retained features, then shallower/fewer trees, then lower inner pooled MAE; deterministic model/config IDs break any remaining tie.",
+    "no_outer_feedback": true,
+    "final_fit": "Repeat this same inner-group selection on all eligible B data, then fit the selected XGBoost on all B rows. Report nested outer selection-procedure performance; full-data selection scores are not generalization performance."
+  },
+  "source_code_sha256": {
+    "results/ml/checkpoint19_model_discovery.py": "504f0b5047eed05196db1a80833f8e25bb9ae667a6c732936e5cabef36988253",
+    "src/models/checkpoint19_training.py": "f5aa54a6e8613159754fbc4d8d2e23616c4fa64fe4b7e9a2746fd07a35c351d8"
+  },
+  "selected_UTC": "2026-12-01T01:19:45.791209+00:00",
+  "final_estimator_fitted": false
+}

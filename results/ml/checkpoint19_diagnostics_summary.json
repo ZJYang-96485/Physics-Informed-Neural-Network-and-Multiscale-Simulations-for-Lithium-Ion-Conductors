@@ -1,0 +1,34 @@
+{
+  "status": "complete",
+  "paired_bootstrap_replicates": 5000,
+  "bootstrap_groups": 10,
+  "permutation_repeats": 40,
+  "outer_CV_explanation_models": 3,
+  "held_out_domain_records": 61,
+  "native_OOF_SHAP_additivity_checks": [
+    {
+      "split_id": "fold_1",
+      "max_absolute_additivity_difference_eV": 2.782326191663742e-07
+    },
+    {
+      "split_id": "fold_2",
+      "max_absolute_additivity_difference_eV": 2.654269337654114e-07
+    },
+    {
+      "split_id": "fold_3",
+      "max_absolute_additivity_difference_eV": 2.4400651454925537e-07
+    }
+  ],
+  "final_stump_SHAP_independent_proof": {
+    "status": "passed",
+    "trees": 80,
+    "maximum_feature_contribution_difference_eV": 1.4227364480978721e-08,
+    "maximum_bias_difference_eV": 1.3795420583662121e-08,
+    "definition": "For each fitted stump: phi_j=leaf(x)-cover_weighted_mean_leaf; bias=base_score+sum(mean_leaves). Saved leaf scores already include shrinkage.",
+    "interpretation": "Algebra under fitted cover weights, not causal effects or independently calibrated uncertainty."
+  },
+  "model_fit_calls": 0,
+  "source_code_sha256": "a65e2ca345cabbde25e6ca0b14ada9d0366e4e4eb908ce8ea9b3f720357bf971",
+  "final_model_sha256": "d2bebd5e9b29ff170b021e5f3f054299e38635657f7e36e99e0334810e40a645",
+  "interpretation": "Descriptive model diagnostics only; no feature-selection feedback, causal claims, calibrated individual intervals or new material candidates."
+}

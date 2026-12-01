@@ -1,5 +1,12 @@
 # Checkpoint 18 — Ionic mobility preparation before XGBoost
 
+Documentation follow-up (2026-11-30): the preparation notebook now embeds the
+consolidated change log, detailed physics implementation record and a complete
+expandable artifact inventory. Its original 14 code-cell sources and all
+scientific results are unchanged. Original completion evidence and sprint
+timing are preserved; updated execution hashes are recorded separately in
+`checkpoint18_notebook_documentation_revision.json` and the run manifest.
+
 **Decision: `NOT_READY_TARGET_GENERATION_INCOMPLETE`.** There are **0 accepted material-level charge-mobility labels and 0 independent cathode families with valid labels**. The sprint has produced verified source/path mappings, phase checks, periodic graph proposals, a calculation manifest, versioned physics tools and leakage-audited feature preparation. It has not trained a model or launched DFT.
 
 Status: FINAL PREPARATION REPORT. Generated 2026-11-30T12:56:57+00:00. Sprint began 2026-11-30T04:59:36Z; planned end 2026-11-30T12:59:36Z.

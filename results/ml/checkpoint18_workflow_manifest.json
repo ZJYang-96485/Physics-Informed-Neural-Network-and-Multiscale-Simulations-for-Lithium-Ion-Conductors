@@ -1123,7 +1123,7 @@
         ".venv/bin/python",
         "results/ml/checkpoint18_build_notebook.py"
       ],
-      "script_sha256": "e401b5e104adf664cfd657609e5cacbbaa24e19ec6a53f6c483042715e16973d",
+      "script_sha256": "920a5140894f55a6e0924fe4e3d0e6cb713a4cf669a739185e54a62b0dfb3f3f",
       "depends_on": [
         "figures",
         "handoff_contract",
@@ -1196,7 +1196,7 @@
         ".venv/bin/python",
         "results/ml/checkpoint18_prepare_report.py"
       ],
-      "script_sha256": "d026f312b6e6de885996046eea24ae061acc5ce58262b28c2166e238fe6e2d48",
+      "script_sha256": "b5febaaf0b89d23669f4bbfc91d1710178b21bd275abd9c267c8a3db0f9d8b25",
       "depends_on": [
         "clean_notebook",
         "isolated_review",
@@ -1242,7 +1242,7 @@
         ".venv/bin/python",
         "results/ml/checkpoint18_verify_artifacts.py"
       ],
-      "script_sha256": "545249f75f400e8d328a898b52adea58a9dbce0df05d75e6ce845e1069c04e1b",
+      "script_sha256": "9a5da0bddf4a24e603f10c14c3894c05eeb1cb499d2f504b35be564d2b2aee27",
       "depends_on": [
         "report_draft",
         "format_integrity",
@@ -1266,7 +1266,7 @@
         "results/ml/checkpoint18_prepare_report.py",
         "--final"
       ],
-      "script_sha256": "d026f312b6e6de885996046eea24ae061acc5ce58262b28c2166e238fe6e2d48",
+      "script_sha256": "b5febaaf0b89d23669f4bbfc91d1710178b21bd275abd9c267c8a3db0f9d8b25",
       "depends_on": [
         "final_verification"
       ],
@@ -1300,6 +1300,21 @@
   "original_failed_study": "checkpoint18_heterogeneous_kmc_validation.py --tier extended deliberately stops on the diagnosed v1 clock limit; preserve53-seed partial result, do not pool/relabel as fresh v2 data",
   "probe_seed_addendum": "interacting probe uses3900000 base; extended384-seed study uses3800000, per executed code and explicit CSV seed columns",
   "finalization": "complete long diagnostics, full current-code tests, clean notebook and4PDF render QA; then verify artifacts and generate report --final",
+  "documentation_followup": {
+    "scope": "post-sprint Markdown/inventory update; original code cells, physical outputs and sprint timing retained",
+    "authoring_script": "results/ml/checkpoint18_notebook_documentation.py",
+    "order": [
+      "snapshot",
+      "checkpoint18_build_notebook.py",
+      "checkpoint18_execute_notebook.py",
+      "checkpoint18_execute_notebook.py --isolated-review",
+      "validate",
+      "checkpoint18_format_integrity.py",
+      "checkpoint18_verify_artifacts.py",
+      "refresh-manifest"
+    ],
+    "no_runtime_dependency_added": true
+  },
   "commits_pushes_or_DFT_launches": 0,
   "ML_training_in_this_workflow": false
 }

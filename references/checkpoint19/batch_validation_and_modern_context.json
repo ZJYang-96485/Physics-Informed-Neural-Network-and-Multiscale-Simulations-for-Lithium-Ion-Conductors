@@ -1,0 +1,35 @@
+{
+  "batch": "validation_and_modern_context",
+  "explicit_keys": [
+    "Jalem2015",
+    "VarmaSimon2006",
+    "Lundberg2020",
+    "Devi2026"
+  ],
+  "results": [
+    {
+      "key": "Jalem2015",
+      "doi": "10.1021/ci500752n",
+      "action": "single_new_request",
+      "status": "verified_metadata"
+    },
+    {
+      "key": "VarmaSimon2006",
+      "doi": "10.1186/1471-2105-7-91",
+      "action": "single_new_request",
+      "status": "verified_metadata"
+    },
+    {
+      "key": "Lundberg2020",
+      "doi": "10.1038/s42256-019-0138-9",
+      "action": "single_new_request",
+      "status": "verified_metadata"
+    },
+    {
+      "key": "Devi2026",
+      "doi": "10.1038/s41524-026-01972-8",
+      "action": "single_new_request",
+      "status": "verified_metadata"
+    }
+  ]
+}

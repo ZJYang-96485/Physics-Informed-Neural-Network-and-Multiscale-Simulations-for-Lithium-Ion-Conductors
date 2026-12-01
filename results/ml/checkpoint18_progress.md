@@ -231,3 +231,16 @@ Only new Checkpoint 18 artifacts were created. Checkpoints 1–17, original sour
 labels, the tracked worktree and HEAD remain unchanged. No estimator fitting,
 hyperparameter search, DFT/MD job, commit or push occurred. Checkpoint 18 stops
 here for review; Checkpoint 19 is a recommendation, not an initiated task.
+
+## Notebook documentation follow-up (2026-11-30)
+
+At the user's request, the Checkpoint 18 notebook now embeds the complete
+change log, the detailed physics implementation record and a categorized
+inventory linking every CP18 artifact. Expandable details preserve the short
+numbered analysis. The authoring script reproduces the documentation; the
+original completed notebook, manifests and reports are retained before edits.
+The original 14 code-cell sources, all scientific tables, transport modules
+and Checkpoints 1–17 are unchanged. Clean and isolated notebook executions and
+the current output inventory are refreshed for this documentation revision.
+The original sprint's duration and completion timestamp remain separate from
+this follow-up. The scientific target gate remains blocked with zero labels.

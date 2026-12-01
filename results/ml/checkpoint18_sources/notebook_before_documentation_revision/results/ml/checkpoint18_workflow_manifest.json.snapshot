@@ -1,0 +1,1305 @@
+{
+  "checkpoint": 18,
+  "scope": "catalog only, not an execution launcher",
+  "stages": [
+    {
+      "id": "preserve",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_preflight.py"
+      ],
+      "script_sha256": "54fb1f28c1c4046ec19b321715ef3fc84077c81d93162252dabe6232b613f700",
+      "depends_on": [],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [
+        "checkpoint18_input_manifest.json"
+      ],
+      "automatic_execution": false
+    },
+    {
+      "id": "reconcile",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_litraj_reconciliation.py"
+      ],
+      "script_sha256": "05c077cf61c5f3f7c8333d0f9d69a2e980f4e80b8e26208c63dbe87e91e6b88a",
+      "depends_on": [
+        "preserve"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [
+        "/tmp/checkpoint17_nebDFT2k.zip"
+      ],
+      "principal_outputs": [
+        "checkpoint18_litraj_barrier_reconciliation.csv",
+        "checkpoint18_litraj_count_reconciliation.json"
+      ],
+      "automatic_execution": false
+    },
+    {
+      "id": "parents",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_parent_phase_audit.py"
+      ],
+      "script_sha256": "644a6144193e431612e7e73c67c5e7de231d16d9600bf8b6c9748c5db7a5fae2",
+      "depends_on": [
+        "reconcile"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [
+        "data/raw/litraj_BVEL13k.zip"
+      ],
+      "principal_outputs": [
+        "checkpoint18_parent_structures.json",
+        "checkpoint18_parent_structure_crosswalk.csv"
+      ],
+      "automatic_execution": false
+    },
+    {
+      "id": "phase",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_experimental_phase_match.py"
+      ],
+      "script_sha256": "ba3cbb2386ae1dfb9b9c1fbcefcf12a74749cd9e1b1aa039723a2e53fa4145d6",
+      "depends_on": [
+        "parents"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "phosphate_phase",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_backup_phase_match.py"
+      ],
+      "script_sha256": "83fa769ff94372672c0ff675da91fe7744d60a0788d0a9d7165a7ae5a8b50f87",
+      "depends_on": [
+        "parents"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "nitride_phase",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_nitride_phase_match.py"
+      ],
+      "script_sha256": "d9feebf1ec3c940643d13ae0ffdd9ed4cdcaf0781610ea3e5cdadd9e43f72d39",
+      "depends_on": [
+        "parents"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "sulfide_phase",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_sulfide_phase_audit.py"
+      ],
+      "script_sha256": "a0e6725209293dee5b47c60f2fda497a6fcf8ec9ba63f836b43025bfdb5ddba6",
+      "depends_on": [
+        "parents"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "path_motion",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_path_mechanism_audit.py"
+      ],
+      "script_sha256": "235688303cd52105080d5f8a87b69136ec0d3800239532c33eae3cf00f8426f5",
+      "depends_on": [
+        "parents",
+        "reconcile"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "energy_convention",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_energy_reference_audit.py"
+      ],
+      "script_sha256": "83a74cbfae188971f5960755de4c7a265647930e9342ac1d5a733d6bb59621b0",
+      "depends_on": [
+        "reconcile"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "equivalence",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_structure_equivalence_audit.py"
+      ],
+      "script_sha256": "f864536e5ad72f8fa01a34e49823bbfb2b167fd5d5c6fb7a08926e0b8079d58f",
+      "depends_on": [
+        "parents"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "family_proposals",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_structural_family_proposal.py"
+      ],
+      "script_sha256": "9d48548b4e861fe25687eb5ae5d5d55bf83553d8c274c0db83cc8804474b503a",
+      "depends_on": [
+        "equivalence"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "pilot_networks",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_network_reconstruction.py"
+      ],
+      "script_sha256": "1e73b13e984c2905aaf8fab3cde310531f0b517ef5ed732eb6dd22f3b8b4212f",
+      "depends_on": [
+        "parents"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [
+        "checkpoint18_complete_network_registry.csv",
+        "checkpoint18_missing_path_manifest.csv"
+      ],
+      "automatic_execution": false
+    },
+    {
+      "id": "all_parent_graphs",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_all_parent_network_screen.py"
+      ],
+      "script_sha256": "1e7d8992f53d52733d1e0f9f2bdb0f599fe58ee566a7d61ad979279f89b20362",
+      "depends_on": [
+        "pilot_networks"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "clearance_certificate",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_geometric_clearance_audit.py"
+      ],
+      "script_sha256": "a4a1fb1564d0fbdad0c66c82f1323db1c9e044efc3f69a55b1e0b678fdab1ec5",
+      "depends_on": [
+        "pilot_networks"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "source_report",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_source_report.py"
+      ],
+      "script_sha256": "f23a8e35d8e86235e7eac190070af2c167df2e3a96f219bc12833da41beaa8eb",
+      "depends_on": [
+        "path_motion",
+        "energy_convention",
+        "equivalence"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [
+        "checkpoint18_litraj_source_integrity_report.md"
+      ],
+      "automatic_execution": false
+    },
+    {
+      "id": "features",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_feature_preparation.py"
+      ],
+      "script_sha256": "ae09bbfd94563e105e5d3ffc44fc08f3b9cfc53f0418fa201dca6e36e18ac520",
+      "depends_on": [
+        "pilot_networks",
+        "phase",
+        "phosphate_phase",
+        "nitride_phase"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [
+        "checkpoint18_dft_structure_candidate_features.csv",
+        "checkpoint18_dft_mobility_feature_dataset.csv"
+      ],
+      "automatic_execution": false
+    },
+    {
+      "id": "shape_v2",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_descriptor_shape_correction.py"
+      ],
+      "script_sha256": "2310e484ac5b48379ae0aba9217bf172d9f58532403393c4aaa57b2d4d050f9b",
+      "depends_on": [
+        "features"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "feature_registry_refresh",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_feature_preparation.py",
+        "--refresh-conditions-only"
+      ],
+      "script_sha256": "ae09bbfd94563e105e5d3ffc44fc08f3b9cfc53f0418fa201dca6e36e18ac520",
+      "depends_on": [
+        "shape_v2"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "invariance",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_descriptor_invariance_audit.py"
+      ],
+      "script_sha256": "d8033c6dc5d42a18040a25230b31fbd15e6f2d88f18f508d7552261fdceb82b0",
+      "depends_on": [
+        "feature_registry_refresh"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "endpoint_sensitivity_v1",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_endpoint_feature_sensitivity.py"
+      ],
+      "script_sha256": "007dcade19bd18d63a98c6f17b74cd061434ea8f9596232fa8f08cb6a90fac01",
+      "depends_on": [
+        "features"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "endpoint_shape_v2",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_endpoint_shape_v2_audit.py"
+      ],
+      "script_sha256": "97ee189d05055562b4007754af08f71e699152f4aaa56378f1bae1ae70955fb3",
+      "depends_on": [
+        "endpoint_sensitivity_v1",
+        "shape_v2"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "optional_endpoint_network",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_endpoint_network_feasibility.py"
+      ],
+      "script_sha256": "79377d2f17e212383b4810188761e17625bfa6cb0ab13cae1fa7fd8c5d4e5a7e",
+      "depends_on": [
+        "pilot_networks"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "cell_basis",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_pilot_basis_audit.py"
+      ],
+      "script_sha256": "86f9621efa246a01a2aeca015011ed403195ab5c561e8b9ab770f4b742ac2c28",
+      "depends_on": [
+        "phase",
+        "nitride_phase"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "state_consistency",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_pilot_state_consistency.py"
+      ],
+      "script_sha256": "dcc375e5b6a8f583584c7c5da5be79dedbb1248dca9ce33ca20987ebaa754d0b",
+      "depends_on": [
+        "pilot_networks"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "source_cell_graph",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_source_cell_state_graph.py"
+      ],
+      "script_sha256": "cebe5fc0966ecb4994f9b010cf185f1feb03330304dc4f51c76fd385ae904425",
+      "depends_on": [
+        "pilot_networks",
+        "cell_basis",
+        "state_consistency"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [
+        "checkpoint18_source_cell_vacancy_states.csv",
+        "checkpoint18_source_cell_vacancy_events.csv",
+        "checkpoint18_source_cell_DFT_event_crosswalk.csv"
+      ],
+      "automatic_execution": false
+    },
+    {
+      "id": "source_cell_symmetry",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_source_cell_symmetry_audit.py"
+      ],
+      "script_sha256": "57fc0c022b0f9b36be644e8954b65d0d751d668c694bd051380bf8eb5a103930",
+      "depends_on": [
+        "source_cell_graph"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "relaxed_endpoint_comparison",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_relaxed_endpoint_correspondence.py"
+      ],
+      "script_sha256": "ba2a289c65ee1e3cf52dc6e873aacc361b73d1f968f0499f70175a4cb6fe8ce5",
+      "depends_on": [
+        "source_cell_symmetry",
+        "state_consistency"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "cutoff_closure",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_cutoff_closure_audit.py"
+      ],
+      "script_sha256": "57507a1f85f0655e96440812371c42e2ca6084a88bb8984daeac3268dfa6245a",
+      "depends_on": [
+        "source_cell_graph",
+        "source_cell_symmetry"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "integer_periodic_lift",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_periodic_lift_audit.py"
+      ],
+      "script_sha256": "1b06753461113e060ee5ae75dc9436098ce8a120855fe7d023f0bab3f229658e",
+      "depends_on": [
+        "source_cell_graph",
+        "cutoff_closure"
+      ],
+      "execution_scope": "exact integer winding-lattice and finite-torus aliasing audit; geometry only",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "conditional_truncation_bounds",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_network_truncation_readiness.py"
+      ],
+      "script_sha256": "d0c0d542c6349f52044d01c4c212bd316f766090646856eeedeaa7d99f8d8b5e",
+      "depends_on": [
+        "source_cell_graph",
+        "cutoff_closure"
+      ],
+      "execution_scope": "synthetic variational-bound demonstration plus explicitly blocked real-pilot readiness; no rates inferred from distance",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "missing_path_proposals",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_missing_path_input_proposals.py"
+      ],
+      "script_sha256": "04b60cb0cac9a79c303046d14c2ae86e4904a4d92b7a66bfc97c44380cc789c0",
+      "depends_on": [
+        "pilot_networks"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "IDPP_geometry_only",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_idpp_input_preparation.py"
+      ],
+      "script_sha256": "f9d2df771b4aa84588c87f0a3ae185927f5715314e237c9497f0e8a06a1e19b3",
+      "depends_on": [
+        "missing_path_proposals"
+      ],
+      "execution_scope": "analytic pair-distance initialization only; no electronic-energy/force calculation, barriers or target features",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "vacancy_configuration_proposals",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_vacancy_configuration_plan.py"
+      ],
+      "script_sha256": "c9ebd581cbced9b83da925e36773846a1de6e93eb5137729ae8ecaeb9d315b91",
+      "depends_on": [
+        "pilot_networks"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "supercell_shape_controls",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_supercell_shape_controls.py"
+      ],
+      "script_sha256": "b47d5200c7df380a41f53ee0620ab38a5e7f2f2163ffcf6e35b14ec62112d7cb",
+      "depends_on": [
+        "source_cell_graph",
+        "cell_basis"
+      ],
+      "execution_scope": "14commensurate geometric cell shapes and4unrelaxed controls; no force/DFT calculation or primary feature/target addition",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "magnetic_initializations",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_magnetic_protocol_proposals.py"
+      ],
+      "script_sha256": "c1480adbfa15247a4016917c2e6e0570b8049c05c4d646f5407d693047745fa8",
+      "depends_on": [
+        "parents"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "vacancy_class_initializers",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_vacancy_class_input_proposals.py"
+      ],
+      "script_sha256": "bfc785e4421e70319d5cef29da727ea829fa408563b5dc00da17805728dbc9f0",
+      "depends_on": [
+        "pilot_networks"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "calculation_manifest",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_calculation_preparation.py"
+      ],
+      "script_sha256": "e783ce4d2f9cbea36efffb6550d6d150f04e06bdc7c00cc7b8e9464442a9beea",
+      "depends_on": [
+        "missing_path_proposals",
+        "IDPP_geometry_only",
+        "vacancy_configuration_proposals",
+        "supercell_shape_controls",
+        "vacancy_class_initializers",
+        "magnetic_initializations",
+        "state_consistency",
+        "source_cell_symmetry"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "local_phonon_benchmarks",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_local_phonon_plan.py"
+      ],
+      "script_sha256": "edb5516d9cbc21f8fae3aa277a4ef1d71401dc4622f3603c19adc679f0434e7c",
+      "depends_on": [
+        "calculation_manifest"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "conditional_resource_counts",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_calculation_resource_audit.py"
+      ],
+      "script_sha256": "d87ee2bfe2287839c039be5fd7ef147b43fde31523b092bd5f384910d97abc78",
+      "depends_on": [
+        "calculation_manifest"
+      ],
+      "execution_scope": "unreduced conditional force-grid counts only; no timing estimate or calculation launch",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "conditional_spectral_error_budget",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_phonon_error_readiness.py"
+      ],
+      "script_sha256": "694ea34c9e750ea39dbfa3459c319be5a30e850363182783d62b7dca00121307",
+      "depends_on": [
+        "calculation_manifest"
+      ],
+      "execution_scope": "classical synthetic spectral-error bounds and21blocked real requests; no unknown error inferred from EDIFF/residual force",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "topological_acquisition",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_network_acquisition_priority.py"
+      ],
+      "script_sha256": "10c5e26ea050485d1eb4872d6adf50b35886f1047c5d394c5389f9e649f2ddad",
+      "depends_on": [
+        "pilot_networks"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "MP_ID_links",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_mp_linkage_audit.py"
+      ],
+      "script_sha256": "ad6110504f385335d2d6ce547a32abcb5db153ca9283cd8487348d3120343da5",
+      "depends_on": [
+        "parents"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [
+        "data/processed/mp_li_na_insertion_electrode_summary.csv"
+      ],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "future_cathode_triage",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_cathode_expansion_triage.py"
+      ],
+      "script_sha256": "2e6cb43de1049d84331944b3ef6792dc0b4aecb294aa673ec2f983a1319b57a5",
+      "depends_on": [
+        "MP_ID_links",
+        "all_parent_graphs",
+        "family_proposals",
+        "features"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "training_design",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_training_design.py"
+      ],
+      "script_sha256": "3fa9393d3b82a9b6d70b8e13cb74769470e8e6ec30b4660a1bd22c0d37204284",
+      "depends_on": [
+        "feature_registry_refresh",
+        "family_proposals"
+      ],
+      "execution_scope": "feature sets, gates and index definitions only; no estimator construction or fitting",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "optional_electronic_specification",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_optional_electronic_preparation.py"
+      ],
+      "script_sha256": "24e7e505f6bfd6c666ced5043627a11f82c5233147b7d0477e5dc5eb0881f3ea",
+      "depends_on": [
+        "training_design"
+      ],
+      "execution_scope": "separate definitions and explicitly missing electronic values; no DFT, population-analysis dependency or fidelity substitution",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "individual_candidate_readiness",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_candidate_readiness_reports.py"
+      ],
+      "script_sha256": "0e9a9179c00972da43d57fa5bc83f858fdb68928822845d1cd1b33cf64cfa0f4",
+      "depends_on": [
+        "training_design",
+        "calculation_manifest",
+        "optional_electronic_specification"
+      ],
+      "execution_scope": "seven separate evidence/readiness notes; no new labels or modeling",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "family_feature_coverage",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_family_feature_coverage.py"
+      ],
+      "script_sha256": "5b2ed39207b1aa58bbf09aa3db5d3edea43aa7097a497d9f6601f9a4e03bc142",
+      "depends_on": [
+        "training_design"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "handoff_contract",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_training_handoff_audit.py"
+      ],
+      "script_sha256": "44453d65dc832c83b14fa4b900d28021579d6dbe1f48d3eb4db7daa4a9fc38ef",
+      "depends_on": [
+        "training_design"
+      ],
+      "execution_scope": "read-only blocked target handoff plus static model-interface inspection",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "references_offline",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_reference_preparation.py"
+      ],
+      "script_sha256": "b1ee6240f85e64cc9323967e47a551457320eee64ae811494460a1a4a3535e8b",
+      "depends_on": [
+        "parents"
+      ],
+      "execution_scope": "rebuild from cached explicit DOI metadata; NO fetch flags",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "resource_relationships",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_reference_relationships.py"
+      ],
+      "script_sha256": "272067cd57710d3476dc192a0f20f6cbe3b6bf766c2251a4dcf67bac69ca37a0",
+      "depends_on": [
+        "references_offline"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "cathode_activation_context",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_cathode_transport_context.py"
+      ],
+      "script_sha256": "00e56c592766ebc23f297c8c90d669b95a35bab90b298f9b6648335c31d00c31",
+      "depends_on": [
+        "references_offline"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "surface_paper_arithmetic",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_gurmesa_arithmetic_audit.py"
+      ],
+      "script_sha256": "ebd10cfa6dbd8bb54c6850f1262f3cc80c4c4b1020ebdd54eba9186e3b1bce40",
+      "depends_on": [
+        "references_offline"
+      ],
+      "execution_scope": "render-reviewed primary-paper arithmetic only; preserve table/prose mismatches and assumed-prefactor scope; no material labels",
+      "essential_inputs": [
+        "/tmp/checkpoint18_Gurmesa2021_surface.pdf"
+      ],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "literature_evidence",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_literature_evidence.py"
+      ],
+      "script_sha256": "c55a2b15ffe8701577ea78bad33aa40645db4cf32cbf40c7093ff5b1519b8916",
+      "depends_on": [
+        "references_offline",
+        "surface_paper_arithmetic",
+        "conditional_spectral_error_budget"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "initial_homogeneous",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_kmc_validation.py",
+        "--tier",
+        "extended"
+      ],
+      "script_sha256": "a66bc2ff33b91d1368dab7ff7d3384191ea1cc45bcad7daa4557178fc3ca8dfe",
+      "depends_on": [
+        "preserve"
+      ],
+      "execution_scope": "LONG synthetic-only stochastic verification; opt-in, never material labels",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "independent_confirmation",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_kmc_validation.py",
+        "--tier",
+        "confirmation"
+      ],
+      "script_sha256": "a66bc2ff33b91d1368dab7ff7d3384191ea1cc45bcad7daa4557178fc3ca8dfe",
+      "depends_on": [
+        "preserve"
+      ],
+      "execution_scope": "LONG synthetic-only stochastic verification; opt-in, never material labels",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "initial_diagnostics",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_kmc_diagnostics.py",
+        "--tier",
+        "extended"
+      ],
+      "script_sha256": "0abd064a0984a152923a031c6c925b47b89bf99a97fc81edb83e5e95cf38d09f",
+      "depends_on": [
+        "initial_homogeneous"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "confirmation_diagnostics",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_kmc_diagnostics.py",
+        "--tier",
+        "confirmation"
+      ],
+      "script_sha256": "0abd064a0984a152923a031c6c925b47b89bf99a97fc81edb83e5e95cf38d09f",
+      "depends_on": [
+        "independent_confirmation"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "deterministic_replay",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_kmc_replay_audit.py"
+      ],
+      "script_sha256": "84ddda65fce5bd6f4ed83f17407f1cd81b324c1757512d53c62d4183c9d22946",
+      "depends_on": [
+        "initial_homogeneous"
+      ],
+      "execution_scope": "LONG exact replay; adds zero independent samples",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "tracer_finite_time",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_tracer_finite_time_diagnostics.py"
+      ],
+      "script_sha256": "87ace3067b66a20deb30c09f880c3ef695dd8a0d4271f7981f430a6a853ff817",
+      "depends_on": [
+        "initial_diagnostics",
+        "confirmation_diagnostics"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "trapping_v2",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_heterogeneous_kmc_clock_v2_validation.py"
+      ],
+      "script_sha256": "8328f60391a33113cd0b4a6c0676d5d80db9588960f59c779568299f3482ed70",
+      "depends_on": [
+        "preserve"
+      ],
+      "execution_scope": "LONG fresh192-seed compensated-clock synthetic verification; original failed v1 cohort retained separately",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "trapping_diagnostics",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_heterogeneous_kmc_diagnostics.py"
+      ],
+      "script_sha256": "115be173de184a11904e27a2d07ceb4920f521a7b0dabe82a2e3f260bed23688",
+      "depends_on": [
+        "trapping_v2"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "interacting_exclusion",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_interacting_kmc_validation.py",
+        "--tier",
+        "extended"
+      ],
+      "script_sha256": "62d31e4c7fdd70bc5d2129f36010abb13927209ebf844fce9b5db38b12def9c7",
+      "depends_on": [
+        "preserve"
+      ],
+      "execution_scope": "LONG fresh384-seed global-Hamiltonian finite-concentration synthetic verification",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "interacting_diagnostics",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_interacting_kmc_diagnostics.py"
+      ],
+      "script_sha256": "83c81d51b9d7234acb4eff2f2c42f21c84671c06b3ca73cf1ba2835b01e3c75c",
+      "depends_on": [
+        "interacting_exclusion"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "harmonic_assembly_checks",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_harmonic_network_validation.py",
+        "--tier",
+        "check"
+      ],
+      "script_sha256": "967cef829af0faf557f8bd83c60a2233bffd471a4b46c90c8cfdaeadc33cc39d",
+      "depends_on": [
+        "preserve"
+      ],
+      "execution_scope": "synthetic supplied spectra only; exact Poisson, finite-time and stationary-field checks",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "harmonic_validation_scope",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_harmonic_validation_scope_audit.py"
+      ],
+      "script_sha256": "a4e6ca4b9a084ca15f1d8cac05dc72eee12a0fd524ccf3ba9e5ccd9addcd5536",
+      "depends_on": [
+        "harmonic_assembly_checks"
+      ],
+      "execution_scope": "deterministic verification-scope audit; zero local drift of current cohort explicitly limits its stress-test interpretation",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "harmonic_assembly_KMC",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_harmonic_network_validation.py",
+        "--tier",
+        "extended"
+      ],
+      "script_sha256": "967cef829af0faf557f8bd83c60a2233bffd471a4b46c90c8cfdaeadc33cc39d",
+      "depends_on": [
+        "harmonic_assembly_checks"
+      ],
+      "execution_scope": "LONG prespecified128-seed synthetic verification of unequal-prefactor classical/quantum rate assembly; no material labels",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "event_probability_certificate",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_event_resolution_audit.py"
+      ],
+      "script_sha256": "d1cfa9a5e946e520670cf88ace4fdb863b46d4d0b0ba9d22a627ede79b949dcd",
+      "depends_on": [
+        "initial_homogeneous",
+        "trapping_v2",
+        "interacting_exclusion"
+      ],
+      "execution_scope": "deterministic numerical bounds on declared rate ranges, no new KMC trajectories",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "figures",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_figures.py",
+        "--include-kmc"
+      ],
+      "script_sha256": "8bebc7e3b33d229b836f100808d90834791d933467f499007ad2df74c1ae82ef",
+      "depends_on": [
+        "initial_diagnostics",
+        "confirmation_diagnostics",
+        "training_design"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [
+        "figures/checkpoint18/"
+      ],
+      "automatic_execution": false
+    },
+    {
+      "id": "tests",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_run_transport_tests.py"
+      ],
+      "script_sha256": "4f14d11f6c1407e674253818ffa95067e27e829488ffda427273240141e0cc07",
+      "depends_on": [
+        "handoff_contract",
+        "invariance"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "notebook_build",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_build_notebook.py"
+      ],
+      "script_sha256": "e401b5e104adf664cfd657609e5cacbbaa24e19ec6a53f6c483042715e16973d",
+      "depends_on": [
+        "figures",
+        "handoff_contract",
+        "literature_evidence",
+        "conditional_truncation_bounds",
+        "source_cell_graph",
+        "conditional_spectral_error_budget",
+        "calculation_manifest",
+        "MP_ID_links",
+        "trapping_diagnostics",
+        "interacting_diagnostics",
+        "harmonic_assembly_KMC",
+        "tracer_finite_time"
+      ],
+      "execution_scope": "offline derived-data audit",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "review_runtime_manifest",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_review_bundle.py",
+        "--build"
+      ],
+      "script_sha256": "13aaf96aed8ffe8dc11569ae0d240357dcb6508e089345027fa9ff5ec43511db",
+      "depends_on": [
+        "notebook_build"
+      ],
+      "execution_scope": "pin derived notebook runtime inputs; original full preservation remains separately mandatory",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "clean_notebook",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_execute_notebook.py"
+      ],
+      "script_sha256": "9a1fec86812851c1aaa10996c3d43d61572d6c7dfd1849ec6c5c1cce67708109",
+      "depends_on": [
+        "review_runtime_manifest"
+      ],
+      "execution_scope": "clean local kernel; table checks/small synthetic examples; full historical audit outside kernel; no ML/DFT/network; loopback ports required",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "isolated_review",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_execute_notebook.py",
+        "--isolated-review"
+      ],
+      "script_sha256": "9a1fec86812851c1aaa10996c3d43d61572d6c7dfd1849ec6c5c1cce67708109",
+      "depends_on": [
+        "clean_notebook"
+      ],
+      "execution_scope": "fresh local kernel in a copied runtime-only tree with no raw archives; original notebook unchanged",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "report_draft",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_prepare_report.py"
+      ],
+      "script_sha256": "d026f312b6e6de885996046eea24ae061acc5ce58262b28c2166e238fe6e2d48",
+      "depends_on": [
+        "clean_notebook",
+        "isolated_review",
+        "conditional_resource_counts",
+        "source_cell_symmetry",
+        "relaxed_endpoint_comparison",
+        "integer_periodic_lift",
+        "supercell_shape_controls",
+        "harmonic_validation_scope",
+        "event_probability_certificate",
+        "invariance",
+        "endpoint_shape_v2",
+        "family_feature_coverage",
+        "future_cathode_triage",
+        "deterministic_replay",
+        "tests",
+        "optional_electronic_specification",
+        "individual_candidate_readiness"
+      ],
+      "execution_scope": "offline draft report/run inventory; final flag only after separate verification",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "format_integrity",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_format_integrity.py"
+      ],
+      "script_sha256": "8eab7dc94c52ad34c2afc99f9947d2b8942fc00ad16bdbdb55b17219848549bd",
+      "depends_on": [
+        "report_draft"
+      ],
+      "execution_scope": "strict JSON, full-width CSV, Python syntax, local Markdown links and notebook schema; does not execute source Python",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "final_verification",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_verify_artifacts.py"
+      ],
+      "script_sha256": "545249f75f400e8d328a898b52adea58a9dbce0df05d75e6ce845e1069c04e1b",
+      "depends_on": [
+        "report_draft",
+        "format_integrity",
+        "trapping_diagnostics",
+        "interacting_diagnostics",
+        "harmonic_assembly_KMC",
+        "harmonic_validation_scope",
+        "integer_periodic_lift",
+        "supercell_shape_controls",
+        "tests"
+      ],
+      "execution_scope": "read-only current-code/source/output checks plus requested work-window check; no model or DFT execution",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    },
+    {
+      "id": "report_final",
+      "command": [
+        ".venv/bin/python",
+        "results/ml/checkpoint18_prepare_report.py",
+        "--final"
+      ],
+      "script_sha256": "d026f312b6e6de885996046eea24ae061acc5ce58262b28c2166e238fe6e2d48",
+      "depends_on": [
+        "final_verification"
+      ],
+      "execution_scope": "final verified preparation inventory; still NOT_READY_TARGET_GENERATION_INCOMPLETE",
+      "essential_inputs": [],
+      "principal_outputs": [],
+      "automatic_execution": false
+    }
+  ],
+  "default_review_reproduction": [
+    "preserve",
+    "tests",
+    "clean_notebook",
+    "isolated_review"
+  ],
+  "verify_existing_review_inputs_command": [
+    ".venv/bin/python",
+    "results/ml/checkpoint18_review_bundle.py"
+  ],
+  "review_hash_policy": "verify the provided runtime manifest for review; --build is an intentional authoring operation after independently reviewed changes, not a way to approve changed data",
+  "dependency_catalog_policy": "stages describe raw regeneration/authoring order; this is not an automatic execution launcher and review commands reuse provided outputs",
+  "cached_reference_policy": "offline default; use only one explicitly validated named DOI batch when separately acquiring new metadata; no full unresolved-list resend",
+  "required_external_archives": [
+    {
+      "path": "/tmp/checkpoint17_nebDFT2k.zip",
+      "sha256": "b7a99d89337902e9e1da319f57547170fdb132bf15bf6ffef03a0140e2207d7f"
+    }
+  ],
+  "temporary_source_warning": "original /tmp archives and author-review PDFs are not guaranteed persistent; hash-pinned inputs may need explicit restoration for full raw regeneration; notebook needs no archive",
+  "original_driver_warning": "NEVER execute results/ml/checkpoint18_sources/scripts__ase_run_vasp.py: pinned original source evidence has a top-level job loop",
+  "original_failed_study": "checkpoint18_heterogeneous_kmc_validation.py --tier extended deliberately stops on the diagnosed v1 clock limit; preserve53-seed partial result, do not pool/relabel as fresh v2 data",
+  "probe_seed_addendum": "interacting probe uses3900000 base; extended384-seed study uses3800000, per executed code and explicit CSV seed columns",
+  "finalization": "complete long diagnostics, full current-code tests, clean notebook and4PDF render QA; then verify artifacts and generate report --final",
+  "commits_pushes_or_DFT_launches": 0,
+  "ML_training_in_this_workflow": false
+}

@@ -1,0 +1,14 @@
+{
+  "status": "evaluation_complete",
+  "last_outer_split": "B_sensitivity:LOGO:leave_A-C11",
+  "XGBoost_fit_calls": 1515,
+  "Ridge_fit_calls": 39,
+  "completed_outer_splits": 39,
+  "started_UTC": "2026-12-01T01:19:23.849605+00:00",
+  "updated_UTC": "2026-12-01T01:19:43.556387+00:00",
+  "source_code_sha256": {
+    "results/ml/checkpoint19_model_discovery.py": "504f0b5047eed05196db1a80833f8e25bb9ae667a6c732936e5cabef36988253",
+    "src/models/checkpoint19_training.py": "f5aa54a6e8613159754fbc4d8d2e23616c4fa64fe4b7e9a2746fd07a35c351d8"
+  },
+  "completion_record": "checkpoint19_evaluation_manifest.json"
+}

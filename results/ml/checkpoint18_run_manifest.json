@@ -13532,10 +13532,10 @@
       "prohibited_ML_calls_in_notebook": 0,
       "ML_training_executed": false,
       "DFT_jobs_launched": false,
-      "notebook_sha256": "dc620fd32c81b4dd7dec22aaa320f45b3ed57c3f3946a4ab1c683601bc900c6f",
-      "finished_UTC": "2026-11-30T12:21:48.802244+00:00",
+      "notebook_sha256": "c2e942a4535506fd038a9f8ca004c0dd0c035d0dd410e10b2e60d99e58d56aad",
+      "finished_UTC": "2026-11-30T20:03:29.249448+00:00",
       "full_historical_preservation_verified_externally": true,
-      "wall_seconds": 2.908562041935511,
+      "wall_seconds": 3.4260174999944866,
       "scope": "reads versioned preparation outputs and reruns fast synthetic physics; full raw regeneration is separate"
     },
     "isolated_archive_free_review": {
@@ -13547,10 +13547,10 @@
       "prohibited_ML_calls_in_notebook": 0,
       "ML_training_executed": false,
       "DFT_jobs_launched": false,
-      "notebook_sha256": "dc620fd32c81b4dd7dec22aaa320f45b3ed57c3f3946a4ab1c683601bc900c6f",
-      "finished_UTC": "2026-11-30T12:27:52.550414+00:00",
+      "notebook_sha256": "c2e942a4535506fd038a9f8ca004c0dd0c035d0dd410e10b2e60d99e58d56aad",
+      "finished_UTC": "2026-11-30T20:03:45.030104+00:00",
       "full_historical_preservation_verified_externally": true,
-      "wall_seconds": 3.3267162499250844,
+      "wall_seconds": 3.237058333004825,
       "scope": "reads versioned preparation outputs and reruns fast synthetic physics; full raw regeneration is separate",
       "isolated_review": true,
       "raw_archives_in_review_tree": 0,
@@ -13562,8 +13562,8 @@
     "final_verification": {
       "status": "passed",
       "preliminary": false,
-      "checked_UTC": "2026-11-30T12:56:26.978073+00:00",
-      "elapsed_hours": 7.947493909166666,
+      "checked_UTC": "2026-11-30T20:06:03.513755+00:00",
+      "elapsed_hours": 15.107642709722223,
       "checks": [
         {
           "check": "692frozen historical files unchanged",
@@ -13576,14 +13576,14 @@
           "detail": ""
         },
         {
-          "check": "input commit unchanged",
+          "check": "documentation checkout commit unchanged",
           "passed": true,
           "detail": ""
         },
         {
-          "check": "no tracked file changes",
+          "check": "tracked changes confined to documentation follow-up",
           "passed": true,
-          "detail": ""
+          "detail": "Original completed sprint verification is preserved separately; no commits are made by this follow-up."
         },
         {
           "check": "required deliverables exist",
@@ -14221,6 +14221,16 @@
           "detail": ""
         },
         {
+          "check": "notebook documents every CP18 artifact and detailed physics changes",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "documentation follow-up preserves original code cells and completion evidence",
+          "passed": true,
+          "detail": ""
+        },
+        {
           "check": "clean notebook:14cells,0errors/no fitting calls",
           "passed": true,
           "detail": ""
@@ -14298,11 +14308,11 @@
         {
           "check": "approximately8hour preparation window completed",
           "passed": true,
-          "detail": "elapsed_hours=7.9475; requested approximate work window met"
+          "detail": "elapsed_hours=15.1076; requested approximate work window met"
         }
       ],
-      "passed_checks": 147,
-      "total_checks": 147,
+      "passed_checks": 149,
+      "total_checks": 149,
       "scientific_training_readiness": "NOT_READY_TARGET_GENERATION_INCOMPLETE",
       "valid_real_material_targets": 0,
       "no_ML_training": true,
@@ -14346,8 +14356,8 @@
   },
   "output_artifacts": {
     "Checkpoint18_Complete_Network_Preparation.ipynb": {
-      "sha256": "dc620fd32c81b4dd7dec22aaa320f45b3ed57c3f3946a4ab1c683601bc900c6f",
-      "bytes": 1306366
+      "sha256": "c2e942a4535506fd038a9f8ca004c0dd0c035d0dd410e10b2e60d99e58d56aad",
+      "bytes": 1403164
     },
     "references/checkpoint18/DFT_protocol_comparison_context.csv": {
       "sha256": "b2e3e1b6b09e313193872e6b57db71a75d1e23a31f9c6321bb5a7c298a3f5e32",
@@ -14514,8 +14524,8 @@
       "bytes": 1495
     },
     "results/ml/Day16_Pre_XGBoost_Ionic_Mobility_Preparation.md": {
-      "sha256": "891ae867f67efb2b87a26f26770a18720235056133a2ce3ef3fc083b904d9bf6",
-      "bytes": 39831
+      "sha256": "31dd43f4d05d55e35b59f4e161ed3ccc499103d321c549ff6b2731bb88bd1776",
+      "bytes": 40284
     },
     "results/ml/checkpoint18_IDPP_initializer_manifest.csv": {
       "sha256": "74cebb9d8858522c56299d8fbc22afa18ad7491e55141e109a0101974b613431",
@@ -14538,8 +14548,8 @@
       "bytes": 5397
     },
     "results/ml/checkpoint18_artifact_index.md": {
-      "sha256": "5f9a46b04470f942a8e80e63030d94c6fafe357d17ab6245b22ae4076efb7c19",
-      "bytes": 14537
+      "sha256": "42c6999399f88e6cc6d55fd4a965dd61ff49859f5e83af1e36cf728276fcd83e",
+      "bytes": 15129
     },
     "results/ml/checkpoint18_backup_phase_match.csv": {
       "sha256": "f55af0e9d24f747deffa3a379d2c727fff53b134727e766157ca14e47af8a31a",
@@ -14550,8 +14560,8 @@
       "bytes": 5361
     },
     "results/ml/checkpoint18_build_notebook.py": {
-      "sha256": "e401b5e104adf664cfd657609e5cacbbaa24e19ec6a53f6c483042715e16973d",
-      "bytes": 31112
+      "sha256": "920a5140894f55a6e0924fe4e3d0e6cb713a4cf669a739185e54a62b0dfb3f3f",
+      "bytes": 31251
     },
     "results/ml/checkpoint18_calculation_dependency_audit.csv": {
       "sha256": "b78461b77fdcc7dcc769bb14e513b7f5d1a63ca0395d225bf347bbd0f6895e7c",
@@ -14814,15 +14824,15 @@
       "bytes": 19710
     },
     "results/ml/checkpoint18_final_verification.json": {
-      "sha256": "6f0e77a5c2ef3774713f978421682b57009270521fcc3821bd239ce00b486ebc",
-      "bytes": 20791
+      "sha256": "a4dfd0101bd2df70a6bd10de9936024ac95b6481ec37cce2802eccb624849dbd",
+      "bytes": 21230
     },
     "results/ml/checkpoint18_first_pilot_execution_brief.md": {
       "sha256": "82715577cddb791e6974a25cafd78df0a3ff669aa0764f1427cf1fbd99c6cc0d",
       "bytes": 10298
     },
     "results/ml/checkpoint18_format_integrity.json": {
-      "sha256": "8bae7c1006b750d08aaf682ccacdd02cc5a73909dc519a4a15d206dcdc4e41e3",
+      "sha256": "003937ebd27eaa88ac63ee30e9df5736ef6cdf5a3f0496d0f5b289ce781c7c66",
       "bytes": 646
     },
     "results/ml/checkpoint18_format_integrity.py": {
@@ -15026,8 +15036,8 @@
       "bytes": 364
     },
     "results/ml/checkpoint18_isolated_review_execution.json": {
-      "sha256": "4a170a2bce467f47a9d937c1636fe409a0e9058b6308d8eb06247d2b5f0e2326",
-      "bytes": 1025
+      "sha256": "d3f9d66124bdfe42e1300547607157bd3db3e1126e1b12f87e6866bfe78ea655",
+      "bytes": 1024
     },
     "results/ml/checkpoint18_kmc_confirmation_replicas.csv": {
       "sha256": "98626a2928754d8187cc8c8085424c8e8be867acadc7e5242cd98e47641d7540",
@@ -15209,9 +15219,17 @@
       "sha256": "d9feebf1ec3c940643d13ae0ffdd9ed4cdcaf0781610ea3e5cdadd9e43f72d39",
       "bytes": 3545
     },
+    "results/ml/checkpoint18_notebook_documentation.py": {
+      "sha256": "3395e27ef8455be65fa63ba3588f46e63297b46def587dc1d43fe0f89dc28465",
+      "bytes": 19385
+    },
+    "results/ml/checkpoint18_notebook_documentation_revision.json": {
+      "sha256": "28c23769b7a956b7cc6134f73ca3adf075a3d96c4d45b6d6867e992f03f6cfa7",
+      "bytes": 9813
+    },
     "results/ml/checkpoint18_notebook_execution.json": {
-      "sha256": "43b8efc80f596777d93e6543beb393cb13227f5715ad0d1a17c3113932841cff",
-      "bytes": 646
+      "sha256": "52bda75e70508b08f968f0f7ec2b9e7a40e08cf689629d5b9fc37ab637f5e9d7",
+      "bytes": 647
     },
     "results/ml/checkpoint18_olivine_alternative_geometric_edges.csv": {
       "sha256": "2bf347b3bbdcde1942d6a8e6865433c58a747b84f1a6dfa1211113b3f7834f14",
@@ -15378,8 +15396,8 @@
       "bytes": 53784
     },
     "results/ml/checkpoint18_progress.md": {
-      "sha256": "08b90324865f44672d9da641446e3b07f33f6b9590b0e191ea52fca552504f27",
-      "bytes": 24863
+      "sha256": "667534e76ba022348d4e11b55c5fcf1039fb6678b2ca37db8a1babca3d0ee106",
+      "bytes": 25677
     },
     "results/ml/checkpoint18_proposed_magnetic_initializations.csv": {
       "sha256": "0b847a002f7b7c5479cc2557a0c7037c4538e58124b61af151dc435911234459",
@@ -15596,6 +15614,58 @@
     "results/ml/checkpoint18_sources/litraj__utils.py": {
       "sha256": "ffa43550c51612ee53c2178e0493a60b778cabb19da981eca196d2bd50494081",
       "bytes": 901
+    },
+    "results/ml/checkpoint18_sources/notebook_before_documentation_revision/Checkpoint18_Complete_Network_Preparation.ipynb.snapshot": {
+      "sha256": "dc620fd32c81b4dd7dec22aaa320f45b3ed57c3f3946a4ab1c683601bc900c6f",
+      "bytes": 1306366
+    },
+    "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/Day16_Pre_XGBoost_Ionic_Mobility_Preparation.md.snapshot": {
+      "sha256": "891ae867f67efb2b87a26f26770a18720235056133a2ce3ef3fc083b904d9bf6",
+      "bytes": 39831
+    },
+    "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_artifact_index.md.snapshot": {
+      "sha256": "5f9a46b04470f942a8e80e63030d94c6fafe357d17ab6245b22ae4076efb7c19",
+      "bytes": 14537
+    },
+    "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_build_notebook.py.snapshot": {
+      "sha256": "e401b5e104adf664cfd657609e5cacbbaa24e19ec6a53f6c483042715e16973d",
+      "bytes": 31112
+    },
+    "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_final_verification.json.snapshot": {
+      "sha256": "6f0e77a5c2ef3774713f978421682b57009270521fcc3821bd239ce00b486ebc",
+      "bytes": 20791
+    },
+    "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_format_integrity.json.snapshot": {
+      "sha256": "8bae7c1006b750d08aaf682ccacdd02cc5a73909dc519a4a15d206dcdc4e41e3",
+      "bytes": 646
+    },
+    "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_isolated_review_execution.json.snapshot": {
+      "sha256": "4a170a2bce467f47a9d937c1636fe409a0e9058b6308d8eb06247d2b5f0e2326",
+      "bytes": 1025
+    },
+    "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_notebook_execution.json.snapshot": {
+      "sha256": "43b8efc80f596777d93e6543beb393cb13227f5715ad0d1a17c3113932841cff",
+      "bytes": 646
+    },
+    "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_progress.md.snapshot": {
+      "sha256": "08b90324865f44672d9da641446e3b07f33f6b9590b0e191ea52fca552504f27",
+      "bytes": 24863
+    },
+    "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_run_manifest.json.snapshot": {
+      "sha256": "026c9997afefc4973051d82c02228efb3da8d2153f4fdd4329eedf5154fed476",
+      "bytes": 895375
+    },
+    "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_verify_artifacts.py.snapshot": {
+      "sha256": "545249f75f400e8d328a898b52adea58a9dbce0df05d75e6ce845e1069c04e1b",
+      "bytes": 27642
+    },
+    "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_workflow_catalog.py.snapshot": {
+      "sha256": "4636980b3eb967e004c5aa3f6cfec6d990c21e771694301ce76a882aa288b348",
+      "bytes": 15702
+    },
+    "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_workflow_manifest.json.snapshot": {
+      "sha256": "5b912ded4e11e8e5280941f8a71ddd63adc9c15446c40f4e4ec89587a544096b",
+      "bytes": 43082
     },
     "results/ml/checkpoint18_sources/physics_replay_snapshot/checkpoint18_kmc.py": {
       "sha256": "6646d3ce71be0fbd0baabb18f7e158a98045cd3c39ca853dfd6fd15ff4a789cd",
@@ -15858,8 +15928,8 @@
       "bytes": 20790
     },
     "results/ml/checkpoint18_verify_artifacts.py": {
-      "sha256": "545249f75f400e8d328a898b52adea58a9dbce0df05d75e6ce845e1069c04e1b",
-      "bytes": 27642
+      "sha256": "9a5da0bddf4a24e603f10c14c3894c05eeb1cb499d2f504b35be564d2b2aee27",
+      "bytes": 29226
     },
     "results/ml/checkpoint18_voronoi_integrity.csv": {
       "sha256": "e416b4dd18c40a0e210857eb6472f94059afd45346d3011275fa9bf3f02c278a",
@@ -15870,12 +15940,12 @@
       "bytes": 24813
     },
     "results/ml/checkpoint18_workflow_catalog.py": {
-      "sha256": "4636980b3eb967e004c5aa3f6cfec6d990c21e771694301ce76a882aa288b348",
-      "bytes": 15702
+      "sha256": "63cb70a9c1253e120207e99ca36b8dc8601270d19b906c2b202e6a11678ffcf4",
+      "bytes": 16286
     },
     "results/ml/checkpoint18_workflow_manifest.json": {
-      "sha256": "5b912ded4e11e8e5280941f8a71ddd63adc9c15446c40f4e4ec89587a544096b",
-      "bytes": 43082
+      "sha256": "edbf8b9afd2edbc196917bb7e13df1bb0d4a70259b6ccbaab7f226edf91118a4",
+      "bytes": 43663
     },
     "results/ml/checkpoint18_xgboost_training_readiness.csv": {
       "sha256": "cc3fe9c7ed9383e765b24a5a873aec404667d28a38ae3e02bf7de2392ea726ea",
@@ -16211,5 +16281,164 @@
     }
   },
   "manifest_self_hash_omitted": true,
-  "mutable_running_study_hashes": "partial snapshots only until preparation_status is final"
+  "mutable_running_study_hashes": "partial snapshots only until preparation_status is final",
+  "post_sprint_documentation_revision": {
+    "revision": "CP18_notebook_documentation_v1",
+    "status": "verified",
+    "requested_scope": "Document all CP18 changes in the preparation notebook",
+    "started_UTC": "2026-11-30T20:00:00.371265+00:00",
+    "original_sprint_generated_UTC": "2026-11-30T12:56:57.403342+00:00",
+    "original_sprint_elapsed_wall_hours": 7.955945372777778,
+    "original_code_cell_sha256": [
+      "28a96dd6b83d0a6187e776af03ddd4bc1bdd77e1e61351f91bee31d4e588ee59",
+      "8e1c695601205876c451c200bcb669ac8835c3b9be0e10fbd243d7ed87145e9d",
+      "88f09a6bdcb6088d8bd16d90e917f67469f440762dfba277ef16d08c0cae29de",
+      "5b5d51f68854851a3a98d7fbf7e5dfc4e481d5887ce50874d56004e885131a67",
+      "bf24b0a464a7c0c6dc01d4a1523b3a2410cecdc064936a2893ec1568aada798a",
+      "70bbda04b224eb9a2b805c97fef8bccc922e53561f9d57de1c35fb8876f9a170",
+      "28abae68ce8c39571465fe72e61642981d7d2a32e5ba76edd2f9b574f01fdd1d",
+      "2f43162f7a2f82feeaa6ab80623f53933149a3b1ee4c27ea9a4442c6bd424d02",
+      "79f1037de2a1c68ceadcbc10a9a26b4ded077e4d2285f4481c399f73bfc42782",
+      "c393ff882c6be0ec8b105540e0dd4a66ede58b54f42f2fdd81ece4cf0acdef1f",
+      "3e5c0767c7281909a18a348688160af013b97655ff986593b1cf07a072b2b744",
+      "061b37862697c830c2cbda44a094c79b6934d22e9c4003c97f753746b60c8f44",
+      "04554194fce40510a04f9579058762c0590cbf8f08fd284c96ebbf12191aaf5b",
+      "95fd283dc73592067d60a81fb5fa1e87f7096a1cafd82ff25589f837a2bdb21c"
+    ],
+    "preserved_files": {
+      "Checkpoint18_Complete_Network_Preparation.ipynb": {
+        "snapshot": "results/ml/checkpoint18_sources/notebook_before_documentation_revision/Checkpoint18_Complete_Network_Preparation.ipynb.snapshot",
+        "sha256": "dc620fd32c81b4dd7dec22aaa320f45b3ed57c3f3946a4ab1c683601bc900c6f"
+      },
+      "results/ml/checkpoint18_build_notebook.py": {
+        "snapshot": "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_build_notebook.py.snapshot",
+        "sha256": "e401b5e104adf664cfd657609e5cacbbaa24e19ec6a53f6c483042715e16973d"
+      },
+      "results/ml/checkpoint18_notebook_execution.json": {
+        "snapshot": "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_notebook_execution.json.snapshot",
+        "sha256": "43b8efc80f596777d93e6543beb393cb13227f5715ad0d1a17c3113932841cff"
+      },
+      "results/ml/checkpoint18_isolated_review_execution.json": {
+        "snapshot": "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_isolated_review_execution.json.snapshot",
+        "sha256": "4a170a2bce467f47a9d937c1636fe409a0e9058b6308d8eb06247d2b5f0e2326"
+      },
+      "results/ml/checkpoint18_run_manifest.json": {
+        "snapshot": "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_run_manifest.json.snapshot",
+        "sha256": "026c9997afefc4973051d82c02228efb3da8d2153f4fdd4329eedf5154fed476"
+      },
+      "results/ml/checkpoint18_final_verification.json": {
+        "snapshot": "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_final_verification.json.snapshot",
+        "sha256": "6f0e77a5c2ef3774713f978421682b57009270521fcc3821bd239ce00b486ebc"
+      },
+      "results/ml/checkpoint18_format_integrity.json": {
+        "snapshot": "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_format_integrity.json.snapshot",
+        "sha256": "8bae7c1006b750d08aaf682ccacdd02cc5a73909dc519a4a15d206dcdc4e41e3"
+      },
+      "results/ml/checkpoint18_verify_artifacts.py": {
+        "snapshot": "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_verify_artifacts.py.snapshot",
+        "sha256": "545249f75f400e8d328a898b52adea58a9dbce0df05d75e6ce845e1069c04e1b"
+      },
+      "results/ml/checkpoint18_workflow_catalog.py": {
+        "snapshot": "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_workflow_catalog.py.snapshot",
+        "sha256": "4636980b3eb967e004c5aa3f6cfec6d990c21e771694301ce76a882aa288b348"
+      },
+      "results/ml/checkpoint18_workflow_manifest.json": {
+        "snapshot": "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_workflow_manifest.json.snapshot",
+        "sha256": "5b912ded4e11e8e5280941f8a71ddd63adc9c15446c40f4e4ec89587a544096b"
+      },
+      "results/ml/checkpoint18_artifact_index.md": {
+        "snapshot": "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_artifact_index.md.snapshot",
+        "sha256": "5f9a46b04470f942a8e80e63030d94c6fafe357d17ab6245b22ae4076efb7c19"
+      },
+      "results/ml/checkpoint18_progress.md": {
+        "snapshot": "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/checkpoint18_progress.md.snapshot",
+        "sha256": "08b90324865f44672d9da641446e3b07f33f6b9590b0e191ea52fca552504f27"
+      },
+      "results/ml/Day16_Pre_XGBoost_Ionic_Mobility_Preparation.md": {
+        "snapshot": "results/ml/checkpoint18_sources/notebook_before_documentation_revision/results/ml/Day16_Pre_XGBoost_Ionic_Mobility_Preparation.md.snapshot",
+        "sha256": "891ae867f67efb2b87a26f26770a18720235056133a2ce3ef3fc083b904d9bf6"
+      }
+    },
+    "scientific_data_changed": false,
+    "ML_fitted": false,
+    "DFT_launched": false,
+    "checked_UTC": "2026-11-30T20:06:08.406816+00:00",
+    "code_cell_sources_unchanged": true,
+    "code_cells": 14,
+    "artifact_paths_documented": 482,
+    "notebook_sha256": "c2e942a4535506fd038a9f8ca004c0dd0c035d0dd410e10b2e60d99e58d56aad",
+    "historical_inputs_unchanged": 692,
+    "snapshot_format_note": "Byte-exact original copies carry .snapshot extensions; historical relative links are evidence, not live documentation in the archive directory.",
+    "changed_original_artifacts": {
+      "Checkpoint18_Complete_Network_Preparation.ipynb": {
+        "before_sha256": "dc620fd32c81b4dd7dec22aaa320f45b3ed57c3f3946a4ab1c683601bc900c6f",
+        "after_sha256": "c2e942a4535506fd038a9f8ca004c0dd0c035d0dd410e10b2e60d99e58d56aad"
+      },
+      "results/ml/Day16_Pre_XGBoost_Ionic_Mobility_Preparation.md": {
+        "before_sha256": "891ae867f67efb2b87a26f26770a18720235056133a2ce3ef3fc083b904d9bf6",
+        "after_sha256": "31dd43f4d05d55e35b59f4e161ed3ccc499103d321c549ff6b2731bb88bd1776"
+      },
+      "results/ml/checkpoint18_artifact_index.md": {
+        "before_sha256": "5f9a46b04470f942a8e80e63030d94c6fafe357d17ab6245b22ae4076efb7c19",
+        "after_sha256": "42c6999399f88e6cc6d55fd4a965dd61ff49859f5e83af1e36cf728276fcd83e"
+      },
+      "results/ml/checkpoint18_build_notebook.py": {
+        "before_sha256": "e401b5e104adf664cfd657609e5cacbbaa24e19ec6a53f6c483042715e16973d",
+        "after_sha256": "920a5140894f55a6e0924fe4e3d0e6cb713a4cf669a739185e54a62b0dfb3f3f"
+      },
+      "results/ml/checkpoint18_final_verification.json": {
+        "before_sha256": "6f0e77a5c2ef3774713f978421682b57009270521fcc3821bd239ce00b486ebc",
+        "after_sha256": "a4dfd0101bd2df70a6bd10de9936024ac95b6481ec37cce2802eccb624849dbd"
+      },
+      "results/ml/checkpoint18_format_integrity.json": {
+        "before_sha256": "8bae7c1006b750d08aaf682ccacdd02cc5a73909dc519a4a15d206dcdc4e41e3",
+        "after_sha256": "003937ebd27eaa88ac63ee30e9df5736ef6cdf5a3f0496d0f5b289ce781c7c66"
+      },
+      "results/ml/checkpoint18_isolated_review_execution.json": {
+        "before_sha256": "4a170a2bce467f47a9d937c1636fe409a0e9058b6308d8eb06247d2b5f0e2326",
+        "after_sha256": "d3f9d66124bdfe42e1300547607157bd3db3e1126e1b12f87e6866bfe78ea655"
+      },
+      "results/ml/checkpoint18_notebook_execution.json": {
+        "before_sha256": "43b8efc80f596777d93e6543beb393cb13227f5715ad0d1a17c3113932841cff",
+        "after_sha256": "52bda75e70508b08f968f0f7ec2b9e7a40e08cf689629d5b9fc37ab637f5e9d7"
+      },
+      "results/ml/checkpoint18_progress.md": {
+        "before_sha256": "08b90324865f44672d9da641446e3b07f33f6b9590b0e191ea52fca552504f27",
+        "after_sha256": "667534e76ba022348d4e11b55c5fcf1039fb6678b2ca37db8a1babca3d0ee106"
+      },
+      "results/ml/checkpoint18_verify_artifacts.py": {
+        "before_sha256": "545249f75f400e8d328a898b52adea58a9dbce0df05d75e6ce845e1069c04e1b",
+        "after_sha256": "9a5da0bddf4a24e603f10c14c3894c05eeb1cb499d2f504b35be564d2b2aee27"
+      },
+      "results/ml/checkpoint18_workflow_catalog.py": {
+        "before_sha256": "4636980b3eb967e004c5aa3f6cfec6d990c21e771694301ce76a882aa288b348",
+        "after_sha256": "63cb70a9c1253e120207e99ca36b8dc8601270d19b906c2b202e6a11678ffcf4"
+      },
+      "results/ml/checkpoint18_workflow_manifest.json": {
+        "before_sha256": "5b912ded4e11e8e5280941f8a71ddd63adc9c15446c40f4e4ec89587a544096b",
+        "after_sha256": "edbf8b9afd2edbc196917bb7e13df1bb0d4a70259b6ccbaab7f226edf91118a4"
+      }
+    },
+    "original_sprint_outputs_unchanged": 454,
+    "scientific_output_changes": 0,
+    "baseline_commit": "c29af979b402cdc8dd6aa21681eabf53aa2f0df5",
+    "baseline_commit_time": "2026-11-30T12:11:17-06:00",
+    "baseline_evidence": "Commit predates the documentation revision; the initial working-tree inspection was clean. Original sprint commit/timing remain in the preserved completion manifest.",
+    "permitted_documentation_paths": [
+      "Checkpoint18_Complete_Network_Preparation.ipynb",
+      "results/ml/Day16_Pre_XGBoost_Ionic_Mobility_Preparation.md",
+      "results/ml/checkpoint18_artifact_index.md",
+      "results/ml/checkpoint18_build_notebook.py",
+      "results/ml/checkpoint18_final_verification.json",
+      "results/ml/checkpoint18_format_integrity.json",
+      "results/ml/checkpoint18_isolated_review_execution.json",
+      "results/ml/checkpoint18_notebook_execution.json",
+      "results/ml/checkpoint18_progress.md",
+      "results/ml/checkpoint18_run_manifest.json",
+      "results/ml/checkpoint18_verify_artifacts.py",
+      "results/ml/checkpoint18_workflow_catalog.py",
+      "results/ml/checkpoint18_workflow_manifest.json"
+    ]
+  },
+  "output_inventory_refreshed_UTC": "2026-11-30T20:06:08.419800+00:00"
 }

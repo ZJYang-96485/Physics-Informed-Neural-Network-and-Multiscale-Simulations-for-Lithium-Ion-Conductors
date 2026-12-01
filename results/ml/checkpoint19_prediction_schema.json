@@ -1,0 +1,139 @@
+{
+  "feature_schema_version": "CP19_barrier_input_schema_v1",
+  "structural_representation_version": "CP19_initial_site_complete_anion_shell_v1",
+  "target": "migration_barrier_eV",
+  "target_units": "eV",
+  "model_artifact": "results/ml/checkpoint19_final_xgboost.json",
+  "model_sha256": "d2bebd5e9b29ff170b021e5f3f054299e38635657f7e36e99e0334810e40a645",
+  "domain_reference_csv": "results/ml/checkpoint19_prediction_domain_reference.csv",
+  "domain_reference_sha256": "8afb8a91cb2cbdffcfa02ca8b0003305502f252fc591cd44366b5de65f813f5f",
+  "feature_names": [
+    "feat_mobile_ion_Na",
+    "robust_hop_length_A",
+    "feat_mobile_ion_density_1e22_cm3",
+    "feat_volume_per_atom_A3",
+    "cp19_host_Z_mean",
+    "cp19_host_Z_std",
+    "feat_host_fraction_O",
+    "feat_host_fraction_F",
+    "feat_host_fraction_P",
+    "cp19_initial_radial_distortion",
+    "cp19_initial_anion_q4",
+    "cp19_initial_point_voronoi_A3"
+  ],
+  "feature_units": {
+    "feat_mobile_ion_Na": "dimensionless",
+    "robust_hop_length_A": "angstrom",
+    "feat_mobile_ion_density_1e22_cm3": "1e22 cm^-3",
+    "feat_volume_per_atom_A3": "angstrom^3/atom",
+    "cp19_host_Z_mean": "dimensionless",
+    "cp19_host_Z_std": "dimensionless",
+    "feat_host_fraction_O": "fraction",
+    "feat_host_fraction_F": "fraction",
+    "feat_host_fraction_P": "fraction",
+    "cp19_initial_radial_distortion": "dimensionless",
+    "cp19_initial_anion_q4": "dimensionless",
+    "cp19_initial_point_voronoi_A3": "angstrom^3"
+  },
+  "feature_definitions": {
+    "feat_mobile_ion_Na": "Identity, not a local structural descriptor",
+    "robust_hop_length_A": "Certified shortest triclinic minimum-image displacement between the identified mobile-ion endpoints.",
+    "feat_mobile_ion_density_1e22_cm3": "Occupied-ion density, not vacancy or mobile-carrier density",
+    "feat_volume_per_atom_A3": "Bulk packing only; no local bottleneck information",
+    "cp19_host_Z_mean": "Atomic-count-weighted mean atomic number of nonmobile host atoms",
+    "cp19_host_Z_std": "Population standard deviation of nonmobile host atomic numbers",
+    "feat_host_fraction_O": "Composition cannot distinguish polymorphs or local paths",
+    "feat_host_fraction_F": "Composition cannot distinguish polymorphs or local paths",
+    "feat_host_fraction_P": "Composition cannot distinguish polymorphs or local paths",
+    "cp19_initial_radial_distortion": "mean_i |r_i-r_mean| / r_mean over the complete tied sixth-anion shell",
+    "cp19_initial_anion_q4": "Q4 = sqrt(mean_ij P4(u_i dot u_j)); include diagonal pairs and every sixth-distance tie",
+    "cp19_initial_point_voronoi_A3": "Volume of the migrating atom periodic point Voronoi cell; certified partition in the initial structure"
+  },
+  "training_ranges": {
+    "feat_mobile_ion_Na": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "robust_hop_length_A": {
+      "min": 2.86834348102673,
+      "max": 8.950337524425384
+    },
+    "feat_mobile_ion_density_1e22_cm3": {
+      "min": 0.0202121984884853,
+      "max": 3.213272272898506
+    },
+    "feat_volume_per_atom_A3": {
+      "min": 9.55087531147128,
+      "max": 15.034267575715496
+    },
+    "cp19_host_Z_mean": {
+      "min": 10.3,
+      "max": 13.666666666666666
+    },
+    "cp19_host_Z_std": {
+      "min": 4.530877749123433,
+      "max": 8.013876853447538
+    },
+    "feat_host_fraction_O": {
+      "min": 0.571,
+      "max": 0.75
+    },
+    "feat_host_fraction_F": {
+      "min": 0.0,
+      "max": 0.143
+    },
+    "feat_host_fraction_P": {
+      "min": 0.0,
+      "max": 0.243
+    },
+    "cp19_initial_radial_distortion": {
+      "min": 0.0118659041713617,
+      "max": 0.2548236531350915
+    },
+    "cp19_initial_anion_q4": {
+      "min": 0.1727132623200624,
+      "max": 0.7342405019202674
+    },
+    "cp19_initial_point_voronoi_A3": {
+      "min": 7.188878263341558,
+      "max": 22.777124404439498
+    }
+  },
+  "training_scales": {
+    "feat_mobile_ion_Na": 0.4983175132318251,
+    "robust_hop_length_A": 1.3967107258840492,
+    "feat_mobile_ion_density_1e22_cm3": 0.8827113789119982,
+    "feat_volume_per_atom_A3": 1.163747267944115,
+    "cp19_host_Z_mean": 0.6156577586596819,
+    "cp19_host_Z_std": 0.9577433535978013,
+    "feat_host_fraction_O": 0.05366390375267986,
+    "feat_host_fraction_F": 0.04258563940681389,
+    "feat_host_fraction_P": 0.0713652407078919,
+    "cp19_initial_radial_distortion": 0.05983694755713715,
+    "cp19_initial_anion_q4": 0.15129582635411098,
+    "cp19_initial_point_voronoi_A3": 2.820649310330568
+  },
+  "known_connected_family_ids": [
+    "A-C01",
+    "A-C03",
+    "A-C04",
+    "A-C05",
+    "A-C06",
+    "A-C07",
+    "A-C08",
+    "A-C09",
+    "A-C10",
+    "A-C11"
+  ],
+  "family_definition": "Frozen framework/paper connected dependency groups. Metadata only, not a universal structural ontology or a formula match.",
+  "distance_warning_threshold": 1.4372020560269738,
+  "distance_definition": "RMS of per-feature training-std standardized differences; zero-variance scale1. Threshold is95th percentile of training nearest-other-group distances.",
+  "generalization_warning": "Grouped LOGO selection-procedure MAE 0.295 eV versus median 0.293 eV; reliable superiority is not established.",
+  "uncertainty_calibrated": false,
+  "selected_feature_set": "M9",
+  "selected_parameter_id": "P1_stump",
+  "training_rows": 61,
+  "training_groups": 10,
+  "target_protocol_scope": "Literature-reported DFT-NEB barriers; heterogeneous protocols and source geometry limitations remain.",
+  "original_source_labels_unchanged": true
+}

@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "tests_run": 22,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "tested_file_sha256": {
+    "src/models/checkpoint19_training.py": "f5aa54a6e8613159754fbc4d8d2e23616c4fa64fe4b7e9a2746fd07a35c351d8",
+    "src/models/checkpoint19_geometry.py": "1af1bf3b7472e6315218da3a601003a4713a775fa3c29cc9b1da1f790b25a6b4",
+    "src/models/migration_barrier_predictor.py": "ce90226506f08d1fb320f2e651c0ca09fc739612f3222cefacf62d02d1e126e2",
+    "tests/models/test_checkpoint19_predictor.py": "326d5f82ebb6e1075831a125b1b03e5038b4b006c11520fffc99625a21ea3897",
+    "tests/models/test_checkpoint19_geometry.py": "c2ba32e0e9affb2398c4280ac8b7d311d7f872935da1cc747de5344f07e6cf2b",
+    "tests/models/test_checkpoint19_selection.py": "982a846fd429d1da1ee2e9fd21900fc92f1c1c06cb80d2493f7ec12da140c479"
+  },
+  "files_unchanged_during_tests": true,
+  "finished_UTC": "2026-12-01T01:33:02.799942+00:00",
+  "wall_seconds": 0.2465606670593843,
+  "scope": "Analytic geometry, grouped selection guards and functional prediction/serialization on real records. Deliberately invalid test payloads are not material observations.",
+  "model_fit_calls_in_this_test_run": 0
+}

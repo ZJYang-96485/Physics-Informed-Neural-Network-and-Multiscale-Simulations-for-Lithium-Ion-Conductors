@@ -27,8 +27,17 @@ def main():
     for name,digest in frozen.get('source_archives',{}).items():
         p=Path(name);check('original local source archive hash '+p.name,p.is_file() and sha(p)==digest)
     head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
-    check('input commit unchanged',head==frozen['git_commit'])
-    check('no tracked file changes',not subprocess.check_output(['git','diff','--name-only','HEAD'],cwd=ROOT,text=True).strip())
+    revision=load('checkpoint18_notebook_documentation_revision.json')
+    if revision.get('baseline_commit'):
+        check('documentation checkout commit unchanged',head==revision['baseline_commit'])
+        tracked=set(subprocess.check_output(['git','diff','--name-only','HEAD'],cwd=ROOT,text=True).splitlines())
+        check('tracked changes confined to documentation follow-up',
+            tracked<=set(revision.get('permitted_documentation_paths',[]))
+            and revision.get('scientific_output_changes')==0,
+            'Original completed sprint verification is preserved separately; no commits are made by this follow-up.')
+    else:
+        check('input commit unchanged',head==frozen['git_commit'])
+        check('no tracked file changes',not subprocess.check_output(['git','diff','--name-only','HEAD'],cwd=ROOT,text=True).strip())
     required=['Day16_Pre_XGBoost_Ionic_Mobility_Preparation.md','checkpoint18_run_manifest.json',
         'checkpoint18_litraj_barrier_reconciliation.csv','checkpoint18_litraj_source_integrity_report.md',
         'checkpoint18_cathode_pilot_candidates.csv','checkpoint18_complete_network_registry.csv',
@@ -189,6 +198,17 @@ def main():
     check('full tests passed for every CURRENT source/test file',tests.get('status')=='passed' and tests.get('failures')==0 and tests.get('errors')==0 and current_hashes)
     nbpath=ROOT/'Checkpoint18_Complete_Network_Preparation.ipynb';execution=load('checkpoint18_notebook_execution.json')
     nb=nbformat.read(nbpath,as_version=4);cells=[c for c in nb.cells if c.cell_type=='code']
+    documentation=load('checkpoint18_notebook_documentation_revision.json')
+    from checkpoint18_notebook_documentation import artifacts,code_hashes
+    markdown='\n'.join(c.source for c in nb.cells if c.cell_type=='markdown')
+    check('notebook documents every CP18 artifact and detailed physics changes',
+        documentation.get('status')=='verified' and documentation.get('notebook_sha256')==sha(nbpath)
+        and 'Detailed physics changes and versioned corrections' in markdown
+        and all(f']({p.relative_to(ROOT)})' in markdown for p in artifacts()))
+    check('documentation follow-up preserves original code cells and completion evidence',
+        code_hashes(nb)==documentation.get('original_code_cell_sha256')
+        and len(cells)==14 and bool(documentation.get('preserved_files'))
+        and all(sha(ROOT/item['snapshot'])==item['sha256'] for item in documentation.get('preserved_files',{}).values()))
     forbidden={'fit','fit_transform','partial_fit','GridSearchCV','RandomizedSearchCV','cross_validate','cross_val_score'};calls=[]
     for c in cells:
         for n in ast.walk(ast.parse(c.source)):

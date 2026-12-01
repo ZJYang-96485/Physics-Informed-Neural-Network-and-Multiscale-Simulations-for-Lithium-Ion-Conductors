@@ -113,6 +113,13 @@ def main():
         original_failed_study='checkpoint18_heterogeneous_kmc_validation.py --tier extended deliberately stops on the diagnosed v1 clock limit; preserve53-seed partial result, do not pool/relabel as fresh v2 data',
         probe_seed_addendum='interacting probe uses3900000 base; extended384-seed study uses3800000, per executed code and explicit CSV seed columns',
         finalization='complete long diagnostics, full current-code tests, clean notebook and4PDF render QA; then verify artifacts and generate report --final',
+        documentation_followup=dict(
+            scope='post-sprint Markdown/inventory update; original code cells, physical outputs and sprint timing retained',
+            authoring_script='results/ml/checkpoint18_notebook_documentation.py',
+            order=['snapshot','checkpoint18_build_notebook.py','checkpoint18_execute_notebook.py',
+                   'checkpoint18_execute_notebook.py --isolated-review','validate',
+                   'checkpoint18_format_integrity.py','checkpoint18_verify_artifacts.py','refresh-manifest'],
+            no_runtime_dependency_added=True),
         commits_pushes_or_DFT_launches=0,ML_training_in_this_workflow=False)
     (R/'checkpoint18_workflow_manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
     verify();print('Cataloged',len(nodes),'dependency-ordered preparation steps; commands executed:0')

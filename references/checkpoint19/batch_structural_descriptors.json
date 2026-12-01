@@ -1,0 +1,35 @@
+{
+  "batch": "structural_descriptors",
+  "explicit_keys": [
+    "Jalem2012",
+    "Baur1974",
+    "Steinhardt1983",
+    "Ward2017"
+  ],
+  "results": [
+    {
+      "key": "Jalem2012",
+      "doi": "10.1021/cm3000427",
+      "action": "single_new_request",
+      "status": "verified_metadata"
+    },
+    {
+      "key": "Baur1974",
+      "doi": "10.1107/s0567740874004560",
+      "action": "single_new_request",
+      "status": "verified_metadata"
+    },
+    {
+      "key": "Steinhardt1983",
+      "doi": "10.1103/physrevb.28.784",
+      "action": "single_new_request",
+      "status": "verified_metadata"
+    },
+    {
+      "key": "Ward2017",
+      "doi": "10.1103/physrevb.96.024104",
+      "action": "single_new_request",
+      "status": "verified_metadata"
+    }
+  ]
+}

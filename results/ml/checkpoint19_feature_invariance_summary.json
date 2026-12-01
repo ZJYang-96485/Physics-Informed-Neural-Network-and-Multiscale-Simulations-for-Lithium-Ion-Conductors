@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "path_records": 71,
+  "representations_per_path": 4,
+  "representation_checks": 284,
+  "individual_feature_comparisons": 852,
+  "failures": 0,
+  "maximum_absolute_difference": 6.039613253960852e-14,
+  "all_point_voronoi_certified": true,
+  "new_predictors": [
+    "cp19_initial_radial_distortion",
+    "cp19_initial_anion_q4",
+    "cp19_initial_point_voronoi_A3"
+  ],
+  "source_data_sha256": "ecaf7b14628c157c07bdc751265a3e12e33946798695193d783fdb09ef38c1c8",
+  "source_code_sha256": {
+    "geometry": "1af1bf3b7472e6315218da3a601003a4713a775fa3c29cc9b1da1f790b25a6b4",
+    "script": "234e47b4f8a1db4580a6cf0e17d9d2e0926de415b0018797f25d341095eee2a5"
+  },
+  "audit_sha256": "99c03303e5dfdf3e93ccec92308414a76db2f91971682c5d9c41ae5b6f425ba8",
+  "no_ML_fitting": true,
+  "no_new_material_observations": true
+}

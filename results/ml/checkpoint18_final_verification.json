@@ -1,8 +1,8 @@
 {
   "status": "passed",
   "preliminary": false,
-  "checked_UTC": "2026-11-30T12:56:26.978073+00:00",
-  "elapsed_hours": 7.947493909166666,
+  "checked_UTC": "2026-11-30T20:06:03.513755+00:00",
+  "elapsed_hours": 15.107642709722223,
   "checks": [
     {
       "check": "692frozen historical files unchanged",
@@ -15,14 +15,14 @@
       "detail": ""
     },
     {
-      "check": "input commit unchanged",
+      "check": "documentation checkout commit unchanged",
       "passed": true,
       "detail": ""
     },
     {
-      "check": "no tracked file changes",
+      "check": "tracked changes confined to documentation follow-up",
       "passed": true,
-      "detail": ""
+      "detail": "Original completed sprint verification is preserved separately; no commits are made by this follow-up."
     },
     {
       "check": "required deliverables exist",
@@ -660,6 +660,16 @@
       "detail": ""
     },
     {
+      "check": "notebook documents every CP18 artifact and detailed physics changes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "documentation follow-up preserves original code cells and completion evidence",
+      "passed": true,
+      "detail": ""
+    },
+    {
       "check": "clean notebook:14cells,0errors/no fitting calls",
       "passed": true,
       "detail": ""
@@ -737,11 +747,11 @@
     {
       "check": "approximately8hour preparation window completed",
       "passed": true,
-      "detail": "elapsed_hours=7.9475; requested approximate work window met"
+      "detail": "elapsed_hours=15.1076; requested approximate work window met"
     }
   ],
-  "passed_checks": 147,
-  "total_checks": 147,
+  "passed_checks": 149,
+  "total_checks": 149,
   "scientific_training_readiness": "NOT_READY_TARGET_GENERATION_INCOMPLETE",
   "valid_real_material_targets": 0,
   "no_ML_training": true,

@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "checked_UTC": "2026-11-30T12:56:48.459984+00:00",
+  "checked_formats": {
+    "JSON": 115,
+    "CSV": 132,
+    "Python": 151,
+    "Markdown": 14,
+    "Notebook": 1
+  },
+  "issues": [],
+  "largest_CSV_field_characters": 1066048,
+  "preserved_long_reference_fields": true,
+  "source_Python_executed": false,
+  "raw_scientific_content_verified_by_this_format_audit": false,
+  "script_sha256": "8eab7dc94c52ad34c2afc99f9947d2b8942fc00ad16bdbdb55b17219848549bd",
+  "scope": "serialization, tabular row widths, Python syntax, local Markdown paths and notebook schema only; full scientific/historical checks remain separate"
+}
