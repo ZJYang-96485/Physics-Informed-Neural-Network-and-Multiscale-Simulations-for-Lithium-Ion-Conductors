@@ -1,0 +1,22 @@
+{
+  "status": "executed_CPU_feasibility_pilot",
+  "training_steps": 24,
+  "DFT_train_records": 195,
+  "test_records": 56,
+  "heldout_test_groups": 24,
+  "trainable_backbone_parameters": 659968,
+  "last_layer_tensors_changed": 26,
+  "BN_statistics_unchanged": true,
+  "original_weights_unchanged": true,
+  "full_backbone_unfrozen": false,
+  "test_used_to_stop_or_tune": false,
+  "representation": "full-parent edge,not vacancy endpoint",
+  "seconds": 27.453174625057727,
+  "peak_RSS_MiB": 1060.296875,
+  "scope": "bounded24step feasibility;not full training or robust generalization comparison",
+  "outputs": {
+    "pilot_comparison.csv": "438618dc12c9006485b8c2ed20c7d23aa3af8b0925a614297aa70ba848529213",
+    "training_steps.csv": "bc69aef4aa97d0304dab7ad94e1224a0f5a1d35fdb40ec22c3dc2dcc1787b0ca",
+    "pilot_predictions.csv": "05ecc3b1bc01d351a4feca18acb7fc961c3efffe84872b15c909d4f72ea71c99"
+  }
+}

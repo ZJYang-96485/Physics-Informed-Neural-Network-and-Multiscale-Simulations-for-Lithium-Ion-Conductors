@@ -1,0 +1,17 @@
+"""Explicit record/ID/fidelity counts and source citations;no inferred labels."""
+from pathlib import Path
+import sys,json,zipfile
+import pandas as pd
+OUT=Path(__file__).resolve().parent;ROOT=OUT.parents[2];sys.path.insert(0,str(OUT))
+from preflight import verify,sha,log,BVEL_ARCHIVE
+
+def main():
+    verify();dft=pd.read_csv(OUT/'Data/LiTraj_Path_Manifest.csv');bvse=pd.read_csv(OUT/'Data/LiTraj_BVSE122k_Index_v1.csv');cat=pd.read_csv(OUT/'Data/Cathode_Physics_Features_v1.csv');known=set(dft.material_id);z=zipfile.ZipFile(BVEL_ARCHIVE);network=pd.read_csv(z.open('BVEL13k/BVEL13k_index.csv'))
+    rows=[dict(dataset='LiTraj_DFT',n_records=len(dft),literal_material_IDs=dft.material_id.nunique(),verified_coordinate_groups=826,target='archived DFT full-profile range',fidelity='PBE_nonspin_DFT',DOI='10.1038/s41524-025-01571-z',source_url='https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/nebDFT2k.zip',source_sha256=sha(OUT/'Data/sources/nebDFT2k.zip'),training_scope='B/C;not automatically cathodes'),
+      dict(dataset='paired_preconditioner',n_records=len(dft),literal_material_IDs=dft.material_id.nunique(),verified_coordinate_groups=826,target='BVSE preconditioning profile range',fidelity='low_fidelity',DOI='10.1038/s41524-025-01571-z',source_url='same original nebDFT2k index and init files',source_sha256=sha(OUT/'Data/sources/nebDFT2k.zip'),training_scope='C input;not new DFT labels'),
+      dict(dataset='nebBVSE122k_full_index',n_records=len(bvse),literal_material_IDs=bvse.material_id.nunique(),verified_coordinate_groups=None,target='source BVSE migration-range em',fidelity='low_fidelity',DOI='10.1038/s41524-025-01571-z',source_url='https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/nebBVSE122k.zip',source_sha256=sha(OUT/'Data/sources/nebBVSE122k.zip'),training_scope='bounded pilot only;10423 IDs beyond current DFT parents not yet structurally harmonized'),
+      dict(dataset='nebBVSE_known_parent_verified',n_records=int(bvse.material_id.isin(known).sum()),literal_material_IDs=867,verified_coordinate_groups=826,target='same separate BVSE em',fidelity='low_fidelity',DOI='10.1038/s41524-025-01571-z',source_url='nebBVSE122k source plus coordinate/coset audit',source_sha256=sha(OUT/'Data/BVSE_Known_Parent_Supercell_Audit_v1.csv'),training_scope='geometry-ready broader LF pool;does not add independent DFT chemistries'),
+      dict(dataset='BVEL13k_network',n_records=len(network),literal_material_IDs=network.material_id.nunique(),verified_coordinate_groups=None,target='network percolation E1D/E2D/E3D',fidelity='low_fidelity_network',DOI='10.1038/s41524-025-01571-z',source_url='https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/BVEL13k.zip',source_sha256=sha(BVEL_ARCHIVE),training_scope='not a hop-barrier or conductivity label')]
+    pd.DataFrame(rows).to_csv(OUT/'Data/Data_Source_Inventory_v1.csv',index=False)
+    keep=['source_record_id','source_bibtex_key','source_title','source_dataset_doi','target_provenance'];cat[[k for k in keep if k in cat]].to_csv(OUT/'Data/Cathode_Record_Citation_Registry_v1.csv',index=False);report=dict(BVSE_total_IDs=bvse.material_id.nunique(),BVSE_IDs_outside_DFT_parent_population=bvse[~bvse.material_id.isin(known)].material_id.nunique(),BVSE_duplicate_edge_IDs=int(bvse.edge_id.duplicated().sum()),additional_DFT_labels_created=0);(OUT/'Data/Source_Count_Supplement_v1.json').write_text(json.dumps(report,indent=2)+'\n');log('source_inventory_and_record_citations_written',**report);print(report)
+if __name__=='__main__':main()

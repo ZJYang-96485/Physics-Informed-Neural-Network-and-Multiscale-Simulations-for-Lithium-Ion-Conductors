@@ -1,0 +1,60 @@
+{
+  "status": "executed_exploratory",
+  "tasks": {
+    "A": {
+      "task": "A",
+      "status": "complete",
+      "seconds": 74.84478670801036,
+      "n_paths": 61,
+      "outer_splits": 58,
+      "fit_calls": 465,
+      "protocol_sha256": "77502a140e0b9d7c3f802025c49310966fcf9eec39a34018a3a1d129b33c31bf",
+      "features": "frozen bulk ALIGNN graph/node embeddings;training-only PCA;CpairedBVSE",
+      "source_targets_modified": false,
+      "backbone_supervised_updates": 0,
+      "output_sha256": {
+        "structure_metrics.csv": "f3a91dc5bab031a02a0ca5aa017807fa49a60569ff76c106311701a2d3dc8c4b",
+        "neural_model_comparison.csv": "b7e1309a8361b608719e02269af6fb35ae4ba1f2d3b3cfd32439a47a49ad29b8",
+        "fold_predictions.csv": "84351d8dcc17a04317bde7d59612b50983ad3c4c1c6a564d305c004cc6708989"
+      }
+    },
+    "B": {
+      "task": "B",
+      "status": "complete",
+      "seconds": 64.1206530421041,
+      "n_paths": 1681,
+      "outer_splits": 6,
+      "fit_calls": 67,
+      "protocol_sha256": "77502a140e0b9d7c3f802025c49310966fcf9eec39a34018a3a1d129b33c31bf",
+      "features": "frozen bulk ALIGNN graph/node embeddings;training-only PCA;CpairedBVSE",
+      "source_targets_modified": false,
+      "backbone_supervised_updates": 0,
+      "output_sha256": {
+        "structure_metrics.csv": "c32a602bbbb4a1161774baf9c8f87db73e4dda66902e98b8507ceef34e018658",
+        "neural_model_comparison.csv": "f73ad65ff84f9921335650998a42a28a8d98c37798c476ab2856b904095ed811",
+        "fold_predictions.csv": "28532ec39c00b6ca32c20ab2ceb87a496edc5cfdb8ae25cdc4c30a02def64048"
+      }
+    },
+    "C": {
+      "task": "C",
+      "status": "complete",
+      "seconds": 67.19429245800711,
+      "n_paths": 1681,
+      "outer_splits": 6,
+      "fit_calls": 67,
+      "protocol_sha256": "77502a140e0b9d7c3f802025c49310966fcf9eec39a34018a3a1d129b33c31bf",
+      "features": "frozen bulk ALIGNN graph/node embeddings;training-only PCA;CpairedBVSE",
+      "source_targets_modified": false,
+      "backbone_supervised_updates": 0,
+      "output_sha256": {
+        "structure_metrics.csv": "8723172bef649056b962bf2a1a2b986264f51eb10aa4e38ec4b99c70b10dae79",
+        "neural_model_comparison.csv": "7bd57d50ca1e5a4c7b81d058a87c2607be6f968347fd50118f577c7db6734751",
+        "fold_predictions.csv": "06f57d98d99f313f287db91e584eead8a4ed4e3a2709a90c2b785ecc5dfacbd4"
+      }
+    }
+  },
+  "transfer_pilot": "BVSE_pretraining_manifest_v3.json",
+  "partial_pilot": "PartialFineTune/manifest.json",
+  "backbone_in_main_readouts": "frozen",
+  "no_full122k_or_full_backbone_training": true
+}

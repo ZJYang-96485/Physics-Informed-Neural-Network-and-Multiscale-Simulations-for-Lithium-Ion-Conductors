@@ -1,0 +1,119 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "all_previous_checkpoint_bytes_preserved",
+      "status": "passed",
+      "detail": true
+    },
+    {
+      "name": "feature_schema_target_identifier_exclusion",
+      "status": "passed",
+      "detail": "all numeric block schemas exclude identifiers and target outputs"
+    },
+    {
+      "name": "A_outer_inner_and_prediction_membership",
+      "status": "passed",
+      "detail": {
+        "outer_splits": 58,
+        "verified_fit_calls": 6380,
+        "old_published_equivalence_overlap_is_explicit": true
+      }
+    },
+    {
+      "name": "A_weights_and_small_fold_neighbor_caps",
+      "status": "passed",
+      "detail": {
+        "fits": 6402,
+        "effective_weights_fold_local": true
+      }
+    },
+    {
+      "name": "A_metrics_and_dummy_replayed",
+      "status": "passed",
+      "detail": "all reported scores reproduced from saved OOF predictions;median training-only"
+    },
+    {
+      "name": "A_actual_top_and_block_inputs_removed",
+      "status": "passed",
+      "detail": 50
+    },
+    {
+      "name": "B_outer_inner_and_prediction_membership",
+      "status": "passed",
+      "detail": {
+        "outer_splits": 11,
+        "verified_fit_calls": 728,
+        "old_published_equivalence_overlap_is_explicit": true
+      }
+    },
+    {
+      "name": "B_weights_and_small_fold_neighbor_caps",
+      "status": "passed",
+      "detail": {
+        "fits": 750,
+        "effective_weights_fold_local": true
+      }
+    },
+    {
+      "name": "B_metrics_and_dummy_replayed",
+      "status": "passed",
+      "detail": "all reported scores reproduced from saved OOF predictions;median training-only"
+    },
+    {
+      "name": "B_actual_top_and_block_inputs_removed",
+      "status": "passed",
+      "detail": 30
+    },
+    {
+      "name": "C_outer_inner_and_prediction_membership",
+      "status": "passed",
+      "detail": {
+        "outer_splits": 11,
+        "verified_fit_calls": 524,
+        "old_published_equivalence_overlap_is_explicit": true
+      }
+    },
+    {
+      "name": "C_weights_and_small_fold_neighbor_caps",
+      "status": "passed",
+      "detail": {
+        "fits": 540,
+        "effective_weights_fold_local": true
+      }
+    },
+    {
+      "name": "C_metrics_and_dummy_replayed",
+      "status": "passed",
+      "detail": "all reported scores reproduced from saved OOF predictions;median training-only"
+    },
+    {
+      "name": "C_actual_top_and_block_inputs_removed",
+      "status": "passed",
+      "detail": 42
+    },
+    {
+      "name": "B_C_matched_endpoint_control_exact_equality",
+      "status": "passed",
+      "detail": 3582
+    },
+    {
+      "name": "installed_XGBRF_parallel_tree_semantics",
+      "status": "passed",
+      "detail": {
+        "boosting_rounds": 1,
+        "parallel_trees": 7,
+        "not_sklearn_RF": true
+      }
+    },
+    {
+      "name": "radius_adjusted_search_independent_completeness",
+      "status": "passed",
+      "detail": {
+        "certified": 1729,
+        "changed": 4
+      }
+    }
+  ],
+  "seconds": 32.770253624999896
+}

@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "task": "A",
+  "records": 61,
+  "outer_splits": 58,
+  "fit_calls": 6402,
+  "seconds": 203.6862441250123,
+  "selected_XGB_recipe": "XGB_CP19_12",
+  "protocol_sha256": "4ef95cbcaa08023dd9f9c8331cf8f67693e96510451b1ebfae80e206d3df81ba",
+  "implementation_contract_sha256": "98a42b510f40852addb6e8f4a527bdde01c42a3e0d201407d48fc858a677054e",
+  "data_sha256": "3884c2a9ac2a7f3a35d0e109111cf6e74df5aeb2718af6d98bed407ae395d493",
+  "split_sha256": "eb3ab0d918ae15b70bea19daf60922145bf51168b91df61776376deee1ce5c64",
+  "software": "main environment versions preserved from preflight;no package substitutions",
+  "new154_in_training": false,
+  "targets_unchanged": true,
+  "output_sha256": {
+    "structure_metrics.csv": "f2c6495441e92f7a12eaed4923cf90ca88d78ef1b6585b63927000913f0aab7c",
+    "warnings.csv": "c071b3d369908baf536140384bc4d11ffc12690bfa4f33959a471bab10ce425b",
+    "model_comparison.csv": "cbfbc3006ff811372bea12c58855f45e78462146916f14bbbea30b13da697d9e",
+    "feature_importance_stability.csv": "0b3222e6edd4718263661fcd8f97798dba2b7694bb48c247b7455584a44e6ab8",
+    "fit_lineage.csv": "78fce7a1b65f1ce4852226697f97801544f509f3b60f800fb7e0abc1229c48f1",
+    "high_barrier_analysis.csv": "92a302cca11354d0a3b9fb0302e69da7cdbf18f2883cd01cf00f6a0588967f98",
+    "final_training_only_selection.csv": "fc0dfdcf5370f22222dfc83e179b6d9d9052dd55f5d5a217d0d3035493beae32",
+    "leave_top_feature_out_manifest.csv": "d6261fe042196f55218b2e42eba4dff22e2a016e152c2216e7c588e8cd87e03e",
+    "feature_ablation.csv": "c7b991d92942da10eba6d94385cd0f69f72716cd7f2380ebe20ee5285f6b1e77",
+    "inner_selection.csv": "3f54260963af89b424a2c48230b9d7c06f4aa7f040d1a53b14159325577e7758",
+    "fold_predictions.csv": "c7a7da6956ba2d2e8c9ff9a8238c57c17d0365cbd5e28caa385d482411db0ce4",
+    "ion_metrics.csv": "f17f2b9279cac76c7595d244140465b4facf1e263ea0c60977c351b652b695e1",
+    "outer_selection.csv": "73b18ead300f5e773a247849ba329c200bf3ddc1bc7e32618232e7841002c754"
+  }
+}

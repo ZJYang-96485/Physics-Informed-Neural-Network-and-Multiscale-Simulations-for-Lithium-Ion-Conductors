@@ -1,0 +1,7 @@
+task,validation,split_id,removed_feature,selection,outer_targets_used
+B,structure_equivalence_5fold,fold_1,voro_mid_to_endpoint_mean,training TreeSHAP only,False
+B,structure_equivalence_5fold,fold_2,voro_mid_to_endpoint_mean,training TreeSHAP only,False
+B,structure_equivalence_5fold,fold_3,voro_mid_to_endpoint_mean,training TreeSHAP only,False
+B,structure_equivalence_5fold,fold_4,voro_mid_to_endpoint_mean,training TreeSHAP only,False
+B,structure_equivalence_5fold,fold_5,voro_mid_to_endpoint_mean,training TreeSHAP only,False
+B,published_split_replication,official_test,voro_mid_to_endpoint_mean,training TreeSHAP only,False

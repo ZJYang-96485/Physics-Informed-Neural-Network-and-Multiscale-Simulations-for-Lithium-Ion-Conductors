@@ -1,0 +1,44 @@
+{
+  "status": "exploratory_not_promoted",
+  "families": {
+    "A": {
+      "status": "exploratory_pending_cross_protocol_promotion_audit",
+      "selected_XGB_recipe": "XGB_CP19_12",
+      "family": "XGBRegressor genuine gradient boosting",
+      "training_records": 61,
+      "target": "reported cathode Em",
+      "units": "eV",
+      "BVSE_source": null,
+      "all_data_refit_not_OOF": true,
+      "roundtrip_exact": true,
+      "model_state_sha256": "31abd2524257133231d42ec5187f33ab2edbb52de9c6ffd0f36663c0c922527c"
+    },
+    "B": {
+      "status": "exploratory_pending_cross_protocol_promotion_audit",
+      "selected_XGB_recipe": "XGB_pseudohuber",
+      "family": "XGBRegressor genuine gradient boosting",
+      "training_records": 1681,
+      "target": "original LiTraj DFT energy-profile range",
+      "units": "eV",
+      "BVSE_source": null,
+      "all_data_refit_not_OOF": true,
+      "roundtrip_exact": true,
+      "model_state_sha256": "c867e225988df9a9c4ae2b14fa1db6540bf9257a3497d74406eceb83348839d0"
+    },
+    "C": {
+      "status": "exploratory_pending_cross_protocol_promotion_audit",
+      "selected_XGB_recipe": "XGB_depth3",
+      "family": "XGBRegressor genuine gradient boosting",
+      "training_records": 1681,
+      "target": "original LiTraj DFT energy-profile range",
+      "units": "eV",
+      "BVSE_source": "paired preconditioner, not separate122k labels",
+      "all_data_refit_not_OOF": true,
+      "roundtrip_exact": true,
+      "model_state_sha256": "51e91a22068bd01396b460e0c62fc346f1f13781e6d06eb738538e90d4ab5fe8"
+    }
+  },
+  "preservation": "no previous artifacts modified;no commit/push",
+  "radius_v2": "fixed sensitivity retained,not silently substituted into v1 model schemas",
+  "selection": "inner training groups;separate XGBoost retained even if GP/RF better"
+}

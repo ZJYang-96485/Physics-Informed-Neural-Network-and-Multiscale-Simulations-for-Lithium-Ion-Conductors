@@ -1,0 +1,10 @@
+{
+  "representation_by_population": {
+    "A": "exact CP20B signed endpoint deltas (g_f-g_i and l_f-l_i);preserves current representation",
+    "B_C": "absolute endpoint deltas, explicit endpoint-reversal invariant encoding for original range target"
+  },
+  "neural_protocol_clarification": "A retains current CP20B representation as requested;the generic absolute notation applies B/C. No choice made using neural outer scores.",
+  "feature_transforms": "float64 fold-local scaler/PCA;float32 neural heads",
+  "untrained_random_control": "frozen random encoder only, never called trained-from-scratch GNN",
+  "neural_protocol_unchanged": true
+}

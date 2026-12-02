@@ -1,0 +1,63 @@
+{
+  "status": "executed_bounded_readout_transfer_pilot",
+  "version": "v3",
+  "population_sha256": "21a28bd44e0d5c2c1b410b9789871231568462df9fd7e5e9b060c240a98cad48",
+  "BVSE122k_records": 1024,
+  "DFT_training_records": 195,
+  "DFT_validation_records": 58,
+  "DFT_test_records": 56,
+  "DFT_test_structure_groups": 24,
+  "models": {
+    "N_A_bulk_frozen_DFT": {
+      "best_validation_epoch": 200,
+      "pretraining_epochs": 0,
+      "pretraining_records": 0,
+      "DFT_training_records": 195,
+      "DFT_validation_records": 58,
+      "DFT_test_records": 56,
+      "backbone_frozen": true,
+      "pretraining_seconds": 1.25030055642128e-07
+    },
+    "N_B_bulk_frozen_BVSEreadout_DFT": {
+      "best_validation_epoch": 131,
+      "pretraining_epochs": 100,
+      "pretraining_records": 1024,
+      "DFT_training_records": 195,
+      "DFT_validation_records": 58,
+      "DFT_test_records": 56,
+      "backbone_frozen": true,
+      "pretraining_seconds": 0.042714874958619475
+    },
+    "N_C_random_frozen_BVSEreadout_DFT": {
+      "best_validation_epoch": 138,
+      "pretraining_epochs": 100,
+      "pretraining_records": 1024,
+      "DFT_training_records": 195,
+      "DFT_validation_records": 58,
+      "DFT_test_records": 56,
+      "backbone_frozen": true,
+      "pretraining_seconds": 0.04142470797523856
+    },
+    "N_D_bulk_frozen_BVSEreadout_correction": {
+      "best_validation_epoch": 107,
+      "pretraining_epochs": 100,
+      "pretraining_records": 1024,
+      "DFT_training_records": 195,
+      "DFT_validation_records": 58,
+      "DFT_test_records": 56,
+      "backbone_frozen": true,
+      "pretraining_seconds": 0.04231991700362414
+    }
+  },
+  "seconds": 5.2281371670542285,
+  "unseen_test_BVSE_supervision": false,
+  "bulk_backbone_updates": 0,
+  "random_backbone_updates": 0,
+  "neural_from_scratch_trained_GNN": false,
+  "not_full122k_pretraining": true,
+  "full122k_decision": "NO_GO_pending stable pilot accuracy and accelerator budget;known-parent cell mapping separately audited",
+  "outputs": {
+    "transfer_pilot_predictions.csv": "39e35a6b5a6133a4b3dcbd3fd7a26f94f6ae74e5320b4530d9f72f2a19eb2378",
+    "transfer_pilot_comparison.csv": "3308341a6265877e23385f3d1012e6086cdcf8bdbe12f159d4916007a3437545"
+  }
+}

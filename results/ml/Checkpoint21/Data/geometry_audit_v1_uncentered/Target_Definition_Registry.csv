@@ -1,0 +1,9 @@
+target,definition,units,task,direction,status
+LiTraj_DFT_original,max(all archived energy images)-min(all archived energy images),eV,B/C,"range, not necessarily forward",verified against every archived path
+LiTraj_BVSE_preconditioner,max(init BVSE energies)-min(init BVSE energies),eV,C scalar input,profile range,verified separately from nebBVSE122k values
+LiTraj_BVSE122k,published BVSE migration range label em,eV,BVSE pretraining pilot only after source/path gates,source range; not interchangeable with preconditioner,different optimized values retained
+DFT_forward_diagnostic,max(DFT energies)-E_initial,eV,D diagnostic,forward,not substituted for original target
+DFT_reverse_diagnostic,max(DFT energies)-E_final,eV,D diagnostic,reverse,not pooled with forward
+old_cathode_reported_Em,individual source-reported DFT barrier; original convention incomplete,eV,A,not uniformly encoded,unchanged; separate cohort
+BVEL13k,1D/2D/3D percolation barrier,eV,context only,network property,never used as individual migration barrier
+conductivity,macroscopic charge transport,S/cm,E future,not a barrier,not generated

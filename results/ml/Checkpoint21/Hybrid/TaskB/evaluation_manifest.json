@@ -1,0 +1,18 @@
+{
+  "task": "B",
+  "status": "complete",
+  "n_paths": 1681,
+  "outer_splits": 6,
+  "seconds": 18.717539165983908,
+  "all_PCA_fold_local": true,
+  "all_ensemble_weights_inner_only": true,
+  "teacher_residual_learning": false,
+  "protocol_sha256": "77502a140e0b9d7c3f802025c49310966fcf9eec39a34018a3a1d129b33c31bf",
+  "output_sha256": {
+    "ensemble_selection.csv": "2f82374bbae23e7fda8881c171c8b818003f18dfcc1c2389ff8146b0ef2b84d5",
+    "fold_predictions.csv": "8f5a347abd43d03a987b09b492d3b450eb668d5d10c4bde58d195472d102944e",
+    "ensemble_inner_predictions.csv": "8f464158f8c037340f91abe8ac902160aad3968818b63bfa20404f5ee0fb86e8",
+    "error_complementarity.csv": "05ce7801de82cddc2122f923174dcc02bc1e6bc3db86c07267b739e82ae4c4c5",
+    "hybrid_model_comparison.csv": "fbb4dea9155499701bb4b7e0678fe04df7c0c226dd142319c23e1433a33642e3"
+  }
+}

@@ -1,0 +1,892 @@
+{
+  "version": "CP21_controlled_v1",
+  "created_before_new_model_scores": true,
+  "hypothesis_source": "Literature/Literature_Hypotheses_v1.csv",
+  "hypothesis_sha256": "82208cadf458b4a69b5c5add56d496030f16dd0f4986b2cd41c4d18fca4c3e6e",
+  "task_contracts_sha256": "b4c798acd6dac79dcb9e6163ec735c49673bd1172bfc317dc4cf977b4bc731bf",
+  "feature_blocks": {
+    "CP19_12": [
+      "feat_mobile_ion_Na",
+      "robust_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_volume_per_atom_A3",
+      "cp19_host_Z_mean",
+      "cp19_host_Z_std",
+      "feat_host_fraction_O",
+      "feat_host_fraction_F",
+      "feat_host_fraction_P",
+      "cp19_initial_radial_distortion",
+      "cp19_initial_anion_q4",
+      "cp19_initial_point_voronoi_A3"
+    ],
+    "CP20A_35": [
+      "feat_mobile_ion_Na",
+      "robust_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_volume_per_atom_A3",
+      "cp19_host_Z_mean",
+      "cp19_host_Z_std",
+      "feat_host_fraction_O",
+      "feat_host_fraction_F",
+      "feat_host_fraction_P",
+      "cp19_initial_radial_distortion",
+      "cp19_initial_anion_q4",
+      "cp19_initial_point_voronoi_A3",
+      "x20_initial_anion_cn_3A",
+      "x20_final_anion_cn_3A",
+      "x20_delta_anion_cn_3A",
+      "x20_initial_anion_min_A",
+      "x20_final_anion_min_A",
+      "x20_delta_anion_min_A",
+      "x20_initial_cation_min_A",
+      "x20_final_cation_min_A",
+      "x20_delta_cation_min_A",
+      "x20_initial_radial_distortion",
+      "x20_final_radial_distortion",
+      "x20_delta_radial_distortion",
+      "x20_initial_Q4",
+      "x20_final_Q4",
+      "x20_delta_Q4",
+      "x20_initial_voronoi_A3",
+      "x20_final_voronoi_A3",
+      "x20_delta_voronoi_A3",
+      "x20_host_anion_fraction",
+      "x20_host_TM_fraction",
+      "x20_host_polyanion_fraction",
+      "x20_direction_anion_alignment",
+      "x20_line_anion_clearance_A"
+    ],
+    "Literature_Voronoi": [
+      "feat_mobile_ion_Na",
+      "robust_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_volume_per_atom_A3",
+      "cp19_host_Z_mean",
+      "cp19_host_Z_std",
+      "feat_host_fraction_O",
+      "feat_host_fraction_F",
+      "feat_host_fraction_P",
+      "cp19_initial_radial_distortion",
+      "cp19_initial_anion_q4",
+      "cp19_initial_point_voronoi_A3",
+      "e21_initial_voronoi_A3",
+      "e21_final_voronoi_A3",
+      "e21_midpoint_voronoi_A3",
+      "voro_min3_A3",
+      "voro_max3_A3",
+      "voro_mean3_A3",
+      "voro_final_minus_initial_A3",
+      "voro_mid_to_endpoint_mean",
+      "voro_relative_endpoint_asymmetry"
+    ],
+    "Local_Coordination": [
+      "feat_mobile_ion_Na",
+      "robust_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_volume_per_atom_A3",
+      "cp19_host_Z_mean",
+      "cp19_host_Z_std",
+      "feat_host_fraction_O",
+      "feat_host_fraction_F",
+      "feat_host_fraction_P",
+      "cp19_initial_radial_distortion",
+      "cp19_initial_anion_q4",
+      "cp19_initial_point_voronoi_A3",
+      "e21_initial_anion_proxy_CN_3p0",
+      "e21_initial_framework_cation_CN_3p0",
+      "e21_initial_first_shell_radius_std_A",
+      "e21_initial_second_shell_radius_mean_A",
+      "e21_initial_radial_distortion",
+      "e21_initial_Q4",
+      "e21_final_anion_proxy_CN_3p0",
+      "e21_final_framework_cation_CN_3p0",
+      "e21_final_first_shell_radius_std_A",
+      "e21_final_second_shell_radius_mean_A",
+      "e21_final_radial_distortion",
+      "e21_final_Q4",
+      "e21_midpoint_anion_proxy_CN_3p0",
+      "e21_midpoint_framework_cation_CN_3p0",
+      "e21_midpoint_first_shell_radius_std_A",
+      "e21_midpoint_second_shell_radius_mean_A",
+      "e21_midpoint_radial_distortion",
+      "e21_midpoint_Q4"
+    ],
+    "Neighbor_Chemistry": [
+      "feat_mobile_ion_Na",
+      "robust_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_volume_per_atom_A3",
+      "cp19_host_Z_mean",
+      "cp19_host_Z_std",
+      "feat_host_fraction_O",
+      "feat_host_fraction_F",
+      "feat_host_fraction_P",
+      "cp19_initial_radial_distortion",
+      "cp19_initial_anion_q4",
+      "cp19_initial_point_voronoi_A3",
+      "e21_initial_Z_solid_angle_mean",
+      "e21_initial_Z_solid_angle_std",
+      "e21_initial_covalent_radius_A_solid_angle_mean",
+      "e21_initial_covalent_radius_A_solid_angle_std",
+      "e21_initial_electronegativity_solid_angle_mean",
+      "e21_initial_electronegativity_solid_angle_std",
+      "e21_final_Z_solid_angle_mean",
+      "e21_final_Z_solid_angle_std",
+      "e21_final_covalent_radius_A_solid_angle_mean",
+      "e21_final_covalent_radius_A_solid_angle_std",
+      "e21_final_electronegativity_solid_angle_mean",
+      "e21_final_electronegativity_solid_angle_std",
+      "e21_midpoint_Z_solid_angle_mean",
+      "e21_midpoint_Z_solid_angle_std",
+      "e21_midpoint_covalent_radius_A_solid_angle_mean",
+      "e21_midpoint_covalent_radius_A_solid_angle_std",
+      "e21_midpoint_electronegativity_solid_angle_mean",
+      "e21_midpoint_electronegativity_solid_angle_std",
+      "host_compositional_entropy",
+      "host_element_count"
+    ],
+    "Free_Space": [
+      "feat_mobile_ion_Na",
+      "robust_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_volume_per_atom_A3",
+      "cp19_host_Z_mean",
+      "cp19_host_Z_std",
+      "feat_host_fraction_O",
+      "feat_host_fraction_F",
+      "feat_host_fraction_P",
+      "cp19_initial_radial_distortion",
+      "cp19_initial_anion_q4",
+      "cp19_initial_point_voronoi_A3",
+      "e21_initial_face_effective_CN",
+      "e21_initial_face_distance_min_A",
+      "e21_initial_covalent_clearance_A",
+      "e21_final_face_effective_CN",
+      "e21_final_face_distance_min_A",
+      "e21_final_covalent_clearance_A",
+      "e21_midpoint_face_effective_CN",
+      "e21_midpoint_face_distance_min_A",
+      "e21_midpoint_covalent_clearance_A",
+      "segment_covalent_clearance_A"
+    ],
+    "Edge_Geometry": [
+      "feat_mobile_ion_Na",
+      "robust_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_volume_per_atom_A3",
+      "cp19_host_Z_mean",
+      "cp19_host_Z_std",
+      "feat_host_fraction_O",
+      "feat_host_fraction_F",
+      "feat_host_fraction_P",
+      "cp19_initial_radial_distortion",
+      "cp19_initial_anion_q4",
+      "cp19_initial_point_voronoi_A3",
+      "edge_length_A",
+      "segment_clearance_all_A",
+      "segment_covalent_clearance_A",
+      "delta_anion_min_A",
+      "delta_anion_proxy_CN_3p0",
+      "delta_radial_distortion",
+      "delta_Q4",
+      "voro_relative_endpoint_asymmetry"
+    ],
+    "Persistent_Topology": [
+      "feat_mobile_ion_Na",
+      "robust_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_volume_per_atom_A3",
+      "cp19_host_Z_mean",
+      "cp19_host_Z_std",
+      "feat_host_fraction_O",
+      "feat_host_fraction_F",
+      "feat_host_fraction_P",
+      "cp19_initial_radial_distortion",
+      "cp19_initial_anion_q4",
+      "cp19_initial_point_voronoi_A3",
+      "e21_initial_H0_death_max_A",
+      "e21_initial_H1_positive_intervals",
+      "e21_initial_H1_persistence_max_A",
+      "e21_final_H0_death_max_A",
+      "e21_final_H1_positive_intervals",
+      "e21_final_H1_persistence_max_A",
+      "e21_midpoint_H0_death_max_A",
+      "e21_midpoint_H1_positive_intervals",
+      "e21_midpoint_H1_persistence_max_A"
+    ],
+    "Combined_Physics": [
+      "feat_mobile_ion_Na",
+      "robust_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_volume_per_atom_A3",
+      "cp19_host_Z_mean",
+      "cp19_host_Z_std",
+      "feat_host_fraction_O",
+      "feat_host_fraction_F",
+      "feat_host_fraction_P",
+      "cp19_initial_radial_distortion",
+      "cp19_initial_anion_q4",
+      "cp19_initial_point_voronoi_A3",
+      "voro_min3_A3",
+      "voro_max3_A3",
+      "voro_mid_to_endpoint_mean",
+      "voro_relative_endpoint_asymmetry",
+      "segment_clearance_all_A",
+      "segment_covalent_clearance_A",
+      "edge_length_A",
+      "e21_initial_face_effective_CN",
+      "e21_midpoint_face_effective_CN",
+      "delta_anion_proxy_CN_3p0",
+      "e21_midpoint_covalent_radius_A_solid_angle_mean",
+      "e21_midpoint_covalent_radius_A_solid_angle_std",
+      "e21_midpoint_electronegativity_solid_angle_mean",
+      "e21_midpoint_Z_solid_angle_std",
+      "e21_midpoint_H1_persistence_max_A"
+    ],
+    "Coordination_2p5_sensitivity": [
+      "feat_mobile_ion_Na",
+      "robust_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_volume_per_atom_A3",
+      "cp19_host_Z_mean",
+      "cp19_host_Z_std",
+      "feat_host_fraction_O",
+      "feat_host_fraction_F",
+      "feat_host_fraction_P",
+      "cp19_initial_radial_distortion",
+      "cp19_initial_anion_q4",
+      "cp19_initial_point_voronoi_A3",
+      "e21_initial_anion_proxy_CN_2p5",
+      "e21_initial_framework_cation_CN_2p5",
+      "e21_final_anion_proxy_CN_2p5",
+      "e21_final_framework_cation_CN_2p5",
+      "e21_midpoint_anion_proxy_CN_2p5",
+      "e21_midpoint_framework_cation_CN_2p5"
+    ],
+    "Coordination_3p5_sensitivity": [
+      "feat_mobile_ion_Na",
+      "robust_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_volume_per_atom_A3",
+      "cp19_host_Z_mean",
+      "cp19_host_Z_std",
+      "feat_host_fraction_O",
+      "feat_host_fraction_F",
+      "feat_host_fraction_P",
+      "cp19_initial_radial_distortion",
+      "cp19_initial_anion_q4",
+      "cp19_initial_point_voronoi_A3",
+      "e21_initial_anion_proxy_CN_3p5",
+      "e21_initial_framework_cation_CN_3p5",
+      "e21_final_anion_proxy_CN_3p5",
+      "e21_final_framework_cation_CN_3p5",
+      "e21_midpoint_anion_proxy_CN_3p5",
+      "e21_midpoint_framework_cation_CN_3p5"
+    ],
+    "CP20B_compact19": [
+      "feat_mobile_ion_Na",
+      "robust_hop_length_A",
+      "feat_mobile_ion_density_1e22_cm3",
+      "feat_volume_per_atom_A3",
+      "cp19_host_Z_mean",
+      "cp19_host_Z_std",
+      "feat_host_fraction_O",
+      "feat_host_fraction_F",
+      "feat_host_fraction_P",
+      "cp19_initial_radial_distortion",
+      "cp19_initial_anion_q4",
+      "cp19_initial_point_voronoi_A3",
+      "x20_initial_anion_cn_3A",
+      "x20_delta_anion_cn_3A",
+      "x20_initial_anion_min_A",
+      "x20_delta_anion_min_A",
+      "x20_delta_radial_distortion",
+      "x20_delta_Q4",
+      "x20_delta_voronoi_A3"
+    ]
+  },
+  "endpoint_recipes": {
+    "Median": {
+      "family": "Median",
+      "parameters": {},
+      "weighting": "unweighted",
+      "feature_block": "Combined_Physics"
+    },
+    "BalancedMedian": {
+      "family": "BalancedMedian",
+      "parameters": {},
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics"
+    },
+    "Ridge_1": {
+      "family": "Ridge",
+      "parameters": {
+        "alpha": 1.0
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics"
+    },
+    "Ridge_10": {
+      "family": "Ridge",
+      "parameters": {
+        "alpha": 10.0
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics"
+    },
+    "GP_fixed": {
+      "family": "GP",
+      "parameters": {},
+      "weighting": "unweighted",
+      "feature_block": "Combined_Physics"
+    },
+    "RF_leaf2": {
+      "family": "RF",
+      "parameters": {
+        "n_estimators": 200,
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "max_features": 0.75,
+        "random_state": 2101,
+        "n_jobs": 1,
+        "bootstrap": true
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics"
+    },
+    "ExtraTrees_leaf2": {
+      "family": "ExtraTrees",
+      "parameters": {
+        "n_estimators": 200,
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "max_features": 0.75,
+        "random_state": 2101,
+        "n_jobs": 1,
+        "bootstrap": false
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics"
+    },
+    "RF_leaf4": {
+      "family": "RF",
+      "parameters": {
+        "n_estimators": 200,
+        "max_depth": 8,
+        "min_samples_leaf": 4,
+        "max_features": 1.0,
+        "random_state": 2101,
+        "n_jobs": 1,
+        "bootstrap": true
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics"
+    },
+    "ExtraTrees_leaf4": {
+      "family": "ExtraTrees",
+      "parameters": {
+        "n_estimators": 200,
+        "max_depth": 8,
+        "min_samples_leaf": 4,
+        "max_features": 1.0,
+        "random_state": 2101,
+        "n_jobs": 1,
+        "bootstrap": false
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics"
+    },
+    "XGB_shallow": {
+      "family": "XGB",
+      "parameters": {
+        "objective": "reg:squarederror",
+        "n_estimators": 180,
+        "max_depth": 2,
+        "learning_rate": 0.04,
+        "min_child_weight": 5,
+        "reg_lambda": 15.0,
+        "reg_alpha": 0.1,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "random_state": 2101,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "verbosity": 0
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics"
+    },
+    "XGB_depth3": {
+      "family": "XGB",
+      "parameters": {
+        "objective": "reg:squarederror",
+        "n_estimators": 250,
+        "max_depth": 3,
+        "learning_rate": 0.03,
+        "min_child_weight": 5,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.1,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "random_state": 2101,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "verbosity": 0
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics"
+    },
+    "XGBRF_depth3": {
+      "family": "XGBRF",
+      "parameters": {
+        "n_estimators": 200,
+        "max_depth": 3,
+        "learning_rate": 1.0,
+        "subsample": 0.8,
+        "colsample_bynode": 0.8,
+        "reg_lambda": 20.0,
+        "min_child_weight": 5,
+        "objective": "reg:squarederror",
+        "random_state": 2101,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "verbosity": 0
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics"
+    },
+    "XGBRF_depth6": {
+      "family": "XGBRF",
+      "parameters": {
+        "n_estimators": 200,
+        "max_depth": 6,
+        "learning_rate": 1.0,
+        "subsample": 0.8,
+        "colsample_bynode": 0.8,
+        "reg_lambda": 5.0,
+        "min_child_weight": 2,
+        "objective": "reg:squarederror",
+        "random_state": 2101,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "verbosity": 0
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics"
+    },
+    "SVR_C1": {
+      "family": "SVR",
+      "parameters": {
+        "C": 1.0,
+        "epsilon": 0.05,
+        "kernel": "rbf",
+        "gamma": "scale"
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics"
+    },
+    "SVR_C10": {
+      "family": "SVR",
+      "parameters": {
+        "C": 10.0,
+        "epsilon": 0.05,
+        "kernel": "rbf",
+        "gamma": "scale"
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics"
+    },
+    "KRR_alpha1.0": {
+      "family": "KRR",
+      "parameters": {
+        "alpha": 1.0,
+        "gamma_multiplier": 1.0
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics"
+    },
+    "KRR_alpha0.1": {
+      "family": "KRR",
+      "parameters": {
+        "alpha": 0.1,
+        "gamma_multiplier": 0.5
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics"
+    },
+    "KNN_5": {
+      "family": "KNN",
+      "parameters": {
+        "n_neighbors": 5,
+        "weights": "distance"
+      },
+      "weighting": "unweighted",
+      "feature_block": "Combined_Physics"
+    },
+    "KNN_15": {
+      "family": "KNN",
+      "parameters": {
+        "n_neighbors": 15,
+        "weights": "distance"
+      },
+      "weighting": "unweighted",
+      "feature_block": "Combined_Physics"
+    },
+    "XGB_CP19_12": {
+      "family": "XGB",
+      "parameters": {
+        "objective": "reg:squarederror",
+        "n_estimators": 180,
+        "max_depth": 2,
+        "learning_rate": 0.04,
+        "min_child_weight": 5,
+        "reg_lambda": 15.0,
+        "reg_alpha": 0.1,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "random_state": 2101,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "verbosity": 0
+      },
+      "weighting": "equal_group",
+      "feature_block": "CP19_12"
+    },
+    "XGB_CP20A_35": {
+      "family": "XGB",
+      "parameters": {
+        "objective": "reg:squarederror",
+        "n_estimators": 180,
+        "max_depth": 2,
+        "learning_rate": 0.04,
+        "min_child_weight": 5,
+        "reg_lambda": 15.0,
+        "reg_alpha": 0.1,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "random_state": 2101,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "verbosity": 0
+      },
+      "weighting": "equal_group",
+      "feature_block": "CP20A_35"
+    },
+    "XGB_Literature_Voronoi": {
+      "family": "XGB",
+      "parameters": {
+        "objective": "reg:squarederror",
+        "n_estimators": 180,
+        "max_depth": 2,
+        "learning_rate": 0.04,
+        "min_child_weight": 5,
+        "reg_lambda": 15.0,
+        "reg_alpha": 0.1,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "random_state": 2101,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "verbosity": 0
+      },
+      "weighting": "equal_group",
+      "feature_block": "Literature_Voronoi"
+    },
+    "XGB_absolute": {
+      "family": "XGB",
+      "parameters": {
+        "objective": "reg:absoluteerror",
+        "n_estimators": 180,
+        "max_depth": 2,
+        "learning_rate": 0.04,
+        "min_child_weight": 5,
+        "reg_lambda": 15.0,
+        "reg_alpha": 0.1,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "random_state": 2101,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "verbosity": 0
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics"
+    },
+    "XGB_pseudohuber": {
+      "family": "XGB",
+      "parameters": {
+        "objective": "reg:pseudohubererror",
+        "n_estimators": 180,
+        "max_depth": 2,
+        "learning_rate": 0.04,
+        "min_child_weight": 1,
+        "reg_lambda": 15.0,
+        "reg_alpha": 0.1,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "random_state": 2101,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "verbosity": 0,
+        "huber_slope": 0.25
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics"
+    }
+  },
+  "multifidelity_recipes": {
+    "Ridge_1": {
+      "family": "Ridge",
+      "parameters": {
+        "alpha": 1.0
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics",
+      "use_BVSE": true
+    },
+    "Ridge_10": {
+      "family": "Ridge",
+      "parameters": {
+        "alpha": 10.0
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics",
+      "use_BVSE": true
+    },
+    "RF_leaf2": {
+      "family": "RF",
+      "parameters": {
+        "n_estimators": 200,
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "max_features": 0.75,
+        "random_state": 2101,
+        "n_jobs": 1,
+        "bootstrap": true
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics",
+      "use_BVSE": true
+    },
+    "RF_leaf4": {
+      "family": "RF",
+      "parameters": {
+        "n_estimators": 200,
+        "max_depth": 8,
+        "min_samples_leaf": 4,
+        "max_features": 1.0,
+        "random_state": 2101,
+        "n_jobs": 1,
+        "bootstrap": true
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics",
+      "use_BVSE": true
+    },
+    "XGB_shallow": {
+      "family": "XGB",
+      "parameters": {
+        "objective": "reg:squarederror",
+        "n_estimators": 180,
+        "max_depth": 2,
+        "learning_rate": 0.04,
+        "min_child_weight": 5,
+        "reg_lambda": 15.0,
+        "reg_alpha": 0.1,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "random_state": 2101,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "verbosity": 0
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics",
+      "use_BVSE": true
+    },
+    "XGB_depth3": {
+      "family": "XGB",
+      "parameters": {
+        "objective": "reg:squarederror",
+        "n_estimators": 250,
+        "max_depth": 3,
+        "learning_rate": 0.03,
+        "min_child_weight": 5,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.1,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "random_state": 2101,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "verbosity": 0
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics",
+      "use_BVSE": true
+    },
+    "XGBRF_depth3": {
+      "family": "XGBRF",
+      "parameters": {
+        "n_estimators": 200,
+        "max_depth": 3,
+        "learning_rate": 1.0,
+        "subsample": 0.8,
+        "colsample_bynode": 0.8,
+        "reg_lambda": 20.0,
+        "min_child_weight": 5,
+        "objective": "reg:squarederror",
+        "random_state": 2101,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "verbosity": 0
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics",
+      "use_BVSE": true
+    },
+    "XGBRF_depth6": {
+      "family": "XGBRF",
+      "parameters": {
+        "n_estimators": 200,
+        "max_depth": 6,
+        "learning_rate": 1.0,
+        "subsample": 0.8,
+        "colsample_bynode": 0.8,
+        "reg_lambda": 5.0,
+        "min_child_weight": 2,
+        "objective": "reg:squarederror",
+        "random_state": 2101,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "verbosity": 0
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics",
+      "use_BVSE": true
+    },
+    "XGB_absolute": {
+      "family": "XGB",
+      "parameters": {
+        "objective": "reg:absoluteerror",
+        "n_estimators": 180,
+        "max_depth": 2,
+        "learning_rate": 0.04,
+        "min_child_weight": 5,
+        "reg_lambda": 15.0,
+        "reg_alpha": 0.1,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "random_state": 2101,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "verbosity": 0
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics",
+      "use_BVSE": true
+    },
+    "XGB_pseudohuber": {
+      "family": "XGB",
+      "parameters": {
+        "objective": "reg:pseudohubererror",
+        "n_estimators": 180,
+        "max_depth": 2,
+        "learning_rate": 0.04,
+        "min_child_weight": 1,
+        "reg_lambda": 15.0,
+        "reg_alpha": 0.1,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "random_state": 2101,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "verbosity": 0,
+        "huber_slope": 0.25
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics",
+      "use_BVSE": true
+    },
+    "Raw_BVSE": {
+      "family": "Raw_BVSE",
+      "parameters": {},
+      "weighting": "unweighted",
+      "feature_block": "BVSE_scalar",
+      "use_BVSE": true
+    },
+    "Linear_BVSE": {
+      "family": "Linear",
+      "parameters": {},
+      "weighting": "equal_group",
+      "feature_block": "BVSE_scalar",
+      "use_BVSE": true
+    },
+    "Residual_XGB": {
+      "family": "XGB",
+      "parameters": {
+        "objective": "reg:squarederror",
+        "n_estimators": 180,
+        "max_depth": 2,
+        "learning_rate": 0.04,
+        "min_child_weight": 5,
+        "reg_lambda": 15.0,
+        "reg_alpha": 0.1,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "random_state": 2101,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "verbosity": 0
+      },
+      "weighting": "equal_group",
+      "feature_block": "Combined_Physics",
+      "use_BVSE": true,
+      "target_mode": "residual_BVSE"
+    },
+    "Ridge_BVSE": {
+      "family": "Ridge",
+      "parameters": {
+        "alpha": 10.0
+      },
+      "weighting": "equal_group",
+      "feature_block": "BVSE_scalar",
+      "use_BVSE": true
+    }
+  },
+  "primary_seed": 2101,
+  "sensitivity_seeds": [
+    2102,
+    2103
+  ],
+  "selection": "inner equal-group MAE;0.01eV practical band then simpler family/fewer features/shallow depth/tree count; never select from outer predictions",
+  "preprocessing": "training-only numeric median;drop all-missing/constants;standardize Ridge/GP/SVR/KRR/KNN;no source/framework/target feature",
+  "weights": {
+    "unweighted": "1",
+    "equal_group": "N/(G*n_g)",
+    "tempered": "n_g^(-1/2) normalized mean1"
+  },
+  "source_refit_controls": "CP20B saved predictions compared on identical A memberships; no historical weight replacement",
+  "ablations": "fixed shallow XGB equal-group on all blocks;descriptive,not used to select outer results",
+  "sensitivities": "fixed Combined_Physics XGB/RF unweighted/equal/tempered;XGB squared/absolute/pseudoHuber/log1p targets;three seeds;all eV metrics on inverse-transformed raw predictions",
+  "importance": "native XGB TreeSHAP;held-out block permutations;training-only top-feature-out;leave-block-out;fold/seed rank Spearman and selection frequencies;not causal",
+  "retrospective": "separate TaskD completed-path peak geometry;not admitted to endpoint matrices",
+  "split_sha256": "eb3ab0d918ae15b70bea19daf60922145bf51168b91df61776376deee1ce5c64",
+  "feature_table_hashes": {
+    "Cathode_Physics_Features_v1.csv": "3884c2a9ac2a7f3a35d0e109111cf6e74df5aeb2718af6d98bed407ae395d493",
+    "LiTraj_Physics_Features_v1.csv": "70186b1ef191bdafe473eb73e98526983ca75b9640b6eb7a61be179d45c8dc35"
+  },
+  "neural": {
+    "encoder": "verified frozen bulk MPT;no overlapping barrier-finetuned weights",
+    "N1": "Ridge/linear and small MLP regularized readouts;global/local ablations",
+    "N2": "virtual midpoint token over real node features;no dummy elemental embedding",
+    "N3": "ordered synthetic snapshots only with explicit verified geometry/collision gates",
+    "strict_pretraining_purge": "all held-out structure-equivalence groups removed from BVSE supervision and DFT fitting;pilot initially restricted to source-verified DFT-parent universe",
+    "full_backbone": "do not unfreeze on61 cathode paths;partial last-layer pilot only with passed CPU memory/speed gate",
+    "pilot_budget": "profile then bounded few-epoch pilot;no automatic full122k supervised run",
+    "no_outer_epoch_selection": true
+  },
+  "no_commit_push": true,
+  "new154_training": false,
+  "published_score_not_a_promise": true
+}

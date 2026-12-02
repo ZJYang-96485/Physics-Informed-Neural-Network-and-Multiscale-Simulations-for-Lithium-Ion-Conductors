@@ -1,0 +1,7 @@
+PASSED certified geometry -> geometry_data_tests_v1.json
+PASSED classical leakage/weight/metric replay -> core_model_tests_v2.json
+PASSED neural and ensemble isolation/inference -> neural_cooperative_tests_v1.json
+PASSED full cathode endpoint interface -> inference_smoke_A.json
+PASSED full LiTraj B/C interfaces -> full_BC_interface_tests_v1.json
+PASSED fresh kernel notebook -> notebook_execution_test.json
+Historical v1 failure was corrected in grouping provenance;actual fits/weights/predictions unchanged.

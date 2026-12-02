@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "A_neural_PCA_epoch_and_group_isolation",
+      "status": "passed",
+      "detail": {
+        "verified_neural_fit_calls": 465,
+        "outer_splits": 58
+      }
+    },
+    {
+      "name": "A_metrics_and_population_replay",
+      "status": "passed",
+      "detail": "all main neural/cooperative scores and matched populations reproduced;Softplus nonnegative"
+    },
+    {
+      "name": "A_inner_only_ensemble_selection",
+      "status": "passed",
+      "detail": "all alphas reproduced from inner scores only;outer mixture exact"
+    },
+    {
+      "name": "B_neural_PCA_epoch_and_group_isolation",
+      "status": "passed",
+      "detail": {
+        "verified_neural_fit_calls": 67,
+        "outer_splits": 6
+      }
+    },
+    {
+      "name": "B_metrics_and_population_replay",
+      "status": "passed",
+      "detail": "all main neural/cooperative scores and matched populations reproduced;Softplus nonnegative"
+    },
+    {
+      "name": "B_inner_only_ensemble_selection",
+      "status": "passed",
+      "detail": "all alphas reproduced from inner scores only;outer mixture exact"
+    },
+    {
+      "name": "C_neural_PCA_epoch_and_group_isolation",
+      "status": "passed",
+      "detail": {
+        "verified_neural_fit_calls": 67,
+        "outer_splits": 6
+      }
+    },
+    {
+      "name": "C_metrics_and_population_replay",
+      "status": "passed",
+      "detail": "all main neural/cooperative scores and matched populations reproduced;Softplus nonnegative"
+    },
+    {
+      "name": "C_inner_only_ensemble_selection",
+      "status": "passed",
+      "detail": "all alphas reproduced from inner scores only;outer mixture exact"
+    },
+    {
+      "name": "virtual_attention_real_node_permutation_and_empty_bank",
+      "status": "passed",
+      "detail": "permutation-invariant real-node attention;empty bank rejected"
+    },
+    {
+      "name": "independent_inference_contracts",
+      "status": "passed",
+      "detail": "recursive target rejection,explicit atom/edge/endpoint/units guards"
+    },
+    {
+      "name": "neural_native_export_and_prediction_roundtrip",
+      "status": "passed",
+      "detail": "independent neural weight/schema interfaces replay exactly on A/B/C embeddings"
+    },
+    {
+      "name": "preservation_after_all_neural_runs",
+      "status": "passed",
+      "detail": true
+    }
+  ],
+  "seconds": 5.86693095904775
+}

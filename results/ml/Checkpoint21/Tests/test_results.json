@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "suites": [
+    {
+      "suite": "certified geometry",
+      "status": "passed",
+      "evidence": "geometry_data_tests_v1.json"
+    },
+    {
+      "suite": "classical leakage/weight/metric replay",
+      "status": "passed",
+      "evidence": "core_model_tests_v2.json"
+    },
+    {
+      "suite": "neural and ensemble isolation/inference",
+      "status": "passed",
+      "evidence": "neural_cooperative_tests_v1.json"
+    },
+    {
+      "suite": "full cathode endpoint interface",
+      "status": "passed",
+      "evidence": "inference_smoke_A.json"
+    },
+    {
+      "suite": "full LiTraj B/C interfaces",
+      "status": "passed",
+      "evidence": "full_BC_interface_tests_v1.json"
+    },
+    {
+      "suite": "fresh kernel notebook",
+      "status": "passed",
+      "evidence": "notebook_execution_test.json"
+    }
+  ],
+  "earlier_failed_audit": "core_model_tests_v1.json;metadata repair and v2 pass preserved",
+  "source_preservation_verified": true
+}

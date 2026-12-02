@@ -1,0 +1,10 @@
+hypothesis_id,hypothesis,tasks,test
+H1,Certified edge-centered point-volume/coordination features may improve held-out path prediction beyond frozen12 inputs.,A/B,fixed-recipe block ablation and nested training-only model selection
+H2,"RF,XGBRF and kernel methods may compete with boosting in small or heterogeneous populations.",A/B,matched records and folds;algorithm-specific bounded configurations
+H3,A verified BVSE range plus physical features may improve DFT-range prediction relative to raw BVSE and direct endpoints.,C,primary structure-equivalence folds and separately reproduced official split
+H4,Low-fidelity residual correction may reduce systematic scale mismatch but can fail on new frameworks.,C,"raw,linear,direct and residual controls with identical paired paths"
+H5,Local/midpoint/mover-conditioned neural readouts may add information to bulk global pooling.,B/C,"same frozen backbone,training-only transformations and matched structure splits"
+H6,BVSE supervised migration pretraining may help a DFT readout if held-out structures are purged from both stages.,B/C,bounded pilot first;strict and transductive tasks never conflated
+H7,Conditional ensembles may exploit complementary errors;zero neural weight remains valid.,A/B/C,inner grouped OOF weights;never outer target selection
+H8,"Known-path/peak structural context may explain some failures, without becoming a pre-NEB predictor.",D,separate retrospective matrix and claims
+H9,Feature rankings can change under seed/group/top-feature removal even when predictive error is similar.,A/B/C,"native TreeSHAP,held-out permutations and training-selected top-out diagnostics"

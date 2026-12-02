@@ -1,0 +1,5 @@
+model_id,scope,n_paths,n_groups,mae_eV,group_balanced_mae_eV,max_group_mae_eV,rmse_eV,r2,bias_eV,structure_ID_mae_eV,negative_predictions
+N_A_bulk_frozen_DFT,one bounded strict structure-held-out pilot;not full nested benchmark,56,24,0.6145015010185142,0.5882912676748987,1.9071302336038798,0.8183529089617335,-0.030872807956910275,0.1357276691486088,,12
+N_B_bulk_frozen_BVSEreadout_DFT,one bounded strict structure-held-out pilot;not full nested benchmark,56,24,0.6142689837522549,0.5919834945067598,1.7623779695810526,0.8680730596895646,-0.15994228212112693,0.12690460752060773,,6
+N_C_random_frozen_BVSEreadout_DFT,one bounded strict structure-held-out pilot;not full nested benchmark,56,24,0.5897231825275385,0.535222598908658,1.879630677062437,0.8517176863645212,-0.11664507406933589,0.2057579605803253,,10
+N_D_bulk_frozen_BVSEreadout_correction,one bounded strict structure-held-out pilot;not full nested benchmark,56,24,0.5402541621488258,0.5812118067347697,2.2594715434728414,0.9190156882181006,-0.30007879075755417,0.10929781854049836,,16

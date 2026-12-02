@@ -1,0 +1,72 @@
+{
+  "task": "C",
+  "neural_weight": 0.0,
+  "selected_inner_trials": [
+    {
+      "neural_weight": 0.0,
+      "n_paths": 1681,
+      "n_groups": 826,
+      "mae_eV": 0.26117462998651736,
+      "group_balanced_mae_eV": 0.2545563986353624,
+      "max_group_mae_eV": 2.034280105767266,
+      "rmse_eV": 0.3951911218402824,
+      "r2": 0.749613339678511,
+      "bias_eV": 0.015243737797864181,
+      "structure_ID_mae_eV": NaN,
+      "negative_predictions": 0
+    },
+    {
+      "neural_weight": 0.25,
+      "n_paths": 1681,
+      "n_groups": 826,
+      "mae_eV": 0.25742272225904106,
+      "group_balanced_mae_eV": 0.2521595485009013,
+      "max_group_mae_eV": 1.7983990081525008,
+      "rmse_eV": 0.389676431485298,
+      "r2": 0.7565526184789635,
+      "bias_eV": 0.010509203377760123,
+      "structure_ID_mae_eV": NaN,
+      "negative_predictions": 0
+    },
+    {
+      "neural_weight": 0.5,
+      "n_paths": 1681,
+      "n_groups": 826,
+      "mae_eV": 0.2647282972906622,
+      "group_balanced_mae_eV": 0.25998788505531223,
+      "max_group_mae_eV": 2.10225890129368,
+      "rmse_eV": 0.3972041793296757,
+      "r2": 0.7470559618359871,
+      "bias_eV": 0.005774668957656067,
+      "structure_ID_mae_eV": NaN,
+      "negative_predictions": 0
+    },
+    {
+      "neural_weight": 0.75,
+      "n_paths": 1681,
+      "n_groups": 826,
+      "mae_eV": 0.28083096064175955,
+      "group_balanced_mae_eV": 0.27639361262277445,
+      "max_group_mae_eV": 2.412841121848032,
+      "rmse_eV": 0.4170687464278713,
+      "r2": 0.7211233697495818,
+      "bias_eV": 0.00104013453755201,
+      "structure_ID_mae_eV": NaN,
+      "negative_predictions": 0
+    },
+    {
+      "neural_weight": 1.0,
+      "n_paths": 1681,
+      "n_groups": 826,
+      "mae_eV": 0.3046573661328014,
+      "group_balanced_mae_eV": 0.29953450232530676,
+      "max_group_mae_eV": 2.7234233424023837,
+      "rmse_eV": 0.44763071695872325,
+      "r2": 0.6787548422197474,
+      "bias_eV": -0.0036943998825520485,
+      "structure_ID_mae_eV": NaN,
+      "negative_predictions": 0
+    }
+  ],
+  "all_data_refit_not_OOF": true
+}

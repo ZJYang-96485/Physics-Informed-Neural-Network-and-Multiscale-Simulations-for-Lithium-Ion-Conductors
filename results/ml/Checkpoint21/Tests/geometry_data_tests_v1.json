@@ -1,0 +1,87 @@
+{
+  "status": "passed",
+  "tests": [
+    {
+      "test": "triclinic_MIC_independent_large_image_reference",
+      "passed": true,
+      "details": {
+        "random_triclinic_displacements": 50,
+        "max_error_A": 0.0
+      }
+    },
+    {
+      "test": "point_Voronoi_volume_completeness_and_solid_angle_closure",
+      "passed": true,
+      "details": {
+        "analytic_volume_A3": 32,
+        "independent_partition_agreement": true
+      }
+    },
+    {
+      "test": "finite_Rips_H0_H1_analytic_and_invariance",
+      "passed": true,
+      "details": {
+        "square_H1_persistence": 0.41421356237309515,
+        "permutation_rotation_translation_invariant": true
+      }
+    },
+    {
+      "test": "edge_features_atom_permutation_and_mobile_tracking",
+      "passed": true,
+      "details": {
+        "maximum_feature_difference": 7.105427357601002e-15,
+        "source": "LiTrajDFT:mp-753805_2_1_1_1_0"
+      }
+    },
+    {
+      "test": "edge_features_rigid_rotation_and_translation",
+      "passed": true,
+      "details": {
+        "maximum_feature_difference": 7.105427357601002e-15,
+        "source": "LiTrajDFT:mp-753805_2_1_1_1_0"
+      }
+    },
+    {
+      "test": "edge_features_independent_periodic_representatives",
+      "passed": true,
+      "details": {
+        "maximum_feature_difference": 1.2434497875801753e-14,
+        "source": "LiTrajDFT:mp-753805_2_1_1_1_0"
+      }
+    },
+    {
+      "test": "all_generated_periodic_geometry_certificates",
+      "passed": true,
+      "details": {
+        "paths": 1742,
+        "certified_point_cells": 5213
+      }
+    },
+    {
+      "test": "coordination_cutoff_monotonicity_all_available_sites",
+      "passed": true,
+      "details": {
+        "site_rows_checked": 5213,
+        "cutoff_sensitivity_preserved": true
+      }
+    },
+    {
+      "test": "verified_BVSE_preconditioner_DFT_pairing",
+      "passed": true,
+      "details": {
+        "verified_pairs": 1681,
+        "alternate_BVSE_dataset_labels_not_substituted": true
+      }
+    },
+    {
+      "test": "feature_input_contract_rejects_target_and_boolean_mover",
+      "passed": true,
+      "details": {
+        "target_field_and_invalid_mover_rejected": true
+      }
+    }
+  ],
+  "passed": 10,
+  "failed": 0,
+  "seconds": 0.7164301670854911
+}

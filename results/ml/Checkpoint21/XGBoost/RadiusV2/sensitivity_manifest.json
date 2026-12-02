@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "analysis_executed": true,
+  "manifest_recovered_after_numpy_integer_JSON_serialization_error": true,
+  "changed_records": 4,
+  "frozen_outputs_preserved": true,
+  "training_protocol": "fixed sensitivity;no model reselection from outer outcomes",
+  "output_sha256": {
+    "model_comparison.csv": "203c385c6f7ca978fd0ea03321462bc3cc20a0a7850b396d5fb69516df562c5f",
+    "fold_predictions.csv": "4a786e4bb31951f0d18266de61b303a93b176bcc3b394310559c75d4c9d88fa1",
+    "geometry_correction_audit.csv": "50dae88b0a458b2b149bb6e08312a4301f2e61fd1dad2773474757584b6ef308"
+  }
+}

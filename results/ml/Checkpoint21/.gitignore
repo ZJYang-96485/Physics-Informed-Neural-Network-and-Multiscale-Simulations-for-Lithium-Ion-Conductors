@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.cache/
+.mpl_cache/
+.ipython/
+.jupyter_runtime/
+inference_runtime/
+.ipynb_checkpoints/
+# Scientific CSVs, source manifests and model weights remain reviewable.
+# Original 200MB source archive: reproducible URL and SHA256 are retained.
+Data/sources/nebBVSE122k.zip
+Data/sources/nebDFT2k.zip

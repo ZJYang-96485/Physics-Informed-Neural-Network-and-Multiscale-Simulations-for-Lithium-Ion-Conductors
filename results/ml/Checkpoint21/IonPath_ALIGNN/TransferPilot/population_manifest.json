@@ -1,0 +1,21 @@
+{
+  "status": "verified_for_bounded_readout_pretraining_pilot",
+  "DFT_paths": 309,
+  "BVSE_paths": 195,
+  "parent_IDs": 154,
+  "structure_groups": {
+    "train": 96,
+    "validation": 24,
+    "test": 24
+  },
+  "no_BVSE_supervision_on_DFT_validation_or_test_structures": true,
+  "view": "full-stoichiometric parent graph plus specified edge;not vacancy endpoint graph",
+  "source_X_is_virtual_not_chemical": true,
+  "labels": "verified paired preconditioner ranges;separate bounded transfer-feasibility control,not122k supervised pretraining",
+  "full122k_training_gate": "NO_GO_current_source_geometry_correspondence",
+  "verified122k_paths": 0,
+  "BVSE_examined": 1024,
+  "BVSE_quarantined": 1024,
+  "population_sha256": "14176e22111f667439b440d3fe35091a573d8f20c1a9e85bafc2baa00bdc65ca",
+  "seconds": 4.889722584048286
+}

@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "task": "B",
+      "source_record_id": "LiTrajDFT:mp-1020015_2_5_1_0_1",
+      "raw_XGB_prediction_eV": 0.9019232392311096,
+      "raw_neural_prediction_eV": 0.6831443309783936,
+      "source_features_replayed": true,
+      "frozen_encoder_replayed": true
+    },
+    {
+      "task": "C",
+      "source_record_id": "LiTrajDFT:mp-1020015_2_5_1_0_1",
+      "raw_XGB_prediction_eV": 0.7112446427345276,
+      "raw_neural_prediction_eV": 0.4370810389518738,
+      "source_features_replayed": true,
+      "frozen_encoder_replayed": true
+    }
+  ],
+  "all_previous_files_preserved": true
+}

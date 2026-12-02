@@ -1,0 +1,11 @@
+{
+  "hypothesis": "The physical branch may explain most gated-fusion gains;bulk frozen embeddings need an incremental-value control.",
+  "literature": "Xu2023 small-data representation selection;LiTraj2025 physical descriptors",
+  "hypothesis_generated_after_main_outer_results": true,
+  "role": "post-hoc diagnostic,not confirmatory validation or model selection",
+  "architecture": "same Gated_Physics,all32 graph PCs set exactly zero in training,early validation and testing",
+  "seed": 2101,
+  "training_protocol_sha256": "77502a140e0b9d7c3f802025c49310966fcf9eec39a34018a3a1d129b33c31bf",
+  "outer_test_reused": true,
+  "no_primary_artifact_replaced": true
+}

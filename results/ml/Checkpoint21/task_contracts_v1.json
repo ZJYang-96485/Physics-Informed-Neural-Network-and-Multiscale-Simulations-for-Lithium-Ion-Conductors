@@ -1,0 +1,11 @@
+{
+  "version": "CP21_prediction_contracts_v1",
+  "A": {"population": "61 existing cathode paths", "target": "individual reported literature DFT Em, unchanged", "inputs": "independent known endpoints and migration edge; no target NEB structures", "forbidden": "target transition-state/images/energies/forces, source/group identifiers"},
+  "B": {"population": "LiTraj nebDFT2k PBE", "target": "published max(all DFT image energies)-min(all DFT image energies), unchanged; not necessarily a directional activation barrier", "inputs": "independent parent structure and identified edge; source splits and stricter structural-equivalence holds", "endpoint_provenance": "use original parent/edge rather than target DFT-relaxed endpoints"},
+  "C": {"population": "verified LiTraj BVSE–DFT paired paths only", "target": "same original DFT profile-range target as B", "inputs": "verified independent lower-fidelity BVSE profile-range barrier plus parent/edge descriptors", "note": "source init trajectories are BVSE-preconditioned; verify labels, identities, ordering, cells and direction before admission"},
+  "D": {"population": "separately flagged retrospective paths", "target": "explicitly named original DFT target", "inputs": "actual target trajectory/highest-energy-image geometry permitted only here", "note": "not a pre-NEB model; discrete argmax not a converged transition state"},
+  "E": {"status": "future design only", "target": "rates, network transport, diffusivity, mobility and conductivity are distinct", "simulations_authorized": false},
+  "new154": "quarantined; do not pool without role/endpoint/protocol/correspondence/target gates",
+  "model_families": ["independently executable XGBoost", "independently executable IonPath-ALIGNN"],
+  "no_commit_push": true
+}

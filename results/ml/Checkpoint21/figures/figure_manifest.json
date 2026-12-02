@@ -1,0 +1,55 @@
+{
+  "style": {
+    "navy": "#13294B",
+    "orange": "#E84A27"
+  },
+  "figures": [
+    {
+      "figure": "CP21_01_classical_comparison",
+      "caption": "Classical family configurations are chosen inside outer training folds; the family-comparison minimum is descriptive. A uses historical LOGO; B/C use five folds holding out all paths from coordinate-equivalence groups. Orange dots show group-balanced MAE. The official source split and alternative A protocols are reported separately. Error units are eV; source-range labels are not conductivity.",
+      "standalone_report_panels": [
+        "CP21_01_classical_comparison_panel_A",
+        "CP21_01_classical_comparison_panel_B",
+        "CP21_01_classical_comparison_panel_C"
+      ],
+      "png_sha256": "163fa594616895606e9f61a7816b06f8256a50ac0368a3df2b5be203af0c8a04",
+      "svg_sha256": "4cfaf35278cda7e464f115cdfdb77692438b99a823d81d35963605350b9958da"
+    },
+    {
+      "figure": "CP21_02_multifidelity_groups",
+      "caption": "Left: five outer-fold path MAEs (dots) and pooled OOF MAE (diamonds). Right: per-group RF control MAE minus RF+BVSE MAE; positive indicates improvement. All 1,681 exact paired preconditioners are included; separate 122 k labels are not substituted. RF/XGB use identical prespecified parameters within each assisted/unassisted pair; family-selected results are shown separately. No confidence interval or causal BVSE effect is claimed.",
+      "standalone_report_panels": [],
+      "png_sha256": "05f818997786e9fc9d57c4e463e7b53e74d8c21ea640d5c61d55531b940c324a",
+      "svg_sha256": "7fda260f5bfb73dc41c88bc6db200a887ffb4cd2b438732b4395c6c34afe45e1"
+    },
+    {
+      "figure": "CP21_03_feature_blocks",
+      "caption": "Each physical family is added to the 12 retained core inputs with the same fixed shallow XGBoost recipe and per-fold equal-group weighting. C additionally receives the verified paired BVSE input. These are prespecified ablations, not a best-block model selected on outer tests. Local H0/H1 summaries describe finite neighbor shells rather than global transport channels. v 1 radius-proxy and v 2-certified sensitivities are both retained in tables.",
+      "standalone_report_panels": [],
+      "png_sha256": "7370d39ed6731fc65804d99c73b7044df257a6cf2187fba0cbdd795fabbcd7cf",
+      "svg_sha256": "b2d6d808f52a6b7ddb2551eeda57831fefbe1e71bfbb9f10acd41b86ec4ebd50"
+    },
+    {
+      "figure": "CP21_04_neural_readouts",
+      "caption": "The bulk MPT backbone is strictly frozen in these main experiments. Trainable heads use training-only PCA and inner-group epoch selection. Virtual attention uses a learned nonchemical query over real host-node embeddings plus specified edge length; its real-atom bank is not an anion coordination number. The random control is a frozen random encoder, not a fully trained network. Orange dots are group-balanced MAEs. Small parent-view pretraining/partial-layer pilots are excluded from this matched endpoint figure.",
+      "standalone_report_panels": [
+        "CP21_04_neural_readouts_panel_A",
+        "CP21_04_neural_readouts_panel_B",
+        "CP21_04_neural_readouts_panel_C"
+      ],
+      "png_sha256": "1b38cba4f2dc2036f1917d71e5ea9729635c63b20320375f876ccb24fcdd68f6",
+      "svg_sha256": "9c1e4bb8f8351c815e452f01cac063061cf92f9e7537c6d2ccc5956289efa5e3"
+    },
+    {
+      "figure": "CP21_05_cooperative",
+      "caption": "All views use identical outer rows and per-fold graph PCA. Ensemble weights come only from inner grouped OOF predictions on the predefined grid, including zero neural weight. The ensemble neural member is frozen ALIGNN+Ridge rather than the separately exported regularized MLP. A uses historical LOGO; B/C use structure-held-out fivefold. No outer-score-selected architecture or calibrated uncertainty claim is made.",
+      "standalone_report_panels": [
+        "CP21_05_cooperative_panel_A",
+        "CP21_05_cooperative_panel_B",
+        "CP21_05_cooperative_panel_C"
+      ],
+      "png_sha256": "de98ae4817025ce3ba1a9528066d10d568189fcdd40f1429875ecbb917d4d271",
+      "svg_sha256": "35a393813247e9e6fd6eb7c5b01a7e1d1eb8a6c56fe165591db165147241cc3c"
+    }
+  ]
+}

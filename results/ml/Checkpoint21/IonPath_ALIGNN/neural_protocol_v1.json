@@ -1,0 +1,113 @@
+{
+  "version": "CP21_neural_v1",
+  "seed": 2101,
+  "created_before_CP21_neural_scores": true,
+  "backbone": "unchanged bulk MPT ALIGNN,4.373m parameters;frozen extraction in eval mode",
+  "representation": "[mean(global_i,global_f),abs(global_f-global_i),mean(local_i,local_f),abs(local_f-local_i)]",
+  "PCA_dimensions": {
+    "A": 8,
+    "B": 32,
+    "C": 32
+  },
+  "PCA": "fit scaler and nonwhitened full-SVD PCA only on current training partition;cap by n_train-1",
+  "heads": [
+    "Frozen_Ridge",
+    "Frozen_Linear",
+    "MLP",
+    "Regularized_MLP",
+    "Positive_MLP",
+    "Gated_Physics",
+    "Virtual_Attention"
+  ],
+  "controls": [
+    "Global_Ridge",
+    "Local_Ridge",
+    "Random_Frozen_Ridge",
+    "Midpoint_Ridge"
+  ],
+  "ridge_alpha": 10.0,
+  "hidden": {
+    "A": 16,
+    "B": 32,
+    "C": 32
+  },
+  "optimizer": "Adam",
+  "head_lr": 0.001,
+  "batch_size": {
+    "A": 32,
+    "B": 128,
+    "C": 128
+  },
+  "max_epochs": 200,
+  "min_epochs": 20,
+  "early_stopping_patience": 25,
+  "weight_decay_regularized": 0.01,
+  "dropout_regularized": 0.1,
+  "loss": "equal-group weighted squared error in original eV;positive head Softplus only;no unsupported monotonicity/PDE constraint",
+  "epoch_selection": "one fixed GroupShuffleSplit(test_size=.15,random_state=2101) of outer training groups only;fit all transforms on inner training;refit full outer training for selected epoch",
+  "validation": "exact frozen cathode58/LiTraj5strict+published split;paper-reproduction row overlap remains labelled;composition sensitivity classical only",
+  "physics_block": "CP19_12",
+  "virtual_token": "learned nonchemical query conditions on mover-local PCA;real host-node bank, distance RBF sigma3A;32bankcap,ties preserved;no dummy species inserted",
+  "neural_primary_no_outer_selection": true,
+  "all_data_interface": "fixed Regularized_MLP with inner-selected epochs,not performance-selected",
+  "ordered": {
+    "population": "44 CP20B independently generated five-image paths;matched controls only",
+    "heads": [
+      "Flatten_Ridge",
+      "GRU"
+    ],
+    "synthetic": true,
+    "GRU_hidden": 16,
+    "max_epochs": 100
+  },
+  "hybrid": {
+    "PCA": {
+      "A": 8,
+      "B": 32,
+      "C": 32
+    },
+    "XGB_recipe": "fixed XGB_shallow from CP21 frozen protocol",
+    "views": [
+      "physics",
+      "embedding",
+      "physics_embedding",
+      "physics_BVSE",
+      "physics_embedding_BVSE"
+    ],
+    "ensemble_alpha": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "selection": "3fold inner-group OOF equal-group MAE;0.005eV tie prefer less neural weight;never outer targets",
+    "neural_ensemble_member": "frozen embedding Ridge alpha10",
+    "reason": "low-cost independent,deterministic neural readout permits exact nested cooperative evaluation"
+  },
+  "pilot": {
+    "heldout_source": "strict LiTraj fold1",
+    "groups_train": 96,
+    "groups_val": 24,
+    "groups_test": 24,
+    "selection": "seed2101 groups independent of labels",
+    "BVSE_train_cap": 1024,
+    "DFT_paths_train_cap": null,
+    "pretraining_epoch_cap": 100,
+    "partial_steps": 24,
+    "partial_layer": "last ALIGNN layer only;all backbone BN eval",
+    "backbone_lr": 1e-05,
+    "head_lr": 0.001,
+    "full_backbone_unfreeze": false,
+    "full122k_go": "only if bounded actual pilot and compute budget support"
+  },
+  "retrospective": {
+    "task": "D only",
+    "input": "actual DFT highest energy image;not rigorously converged TS",
+    "model": "fixed XGB_shallow",
+    "validation": "strict5group",
+    "no_A_B_feature_transfer": true
+  },
+  "split_sha256": "eb3ab0d918ae15b70bea19daf60922145bf51168b91df61776376deee1ce5c64",
+  "target_contract_sha256": "b4c798acd6dac79dcb9e6163ec735c49673bd1172bfc317dc4cf977b4bc731bf"
+}

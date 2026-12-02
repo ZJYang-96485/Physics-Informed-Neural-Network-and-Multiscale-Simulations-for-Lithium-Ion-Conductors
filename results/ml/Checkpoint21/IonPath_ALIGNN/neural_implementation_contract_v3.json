@@ -1,0 +1,8 @@
+{
+  "timing": "before any CP21 Task B/C neural outcomes",
+  "virtual_attention_pool": "concatenate real host-node banks from initial and final independent endpoints;at most32 each,64 padded slots total;all tied selected real sites retained",
+  "reason": "with absolute endpoint deltas and scalar edge length,this shared attention is invariant to exchanging endpoint bank order;initial-only pooling would not ensure reversal symmetry for an energy-range target",
+  "chemical_species_vocabulary_unchanged": true,
+  "frozen_main_protocol_unchanged": true,
+  "A_results_unchanged": true
+}

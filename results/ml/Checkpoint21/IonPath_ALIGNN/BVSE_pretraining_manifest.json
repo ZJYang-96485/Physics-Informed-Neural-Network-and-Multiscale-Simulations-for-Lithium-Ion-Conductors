@@ -1,0 +1,62 @@
+{
+  "status": "executed_bounded_readout_transfer_pilot",
+  "population_sha256": "26064a5402a8cd36e6e253738126c2c55486d73bae0799a4074578222447b175",
+  "BVSE122k_records": 95,
+  "DFT_training_records": 195,
+  "DFT_validation_records": 58,
+  "DFT_test_records": 56,
+  "DFT_test_structure_groups": 24,
+  "models": {
+    "N_A_bulk_frozen_DFT": {
+      "best_validation_epoch": 83,
+      "pretraining_epochs": 0,
+      "pretraining_records": 0,
+      "DFT_training_records": 195,
+      "DFT_validation_records": 58,
+      "DFT_test_records": 56,
+      "backbone_frozen": true,
+      "pretraining_seconds": 1.25030055642128e-07
+    },
+    "N_B_bulk_frozen_BVSEreadout_DFT": {
+      "best_validation_epoch": 122,
+      "pretraining_epochs": 100,
+      "pretraining_records": 95,
+      "DFT_training_records": 195,
+      "DFT_validation_records": 58,
+      "DFT_test_records": 56,
+      "backbone_frozen": true,
+      "pretraining_seconds": 0.03272983292117715
+    },
+    "N_C_random_frozen_BVSEreadout_DFT": {
+      "best_validation_epoch": 166,
+      "pretraining_epochs": 100,
+      "pretraining_records": 95,
+      "DFT_training_records": 195,
+      "DFT_validation_records": 58,
+      "DFT_test_records": 56,
+      "backbone_frozen": true,
+      "pretraining_seconds": 0.04249575000721961
+    },
+    "N_D_bulk_frozen_BVSEreadout_correction": {
+      "best_validation_epoch": 66,
+      "pretraining_epochs": 100,
+      "pretraining_records": 95,
+      "DFT_training_records": 195,
+      "DFT_validation_records": 58,
+      "DFT_test_records": 56,
+      "backbone_frozen": true,
+      "pretraining_seconds": 0.032636084011755884
+    }
+  },
+  "seconds": 3.8790324170840904,
+  "unseen_test_BVSE_supervision": false,
+  "bulk_backbone_updates": 0,
+  "random_backbone_updates": 0,
+  "neural_from_scratch_trained_GNN": false,
+  "not_full122k_pretraining": true,
+  "full122k_decision": "NO_GO_on_current_CPU_budget;resolve929cell/supercell correspondences and obtain accelerator before scale",
+  "outputs": {
+    "transfer_pilot_predictions.csv": "d10b75379f021aee62739f072d209b4ae01e3f2bc67fcb32762d19ce5afb0d06",
+    "transfer_pilot_comparison.csv": "1d549f1e62c30a62891d79320f5c2579633176e86abf7fed4f00520ed09569bb"
+  }
+}

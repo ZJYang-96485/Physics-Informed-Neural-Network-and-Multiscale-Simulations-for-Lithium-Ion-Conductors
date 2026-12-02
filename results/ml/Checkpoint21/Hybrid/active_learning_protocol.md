@@ -1,0 +1,7 @@
+# Simulation acquisition protocol
+
+`prospective_geometric_acquisition_rank.csv` enumerates missing <=4Å symmetry orbits in seven existing pilot parents, using their original coordinates and explicit periodic vectors. It ranks phase-verified cathode evidence first, then smaller orbit-closure sets and certified host-only straight clearance. Clearance excludes all other Li: it cannot certify vacancy energetics or Li blocking. Defect-cell size, relaxed stable endpoints, BVSE input, charge/SOC and synthesis stability remain unverified and are explicitly blank/false. No barrier is invented for those candidates.
+
+`retrospective_DFT_revalidation_rank.csv` ranks already-computed paths by equal-percentile aggregate of model disagreement, conditional GP standard deviation, observed BVSE/DFT discrepancy, and distance to the outer-training feature population. This uses known DFT labels and is explicitly a revalidation list. A 25-path shortlist permits one path per coordinate group. These are auditable heuristics, not calibrated acquisition-optimality claims.
+
+For the next genuinely prospective round: verify phase/defect/SOC→prepare independent endpoints and explicit images→run low-cost BVSE with its own provenance→calculate eligible model inputs→rank disagreement/novelty subject to phase and geometric feasibility→review independently diverse frameworks→perform selected NEB calculations→freeze the new round before model retraining. Do not select only the five lowest known database barriers.

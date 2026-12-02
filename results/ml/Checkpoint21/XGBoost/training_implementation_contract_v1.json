@@ -1,0 +1,10 @@
+{
+  "version": "CP21_implementation_contract_v1_before_any_model_scores",
+  "KNN_neighbors": "min(requested_neighbors, number_of_paths_in_current_training_partition); actual value recorded in every fit",
+  "numeric_precision": "float64 for tabular preprocessing and exported numerical transforms; frozen neural tensors retain float32",
+  "permanent_model_family": "standalone XGBoost always means XGBRegressor gradient boosting; RF/XGBRF remain separately named controls even if better",
+  "missing_data": "training-only medians/drop all-missing or constant columns; prospective inference requires explicit availability and rejects missing retained features by default",
+  "family_competition": "inner-selected configuration within each model family and a separate nested family/representation selection procedure",
+  "model_comparison": "same eligible target population and outer splits; official-split results separately labeled from primary coordinate-equivalence holdouts",
+  "no_outer_selection": true
+}

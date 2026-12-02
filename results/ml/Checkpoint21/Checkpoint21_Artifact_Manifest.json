@@ -1,0 +1,2179 @@
+{
+  "version": "CP21_controlled_execution_v1",
+  "status": "executed_with_documented_NO_GO_gates",
+  "finalized_UTC": "2026-12-02T10:14:47.856058+00:00",
+  "actual_elapsed_wall_hours": 2.510793349444444,
+  "requested_productive_hours": "35\u201345;not claimed completed",
+  "git_HEAD": "ffa46c0d0e6f31e2cd9eb48298688b7945b02349",
+  "no_commit_push": true,
+  "preserved_input_count": 1572,
+  "prior_checkpoint_bytes_unchanged": true,
+  "main_test_status": "passed",
+  "files": {
+    "Checkpoint21_Cooperative_Analysis.md": {
+      "sha256": "75342a2a749a4546172db165f6da2f02cfbdd52ff9bc21d37c3338f77590f5ff",
+      "bytes": 2658,
+      "git_ignored_source_cache": false
+    },
+    "Checkpoint21_Data_Readiness_Report.md": {
+      "sha256": "d943f762247bfb91ec39291e836cbfce83a7853acb2245c0d8e022fba918b64a",
+      "bytes": 4984,
+      "git_ignored_source_cache": false
+    },
+    "Checkpoint21_Execution_Log.md": {
+      "sha256": "5d1f33dac53180d22b878d5f4f187621142d2d062eed7b8d5fac035f48e30682",
+      "bytes": 6087,
+      "git_ignored_source_cache": false
+    },
+    "Checkpoint21_Executive_Report.md": {
+      "sha256": "b7430ae9608221e3e0e4b9011401b27a80d29bd2b382e5ebbbe014f03c52aae8",
+      "bytes": 11726,
+      "git_ignored_source_cache": false
+    },
+    "Checkpoint21_Go_NoGo_Decision.md": {
+      "sha256": "d5b8db4d96ef0e5ce42af7fadd4ac0aabc97f713540aa373b921baffaa023a7c",
+      "bytes": 1587,
+      "git_ignored_source_cache": false
+    },
+    "Checkpoint21_Integrated_Analysis.ipynb": {
+      "sha256": "783c985c4fc536eea6b0c427f869f41b8a5612b3f2de01ce3f89ebae8a2c0f98",
+      "bytes": 2363347,
+      "git_ignored_source_cache": false
+    },
+    "Checkpoint21_Literature_Review.md": {
+      "sha256": "96b32e85cf724890debdd5d385ccfb5a478faee65a8bc0a2b2e7b133fb4b67fa",
+      "bytes": 4094,
+      "git_ignored_source_cache": false
+    },
+    "Checkpoint21_Model_Comparison.md": {
+      "sha256": "9dbdcef315d2ebb9b8b1889da33ac210998f5eee143fe72de50a734b4266a9c9",
+      "bytes": 8472,
+      "git_ignored_source_cache": false
+    },
+    "Checkpoint21_Scientific_Limitations.md": {
+      "sha256": "384d8fb35c06b0ac3781f85dc328cf901dbdb2576f41d6c496becdfbe864820d",
+      "bytes": 3245,
+      "git_ignored_source_cache": false
+    },
+    "Data/BVSE_DFT_Matching_Audit.csv": {
+      "sha256": "ae998676c79be8f7161cf803e5390ada40106ec6befd6d5af057d7b3e9af9038",
+      "bytes": 1000087,
+      "git_ignored_source_cache": false
+    },
+    "Data/BVSE_DFT_Path_Crosswalk.csv": {
+      "sha256": "ae998676c79be8f7161cf803e5390ada40106ec6befd6d5af057d7b3e9af9038",
+      "bytes": 1000087,
+      "git_ignored_source_cache": false
+    },
+    "Data/BVSE_Known_Parent_Supercell_Audit_v1.csv": {
+      "sha256": "e612dddcd124d4b470a1a316807895d08a4bf57c151c62cb94ac6285c43c4f26",
+      "bytes": 5067011,
+      "git_ignored_source_cache": false
+    },
+    "Data/BVSE_Supercell_Audit_Manifest_v1.json": {
+      "sha256": "fac08abcceceb203816e0e90090d7093e5a5e6d06d9a64f850f37fca6aa9af29",
+      "bytes": 563,
+      "git_ignored_source_cache": false
+    },
+    "Data/Cathode_LiTraj_Host_Overlap_v1.csv": {
+      "sha256": "0b6cf63f1b7ef0821d2730e6cbaf83fd50a34862e422d0eb34c26732c63bcb51",
+      "bytes": 7205,
+      "git_ignored_source_cache": false
+    },
+    "Data/Cathode_LiTraj_Overlap_Summary_v1.csv": {
+      "sha256": "5b30c7897be3ff4370a4b98447312f74564f65b0b5ee39262a077ce205d0cb5a",
+      "bytes": 1101,
+      "git_ignored_source_cache": false
+    },
+    "Data/Cathode_Periodic_Probe_Face_Audit_v1.csv": {
+      "sha256": "538d22d2341fd6b3483b16b2be72b1e80b7516f9b99db27273545b57b59a789e",
+      "bytes": 7039,
+      "git_ignored_source_cache": false
+    },
+    "Data/Cathode_Physics_Features_radius_v2.csv": {
+      "sha256": "b3ed993427f4c3b9851c717692198d250f2eb8682375d4d0be762d19dfc23817",
+      "bytes": 370911,
+      "git_ignored_source_cache": false
+    },
+    "Data/Cathode_Physics_Features_v1.csv": {
+      "sha256": "3884c2a9ac2a7f3a35d0e109111cf6e74df5aeb2718af6d98bed407ae395d493",
+      "bytes": 372453,
+      "git_ignored_source_cache": false
+    },
+    "Data/Cathode_Probe_Face_Audit_v1.json": {
+      "sha256": "abe3311eeed2a70605bc871a0acffc43da773fa1519447c1b3235baefe906011",
+      "bytes": 102,
+      "git_ignored_source_cache": false
+    },
+    "Data/Cathode_Record_Citation_Registry_v1.csv": {
+      "sha256": "e8f4f069cdc934707439d7660a1d487a1d779cd5424e9895c542f89057048b6d",
+      "bytes": 12815,
+      "git_ignored_source_cache": false
+    },
+    "Data/DFT_Protocol_Registry.csv": {
+      "sha256": "c9a50033ae75f8e8bf955d40337fa672e9194ed5d6bb7af0d117389d3f5a3cb7",
+      "bytes": 2870,
+      "git_ignored_source_cache": false
+    },
+    "Data/Data_Readiness_Report.md": {
+      "sha256": "d943f762247bfb91ec39291e836cbfce83a7853acb2245c0d8e022fba918b64a",
+      "bytes": 4984,
+      "git_ignored_source_cache": false
+    },
+    "Data/Data_Source_Inventory_v1.csv": {
+      "sha256": "9ad45fc1802ec20466dc2a799fdd7a3691c579e0edcf76a765f397a7ccdc0d17",
+      "bytes": 1535,
+      "git_ignored_source_cache": false
+    },
+    "Data/Dataset_Overlap_Audit.csv": {
+      "sha256": "67534ac4c5fcdf2ca8869978f4b9fe3cac8a9886c58d8bf575f71a2279e9c8c9",
+      "bytes": 475,
+      "git_ignored_source_cache": false
+    },
+    "Data/Deferred_Feature_Registry.csv": {
+      "sha256": "e30de0329366d18d11fa91acc32008b966282dbe7283feda72c89454cf156252",
+      "bytes": 437,
+      "git_ignored_source_cache": false
+    },
+    "Data/Feature_Coverage.csv": {
+      "sha256": "457a6732d1ec627f0df15ddbfccd1fd20bd2b814a1a76e6965de018f7cb170ae",
+      "bytes": 14946,
+      "git_ignored_source_cache": false
+    },
+    "Data/Feature_Coverage_v3.csv": {
+      "sha256": "9888880317990ee5c888a41f3fd43c254c601e3a5d72cb75576571e54d16e559",
+      "bytes": 26186,
+      "git_ignored_source_cache": false
+    },
+    "Data/Feature_Leakage_Registry_v3.csv": {
+      "sha256": "f60dab5de039fad1a982a3c76a9a73e94a954af7b4605f6a803f772c45840304",
+      "bytes": 72632,
+      "git_ignored_source_cache": false
+    },
+    "Data/Feature_Registry.csv": {
+      "sha256": "61c30ba1d5a837b2d6d9174ff7ac3123acb9184922f9eea2e0233d4f97e322f9",
+      "bytes": 65894,
+      "git_ignored_source_cache": false
+    },
+    "Data/Feature_Registry_v2.csv": {
+      "sha256": "63c7890e7a4378e60663ccd51c1613c7a51c3aa43d3bc4524845c718d19065e8",
+      "bytes": 167024,
+      "git_ignored_source_cache": false
+    },
+    "Data/Feature_Registry_v3.csv": {
+      "sha256": "89dc29930a0deab6ea8edbf61e9d8e0902c94350315c1af8ab06671d596a0fe7",
+      "bytes": 265217,
+      "git_ignored_source_cache": false
+    },
+    "Data/Geometry_Certificates_v1.csv": {
+      "sha256": "be82467649c817f1d3a120cc68cc9560f9559508574b7bfd6a139188f31eef31",
+      "bytes": 3294430,
+      "git_ignored_source_cache": false
+    },
+    "Data/Group_Population_Distribution_v1.csv": {
+      "sha256": "dd617836bb251173236cdb56a93c41755a1f70ac5b269d205ec1a47478c3494d",
+      "bytes": 389118,
+      "git_ignored_source_cache": false
+    },
+    "Data/LiTraj_BVSE122k_Index_v1.csv": {
+      "sha256": "29c4d84fd3b42cfddc02d881cb76a332f69e4fa9c31d24a0520f475b0232ac4c",
+      "bytes": 8042643,
+      "git_ignored_source_cache": false
+    },
+    "Data/LiTraj_Identifier_Crosswalk.csv": {
+      "sha256": "ee958e7d0ba78cfb3eea0efd442f42775e14d5812bd0c1b541831634547f9ca2",
+      "bytes": 561312,
+      "git_ignored_source_cache": false
+    },
+    "Data/LiTraj_Path_Manifest.csv": {
+      "sha256": "eca9112241fe0269a3cd856fdc6483d09768418d754dd5638ad552dae23ef5aa",
+      "bytes": 1223638,
+      "git_ignored_source_cache": false
+    },
+    "Data/LiTraj_Physics_Features_radius_v2.csv": {
+      "sha256": "5cf2ca94b14799a3dd2bf36d91e4843cfc1d31faf3f5359800f1f90c60095a62",
+      "bytes": 5632553,
+      "git_ignored_source_cache": false
+    },
+    "Data/LiTraj_Physics_Features_v1.csv": {
+      "sha256": "70186b1ef191bdafe473eb73e98526983ca75b9640b6eb7a61be179d45c8dc35",
+      "bytes": 5654646,
+      "git_ignored_source_cache": false
+    },
+    "Data/LiTraj_Structure_Manifest.csv": {
+      "sha256": "edd0222d9e0953beb23e78769eaeaad9eee2cd479078a03aec5a84067dc96cec",
+      "bytes": 442679,
+      "git_ignored_source_cache": false
+    },
+    "Data/Periodic_Probe_Face_Audit_v1.json": {
+      "sha256": "555e0b244a205d81ae0a6560131d7c043b88d6fc9ed638f3c38643849d908f56",
+      "bytes": 164,
+      "git_ignored_source_cache": false
+    },
+    "Data/Periodic_Probe_Replica_Face_Audit_v1.csv": {
+      "sha256": "00e4ff0ee7886b088a2a0f7c359a1bc2149ee15fcbcd27dee6cc888abbc20b51",
+      "bytes": 331358,
+      "git_ignored_source_cache": false
+    },
+    "Data/Radius_Clearance_Integrity_Audit_v1.csv": {
+      "sha256": "4cc507dca69e96aa55f5edd9c1a3c68bbd568b0fbddd9d3c0fb8834edf055279",
+      "bytes": 169855,
+      "git_ignored_source_cache": false
+    },
+    "Data/Source_Count_Supplement_v1.json": {
+      "sha256": "f38a1cbf6b2a1932fc7bdbbcb0327b9d4d4317868ddd4017ddd9509672bfdcb9",
+      "bytes": 151,
+      "git_ignored_source_cache": false
+    },
+    "Data/Target_Definition_Registry.csv": {
+      "sha256": "df6678e56784ac10e5611262cf759a2a3caa1b8c00ca456ba9e16d46710831fe",
+      "bytes": 1113,
+      "git_ignored_source_cache": false
+    },
+    "Data/Train_Heldout_Target_Distribution_v1.csv": {
+      "sha256": "d6a909e9b80c182c63bb32380830666ddb618a6788a013d3d78ecf6c8bffaf7c",
+      "bytes": 16253,
+      "git_ignored_source_cache": false
+    },
+    "Data/Validation_Split_Manifest_v1.csv": {
+      "sha256": "eb3ab0d918ae15b70bea19daf60922145bf51168b91df61776376deee1ce5c64",
+      "bytes": 616095,
+      "git_ignored_source_cache": false
+    },
+    "Data/data_verification_v1.json": {
+      "sha256": "e8e26fa90d4c02d4ef7d36d539dbbb50841de9e3c49685b7b3d78823dd5b1130",
+      "bytes": 685,
+      "git_ignored_source_cache": false
+    },
+    "Data/feature_generation_manifest.json": {
+      "sha256": "4ca1114151224a12ff7c8952e8e46a4727f263d13ddee79ab83e73ae6b337c97",
+      "bytes": 614,
+      "git_ignored_source_cache": false
+    },
+    "Data/feature_integrity_supplement_v1.json": {
+      "sha256": "a22709c7d6402a82e93b519cf0167128d0859a856f89a8fac2eb597073127290",
+      "bytes": 346,
+      "git_ignored_source_cache": false
+    },
+    "Data/geometry_audit_v1_uncentered/BVSE_DFT_Matching_Audit.csv": {
+      "sha256": "de9f74463575140556d1f3c8a14f58c1377de3b86cd2efa2a8ecf69b469203bd",
+      "bytes": 886410,
+      "git_ignored_source_cache": false
+    },
+    "Data/geometry_audit_v1_uncentered/BVSE_DFT_Path_Crosswalk.csv": {
+      "sha256": "de9f74463575140556d1f3c8a14f58c1377de3b86cd2efa2a8ecf69b469203bd",
+      "bytes": 886410,
+      "git_ignored_source_cache": false
+    },
+    "Data/geometry_audit_v1_uncentered/DFT_Protocol_Registry.csv": {
+      "sha256": "c9a50033ae75f8e8bf955d40337fa672e9194ed5d6bb7af0d117389d3f5a3cb7",
+      "bytes": 2870,
+      "git_ignored_source_cache": false
+    },
+    "Data/geometry_audit_v1_uncentered/Dataset_Overlap_Audit.csv": {
+      "sha256": "67534ac4c5fcdf2ca8869978f4b9fe3cac8a9886c58d8bf575f71a2279e9c8c9",
+      "bytes": 475,
+      "git_ignored_source_cache": false
+    },
+    "Data/geometry_audit_v1_uncentered/LiTraj_BVSE122k_Index_v1.csv": {
+      "sha256": "29c4d84fd3b42cfddc02d881cb76a332f69e4fa9c31d24a0520f475b0232ac4c",
+      "bytes": 8042643,
+      "git_ignored_source_cache": false
+    },
+    "Data/geometry_audit_v1_uncentered/LiTraj_Identifier_Crosswalk.csv": {
+      "sha256": "ee958e7d0ba78cfb3eea0efd442f42775e14d5812bd0c1b541831634547f9ca2",
+      "bytes": 561312,
+      "git_ignored_source_cache": false
+    },
+    "Data/geometry_audit_v1_uncentered/LiTraj_Path_Manifest.csv": {
+      "sha256": "34bd71cbf7d94fef40dadbfa4b02e54044eac5842cc7999b6c629c2e238f825a",
+      "bytes": 1228666,
+      "git_ignored_source_cache": false
+    },
+    "Data/geometry_audit_v1_uncentered/LiTraj_Structure_Manifest.csv": {
+      "sha256": "edd0222d9e0953beb23e78769eaeaad9eee2cd479078a03aec5a84067dc96cec",
+      "bytes": 442679,
+      "git_ignored_source_cache": false
+    },
+    "Data/geometry_audit_v1_uncentered/Target_Definition_Registry.csv": {
+      "sha256": "df6678e56784ac10e5611262cf759a2a3caa1b8c00ca456ba9e16d46710831fe",
+      "bytes": 1113,
+      "git_ignored_source_cache": false
+    },
+    "Data/geometry_audit_v1_uncentered/data_verification_v1.json": {
+      "sha256": "a80ff12fa9535cb54ee39c09d65a7f620e6b854d9f32621afbcc44056f1e95c8",
+      "bytes": 699,
+      "git_ignored_source_cache": false
+    },
+    "Data/geometry_audit_v1_uncentered/independent_endpoint_inputs_v1.json": {
+      "sha256": "5271b59fd21f9c43c658cde05e96970be61632f6da738a03069e043cb85cd954",
+      "bytes": 26900002,
+      "git_ignored_source_cache": false
+    },
+    "Data/independent_endpoint_inputs_v1.json": {
+      "sha256": "db4349d026b5a354a6299565f342c90c1a3453b93e2bf24dac71da35dbdc4275",
+      "bytes": 26898326,
+      "git_ignored_source_cache": false
+    },
+    "Data/source_alias_registry_v1.json": {
+      "sha256": "06a0d25c3fd982c3a834ac40dca8c732720f4d57f12a8c6ef1f5308957dc7f08",
+      "bytes": 299,
+      "git_ignored_source_cache": false
+    },
+    "Data/sources/nebBVSE122k.zip": {
+      "sha256": "8b90c44902cd799de45b3e30ba70f0cf463f8a60b199fcd3a675caa5316bbe0a",
+      "bytes": 199873007,
+      "git_ignored_source_cache": true
+    },
+    "Data/sources/nebDFT2k.zip": {
+      "sha256": "b7a99d89337902e9e1da319f57547170fdb132bf15bf6ffef03a0140e2207d7f",
+      "bytes": 68583182,
+      "git_ignored_source_cache": true
+    },
+    "Hybrid/TaskA/ensemble_inner_predictions.csv": {
+      "sha256": "ef04dd92f3d3827778e3fb1e258cb2c2176d19a17fe35ac6688b4553467a0193",
+      "bytes": 324570,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskA/ensemble_selection.csv": {
+      "sha256": "71af85a89f99bd66f7d36d8777ae32c152d42ee4dec787c2a08c81a826b57fd7",
+      "bytes": 53069,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskA/error_complementarity.csv": {
+      "sha256": "82df2d01041af09d9da2c5a510756a96dba104c3d02b692460471642bfd2f0ec",
+      "bytes": 745,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskA/evaluation_manifest.json": {
+      "sha256": "2fc02a8f6263c4bbd17ad9647285ef4cb57e182d1a27e29f87b8833e4dbdde0d",
+      "bytes": 842,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskA/fit_lineage.json": {
+      "sha256": "56a9e7ddeb850ab32e0eabbe42156fdb3db596dae0e344cf13db5e5e305bd4ec",
+      "bytes": 1180829,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskA/fit_lineage_v2.json": {
+      "sha256": "7ef7fa758300a75edc6d5c55596be5980a712027682141d71032ca23010c9807",
+      "bytes": 1283517,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskA/fold_predictions.csv": {
+      "sha256": "6f9a4f24b1ab14c9168bf95b3cd63c1b2c9ba90633dd20fa99f972836279e977",
+      "bytes": 280408,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskA/hybrid_model_comparison.csv": {
+      "sha256": "209d3f77b0877bdf97a82b10ed9e2d771f11697dcd347ea49b34132bb67f06cb",
+      "bytes": 5923,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskA/models/ensemble_v1.json": {
+      "sha256": "39c22b294ace7b0d038cd8ec6608c293bc145c0e505751ce7a63dba021719316",
+      "bytes": 2082,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskA/models/ensemble_xgb_v1.model.json": {
+      "sha256": "a9da04ae5c933f33a91ed3b35eab844964aac00ec86319b287ae6485160605c4",
+      "bytes": 132399,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskA/models/ensemble_xgb_v1.state.json": {
+      "sha256": "1c35954ae2a6a3d1c7f1550674525450a095fbccf271f53e7a120810ec35a248",
+      "bytes": 4330,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskA/models/neural_ridge/readout_v1.json": {
+      "sha256": "24251876768dcd5128ba72d3ac54091917c63ebc27cfaec97d2a9f1c105147df",
+      "bytes": 337989,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskB/ensemble_inner_predictions.csv": {
+      "sha256": "8f464158f8c037340f91abe8ac902160aad3968818b63bfa20404f5ee0fb86e8",
+      "bytes": 1256953,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskB/ensemble_selection.csv": {
+      "sha256": "2f82374bbae23e7fda8881c171c8b818003f18dfcc1c2389ff8146b0ef2b84d5",
+      "bytes": 5740,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskB/error_complementarity.csv": {
+      "sha256": "05ce7801de82cddc2122f923174dcc02bc1e6bc3db86c07267b739e82ae4c4c5",
+      "bytes": 319,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskB/evaluation_manifest.json": {
+      "sha256": "c4c09d2d3833edfedeabf1ed6264acb46d3bb522edc7adae7b010517f8ea6d76",
+      "bytes": 844,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskB/fit_lineage.json": {
+      "sha256": "27f9ffa44a6909fd9c8455e55471aeea4db2cadc0efdcf4473c7dda2b0cfe245",
+      "bytes": 4776054,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskB/fit_lineage_v2.json": {
+      "sha256": "aa893db591008253da5e91311baac52d0fff3f043624f143ed52d595ebae8017",
+      "bytes": 4782926,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskB/fold_predictions.csv": {
+      "sha256": "8f5a347abd43d03a987b09b492d3b450eb668d5d10c4bde58d195472d102944e",
+      "bytes": 1802489,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskB/hybrid_model_comparison.csv": {
+      "sha256": "fbb4dea9155499701bb4b7e0678fe04df7c0c226dd142319c23e1433a33642e3",
+      "bytes": 2057,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskB/models/ensemble_v1.json": {
+      "sha256": "e67289069a8070a8b373a35a661a24d9162045cc3d88f970ca9dfbe1ef9b31db",
+      "bytes": 2086,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskB/models/ensemble_xgb_v1.model.json": {
+      "sha256": "97dad0d1457f50e58597123d764598ef8bdccc9d433d5cfd17db5a38edfd4584",
+      "bytes": 140989,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskB/models/ensemble_xgb_v1.state.json": {
+      "sha256": "6c57aec80cbe4e2d042892ba80e13bb9c78393bed0ff3c85b0474f5c4ef1fd30",
+      "bytes": 66076,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskB/models/neural_ridge/readout_v1.json": {
+      "sha256": "5de1790a34f6d9329e3e7614842de2f0cca931a5691ddeff3a9e3d3b0dfdde16",
+      "bytes": 1081646,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskC/ensemble_inner_predictions.csv": {
+      "sha256": "8400837771faa6081d6b8e287b7942d53afe10b4486e3f8b6aa1c86c2d9b455c",
+      "bytes": 1257467,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskC/ensemble_selection.csv": {
+      "sha256": "91e217a61effa2e555b09103b82ebb14f6e6b1b446b01269be93c126ac0c12b8",
+      "bytes": 5757,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskC/error_complementarity.csv": {
+      "sha256": "bf20228ec14954f8936388dfa3e3085c21924776b45dad9745ebae6b8e0b4263",
+      "bytes": 321,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskC/evaluation_manifest.json": {
+      "sha256": "f7d8f97cb8529f2c315617b120391e71341434945575766a57794dbb32b719d1",
+      "bytes": 844,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskC/fit_lineage.json": {
+      "sha256": "c53350ba5c6cb3f90f1a99fa23b2b60cf97efb928ebeaca6a11aa22283116017",
+      "bytes": 4797511,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskC/fit_lineage_v2.json": {
+      "sha256": "9cf94e7ec4949f90afe76c911a7046556bf8406bb8efebccda0ea0bdd044f2f4",
+      "bytes": 4806091,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskC/fold_predictions.csv": {
+      "sha256": "35d953b010629656db6e759f1a4b4471f1b9aa8a93ca73f86a3f3333b05b5c4c",
+      "bytes": 2544242,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskC/hybrid_model_comparison.csv": {
+      "sha256": "44d83199b160b66c8f3c1909f31872066fd699246b5e5254cb211806df044c80",
+      "bytes": 2833,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskC/models/ensemble_v1.json": {
+      "sha256": "283c588e93b44570452588fe5b34b5a10574b45233fff819ef42905bd6df8771",
+      "bytes": 2083,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskC/models/ensemble_xgb_v1.model.json": {
+      "sha256": "de305d3ec7edde2e5019c7de26f2a77ee9a922f346f67d2028d5020fc1beb1b5",
+      "bytes": 140128,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskC/models/ensemble_xgb_v1.state.json": {
+      "sha256": "2d0d604bc1757b0ffde83911660f941dfd5dcbc1ee6b756a5ba3e1a57a785515",
+      "bytes": 66141,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/TaskC/models/neural_ridge/readout_v1.json": {
+      "sha256": "13fe03f6db1f179dcbf34f81c34bec9b50d98be9b214e88e9ba3fc30a5f98866",
+      "bytes": 1081849,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/acquisition_geometry_protocol_v1.json": {
+      "sha256": "8d678cf6d0022eb0f8ef46da1dd788cf2d06d7aab532e7077a2859c6f817a6d2",
+      "bytes": 655,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/acquisition_manifest.json": {
+      "sha256": "dab06951be10d0aabb4c046cc8db0fd069928aed17f20db02dbc1716ab3c5046",
+      "bytes": 578,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/active_learning_protocol.md": {
+      "sha256": "a3c403cc710a1d72cc6c7cc56c58c0152cb1f5ae9f7f556749ea86a0bdb8254e",
+      "bytes": 1517,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/cooperative_analysis.md": {
+      "sha256": "75342a2a749a4546172db165f6da2f02cfbdd52ff9bc21d37c3338f77590f5ff",
+      "bytes": 2658,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/diverse_revalidation_review_shortlist.csv": {
+      "sha256": "f547326e25eb9e49ee18ad5bbf4826ed293e0664a6a7ecc1a7e4bc5470826cd0",
+      "bytes": 27431,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/embedding_manifest.json": {
+      "sha256": "d6cd43ee155d08eb277feb3cbc10a73e6b7515a37f865da1c4d5ed8da19380df",
+      "bytes": 433,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/ensemble_selection.csv": {
+      "sha256": "2a2c0023d301e35d482e31cc7d9743f314bce50a5abfa2cac645e6a6ae845596",
+      "bytes": 63328,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/fold_metrics.csv": {
+      "sha256": "aab9f8208a330a4307cf7166021ce3a1f0b59b6662fbc4d0f955190914d03be6",
+      "bytes": 73696,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/hybrid_model_comparison.csv": {
+      "sha256": "12ddfb975c88c330532a7eea6bb9212c17e291c6eaa5ef17300316d5223c0b88",
+      "bytes": 10264,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/prospective_geometric_acquisition_rank.csv": {
+      "sha256": "b8242f3fab9134a4c186a17f160516456fdca451d09c82d43c304e6a756a84f9",
+      "bytes": 15944,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/rank_simulation_acquisition.py": {
+      "sha256": "c3685f8c9f3a27ac7c39a853358578da9efc3e5e4eaa4889d8694f9e9d2ee034",
+      "bytes": 7180,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/retrospective_DFT_revalidation_rank.csv": {
+      "sha256": "4182b99a71539ddd089cbf09ccccf6c544be3e3f70bdcb59ff93567d5f6c75e3",
+      "bytes": 1797733,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/simulation_feedback_protocol.md": {
+      "sha256": "981e9989af075b159e6edcfb4a0d1e105fd6226352012e016fd436ffddf64d8e",
+      "bytes": 1450,
+      "git_ignored_source_cache": false
+    },
+    "Hybrid/train_cooperative.py": {
+      "sha256": "2b136c9d6eef623302f2757df1f5e6eb3bf4830ce48514010de863b29cc5684f",
+      "bytes": 7829,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/BVSE_pretraining_manifest.json": {
+      "sha256": "88ebbcef2509e511723b177299ff9fad0f4e71ab23cd41467c4090ef34ac1ce0",
+      "bytes": 2212,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/BVSE_pretraining_manifest_v3.json": {
+      "sha256": "5284bc9e87bcccedb36393b9a809f32274dcecf256d4f4a3ba3cbc537a687783",
+      "bytes": 2240,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/DFT_finetuning_manifest.json": {
+      "sha256": "be1198ed1781bb853bf39ec899bce64333401bfcc4583641d1a1e6a54f7a610e",
+      "bytes": 2440,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/GraphInputAblation/diagnostic_protocol_v1.json": {
+      "sha256": "bc92fb9096dec756b9f02ea1997f53d1a28680c18a56af9c93ed6209ec9267f1",
+      "bytes": 664,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/GraphInputAblation/fit_lineage.json": {
+      "sha256": "12297d24d2df1114b2050e2591e7233b87c17dfcb4ed7bd26209119d0eeaf3ca",
+      "bytes": 1769748,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/GraphInputAblation/fold_predictions.csv": {
+      "sha256": "0d0ca4c3c42ee65ec1cce05db217f807f542043a8b4d5769f2216bc80fd7be22",
+      "bytes": 458215,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/GraphInputAblation/manifest.json": {
+      "sha256": "9a40a681e4f5008d422e53f0e9b266abf9039dde559f3166431d45d77309fc53",
+      "bytes": 399,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/GraphInputAblation/model_comparison.csv": {
+      "sha256": "e3dce845d692ef336c295073192fef8fb7769bf9bf87de9fd8218e27177e7a02",
+      "bytes": 452,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/OrderedPilot/fold_predictions.csv": {
+      "sha256": "d9256f97dc6c79051ce7b057e34848f3e81198686d9685365137856ccbd5df13",
+      "bytes": 108718,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/OrderedPilot/lineage.json": {
+      "sha256": "2ac41c350f6ab42675178dc5f8d8ec9945bfc029efa617b7e983fded816fe5af",
+      "bytes": 100355,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/OrderedPilot/manifest.json": {
+      "sha256": "7dcf4374557046d34ac5a07d012944a340218672f39a90a640922c25a955b769",
+      "bytes": 413,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/OrderedPilot/model_comparison.csv": {
+      "sha256": "3657474eadbccbb4aebe9f4a86c47327cb66ffa3c088b657f6c9600361c98934",
+      "bytes": 3702,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/PartialFineTune/manifest.json": {
+      "sha256": "885b248e0e3c7698ddf77c0b7576df15a5288a4d520b2ca04cb6691a426606f5",
+      "bytes": 902,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/PartialFineTune/partial_last_layer_v1.pt": {
+      "sha256": "3ffab295ee4c730c098151617b0b5b19ab6b894e7fd3bd6822c1621b8137eaba",
+      "bytes": 2719112,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/PartialFineTune/pilot_comparison.csv": {
+      "sha256": "438618dc12c9006485b8c2ed20c7d23aa3af8b0925a614297aa70ba848529213",
+      "bytes": 336,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/PartialFineTune/pilot_predictions.csv": {
+      "sha256": "05ecc3b1bc01d351a4feca18acb7fc961c3efffe84872b15c909d4f72ea71c99",
+      "bytes": 14859,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/PartialFineTune/training_steps.csv": {
+      "sha256": "bc69aef4aa97d0304dab7ad94e1224a0f5a1d35fdb40ec22c3dc2dcc1787b0ca",
+      "bytes": 1785,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskA/epoch_selection_v1.json": {
+      "sha256": "fc3bf398c0d005dcaf137fa30b6f0806a8fa3a97d71147b58b4c32e70578e230",
+      "bytes": 1316212,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskA/fit_lineage.json": {
+      "sha256": "e90e913f0bc479e4a278b6bec7938e1896910d940831e599ecda6d745dba6fa3",
+      "bytes": 1392075,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskA/fold_predictions.csv": {
+      "sha256": "84351d8dcc17a04317bde7d59612b50983ad3c4c1c6a564d305c004cc6708989",
+      "bytes": 462988,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskA/models/head_v1.pt": {
+      "sha256": "46dd066c129488a90af186126960aa13eebee3a5b3e1793869f44018d5211b8b",
+      "bytes": 3101,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskA/models/readout_v1.json": {
+      "sha256": "db55f325767efd7cb188ff4bb4323799fa5511e713d55150a2f3a28f7d26542c",
+      "bytes": 337873,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskA/neural_model_comparison.csv": {
+      "sha256": "b7e1309a8361b608719e02269af6fb35ae4ba1f2d3b3cfd32439a47a49ad29b8",
+      "bytes": 9233,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskA/structure_metrics.csv": {
+      "sha256": "f3a91dc5bab031a02a0ca5aa017807fa49a60569ff76c106311701a2d3dc8c4b",
+      "bytes": 126004,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskA/training_manifest.json": {
+      "sha256": "fd410fa1cc2dbd0e63cf0fbd7fa120a2243904157fd0e287c55eb1df15ff4a43",
+      "bytes": 703,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskB/epoch_selection_v1.json": {
+      "sha256": "a8a094b99164b6b39b5cec21fe658962f6ad36c4553f173b3eb61e72d290fa6a",
+      "bytes": 142872,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskB/fit_lineage.json": {
+      "sha256": "807d4396a2460f7a97182ce84b7eff82e8bd663707e869a5aa2a710d8d328bd7",
+      "bytes": 10121842,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskB/fold_predictions.csv": {
+      "sha256": "28532ec39c00b6ca32c20ab2ceb87a496edc5cfdb8ae25cdc4c30a02def64048",
+      "bytes": 4093072,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskB/models/head_v1.pt": {
+      "sha256": "237e9f686d53ecb0c220779b1e64b12374748e9b719058a6e9cb4c96d248d7ed",
+      "bytes": 6813,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskB/models/readout_v1.json": {
+      "sha256": "83945571375d57dfadc86289b42bee960f23a3ea353c655d9ff6b8948cd3c550",
+      "bytes": 1080924,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskB/neural_model_comparison.csv": {
+      "sha256": "f73ad65ff84f9921335650998a42a28a8d98c37798c476ab2856b904095ed811",
+      "bytes": 4315,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskB/structure_metrics.csv": {
+      "sha256": "c32a602bbbb4a1161774baf9c8f87db73e4dda66902e98b8507ceef34e018658",
+      "bytes": 1961706,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskB/training_manifest.json": {
+      "sha256": "46ed7393d9b6d11c4447bbeef53dd9ac108741c233c0c19e22aa8c0cd186aca7",
+      "bytes": 702,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskC/epoch_selection_v1.json": {
+      "sha256": "fe503121ee910908da46629bb51f8c9129d39d6746ac32c3c7ca028e470a5e5e",
+      "bytes": 153742,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskC/fit_lineage.json": {
+      "sha256": "c7b9bdbfabc46441413fe494ab081af30cf293b1637e35ee57e4631c854cc009",
+      "bytes": 10121842,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskC/fold_predictions.csv": {
+      "sha256": "06f57d98d99f313f287db91e584eead8a4ed4e3a2709a90c2b785ecc5dfacbd4",
+      "bytes": 4099049,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskC/models/head_v1.pt": {
+      "sha256": "5e83368399e5bab64fb25fb95111b426881ce396504821a08a03d472dd3811e0",
+      "bytes": 6941,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskC/models/readout_v1.json": {
+      "sha256": "594ff3a456ef7a0f4785e2b8738519e5060dac36b7279d000d0ba3127e930988",
+      "bytes": 1081089,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskC/neural_model_comparison.csv": {
+      "sha256": "7bd57d50ca1e5a4c7b81d058a87c2607be6f968347fd50118f577c7db6734751",
+      "bytes": 4333,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskC/structure_metrics.csv": {
+      "sha256": "8723172bef649056b962bf2a1a2b986264f51eb10aa4e38ec4b99c70b10dae79",
+      "bytes": 1971729,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TaskC/training_manifest.json": {
+      "sha256": "d6b88ebece57ca36ba6a321bff9259082c3387bc49cbda146d60f5be8f183d34",
+      "bytes": 703,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/BVSE_source_geometry_audit_v1.csv": {
+      "sha256": "1804c386362ef3ef097c4e593b4b8faa82aafde9bf1d764b171e0789957f10b6",
+      "bytes": 184422,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/BVSE_source_geometry_audit_v2.csv": {
+      "sha256": "d0bfa409c57640703e64e616365a2f6397c02007e514f739ea5ab88e66ad03ed",
+      "bytes": 130575,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/N_A_bulk_frozen_DFT.pt": {
+      "sha256": "2a88636e63de2e0551128d3ee5344df12399c98b1d02dd60ad54caac381913c5",
+      "bytes": 7061,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/N_B_bulk_frozen_BVSEreadout_DFT.pt": {
+      "sha256": "fccbfaf2fe97f98cd267422eabc8879a18b074f4e51d2d6f6218e1f1f1bc0fbe",
+      "bytes": 7245,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/N_C_random_frozen_BVSEreadout_DFT.pt": {
+      "sha256": "51fb8b6843151ee95ade0995aa60a436e242edac4351d2b9ba2f3ca0bee98313",
+      "bytes": 7265,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/N_D_bulk_frozen_BVSEreadout_correction.pt": {
+      "sha256": "910af68219bab1326e7aff42045b6c3e42833f2cf83c15352a2dc9bb6eb7e1f8",
+      "bytes": 7315,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/RunV3/N_A_bulk_frozen_DFT.pt": {
+      "sha256": "f8bcdd56f35fb1bf333ab7625757db3eb6c8d95a1a348c9182ab264954947c53",
+      "bytes": 7061,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/RunV3/N_B_bulk_frozen_BVSEreadout_DFT.pt": {
+      "sha256": "b47854b950e7ee327bab90da2729f3f1e6da4ef7d4b8fe305fb030af5b9c227a",
+      "bytes": 7245,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/RunV3/N_C_random_frozen_BVSEreadout_DFT.pt": {
+      "sha256": "3fbcfc6c7f244464e340d178f681a57c7d29a65d6c415df74c1df86e709e7733",
+      "bytes": 7265,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/RunV3/N_D_bulk_frozen_BVSEreadout_correction.pt": {
+      "sha256": "bf3aef096226eb2255a19132c4d9d11ce5fc394450c3ed553342b926ee48d5d0",
+      "bytes": 7315,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/RunV3/epoch_histories.json": {
+      "sha256": "d326c92d00f5252f4c53291c4e3bd6ed1e7dd842ced6012bf564cc94a67ebbc4",
+      "bytes": 42816,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/RunV3/feature_transforms_v1.json": {
+      "sha256": "5e9fdadcfa8539b0c1dccbd0827197db349394e9714ee2774f10639d6bd7a943",
+      "bytes": 3038015,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/RunV3/transfer_pilot_comparison.csv": {
+      "sha256": "3308341a6265877e23385f3d1012e6086cdcf8bdbe12f159d4916007a3437545",
+      "bytes": 1047,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/RunV3/transfer_pilot_predictions.csv": {
+      "sha256": "39e35a6b5a6133a4b3dcbd3fd7a26f94f6ae74e5320b4530d9f72f2a19eb2378",
+      "bytes": 35209,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/epoch_histories.json": {
+      "sha256": "90e532c51e55f96dcfaa4aee13f8489e160d502b9d541c1a886f4a88f1b84282",
+      "bytes": 42811,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/feature_transforms_v1.json": {
+      "sha256": "fda48a779b73ccecadccd12be1cd8430d784e46afc0c64dd45276fb47b0dea5a",
+      "bytes": 3040500,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/parent_embedding_manifest.json": {
+      "sha256": "c0d0bc5faf954eefd11807073f42cff33a60e705c116533777bdb9a76ad8e255",
+      "bytes": 226,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/parent_embeddings_v1.npz": {
+      "sha256": "35c2cdbbeb716d2dc1c4baf9ecba259276749d5f4a0366d63f7644ea6fdc4dfe",
+      "bytes": 10364103,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/parent_encoder_requests_v1.json": {
+      "sha256": "af29980b41bfdcda3c86308686733f3e415d12403dbf741da4aa080e950cb4aa",
+      "bytes": 403751,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/pilot_population_v1.csv": {
+      "sha256": "14176e22111f667439b440d3fe35091a573d8f20c1a9e85bafc2baa00bdc65ca",
+      "bytes": 109822,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/pilot_population_v2.csv": {
+      "sha256": "26064a5402a8cd36e6e253738126c2c55486d73bae0799a4074578222447b175",
+      "bytes": 86117,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/pilot_population_v3.csv": {
+      "sha256": "21a28bd44e0d5c2c1b410b9789871231568462df9fd7e5e9b060c240a98cad48",
+      "bytes": 290864,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/population_manifest.json": {
+      "sha256": "b281364bece7366e61fd8adf5bc423dd58687930c23ee8f474090028471193e1",
+      "bytes": 824,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/population_manifest_v2.json": {
+      "sha256": "e7b2d00d167ff708ebc52e1c8323d04c7ffbd3560b66ef78658a51ed60d329ef",
+      "bytes": 516,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/population_manifest_v3.json": {
+      "sha256": "74a2b7870c1da98c897dbdf0f6309179f3f45b374a15f1c353634f4d0a967a6b",
+      "bytes": 453,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/transfer_pilot_comparison.csv": {
+      "sha256": "1d549f1e62c30a62891d79320f5c2579633176e86abf7fed4f00520ed09569bb",
+      "bytes": 1046,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/TransferPilot/transfer_pilot_predictions.csv": {
+      "sha256": "d10b75379f021aee62739f072d209b4ae01e3f2bc67fcb32762d19ce5afb0d06",
+      "bytes": 35096,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/architecture_design.md": {
+      "sha256": "42ee92f50535c932c922b31518c1fda4ab0d647429beb1222f1d7f7701b3e620",
+      "bytes": 3972,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/audit_bvse_origin_v2.py": {
+      "sha256": "7d997c0d15c454a5d9e1c34b208e5c732ccec8ef245aa6c79e0eb39bf89d347a",
+      "bytes": 4646,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/embedding_manifest_v1.json": {
+      "sha256": "cd88c49a5b3055055c8dafbc242c0a8bd37176e0d7b52ee0272c6f2defba327a",
+      "bytes": 603407,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/embedding_progress.json": {
+      "sha256": "e05468c87a4ab2efaee485584f83aaf2394d0bcbe60dad08d78533ca8b0a9dd4",
+      "bytes": 65,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/encode_inference.py": {
+      "sha256": "9e549e3114ab93961121b14293c0f48b26979a4214186c11c01eb20f13c32a36",
+      "bytes": 1004,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/encode_transfer_parents.py": {
+      "sha256": "25cca4d829acc6d4dcc4a4414ed8614f5160344f3dc613ad0d1b4b24e9079b37",
+      "bytes": 1788,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/encoder_request_manifest.json": {
+      "sha256": "44525cc12b1b3d71189c15089c4cab09997d047f329d63a6276cd14dae8e7987",
+      "bytes": 198,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/encoder_requests_v1.json": {
+      "sha256": "8c46217279e060222ee5ecb24105d9bc4b12631c6154a3ab8b8a4e0ee929cada",
+      "bytes": 36251545,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/error_analysis.md": {
+      "sha256": "8fb91c3764e2c2f9460db4cb4a222a8db47afb6b3c46db72f41f8b41ca4fe67b",
+      "bytes": 3568,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/extract_embeddings.py": {
+      "sha256": "60ef80d9f03dd96d1d030f55f6b33dbe4e060ba8bcefec2856e2d4e281a7878d",
+      "bytes": 4648,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/fold_metrics.csv": {
+      "sha256": "48282a3549c2f4a724fa54ad211c4ca2c7d27c42bb4ec0ae65e86489ebd11325",
+      "bytes": 120081,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/frozen_migration_embeddings_v1.npz": {
+      "sha256": "fd8ca2f2558697245561f855bd42015f51f21af311625c1ac8b33daeb249af98",
+      "bytes": 63069781,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/graph_input_ablation.py": {
+      "sha256": "04edbb72ced36fd2818d3a3215416d1ad3c22e950cb996fbab6174612fad8fd8",
+      "bytes": 3356,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/heads.py": {
+      "sha256": "139c89f3bbc8349da6e2cb55c4517e8deb2bac699d0ba18479eb460235bf55d3",
+      "bytes": 1668,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/local_global_ablation.csv": {
+      "sha256": "fb0c8326aeaa5a23933a11138b5b2cdabb0dc5c004a1f8e2ca9173fa773c679c",
+      "bytes": 7204,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/neural_implementation_contract_v1.json": {
+      "sha256": "33e11d390f0ad4e4dc115e546e2eb8c8d1f95d65ad871172e35b276fb7a59922",
+      "bytes": 646,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/neural_implementation_contract_v2.json": {
+      "sha256": "caf9fee5e30c38e8b389d57d5991c1775793d4f8f5e2ec9c9a3676fa6a5f05c5",
+      "bytes": 483,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/neural_implementation_contract_v3.json": {
+      "sha256": "070dcf4d16c49c1c457a98e53925804bf90c78e9ce50add3f00f31054efbca48",
+      "bytes": 585,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/neural_model_comparison.csv": {
+      "sha256": "036ae3e170b5823461a65a96d919ef7267cb02a2ce29d93ac9910f4133088ec0",
+      "bytes": 17203,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/neural_protocol_v1.json": {
+      "sha256": "77502a140e0b9d7c3f802025c49310966fcf9eec39a34018a3a1d129b33c31bf",
+      "bytes": 3748,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/ordered_path_pilot.py": {
+      "sha256": "e5d1c094c1e8b5f9d3628c2d2bb75c7e82bffdd19161c57c09845f4a93bb2634",
+      "bytes": 5626,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/partial_finetune_pilot.py": {
+      "sha256": "6c8ee2b907a5e3b0939ae03138bb8ec5fddb505ce1e882ea0cdbf796df97482b",
+      "bytes": 7596,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/predictor_interface.py": {
+      "sha256": "73e0f0baa251698da89960dafcc85acdc70cf890f403f8a54d226420b2190ac0",
+      "bytes": 2845,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/prepare_neural_protocol.py": {
+      "sha256": "4a101cd7d295792ba41ab00316a1c7a1d6381b395ef22cda3da7777bc3af025d",
+      "bytes": 3697,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/prepare_transfer_expanded_v3.py": {
+      "sha256": "00a641af60a4d9b9ac7426a27a6080bd8ba1a8ec3fd5d55221ff22176ccbb1cd",
+      "bytes": 2453,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/prepare_transfer_pilot.py": {
+      "sha256": "d33623281cac92463b262d8126b4bbf63580dee232ac17debe3e59553f36be1c",
+      "bytes": 7493,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/readouts.py": {
+      "sha256": "416260c9a1115bff9a61b018731dd84f8a4263deb39d50e2e325371e4a1b5705",
+      "bytes": 11012,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/train_readouts.py": {
+      "sha256": "eeba356f98ea07e5eca4dcee45b3d4f35000f794001b1fbe1797dd764ddf4137",
+      "bytes": 4806,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/train_transfer_pilot.py": {
+      "sha256": "7c11badfd7f7fe0077f5a9a4cf871ea2915599f1e5af46f882da77b0f82da97c",
+      "bytes": 8122,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/training_manifest.json": {
+      "sha256": "4d1fd12b45a7c87d0c38680eda8003183d6d0452b980ad9b04cd9649e7efad6e",
+      "bytes": 2585,
+      "git_ignored_source_cache": false
+    },
+    "IonPath_ALIGNN/weight_compatibility.json": {
+      "sha256": "075ec05ddfda8810fb8311cc05dd122de188a465e10c6901b6fd3b9ae921fd23",
+      "bytes": 327,
+      "git_ignored_source_cache": false
+    },
+    "Literature/Literature_Adaptation_Decisions.md": {
+      "sha256": "f47872272c3c31d86e8c01c87d15f63d98387a64cb7e30c7d73eb1f9ecbbc713",
+      "bytes": 991,
+      "git_ignored_source_cache": false
+    },
+    "Literature/Literature_Feature_Registry.csv": {
+      "sha256": "f78ee367e808838ab4d2d078f0533a213fa7a141df1f7e1545a30f9019f3292e",
+      "bytes": 1883,
+      "git_ignored_source_cache": false
+    },
+    "Literature/Literature_Hypotheses_v1.csv": {
+      "sha256": "82208cadf458b4a69b5c5add56d496030f16dd0f4986b2cd41c4d18fca4c3e6e",
+      "bytes": 1646,
+      "git_ignored_source_cache": false
+    },
+    "Literature/Literature_Method_Comparison.csv": {
+      "sha256": "1d400f90256302fdf780fe3f1b70c35b72569600285d702b5d9bca2e5be27532",
+      "bytes": 5154,
+      "git_ignored_source_cache": false
+    },
+    "Literature/Literature_Model_Reproduction_Plan.md": {
+      "sha256": "ca5cfc983216bfecafc19ceebc16a2f39db8a1b763a7930568654cc48f0feba9",
+      "bytes": 1079,
+      "git_ignored_source_cache": false
+    },
+    "Literature/Literature_Review.md": {
+      "sha256": "96b32e85cf724890debdd5d385ccfb5a478faee65a8bc0a2b2e7b133fb4b67fa",
+      "bytes": 4094,
+      "git_ignored_source_cache": false
+    },
+    "Literature/Literature_Validation_Comparison.csv": {
+      "sha256": "3b0461e5706abf3f85c3376d41831304f9734d4558f800fc2f60606e99e5d24e",
+      "bytes": 2242,
+      "git_ignored_source_cache": false
+    },
+    "Literature/Software_Reference_Audit.md": {
+      "sha256": "3017c1678338f3b885b8c11158176b39e5634a72a9ce4aee89adae70a9d8da27",
+      "bytes": 1589,
+      "git_ignored_source_cache": false
+    },
+    "Literature/sources/LICENSE.LiTraj": {
+      "sha256": "66a2d4b971fdca7937f6f0b47c5d4081f4d3033c293de1ed210b1351acc30e4a",
+      "bytes": 1081,
+      "git_ignored_source_cache": false
+    },
+    "Literature/sources/LICENSE.ions": {
+      "sha256": "eac81ca3b8a56ecc69d8e66bf6843d83b8ccbda1a726e8705e39859ff21f0db1",
+      "bytes": 1075,
+      "git_ignored_source_cache": false
+    },
+    "Literature/sources/LiTraj_README.md": {
+      "sha256": "e7bc2bed157ff8a7a0ee16369b8aac1be9ec6c0e11bc4b0386df5bf2fbe25737",
+      "bytes": 12428,
+      "git_ignored_source_cache": false
+    },
+    "Literature/sources/LiTraj_featurizers.ipynb": {
+      "sha256": "be438f021c404890ec32ff17277b48da4968baef2f07824dd4da77b281d8a5c6",
+      "bytes": 13223,
+      "git_ignored_source_cache": false
+    },
+    "Literature/sources/ions_0.4.1_edge.py": {
+      "sha256": "640f1772cec84c3e0a17c035c1da3241ef9d18fca42a68ff855ccd8b817b675a",
+      "bytes": 6757,
+      "git_ignored_source_cache": false
+    },
+    "Literature/sources/ions_0.4.1_edge_featurizer.py": {
+      "sha256": "8c5275f9d61c3bd418cf4688c182ff48306165764f7428ca6e083e383a94269e",
+      "bytes": 13067,
+      "git_ignored_source_cache": false
+    },
+    "Literature/sources/ions_current_edge_featurizer.py": {
+      "sha256": "814e7fad1a01e991330b0a014d244c54ca4c12958f891d8f10d49e3694f7ec61",
+      "bytes": 12762,
+      "git_ignored_source_cache": false
+    },
+    "Literature/sources/source_payload_v1.json": {
+      "sha256": "45167e3763e859d1cd5b1b8ecea2833a2d8d946284569220025f4455ed9a6f72",
+      "bytes": 54892,
+      "git_ignored_source_cache": false
+    },
+    "Literature/sources/source_provenance_v1.json": {
+      "sha256": "8a85a9b565e4766ef89c444f5267d72069a31d9fbc2c6fcc4e4d1975c166905f",
+      "bytes": 1352,
+      "git_ignored_source_cache": false
+    },
+    "README.md": {
+      "sha256": "5f62925065c9ffc44fa007c260bff1eaa903631650217b44f5da4620def579d0",
+      "bytes": 2855,
+      "git_ignored_source_cache": false
+    },
+    "Research_Question_Answers.csv": {
+      "sha256": "b5bb852538d3ac36c69864f2a0eb56cf2883fc98f1915bd9c3a387aa1af90444",
+      "bytes": 9120,
+      "git_ignored_source_cache": false
+    },
+    "Tests/core_model_tests_v1.json": {
+      "sha256": "aafc38b3578cb3f533e30e3cd7e6bbe16636121144acf3c7f1a354c9ef769885",
+      "bytes": 216793,
+      "git_ignored_source_cache": false
+    },
+    "Tests/core_model_tests_v2.json": {
+      "sha256": "2ffb89b021a61fb675a9499fd93a8f8da8cec781cd22afd9a1b174de7760147e",
+      "bytes": 3075,
+      "git_ignored_source_cache": false
+    },
+    "Tests/fit_registry_repair_v2.json": {
+      "sha256": "92b8cb0ebe1306902cef47d2823f96b7ac722a7b1e566c116433250a22f5044e",
+      "bytes": 332,
+      "git_ignored_source_cache": false
+    },
+    "Tests/full_BC_interface_tests_v1.json": {
+      "sha256": "6bd35cf8d394ff7c4292f0454f01aedaecb043bc7b96812c4892e599283e92e2",
+      "bytes": 633,
+      "git_ignored_source_cache": false
+    },
+    "Tests/geometry_data_tests_v1.json": {
+      "sha256": "49c6ba07850889a0bb9c7bd6470fe4f2e836f19c731fd83782bab9c88d4395e1",
+      "bytes": 2279,
+      "git_ignored_source_cache": false
+    },
+    "Tests/inference_request_A.json": {
+      "sha256": "daecd70031c6cbc0145a0509d877e7c360e96b4a05f18c7574e3cce25fd95a46",
+      "bytes": 42863,
+      "git_ignored_source_cache": false
+    },
+    "Tests/inference_request_B.json": {
+      "sha256": "24b4ed47c7e77d593449de28298586cd89c071716e818f44602580895953c4a6",
+      "bytes": 25855,
+      "git_ignored_source_cache": false
+    },
+    "Tests/inference_request_C.json": {
+      "sha256": "25702976f9d87aaeb740c6f84b20c60e2ece8a915a34d32776d72091fbd5a1ab",
+      "bytes": 26074,
+      "git_ignored_source_cache": false
+    },
+    "Tests/inference_smoke_A.json": {
+      "sha256": "d6c143c790b69c1f86d30cb3a1806d7e9d0fc2c3f3a50e9fca8cdc5e0f9e97ef",
+      "bytes": 3807,
+      "git_ignored_source_cache": false
+    },
+    "Tests/neural_cooperative_tests_v1.json": {
+      "sha256": "a8048ae4a4d1d20c1b4b37f988dd3ff64709dc72d51b0c0cc527ff5c73faeaec",
+      "bytes": 2420,
+      "git_ignored_source_cache": false
+    },
+    "Tests/notebook_execution_test.json": {
+      "sha256": "8829d3a9227c9b9cdb715f2d103b58252b4496dcdd515515fb2ae982a8961301",
+      "bytes": 278,
+      "git_ignored_source_cache": false
+    },
+    "Tests/test_log.txt": {
+      "sha256": "33922fa6b888a9791c2655a924bfca6c26e116eb027a78b2e2cc38f033c0938d",
+      "bytes": 511,
+      "git_ignored_source_cache": false
+    },
+    "Tests/test_results.json": {
+      "sha256": "fd18a768de44c20d38930cf6397e8e0b693b1f77d00279dcb1b186e26e93a393",
+      "bytes": 986,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/Checkpoint21_XGB_Feature_Registry.csv": {
+      "sha256": "61c30ba1d5a837b2d6d9174ff7ac3123acb9184922f9eea2e0233d4f97e322f9",
+      "bytes": 65894,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/Checkpoint21_XGB_Feature_Registry_v3.csv": {
+      "sha256": "89dc29930a0deab6ea8edbf61e9d8e0902c94350315c1af8ab06671d596a0fe7",
+      "bytes": 265217,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/Cross_Population_Importance_Rank_Audit.csv": {
+      "sha256": "a2cedab8617116110ea052947b93e99491a228bb587de1e4bb5e14dbd077da64",
+      "bytes": 374,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/GP_Uncertainty_Diagnostics.csv": {
+      "sha256": "9aa5607bc74c414ad44ad5a942ce559d1d3a00d01f07c14897a910828ce90f57",
+      "bytes": 4224,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/Matched_Control_Reuse_Registry.csv": {
+      "sha256": "e5c4afbd4b2c772b9fd129ef1f0d0aa8d44569e3d9035e1ec1f724fc48e4b931",
+      "bytes": 301330,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/RadiusV2/fit_lineage.json": {
+      "sha256": "5484d87b6fa9b0048bb94cdeffce5425ee2d4ec3c34ecc9c307fa27edf39ede4",
+      "bytes": 773499,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/RadiusV2/fit_lineage_verified_v3.json": {
+      "sha256": "83de8cf809e915d7fd417e41d032fe0f5037c3977815b7df62c60a4cfc11f0b2",
+      "bytes": 832527,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/RadiusV2/fold_predictions.csv": {
+      "sha256": "4a786e4bb31951f0d18266de61b303a93b176bcc3b394310559c75d4c9d88fa1",
+      "bytes": 1268198,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/RadiusV2/geometry_correction_audit.csv": {
+      "sha256": "50dae88b0a458b2b149bb6e08312a4301f2e61fd1dad2773474757584b6ef308",
+      "bytes": 825039,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/RadiusV2/model_comparison.csv": {
+      "sha256": "203c385c6f7ca978fd0ea03321462bc3cc20a0a7850b396d5fb69516df562c5f",
+      "bytes": 3952,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/RadiusV2/sensitivity_manifest.json": {
+      "sha256": "aa6a402a8c3a66c2d95aa7f99daceebb13058aad598add860cca0e0509146a1a",
+      "bytes": 598,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/diagnostic_audit_v2.json": {
+      "sha256": "4eb2da9550d9ba5c1181ce8891f5a0f4851a259b43981b4254cf96ce45b42959",
+      "bytes": 399,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/evaluation_manifest.json": {
+      "sha256": "1e40f7abcea433e52d267f7b54acd69940260a60c8158ae9e45f16d8d364201a",
+      "bytes": 1989,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/feature_ablation.csv": {
+      "sha256": "c7b991d92942da10eba6d94385cd0f69f72716cd7f2380ebe20ee5285f6b1e77",
+      "bytes": 13929,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/feature_importance_stability.csv": {
+      "sha256": "0b3222e6edd4718263661fcd8f97798dba2b7694bb48c247b7455584a44e6ab8",
+      "bytes": 523242,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/feature_rank_correlations_v1.csv": {
+      "sha256": "e4df79c580f4e0f7ce8e35ccb17763a78ded5747bb9f46d108cc8a9eb7f1d63a",
+      "bytes": 339034,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/feature_selection_frequency_v1.csv": {
+      "sha256": "840f7107fd485f4705b6fb593697af9121c3d5f2f3f77089c52a7ef8ac942c8e",
+      "bytes": 25844,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/final_training_only_selection.csv": {
+      "sha256": "fc0dfdcf5370f22222dfc83e179b6d9d9052dd55f5d5a217d0d3035493beae32",
+      "bytes": 1269,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/fit_lineage.csv": {
+      "sha256": "78fce7a1b65f1ce4852226697f97801544f509f3b60f800fb7e0abc1229c48f1",
+      "bytes": 6738896,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/fit_lineage_v2.csv": {
+      "sha256": "fab4abb2150c28a1027e6009382da967d11f3020ebced9f61a084044cca3f019",
+      "bytes": 7259823,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/fold_predictions.csv": {
+      "sha256": "c7a7da6956ba2d2e8c9ff9a8238c57c17d0365cbd5e28caa385d482411db0ce4",
+      "bytes": 3540807,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/high_barrier_analysis.csv": {
+      "sha256": "92a302cca11354d0a3b9fb0302e69da7cdbf18f2883cd01cf00f6a0588967f98",
+      "bytes": 88942,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/inner_selection.csv": {
+      "sha256": "3f54260963af89b424a2c48230b9d7c06f4aa7f040d1a53b14159325577e7758",
+      "bytes": 266964,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/ion_metrics.csv": {
+      "sha256": "f17f2b9279cac76c7595d244140465b4facf1e263ea0c60977c351b652b695e1",
+      "bytes": 97486,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/leave_feature_block_out_v2.csv": {
+      "sha256": "bd192028e8f0a4dfb6755669289e8d1c95ed4e3de62a081a1a615d1e96ab7695",
+      "bytes": 15332,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/leave_top_feature_out_manifest.csv": {
+      "sha256": "d6261fe042196f55218b2e42eba4dff22e2a016e152c2216e7c588e8cd87e03e",
+      "bytes": 5094,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/model_comparison.csv": {
+      "sha256": "cbfbc3006ff811372bea12c58855f45e78462146916f14bbbea30b13da697d9e",
+      "bytes": 48186,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/models/xgboost_v1.model.json": {
+      "sha256": "164ce0a2bdf7c0ee0e86f648a23b8bf8a456395daca2a7512a5205d34a779791",
+      "bytes": 130061,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/models/xgboost_v1.state.json": {
+      "sha256": "31abd2524257133231d42ec5187f33ab2edbb52de9c6ffd0f36663c0c922527c",
+      "bytes": 2880,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/outer_selection.csv": {
+      "sha256": "73b18ead300f5e773a247849ba329c200bf3ddc1bc7e32618232e7841002c754",
+      "bytes": 65708,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/removed_input_certificates_v2.json": {
+      "sha256": "74b92ac5e23ed6c044c6b9c27dcd7e6ad881470b6fa5545a5583410d92f59fc9",
+      "bytes": 59003,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/selected_model_manifest.json": {
+      "sha256": "2dff985f33cf25ba2a1128350ad369bb21fd82b3b9fa5b1c87f41d93379cbf13",
+      "bytes": 417,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/structure_metrics.csv": {
+      "sha256": "f2c6495441e92f7a12eaed4923cf90ca88d78ef1b6585b63927000913f0aab7c",
+      "bytes": 658009,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/training_partitions.json": {
+      "sha256": "3c2103a987958c572fb68376fa98b0454baa867d453a2af233dcfd87ae60995f",
+      "bytes": 558572,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/training_partitions_v2.json": {
+      "sha256": "a1047c871d218bed87a38fc7c9e00690e402ea3344e282b7fe91bc7d575484eb",
+      "bytes": 612602,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskA/warnings.csv": {
+      "sha256": "c071b3d369908baf536140384bc4d11ffc12690bfa4f33959a471bab10ce425b",
+      "bytes": 192191,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/diagnostic_audit_v2.json": {
+      "sha256": "6bc278c8bb3bfad4a30c1886787c98d475876ebe11a5aeb049487b7c97aa6018",
+      "bytes": 399,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/evaluation_manifest.json": {
+      "sha256": "3ba253a75ad1b178a71115d6db08360dc2e593d6ea2b898259df469d6e9c314b",
+      "bytes": 1994,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/feature_ablation.csv": {
+      "sha256": "9b3049da92c496e62669230f7a16a18a4e789d4df04b312f27a9459167f2e927",
+      "bytes": 4641,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/feature_importance_stability.csv": {
+      "sha256": "8b3c989be4c8ce27532e857852555bba8fac32d38b4edad9daafe869ae607777",
+      "bytes": 53899,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/feature_rank_correlations_v1.csv": {
+      "sha256": "1e97c9ecf645f255164e753394b7f5066dda76201d4b0077a99a15acbb0cd2b9",
+      "bytes": 9447,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/feature_selection_frequency_v1.csv": {
+      "sha256": "e520abbda2b4f834f472758797fdda0f1d1c6f166fcdcec900344906bce0ca59",
+      "bytes": 7280,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/final_training_only_selection.csv": {
+      "sha256": "d32c213d5976003475d3ad866a9773f27f7da3d515d795648a9141d505488631",
+      "bytes": 1284,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/fit_lineage.csv": {
+      "sha256": "3f9effac5b4c35bc6ba1d55acea1edcc7025b9228b739cd298d2f1538541cc5d",
+      "bytes": 787357,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/fit_lineage_v2.csv": {
+      "sha256": "0a8ad7993adac75efa0976fcf40fc9b971801cd24ccb14c7b7a19b2786095b99",
+      "bytes": 851064,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/fold_predictions.csv": {
+      "sha256": "77eb413cf05db931b1374f1223ee66f681e316547e3591026fc503303dffaaff",
+      "bytes": 21413527,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/high_barrier_analysis.csv": {
+      "sha256": "f5e2030d7893c506110892147b32372e42d8222bdaefabfb2987c42b99d607ba",
+      "bytes": 30841,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/inner_selection.csv": {
+      "sha256": "e2911357b20bdb23551e789b0007addf38e56018be42a069f7a74864bae934a5",
+      "bytes": 28268,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/ion_metrics.csv": {
+      "sha256": "cd0e972fd1597dddcdc479126b221b157ddcc23940301e086706eda383519541",
+      "bytes": 14319,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/leave_feature_block_out_v2.csv": {
+      "sha256": "d6181b810bed09e1a4d8b584ec0dfbe65dede8a357340652cfb58149e3702ea6",
+      "bytes": 9600,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/leave_top_feature_out_manifest.csv": {
+      "sha256": "2097828b11e52c0517589485ecefac052c44417316abf338d31c411615fc2613",
+      "bytes": 629,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/model_comparison.csv": {
+      "sha256": "64344e43f663ff4b9066368bc81bd394838d1e6214f717c0edab78b13bb77f5a",
+      "bytes": 15515,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/models/xgboost_v1.model.json": {
+      "sha256": "528d71ed758c52c1667141094ded91462b43642b2a3fa7c671e8110d9441659a",
+      "bytes": 141404,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/models/xgboost_v1.state.json": {
+      "sha256": "c867e225988df9a9c4ae2b14fa1db6540bf9257a3497d74406eceb83348839d0",
+      "bytes": 66115,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/outer_selection.csv": {
+      "sha256": "e8fabe8b02e56c6b6a44a8bc7e594f679f9045c350dbad5e12b116ec18b42560",
+      "bytes": 309186,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/removed_input_certificates_v2.json": {
+      "sha256": "926984ee41f1dc594834aaccbccf75a185c9d5941b9230c8b96e849b2154492c",
+      "bytes": 34748,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/selected_model_manifest.json": {
+      "sha256": "9d28d30a4265a632ce8f11d14c37f34240ef896f03615054e2c2972eb589218d",
+      "bytes": 444,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/structure_metrics.csv": {
+      "sha256": "0884b2ea8476c1eecd369206ab353d17eb6feef902867b7f4dc74e226f95b0d8",
+      "bytes": 8094978,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/training_partitions.json": {
+      "sha256": "7387d2e90d2ff5e47c19748bb0915d08dadf9a303e52cdfefb8671a87fbfe900",
+      "bytes": 2449578,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/training_partitions_v2.json": {
+      "sha256": "58c6cb925098c2b30264c7767997f4574a64b75126f07cb024757ecd1ff9ac23",
+      "bytes": 2450972,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskB/warnings.csv": {
+      "sha256": "59b84210036e2b3ff5f397a893c57fdfec01a4b86237ed568bd4667b348b0be5",
+      "bytes": 21843,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/diagnostic_audit_v2.json": {
+      "sha256": "1e697aa7b68da5a6c00847a15aa24f8a3119c7f3d3299b65611c27407431527f",
+      "bytes": 580,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/evaluation_manifest.json": {
+      "sha256": "e4f50a1cf2b6270dbc5f3b9a98be535700b59ba22ed13156a766676ff6bbf1f3",
+      "bytes": 1990,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/feature_ablation.csv": {
+      "sha256": "0538eccce1b7babd1ad18ea748f561380851ed904867697c225290ec34346664",
+      "bytes": 4665,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/feature_importance_stability.csv": {
+      "sha256": "cb3f4a42d3dce2b37955a20668126311632cadcf22a6d1716505eb93fd27bf01",
+      "bytes": 55340,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/feature_rank_correlations_v1.csv": {
+      "sha256": "36fdf146e8ae5bff49b0acf474500c901963991bb9b0a6e220dbf7e6ebd66d05",
+      "bytes": 9452,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/feature_selection_frequency_v1.csv": {
+      "sha256": "fe07afa892c8ecc18a3daa0d8e2da36dcb4966769037fc67e4a061b0452fb6f1",
+      "bytes": 7512,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/final_training_only_selection.csv": {
+      "sha256": "0e0b2fa0bb94eb29db3615ac49305fc8a4afa7f433bca4119d86ffbd5b711ac8",
+      "bytes": 960,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/fit_lineage.csv": {
+      "sha256": "fa9c1126b62668d07c318a71712280116700d12d5aaa21a11db62690be852478",
+      "bytes": 568592,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/fit_lineage_v2.csv": {
+      "sha256": "da1a6fa5335e89e83366bb0cee556a290a7d06f5d53ca3fcdcc866f5bcb7a3ef",
+      "bytes": 614453,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/fold_predictions.csv": {
+      "sha256": "4f7e5abf2ad57f43d1f45c79bc0a9e72246d91d564dc915d8ee3cd09c6fc59b9",
+      "bytes": 21131181,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/high_barrier_analysis.csv": {
+      "sha256": "0246c53460c7df5269be67934da0a846c5182bccd04915e2072da30dc153b3ba",
+      "bytes": 29573,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/inner_selection.csv": {
+      "sha256": "2df35e2549939a7b1c43c8db59643c7d3f9c86299e567d566df7842db48b564f",
+      "bytes": 16530,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/ion_metrics.csv": {
+      "sha256": "01bb6846c954f4b5d84f040aafb52a1062f3fc21f9b9ec1e2f294d86c2d5d568",
+      "bytes": 13696,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/leave_feature_block_out_v2.csv": {
+      "sha256": "f1db16566a9d86f6690968902850bfd70c4730a6eb576fdec3272acfe3ea269d",
+      "bytes": 11987,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/leave_top_feature_out_manifest.csv": {
+      "sha256": "16851802f55e5e399f747ce9ad2373f4453b2a4abdf1eb4e00dd692436597651",
+      "bytes": 557,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/model_comparison.csv": {
+      "sha256": "69d8565a7d688aef268fdd7079a5116dc21a2ba551969f89087ecea925c3fb64",
+      "bytes": 14829,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/models/xgboost_v1.model.json": {
+      "sha256": "5c89ef989aa770a05e0c5a0a1975dcdd8dd41545e8562b37e17c48fdf173974a",
+      "bytes": 295168,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/models/xgboost_v1.state.json": {
+      "sha256": "51e91a22068bd01396b460e0c62fc346f1f13781e6d06eb738538e90d4ab5fe8",
+      "bytes": 66167,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/outer_selection.csv": {
+      "sha256": "71c4e1fb13963a4ffdf6f8fdbab93d44094d42039576a87e495d6e8f7f074162",
+      "bytes": 308367,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/removed_input_certificates_v2.json": {
+      "sha256": "21a3c050534d2fe883f32930df68b6f1a075ded430253b4b927ad05509dd7fd9",
+      "bytes": 49618,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/selected_model_manifest.json": {
+      "sha256": "fd582749692d68525fa25c7cf8c5c60452762509663d2e461e4a150d8dc7779a",
+      "bytes": 483,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/structure_metrics.csv": {
+      "sha256": "633c1770518d3b071d70d6e5bb205066d54a2672c29ae88b336e2e6bb94f42cd",
+      "bytes": 7879649,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/top_feature_removal_corrected_v2.csv": {
+      "sha256": "ffcc4e28302be02a4835df1c28dc723586f3026335ed7f6c4aceed16a662a1a3",
+      "bytes": 343204,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/training_partitions.json": {
+      "sha256": "a5decea6540b1f7619c291d0a74ef4de3e840bee39a5b128acad358ebcf74a30",
+      "bytes": 2437092,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/training_partitions_v2.json": {
+      "sha256": "7a0b293093f923e04e95867083b6c060704c0588ef9a796ad0730ba623276f5f",
+      "bytes": 2438486,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskC/warnings.csv": {
+      "sha256": "60fdc0a8503ac2397b0d70fadf7ef67ddc68e332a2579f2168def0209d58fdbd",
+      "bytes": 16,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskD/evaluation_manifest.json": {
+      "sha256": "43c5b81393ea31735ef3843cf998ce19ef2e00d2be6914df3717bbcca8996953",
+      "bytes": 812,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskD/fit_lineage.json": {
+      "sha256": "3ac091e9147a08dcd8da58226ae8456be04953cc4e080b431dd95ef28e35c1af",
+      "bytes": 586665,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskD/fold_predictions.csv": {
+      "sha256": "d484d1d96e335f7c45b205fdf9806f7184aa081d13ae88436a5cbdec5e433c11",
+      "bytes": 582509,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskD/model_comparison.csv": {
+      "sha256": "d2b1d7789546bd491c2cde6dbe90fb6f07348ac43b49e90e3e7ee3bfaaa22029",
+      "bytes": 471,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskD/post_target_feature_registry.csv": {
+      "sha256": "405f0d101b7957c4dfc376305dbe36c48974eb9caf80a1d41eeb35f335d25eb3",
+      "bytes": 1903,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskD/post_target_features_v1.csv": {
+      "sha256": "a2c2e0c81050f1f9a2f0ec1bb5d4b8f5d82ad325c3cdd9ed314e91e1b355eacc",
+      "bytes": 1380664,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/TaskD/post_target_geometry_certificates.json": {
+      "sha256": "763b8456ff4973aa0e0d26a4f5699020ff8a72240f0a1651b39c6ccc85bb1cf8",
+      "bytes": 951318,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/all_task_comparison_v2.csv": {
+      "sha256": "94dd8d5ae3d0c7cada7e6ec71c717daf71af8b601148357041b1e71240023e23",
+      "bytes": 78953,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/diagnose_models.py": {
+      "sha256": "859255c3bba1195dcb69085ad43c13f8ceb7ec2acf8d43971ea315a8fe9e25b9",
+      "bytes": 6558,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/diagnostic_fit_lineage_v2.json": {
+      "sha256": "93610f670753ffc9079db49fae5d24b8ae6927ff4726260030546ab03bc5129e",
+      "bytes": 919325,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/edge_features.py": {
+      "sha256": "d681bfe70b5c500941b9f645419b224e90c60c14e57f1c022937d7c2912affaf",
+      "bytes": 15705,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/endpoint_comparison.csv": {
+      "sha256": "87bfdbcaa095081eabc63a720bb7147088a7991d5a5457c5c239a606eeade5a0",
+      "bytes": 48169,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/error_analysis.md": {
+      "sha256": "1baed89669c9066a98ae6897f42061cef36f25294b4d2e2e8bfe27c9f68bac16",
+      "bytes": 4620,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/feature_ablation.csv": {
+      "sha256": "ea9513a664aa3838a81cc9a7600035a9d329d1b59ae5cd01d8b74ac028c97baa",
+      "bytes": 22921,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/feature_blocks_v1.json": {
+      "sha256": "53504190b5d8d3ced818d5e3eb424a6b6044647a860106c610e3d6878e42097a",
+      "bytes": 8808,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/feature_importance_stability.csv": {
+      "sha256": "0c82fde0585da4b5ed83bba2bc6b3f85fcbfa946c62cc46efd61e227276583ba",
+      "bytes": 616936,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/fit_lineage_verified_v3.json": {
+      "sha256": "1a6ee0f75355c1bbd0093257bdc8ecc4889fac457c07570da04e56906ec5413d",
+      "bytes": 757970,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/fold_metrics.csv": {
+      "sha256": "21f6e25aae5b0ab62bf5816330aa552c672a24ad78fa67863ff93421247a0c10",
+      "bytes": 570800,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/fold_predictions.csv": {
+      "sha256": "58d6e57e1e33049ed92ea1a7148a9ed41d79501627e0494db0377569730eaccd",
+      "bytes": 47078697,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/high_barrier_analysis.csv": {
+      "sha256": "c105c80d86ea988fe5d2355093781e34ea834745f09b76db82ad32a03772b0d3",
+      "bytes": 147983,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/learning.py": {
+      "sha256": "6d26ba4fa6e1a651cd7b8e8bafb5a9323fc3e81a605774689a58b02878cf98e4",
+      "bytes": 11806,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/litraj_DFT_comparison.csv": {
+      "sha256": "e1dd1dcef5af63af0d49ec457747b05a0c4a2bc8d6e582e20284656cb9e607e1",
+      "bytes": 15514,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/multifidelity_comparison.csv": {
+      "sha256": "cfe378ce54468dba0280d74ce2df7ed02a04e4b63794cc0fa6e3f1a59e8744c9",
+      "bytes": 15576,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/predictor_interface.py": {
+      "sha256": "356f0d7303388426d1445e00b0c17949b4d572bb04838edfaa9ae1a296903608",
+      "bytes": 1506,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/radius_clearance_v2.py": {
+      "sha256": "3201b61d1315ee3a6f818067f86184c70798031556c980aff04cd3a114b9dbc0",
+      "bytes": 6094,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/retrospective_taskD.py": {
+      "sha256": "41933ff14902e2baf21a6eecd9fc9f972038ef1a63f345469e61cce087995ecb",
+      "bytes": 4757,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/selected_model_manifest.json": {
+      "sha256": "60505b7fa9cfddcfe1f729f9a620aeb840e5958f2288edc102bffcfb2786f9a6",
+      "bytes": 1815,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/structure_metrics.csv": {
+      "sha256": "2f086b64a97cf40827ceb6957e2f4e781b3e6bbbfab455caa3c79308ac895d04",
+      "bytes": 16258494,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/train_classical.py": {
+      "sha256": "e169412ad359079beda3997a5da630e214704f60b9119b119fa34446f63bd65b",
+      "bytes": 14823,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/training_implementation_contract_v1.json": {
+      "sha256": "98a42b510f40852addb6e8f4a527bdde01c42a3e0d201407d48fc858a677054e",
+      "bytes": 1009,
+      "git_ignored_source_cache": false
+    },
+    "XGBoost/training_protocol.json": {
+      "sha256": "4ef95cbcaa08023dd9f9c8331cf8f67693e96510451b1ebfae80e206d3df81ba",
+      "bytes": 26800,
+      "git_ignored_source_cache": false
+    },
+    "acquire_sources.py": {
+      "sha256": "54b620daeb124b922887c7204b8370398348ec7508fa4ad0bd18c67dd96512d9",
+      "bytes": 2593,
+      "git_ignored_source_cache": false
+    },
+    "audit_bvse_supercells.py": {
+      "sha256": "eac464bea693c52d0bd1af4157a88b091c0668d17262105f22b094f7390d3a11",
+      "bytes": 5192,
+      "git_ignored_source_cache": false
+    },
+    "audit_features_overlap.py": {
+      "sha256": "5c5fe00d56043d5730e6b24a034e8e721b42c056a864762e1a154fac22b55d25",
+      "bytes": 11386,
+      "git_ignored_source_cache": false
+    },
+    "audit_periodic_probe_faces.py": {
+      "sha256": "cd07a01cae1890948264044f803bb38ec91431f3eacb531b33ffce1f67f34075",
+      "bytes": 3618,
+      "git_ignored_source_cache": false
+    },
+    "build_data.py": {
+      "sha256": "67a8df114cebf2f8b4ded84f8ffb479b8548b240817e022e00651ffa6c255fb0",
+      "bytes": 15400,
+      "git_ignored_source_cache": false
+    },
+    "collect_test_results.py": {
+      "sha256": "37052bf164aa2ee69635933b6bd54590bd548a59cada37c0f0914cf1c34d3a16",
+      "bytes": 1598,
+      "git_ignored_source_cache": false
+    },
+    "consolidate.py": {
+      "sha256": "31ac6979721bae150ebbe57614b4342bdaf6be75ba5067bea5aed9deaa8becb4",
+      "bytes": 38167,
+      "git_ignored_source_cache": false
+    },
+    "data_source_inventory.py": {
+      "sha256": "08d46570b94c76f05dff9ccf7e7fec67f18af74f7a7558607cfbdb56843f496a",
+      "bytes": 3510,
+      "git_ignored_source_cache": false
+    },
+    "environment_encoder.json": {
+      "sha256": "1b5a99d759807a63645d39959aeee0835c9facfc3be5ef06545a49df8e3e0a7f",
+      "bytes": 169,
+      "git_ignored_source_cache": false
+    },
+    "environment_main.json": {
+      "sha256": "22594fe5452cb6cbf759544b0f8e662e6962367ca7a8c22a68ee586529fd7263",
+      "bytes": 506,
+      "git_ignored_source_cache": false
+    },
+    "execute_notebook.py": {
+      "sha256": "d9b52657d14792c9d6ab5ecb9afc59078359060f6a906b199d3780dc8667077f",
+      "bytes": 1531,
+      "git_ignored_source_cache": false
+    },
+    "execution_events.jsonl": {
+      "sha256": "a2d628d86c01713392db6abd4c7a80baddfaf0bf0a3e750a68f2d76e1523ac07",
+      "bytes": 34908,
+      "git_ignored_source_cache": false
+    },
+    "execution_timing_v1.json": {
+      "sha256": "f6f30c36bd1fc9efa532f63cdf37090907886dd57f93439dc0ceba88c6a9fcf0",
+      "bytes": 357,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_01_classical_comparison.png": {
+      "sha256": "163fa594616895606e9f61a7816b06f8256a50ac0368a3df2b5be203af0c8a04",
+      "bytes": 466911,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_01_classical_comparison.svg": {
+      "sha256": "4cfaf35278cda7e464f115cdfdb77692438b99a823d81d35963605350b9958da",
+      "bytes": 48405,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_01_classical_comparison_caption.md": {
+      "sha256": "4a6e7211e1f3e3ae346811139eebb373d2a511cd28f87e69f5aa84b71ceb1282",
+      "bytes": 397,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_01_classical_comparison_panel_A.png": {
+      "sha256": "cd83e7b681fbcb35208bd8e4b850818be90bf9d4a3bfa44788d8255fa5f97c2f",
+      "bytes": 157077,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_01_classical_comparison_panel_A.svg": {
+      "sha256": "f3536a738daeabaebae1d432d439d2423228699037c48a300a0baa325b3640a0",
+      "bytes": 47483,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_01_classical_comparison_panel_B.png": {
+      "sha256": "225fd395e07b375025e307d8bb3c9ec1c75bddb065d4fd93a9922a5ffec1a557",
+      "bytes": 163454,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_01_classical_comparison_panel_B.svg": {
+      "sha256": "c083f5e18ab9244b2990c624b9c76a4ff0a4d798d6131589eeda0b5e3bc9a7eb",
+      "bytes": 43977,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_01_classical_comparison_panel_C.png": {
+      "sha256": "0009bd297165ffefeb5868a55a75ff16fa4a47801c0d7c1c58eb30e13079dbef",
+      "bytes": 152620,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_01_classical_comparison_panel_C.svg": {
+      "sha256": "2b3ac69bb8390641cd54dd59c43756f6917f111ce344ec3e7412b3a5d36530d5",
+      "bytes": 40078,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_02_multifidelity_groups.png": {
+      "sha256": "05f818997786e9fc9d57c4e463e7b53e74d8c21ea640d5c61d55531b940c324a",
+      "bytes": 214467,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_02_multifidelity_groups.svg": {
+      "sha256": "7fda260f5bfb73dc41c88bc6db200a887ffb4cd2b438732b4395c6c34afe45e1",
+      "bytes": 29574,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_02_multifidelity_groups_caption.md": {
+      "sha256": "eebd12c64b4ab3e9c332f2fe80364d916f02bc7bbc5d19b21a94a06e610b7f26",
+      "bytes": 435,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_03_feature_blocks.png": {
+      "sha256": "7370d39ed6731fc65804d99c73b7044df257a6cf2187fba0cbdd795fabbcd7cf",
+      "bytes": 232763,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_03_feature_blocks.svg": {
+      "sha256": "b2d6d808f52a6b7ddb2551eeda57831fefbe1e71bfbb9f10acd41b86ec4ebd50",
+      "bytes": 19306,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_03_feature_blocks_caption.md": {
+      "sha256": "44743aeea010804e1b8c5632ddbe774b7ca4426958521d8696b264b0cb1f842b",
+      "bytes": 449,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_04_neural_readouts.png": {
+      "sha256": "1b38cba4f2dc2036f1917d71e5ea9729635c63b20320375f876ccb24fcdd68f6",
+      "bytes": 478751,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_04_neural_readouts.svg": {
+      "sha256": "9c1e4bb8f8351c815e452f01cac063061cf92f9e7537c6d2ccc5956289efa5e3",
+      "bytes": 47213,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_04_neural_readouts_caption.md": {
+      "sha256": "932abf4d4cbc22fb95543258246c1b80b8e1b70de4e99d93809a687c8d8a1dd1",
+      "bytes": 517,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_04_neural_readouts_panel_A.png": {
+      "sha256": "cc46d47aad901568b013c4d9af29cf97de9b9e5275c8689e9f90b1b391e458d8",
+      "bytes": 128064,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_04_neural_readouts_panel_A.svg": {
+      "sha256": "80bee2599ae688e83c712fd1664402a37be8c052b4753a66fb927e1906d2b9e4",
+      "bytes": 46273,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_04_neural_readouts_panel_B.png": {
+      "sha256": "f74b61b9710dfd476bb51f682398b84ccc5c6ff63318ddff13d244230d4cc595",
+      "bytes": 165277,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_04_neural_readouts_panel_B.svg": {
+      "sha256": "8bb41281baa64c20f52bbb84750580a0b885c0654b02dfabf009d50ed4fbc134",
+      "bytes": 43548,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_04_neural_readouts_panel_C.png": {
+      "sha256": "ce95083ffdb90a585a43834d36c1baa5ba7afc2598488da1b33ac0d83836217f",
+      "bytes": 168391,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_04_neural_readouts_panel_C.svg": {
+      "sha256": "9d0609d46635c8520f45f706c51d033ac21c66c3d24278d4997cceee35a3448d",
+      "bytes": 39668,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_05_cooperative.png": {
+      "sha256": "de98ae4817025ce3ba1a9528066d10d568189fcdd40f1429875ecbb917d4d271",
+      "bytes": 346616,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_05_cooperative.svg": {
+      "sha256": "35a393813247e9e6fd6eb7c5b01a7e1d1eb8a6c56fe165591db165147241cc3c",
+      "bytes": 35437,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_05_cooperative_caption.md": {
+      "sha256": "dea3adf31bcedb7e485d9c613d72cc5568fe4a1e2c116292a75b014f212cb4da",
+      "bytes": 417,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_05_cooperative_panel_A.png": {
+      "sha256": "582eebec70c7e5a3b1aa333917570bb21d8e0f0e470cc3f12dd94c126457a4b6",
+      "bytes": 101208,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_05_cooperative_panel_A.svg": {
+      "sha256": "5c6e39e6bda7112a44e3ac2a44d3af6d168443b65eb28f472a465b5254c3d737",
+      "bytes": 34435,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_05_cooperative_panel_B.png": {
+      "sha256": "8a22d4b5f493ee820dc4702b11c61f30e2cab2c9002595aec9b6be8be638cb13",
+      "bytes": 101401,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_05_cooperative_panel_B.svg": {
+      "sha256": "6adc9649f923b7a5371fbf9f41043829b406dcd15970ad9326f09fe13e87b4e9",
+      "bytes": 32461,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_05_cooperative_panel_C.png": {
+      "sha256": "ebc2906c8026db0bb53607c67db9cd9b6ec16d619304e3f36a8a770857cf9bc2",
+      "bytes": 128653,
+      "git_ignored_source_cache": false
+    },
+    "figures/CP21_05_cooperative_panel_C.svg": {
+      "sha256": "275466a1e82a1c510ef22a8f1c1a0ab2b93c40dab31445cacd6d3e49c382cc15",
+      "bytes": 30205,
+      "git_ignored_source_cache": false
+    },
+    "figures/figure_manifest.json": {
+      "sha256": "c9a1804cfa7ae3a29abbceba595d97d03f4c236aea03ad365a2e6b3545cb8514",
+      "bytes": 4160,
+      "git_ignored_source_cache": false
+    },
+    "finalize_artifacts.py": {
+      "sha256": "5d656debd02bbbc28fabe9493aa1bae9d49f006ff6e7752c2a8210a6b688087e",
+      "bytes": 5094,
+      "git_ignored_source_cache": false
+    },
+    "frozen_inputs_v1.json": {
+      "sha256": "5dcf28d2e6178b15af53b8944affd7d2b6a715540a10d1f6bae77df7388398a2",
+      "bytes": 204164,
+      "git_ignored_source_cache": false
+    },
+    "generate_features.py": {
+      "sha256": "9f008c2dbbea150968c9e11ce269cff5ddcf509bff6aac47400626c3913f261f",
+      "bytes": 11746,
+      "git_ignored_source_cache": false
+    },
+    "group_population_audit.py": {
+      "sha256": "024761303ff5a1f3c23fc38c43a55e14312985a94bbf354e02b1123f8e96b67e",
+      "bytes": 2391,
+      "git_ignored_source_cache": false
+    },
+    "inference_inputs.py": {
+      "sha256": "c4c95b88b274f3530a22ca7c093616ef686e672600a8cbdd60168519f7678c73",
+      "bytes": 5113,
+      "git_ignored_source_cache": false
+    },
+    "make_figures.py": {
+      "sha256": "270e948b10400e35f10cf7fd8606d921769396cb5d506f31111a0927f759af9f",
+      "bytes": 11039,
+      "git_ignored_source_cache": false
+    },
+    "make_notebook.py": {
+      "sha256": "18b652abde7b226b13bedc3d7ad227f71736c81282445f67439d43aa10507cdd",
+      "bytes": 14683,
+      "git_ignored_source_cache": false
+    },
+    "make_research_report.py": {
+      "sha256": "6cb4d9aaddf44873df572a61d170ebcbbd9b3355460b8376c66552d47413c9d5",
+      "bytes": 12888,
+      "git_ignored_source_cache": false
+    },
+    "preflight.py": {
+      "sha256": "d6c040652e72a8223130814eb94a80a2705a2cd160466cb523ffc2a19e4b4635",
+      "bytes": 4370,
+      "git_ignored_source_cache": false
+    },
+    "prepare_literature.py": {
+      "sha256": "f89a5b619bb75ef13b2f3bf12fb6572f1b602c5a1bcdcd9c9a04b426ebf5e009",
+      "bytes": 17811,
+      "git_ignored_source_cache": false
+    },
+    "prepare_neural_inputs.py": {
+      "sha256": "c811d76fc79e772c86390c945b9c97457c165df8d55b44df8115b384c26e763d",
+      "bytes": 2996,
+      "git_ignored_source_cache": false
+    },
+    "prepare_protocol.py": {
+      "sha256": "2e4575b26ba25e7fc1e284629960bd5b73365ecf7922914beeb44265e455e228",
+      "bytes": 8834,
+      "git_ignored_source_cache": false
+    },
+    "refine_feature_availability.py": {
+      "sha256": "d6bb1a77ae81c01d81eb31274e41456a999e772a3dd886c1ca3fc4831f3a734b",
+      "bytes": 4441,
+      "git_ignored_source_cache": false
+    },
+    "repair_fit_registry.py": {
+      "sha256": "9ab2c93a6128db65f6efe3c335241996d1fb389a7e8b755638d411ee381fc2da",
+      "bytes": 3126,
+      "git_ignored_source_cache": false
+    },
+    "repair_supplemental_lineage.py": {
+      "sha256": "db597aa96e266004177257d8252e10579691a83fc46192d4c74b4eb66b80106b",
+      "bytes": 1798,
+      "git_ignored_source_cache": false
+    },
+    "report_format.py": {
+      "sha256": "7254b135486935cc6267f45a7362e1309dfa18cf1d3ba3f0f831c42ded185302",
+      "bytes": 1167,
+      "git_ignored_source_cache": false
+    },
+    "source_acquisition.json": {
+      "sha256": "b2ee021166cc344a7e0b1d77a35699de77628ee6d76b8e8b5ed8c866a699ce88",
+      "bytes": 790,
+      "git_ignored_source_cache": false
+    },
+    "task_contracts_v1.json": {
+      "sha256": "b4c798acd6dac79dcb9e6163ec735c49673bd1172bfc317dc4cf977b4bc731bf",
+      "bytes": 1777,
+      "git_ignored_source_cache": false
+    },
+    "test_core_models.py": {
+      "sha256": "bd3c1567f79c05d24cd2aaa33b9aa8137943967827ea71820747fdce377965f1",
+      "bytes": 7208,
+      "git_ignored_source_cache": false
+    },
+    "test_full_interfaces.py": {
+      "sha256": "6ec961ae80e7e3bd8e8388e9f446ba203c9a7e7e97d87632be06ec6260cb2cca",
+      "bytes": 2939,
+      "git_ignored_source_cache": false
+    },
+    "test_geometry_data.py": {
+      "sha256": "084fff42d902be8475e54b1e727d28e289c1aa1e5bd2e87b1fa7162f3719b015",
+      "bytes": 7680,
+      "git_ignored_source_cache": false
+    },
+    "test_neural_cooperative.py": {
+      "sha256": "2d71921e3cbd97afcc6ecfef87569af26e7617f73dd83b6d0ca458efc0f1199f",
+      "bytes": 7913,
+      "git_ignored_source_cache": false
+    },
+    "uncertainty_diagnostics.py": {
+      "sha256": "1695b9d9e9fd31ce567d4f97676686bcafbb0047fc5c72010d7128b6c7b9e177",
+      "bytes": 1582,
+      "git_ignored_source_cache": false
+    }
+  }
+}

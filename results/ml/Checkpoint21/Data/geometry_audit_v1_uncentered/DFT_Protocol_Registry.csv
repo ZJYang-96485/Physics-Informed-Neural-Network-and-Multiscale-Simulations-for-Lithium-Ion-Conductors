@@ -1,0 +1,16 @@
+setting,source_value,evidence,per_record_confirmation
+XC,PBE,preserved CP18 audit + pinned official ase_run_vasp.py,archived geometry/energy/force checks only; exact optimizer logs and versions unavailable
+spin,ISPIN=1 nonspin,preserved CP18 audit + pinned official ase_run_vasp.py,archived geometry/energy/force checks only; exact optimizer logs and versions unavailable
+cutoff,ENCUT=520 eV,preserved CP18 audit + pinned official ase_run_vasp.py,archived geometry/energy/force checks only; exact optimizer logs and versions unavailable
+kpoints,Gamma only,preserved CP18 audit + pinned official ase_run_vasp.py,archived geometry/energy/force checks only; exact optimizer logs and versions unavailable
+PAW,recommended PAW with one-valence Li; exact releases unavailable,preserved CP18 audit + pinned official ase_run_vasp.py,archived geometry/energy/force checks only; exact optimizer logs and versions unavailable
+smearing,"ISMEAR0, SIGMA0.1eV",preserved CP18 audit + pinned official ase_run_vasp.py,archived geometry/energy/force checks only; exact optimizer logs and versions unavailable
+electronic_tolerance,EDIFF1e-5eV,preserved CP18 audit + pinned official ase_run_vasp.py,archived geometry/energy/force checks only; exact optimizer logs and versions unavailable
+precision,PREC normal,preserved CP18 audit + pinned official ase_run_vasp.py,archived geometry/energy/force checks only; exact optimizer logs and versions unavailable
+optimizer,"FIRE, maximum100 steps",preserved CP18 audit + pinned official ase_run_vasp.py,archived geometry/energy/force checks only; exact optimizer logs and versions unavailable
+NEB,"improved-tangent climbing image, k5 eV/Å²",preserved CP18 audit + pinned official ase_run_vasp.py,archived geometry/energy/force checks only; exact optimizer logs and versions unavailable
+force_threshold,source fmax0.1eV/Å; per-run convergence not established by script,preserved CP18 audit + pinned official ase_run_vasp.py,archived geometry/energy/force checks only; exact optimizer logs and versions unavailable
+supercell,MP-derived lattice; integer cell construction independently checked,preserved CP18 audit + pinned official ase_run_vasp.py,archived geometry/energy/force checks only; exact optimizer logs and versions unavailable
+image_count,"per-record archived count, not assumed fixed",preserved CP18 audit + pinned official ase_run_vasp.py,archived geometry/energy/force checks only; exact optimizer logs and versions unavailable
+convergence_logs,not archived,preserved CP18 audit + pinned official ase_run_vasp.py,archived geometry/energy/force checks only; exact optimizer logs and versions unavailable
+energy_reference,ASE energy field; free_energy separate and not silently substituted,preserved CP18 audit + pinned official ase_run_vasp.py,archived geometry/energy/force checks only; exact optimizer logs and versions unavailable

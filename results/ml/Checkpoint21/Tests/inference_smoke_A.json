@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "XGB": {
+    "task": "A",
+    "prediction_eV": 0.6923331618309021,
+    "target": "source-reported cathode Em",
+    "family": "XGBRegressor",
+    "feature_version": "frozen_physics_v1;radius_v2 assessed separately",
+    "status": "exploratory_not_design_qualified",
+    "negative_raw_prediction": false,
+    "uncertainty_calibrated": false,
+    "uses_target_DFT_path": false,
+    "barrier_is_not_conductivity": true,
+    "geometry": {
+      "certificates": {
+        "image_choice": {
+          "shortest_image_count": 1,
+          "shortest_distance_initial_cell_A": 3.288037506791999,
+          "endpoint_cell_max_delta_A": 0.0,
+          "endpoint_volume_relative_change": 0.0,
+          "same_endpoint_cell": true,
+          "unique_shortest_image": true,
+          "path_geometry_primary_eligible": true,
+          "geometry_convention": "Source fractional displacement interpreted in initial cell; not an independently verified NEB image vector."
+        },
+        "initial": {
+          "certified_sphere_complete": true,
+          "singular_value_A": 10.435013644686144,
+          "image_shell": 2,
+          "candidate_images": 25875,
+          "sphere_radius_A": 6.0,
+          "certified_voronoi_complete": true,
+          "maximum_vertex_radius_A": 2.0941288496057586,
+          "omitted_images_cannot_cut": true,
+          "solid_angle_sum": 12.566370614359174,
+          "point_volume_A3": 14.298982966104981,
+          "cell_surface_A2": 33.97622866120935,
+          "definition": "periodic point Voronoi; not ionic free volume"
+        },
+        "final": {
+          "certified_sphere_complete": true,
+          "singular_value_A": 10.435013644686144,
+          "image_shell": 2,
+          "candidate_images": 25875,
+          "sphere_radius_A": 6.0,
+          "certified_voronoi_complete": true,
+          "maximum_vertex_radius_A": 2.0941288496057586,
+          "omitted_images_cannot_cut": true,
+          "solid_angle_sum": 12.566370614359172,
+          "point_volume_A3": 14.298982966104973,
+          "cell_surface_A2": 33.97622866120933,
+          "definition": "periodic point Voronoi; not ionic free volume"
+        },
+        "midpoint": {
+          "certified_sphere_complete": true,
+          "singular_value_A": 10.435013644686144,
+          "image_shell": 2,
+          "candidate_images": 25875,
+          "sphere_radius_A": 6.0,
+          "certified_voronoi_complete": true,
+          "maximum_vertex_radius_A": 2.143921910151962,
+          "omitted_images_cannot_cut": true,
+          "solid_angle_sum": 12.566370614359172,
+          "point_volume_A3": 15.238312130176366,
+          "cell_surface_A2": 35.91962798393768,
+          "definition": "periodic point Voronoi; not ionic free volume"
+        },
+        "segment": {
+          "certified_sphere_complete": true,
+          "singular_value_A": 10.435013644686144,
+          "image_shell": 2,
+          "candidate_images": 25750,
+          "sphere_radius_A": 5.615856291610931
+        }
+      },
+      "missing_reasons": {},
+      "direction_known": true,
+      "actual_target_images_used": false,
+      "definition": "certified point/edge geometry; not a true transition-state or free-energy barrier"
+    }
+  },
+  "neural": {
+    "task": "A",
+    "prediction_eV": 0.4893527626991272,
+    "family": "frozen bulk ALIGNN plus trained Regularized_MLP",
+    "target": "source-reported cathode Em",
+    "status": "exploratory_not_design_qualified",
+    "negative_raw_prediction": false,
+    "uncertainty_calibrated": false,
+    "backbone_changed": false,
+    "uses_XGBoost": false,
+    "uses_target_DFT_path": false,
+    "limitation": "N1 endpoint view does not distinguish every different periodic winding with identical wrapped endpoints;N2 evaluates explicit edge conditioning separately"
+  }
+}

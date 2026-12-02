@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "task": "D_ONLY",
+  "n_paths": 1681,
+  "n_groups": 826,
+  "seconds": 16.557358749909326,
+  "highest_energy_geometry_requires_target_calculation": true,
+  "available_before_NEB": false,
+  "actual_peak_not_geometric_midpoint": true,
+  "peak_not_certified_saddle": true,
+  "source_sha256": "b7a99d89337902e9e1da319f57547170fdb132bf15bf6ffef03a0140e2207d7f",
+  "output_sha256": {
+    "post_target_feature_registry.csv": "405f0d101b7957c4dfc376305dbe36c48974eb9caf80a1d41eeb35f335d25eb3",
+    "model_comparison.csv": "d2b1d7789546bd491c2cde6dbe90fb6f07348ac43b49e90e3e7ee3bfaaa22029",
+    "post_target_features_v1.csv": "a2c2e0c81050f1f9a2f0ec1bb5d4b8f5d82ad325c3cdd9ed314e91e1b355eacc",
+    "fold_predictions.csv": "d484d1d96e335f7c45b205fdf9806f7184aa081d13ae88436a5cbdec5e433c11"
+  }
+}

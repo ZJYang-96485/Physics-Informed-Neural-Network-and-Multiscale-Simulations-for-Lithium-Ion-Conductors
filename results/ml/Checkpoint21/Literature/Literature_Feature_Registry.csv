@@ -1,0 +1,10 @@
+feature_family,definition,units,inputs,task,leakage_class,attribution
+initial/final point Voronoi volume,volume of origin half-space intersection r_j·x≤|r_j|²/2,angstrom^3,independent endpoint,A/B,pre_target,LiTraj/ions adapted
+geometric midpoint point Voronoi,same certified point partition after placing moving point at specified edge midpoint,angstrom^3,known common-cell edge,A/B,pre_target_proxy_not_TS,explicit project adaptation;not literal four-position ions source
+normalized solid-angle property mean,sum(Omega_j*q_j)/sum(Omega_j),property units,independent geometry and tabulated elemental property,A/B,pre_target,project normalized statistic
+published weighted product mean,mean[(Omega_j/max(Omega))*q_j],property units,same geometry/property,A/B,pre_target,inspected ions source exact weighting operation
+oxidation-state neighbor statistics,source-assigned q statistics only when independently justified,charge,verified source nominal assignment required,C optional,low_fidelity_metadata,not fabricated;deferred primary ionic-radius features
+local Rips H0/H1,finite local Vietoris-Rips F2 persistence through triangles,angstrom/count,complete finite periodic local neighbor cloud,A/B,pre_target_local_topology,Dai-inspired adaptation;not global channel certificate
+actual highest-energy-image Li-O geometry,local geometry at actual completed-path energy argmax,angstrom/count,completed target trajectory,D only,post_target_retrospective,Dai2026;not rigorously converged TS
+BVSE preconditioner barrier,max(init BVSE energies)-min(init BVSE energies),eV,verified independent low-fidelity path,C,low_fidelity_predictor,LiTraj paired source definition
+midpoint virtual neural token,trainable query over real-atom features and geometric distances;no fake element,latent,independent structure and specified edge,B/C,pre_target,LiTraj idea adapted to frozen MPT vocabulary

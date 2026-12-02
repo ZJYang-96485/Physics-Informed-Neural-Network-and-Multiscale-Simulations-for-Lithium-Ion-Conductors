@@ -1,0 +1,17 @@
+{
+  "task": "B",
+  "status": "complete",
+  "seconds": 64.1206530421041,
+  "n_paths": 1681,
+  "outer_splits": 6,
+  "fit_calls": 67,
+  "protocol_sha256": "77502a140e0b9d7c3f802025c49310966fcf9eec39a34018a3a1d129b33c31bf",
+  "features": "frozen bulk ALIGNN graph/node embeddings;training-only PCA;CpairedBVSE",
+  "source_targets_modified": false,
+  "backbone_supervised_updates": 0,
+  "output_sha256": {
+    "structure_metrics.csv": "c32a602bbbb4a1161774baf9c8f87db73e4dda66902e98b8507ceef34e018658",
+    "neural_model_comparison.csv": "f73ad65ff84f9921335650998a42a28a8d98c37798c476ab2856b904095ed811",
+    "fold_predictions.csv": "28532ec39c00b6ca32c20ab2ceb87a496edc5cfdb8ae25cdc4c30a02def64048"
+  }
+}
