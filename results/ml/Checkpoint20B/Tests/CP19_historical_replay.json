@@ -1,0 +1,32 @@
+[
+  {
+    "model": "M0",
+    "n_paths": 61,
+    "n_groups": 10,
+    "mae_eV": 0.292860655737705,
+    "rmse_eV": 0.4149299022371029,
+    "r2": -0.0981271143929987,
+    "group_balanced_mae_eV": 0.2670116666666667,
+    "max_group_mae_eV": 0.4678333333333334
+  },
+  {
+    "model": "XGB_nested_selection",
+    "n_paths": 61,
+    "n_groups": 10,
+    "mae_eV": 0.2948932072178262,
+    "rmse_eV": 0.4036287816547215,
+    "r2": -0.03912406238521804,
+    "group_balanced_mae_eV": 0.26986266813104354,
+    "max_group_mae_eV": 0.4457990010579427
+  },
+  {
+    "model": "Ridge_M2",
+    "n_paths": 61,
+    "n_groups": 10,
+    "mae_eV": 0.32238339697307034,
+    "rmse_eV": 0.4714216629999033,
+    "r2": -0.41749722951337587,
+    "group_balanced_mae_eV": 0.3092666104026732,
+    "max_group_mae_eV": 0.48294408027727526
+  }
+]

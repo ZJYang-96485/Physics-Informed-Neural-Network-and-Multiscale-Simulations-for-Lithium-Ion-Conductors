@@ -1,0 +1,15 @@
+{
+  "version": "frozen_MPT_endpoint_path_v1",
+  "endpoint_paths": 61,
+  "ordered_paths": 44,
+  "endpoint_dimensions": 1024,
+  "ordered_dimensions": 2560,
+  "barrier_supervised_encoder_updates": 0,
+  "structure_request_sha256": "947d2ab2e620cacc99143e9f5e96a72e6a7a974a6165fd50f0b4e588f94db672",
+  "tensor_state_sha256": "9b9649407df3d11f8a671946fd63da8231c494814516576b2823b985190048a9",
+  "source_embeddings_sha256": "e47b1cc2d4c5229f1c8f26fe8ce6319ad5d8cfd9f9eeba7553d464dc1f2fb9cf",
+  "representation_file_sha256": "502619a954b74d4498d7e257e66edbe36a95eb897a135e1df7cd9e5e4228c962",
+  "PCA_fitted_globally": false,
+  "pretraining_structure_overlap": "unresolved: bulk pretraining structures may overlap barrier-held-out structures; no barrier-supervised checkpoint used",
+  "ordered_protocol_sha256": "f38824400aabfc864fce6740c9eec95a8fa39639274f803edb57190969f274f5"
+}

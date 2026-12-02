@@ -1,0 +1,11 @@
+# DFT/NEB acquisition protocol — design only
+
+Do not select candidates solely by the lowest predicted barrier or model disagreement. First require a documented Li/Na cathode role, exact periodic structure, realistic state of charge/vacancy configuration, independently available endpoints, atom mapping and identified path. Track formula, structure provenance, calculations and synthesis evidence separately.
+
+Use a staged shortlist: physical feasibility → novelty/diversity coverage → diagnostic acquisition value → computational budget. Cached thermodynamic/stability information and synthesis evidence may guide triage, but zero-kelvin energy above hull does not prove synthesizeability or operational stability. Include oxygen/electronic/redox/environment concerns and experimentally relevant composition/temperature where evidence exists. Missing evidence remains unknown.
+
+Within the feasible pool, report separate ranks for (i) distance from training geometry/chemistry, (ii) underrepresented host/paper groups, (iii) disagreement, (iv) within-model instability, and (v) expected label usefulness. Select a diverse batch across coordinate-evidenced frameworks using a declared budget and avoid repeatedly adding equivalent paths to the dominant family. No tuned weighted acquisition sum is justified by the present61 paths. Expected information gain remains a proposed calculation, not a measured quantity.
+
+Before acquisition, purge exact/verified endpoint/path duplicates and check the literature for already available barriers. Prioritize new independent reviewed cathode frameworks over numerous extra paths in the same framework; include both Li/Na families and hard/high-barrier cases. Record proposed forward/reverse definitions and common DFT settings before calculation. New labels return with complete provenance and remain quarantined until geometry/target gates pass.
+
+This checkpoint generated no new candidate structures, no acquisition ranking claimed to be optimal, and no new DFT run. Existing held-out residuals are diagnostic evidence, not prospective predictions on unlabeled candidates. Disagreement is not calibrated uncertainty and currently has no demonstrated positive error association.

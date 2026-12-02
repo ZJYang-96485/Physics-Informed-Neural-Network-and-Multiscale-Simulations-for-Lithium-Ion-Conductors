@@ -1,0 +1,10 @@
+component,attribution,reference,status
+ALIGNN atom/bond/angle backbone,published,Choudhary & DeCost2021; author source,used unchanged frozen weights
+bulk multi-property weights,published,Devi et al2024; transfer-learning-material-properties,strict tensor-compatible CPU inference
+two-input generic attention pooling,published MODEL-4,predicting-migration-barriers MODEL-4,audited; not claimed as novelty or used as new trained module
+migrating-ion node conditioning,project adaptation,encoder.py; verified mover index,implemented frozen local representation; novelty beyond these baselines not established
+explicit ordered interpolated snapshot representation,project adaptation,prepare_embeddings.py; assemble_embeddings.py,implemented44-record sensitivity; not actual NEB images
+physics+PCA frozen embedding fusion,project adaptation,train_hybrid.py,implemented matched controls; not proof of new algorithmic invention
+typed source/endpoint/host validation,project methodology,build_validation.py,implemented separate protocols and exclusions
+supervised ordered-path neural fine-tuning,proposed,architecture_design.md,not implemented; additional independent data required
+transport network and detailed-balance constraints,proposed,Hybrid/simulation_feedback_protocol.md,not fitted or simulated

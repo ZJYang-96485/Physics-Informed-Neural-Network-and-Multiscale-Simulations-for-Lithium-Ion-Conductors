@@ -1,0 +1,498 @@
+{
+  "status": "passed",
+  "splits": 58,
+  "protected_split_checks": [
+    {
+      "protocol": "A_historical",
+      "validation": "threefold",
+      "split_id": "fold_1",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": false
+    },
+    {
+      "protocol": "A_historical",
+      "validation": "threefold",
+      "split_id": "fold_2",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": false
+    },
+    {
+      "protocol": "A_historical",
+      "validation": "threefold",
+      "split_id": "fold_3",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": false
+    },
+    {
+      "protocol": "A_historical",
+      "validation": "LOGO",
+      "split_id": "leave_A-C01",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": false
+    },
+    {
+      "protocol": "A_historical",
+      "validation": "LOGO",
+      "split_id": "leave_A-C03",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": false
+    },
+    {
+      "protocol": "A_historical",
+      "validation": "LOGO",
+      "split_id": "leave_A-C04",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": false
+    },
+    {
+      "protocol": "A_historical",
+      "validation": "LOGO",
+      "split_id": "leave_A-C05",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": false
+    },
+    {
+      "protocol": "A_historical",
+      "validation": "LOGO",
+      "split_id": "leave_A-C06",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": false
+    },
+    {
+      "protocol": "A_historical",
+      "validation": "LOGO",
+      "split_id": "leave_A-C07",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": false
+    },
+    {
+      "protocol": "A_historical",
+      "validation": "LOGO",
+      "split_id": "leave_A-C08",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": false
+    },
+    {
+      "protocol": "A_historical",
+      "validation": "LOGO",
+      "split_id": "leave_A-C09",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": false
+    },
+    {
+      "protocol": "A_historical",
+      "validation": "LOGO",
+      "split_id": "leave_A-C10",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": false
+    },
+    {
+      "protocol": "A_historical",
+      "validation": "LOGO",
+      "split_id": "leave_A-C11",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": false
+    },
+    {
+      "protocol": "B_source_paper",
+      "validation": "threefold",
+      "split_id": "fold_1",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": true,
+      "framework_protected": false
+    },
+    {
+      "protocol": "B_source_paper",
+      "validation": "threefold",
+      "split_id": "fold_2",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": true,
+      "framework_protected": false
+    },
+    {
+      "protocol": "B_source_paper",
+      "validation": "threefold",
+      "split_id": "fold_3",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": true,
+      "framework_protected": false
+    },
+    {
+      "protocol": "B_source_paper",
+      "validation": "LOGO",
+      "split_id": "leave_PAPER:1cf67a8c67c1f0b1",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": true,
+      "framework_protected": false
+    },
+    {
+      "protocol": "B_source_paper",
+      "validation": "LOGO",
+      "split_id": "leave_PAPER:2a9369af62ee3665",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": true,
+      "framework_protected": false
+    },
+    {
+      "protocol": "B_source_paper",
+      "validation": "LOGO",
+      "split_id": "leave_PAPER:399c61503cdabeed",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": true,
+      "framework_protected": false
+    },
+    {
+      "protocol": "B_source_paper",
+      "validation": "LOGO",
+      "split_id": "leave_PAPER:42a04c3609be09bc",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": true,
+      "framework_protected": false
+    },
+    {
+      "protocol": "B_source_paper",
+      "validation": "LOGO",
+      "split_id": "leave_PAPER:4ce72c8e4c2d7a45",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": true,
+      "framework_protected": false
+    },
+    {
+      "protocol": "B_source_paper",
+      "validation": "LOGO",
+      "split_id": "leave_PAPER:56109f90ae8ca8f2",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": true,
+      "framework_protected": false
+    },
+    {
+      "protocol": "B_source_paper",
+      "validation": "LOGO",
+      "split_id": "leave_PAPER:9151221e087b8d14",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": true,
+      "framework_protected": false
+    },
+    {
+      "protocol": "B_source_paper",
+      "validation": "LOGO",
+      "split_id": "leave_PAPER:d0f4f1a993341e7d",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": true,
+      "framework_protected": false
+    },
+    {
+      "protocol": "B_source_paper",
+      "validation": "LOGO",
+      "split_id": "leave_PAPER:d8159ae036a6ba8b",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": true,
+      "framework_protected": false
+    },
+    {
+      "protocol": "B_source_paper",
+      "validation": "LOGO",
+      "split_id": "leave_PAPER:ebd114844d453b9f",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": true,
+      "framework_protected": false
+    },
+    {
+      "protocol": "B_source_paper",
+      "validation": "LOGO",
+      "split_id": "leave_PAPER:f80cc01e255d5d61",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": true,
+      "framework_protected": false
+    },
+    {
+      "protocol": "B_source_paper",
+      "validation": "LOGO",
+      "split_id": "leave_PAPER:fa219d866c65fdf6",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": true,
+      "framework_protected": false
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "threefold",
+      "split_id": "fold_1",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "threefold",
+      "split_id": "fold_2",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "threefold",
+      "split_id": "fold_3",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0004",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0015",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0027",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0030",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0055",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0057",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0067",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0076",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0083",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0111",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0117",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0169",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0171",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0215",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0224",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0239",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0241",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0274",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0286",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0298",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0321",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0346",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "C_framework",
+      "validation": "LOGO",
+      "split_id": "leave_FW0371",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": true
+    },
+    {
+      "protocol": "D_conservative",
+      "validation": "LOGO",
+      "split_id": "leave_GLOBAL-004",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": false
+    },
+    {
+      "protocol": "D_conservative",
+      "validation": "LOGO",
+      "split_id": "leave_GLOBAL-011",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": false
+    },
+    {
+      "protocol": "D_conservative",
+      "validation": "LOGO",
+      "split_id": "leave_GLOBAL-021",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": false
+    },
+    {
+      "protocol": "D_conservative",
+      "validation": "LOGO",
+      "split_id": "leave_GLOBAL-027",
+      "no_prohibited_overlap": true,
+      "source_paper_protected": false,
+      "framework_protected": false
+    }
+  ],
+  "protocols": [
+    {
+      "protocol": "A_historical",
+      "splits": 13,
+      "minimum_training_groups": 5
+    },
+    {
+      "protocol": "B_source_paper",
+      "splits": 15,
+      "minimum_training_groups": 6
+    },
+    {
+      "protocol": "C_framework",
+      "splits": 26,
+      "minimum_training_groups": 15
+    },
+    {
+      "protocol": "D_conservative",
+      "splits": 4,
+      "minimum_training_groups": 3
+    }
+  ],
+  "exact_path_overlap": 0,
+  "prohibited_endpoint_overlap": 0,
+  "framework_claim": "Host-coordinate correspondence under fixed tolerances, not composition-derived phase identity.",
+  "verified_cross_record_path_identity": "none established; source record identities protected",
+  "composition_edges_trigger_hard_purge": false,
+  "broad_transfer_gate": "typed hard exclusions available; new154 still quarantined"
+}

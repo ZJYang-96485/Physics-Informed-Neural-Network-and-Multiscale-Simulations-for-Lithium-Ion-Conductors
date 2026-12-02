@@ -1,0 +1,9 @@
+{
+  "version": "ordered_path_sensitivity_v1_before_neural_outcomes",
+  "representation": "ordered concatenation [global256, mover-local256] at t=0,.25,.5,.75,1; 2560dims",
+  "dimensionality_reduction": "same train-only standardized PCA min(8,n_train-1)",
+  "models": "same fixed X2 embedding-only and physics+embedding controls; Ridge alpha10 probe; no new search",
+  "comparison": "endpoint and interpolated-path models on exactly identical 44-record eligible subset and restricted frozen outer splits; separate from main61 evaluation",
+  "exclusions": "different cells, nonunique image, or gross <.5A collision only; no label-based exclusions",
+  "target_path_images_used": false
+}

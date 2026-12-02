@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "elapsed_seconds": 105.37137004209217,
+  "outer_splits": 58,
+  "fit_calls": 6078,
+  "protocol_sha256": "4a869cae0d6caf17183f4cbce9553f5b08e5ffd4a7a15184212d46bd0d2c0040",
+  "split_sha256": "e5982623f838073f9c9c13295321d46d6aaba11ae7ed902545ee125bcd52b7db",
+  "output_sha256": {
+    "model_comparison.csv": "2a17094af1b9ec4157cb86493ae6939357bebca639c666a6234a4f4c1cdce71a",
+    "fit_lineage.csv": "d994b53ce80bef3b325b743a0e5aa046f71de1aef279648f4963cd80225f1d32",
+    "final_training_only_selection.csv": "91430a2a3b56b20cb4e21a20afe5e64300067ba03e844fff3d3d0d36301b1578",
+    "weighting_sensitivity.csv": "70eeb0cd1cba211fbb4e66eda041875b490c04e6354be6ed52d75ea60f67865b",
+    "fit_warnings.csv": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "feature_ablation.csv": "301ea62bde589504867be2ca33fef27f316f63df296f82d2d31e08b5366a8bf7",
+    "delete_group_manifest.csv": "010c90701a455856ccc9e0b7bd215b214d12b2bbfdcc08cef3948b281998c32a",
+    "group_metrics.csv": "3b94013c83e8daf695646d36b8e6242b1a08b31208e4573717ec7f427cd22019",
+    "interaction_sensitivity.csv": "1209501e193f7f58389ba948eefdf2a5394d3d4f066447de714a9c774eb086a1",
+    "inner_selection.csv": "43922556d3174dc122bd072773f1ae6e80d8e1263ff893ef546c1f1868a220fd",
+    "fold_predictions.csv": "9caff52d64906c8cf947ee21b719156fff0f745aa3e68d12223aa193464d4eff",
+    "fold_metrics.csv": "ab7337e17bf6cbf6859736bdb474216d706ae52a9dd8e8f5f58c27176b8af65b",
+    "ion_metrics.csv": "3633cf1027b154e6e914d999c8343ae44febd7a9810ecd0136427e39b468ff87",
+    "stratified_errors.csv": "849917cce6de4720db6743079bf9c6fcf3644accc4963aa51fda6255a40de541",
+    "outer_selection.csv": "20c3171ad06953c92a2de9cb0e8e9bae5c0f9f264cad5345443b9b8125b5cce8"
+  },
+  "final_selected_recipe": "X1_group_weighted",
+  "no_additional_data_or_target_deletions": true,
+  "new154_in_training": false
+}

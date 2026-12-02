@@ -1,0 +1,14 @@
+{
+  "reason": "Final serialization check caught mixed float32 sklearn preprocessing versus float64 JSON replay; no outer scores were used to change the model.",
+  "measured_maximum_PCA_difference": 2.8396052307755326e-05,
+  "correction": "Explicit float64 casting before every PCA/scaler fit and transform; same data, models, hyperparameters, splits, alpha grid and selection rule.",
+  "prior_partial_outputs_sha256": {
+    "ordered_subset_splits.csv": "c4878ec60e4f273a871ceb54524169c3ff1dff8c2123a1c83cde93ae41c6ffff",
+    "ensemble_inner_selection.csv": "49f710cfe98173afe528f25c1e30542a86e58b00aa43d324634d0ec42cc61be6",
+    "group_metrics.csv": "c8be191b5d14b024d54155487a046a327fdc36185abe1263a40be19f09620bd4",
+    "fold_predictions.csv": "fa09c5cee5849f0fec9432e9ef9a6d333d03cce0f26d8533dd2ff6e3d67651db",
+    "ensemble_crossfit_lineage.csv": "d234a364a9651fae8ceb0b65840d232a144fb584b103a59a2ca6b6dedaf9eddd",
+    "hybrid_model_comparison.csv": "8ea79b3d8ccd46b67ee27db17ea97c4f01af810623ca9ce0c22d4d1e94e5646e"
+  },
+  "status": "failed_final_roundtrip_preserved_not_for_promotion"
+}

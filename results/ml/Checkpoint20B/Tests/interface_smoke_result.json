@@ -1,0 +1,19 @@
+{
+  "target": "reported known-path DFT migration barrier",
+  "units": "eV",
+  "status": "exploratory_not_promoted",
+  "predictions": {
+    "XGBoost_X1": 0.6033220887184143,
+    "MPT_frozen_probe": 1.3111223463758046,
+    "Hybrid_XGB": 0.6754637360572815,
+    "Ensemble_fixed_X2_MPT": 0.64845871925354
+  },
+  "flags": [
+    "Endpoint scalar comparison only; no verified common-cell interpolated path",
+    "Developmental barrier estimate; not conductivity, synthesis feasibility, or an experimentally validated material ranking"
+  ],
+  "uncertainty_calibrated": false,
+  "alpha_neural": 0.0,
+  "ensemble_physical_component": "fixed X2, distinct from standalone all-B-selected X1",
+  "disagreement_eV": 0.6626636271222646
+}

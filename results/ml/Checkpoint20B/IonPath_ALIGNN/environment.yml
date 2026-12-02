@@ -1,0 +1,23 @@
+name: checkpoint20b-mpt-cpu
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - torch==2.2.1
+      - dgl==1.1.3
+      - numpy==1.26.4
+      - scipy==1.12.0
+      - pandas==2.2.3
+      - scikit-learn==1.3.2
+      - pydantic==1.10.15
+      - jarvis-tools==2023.12.12
+      - ase==3.23.0
+      - matplotlib==3.8.4
+      - networkx==2.8.8
+      - tqdm==4.66.5
+# Exact transitive versions: requirements-lock.txt. Encoder uses the vendored
+# author source, whose __version__ is 2023.06.20 (README claims 2023.04.07).
+# Tested macOS arm64 CPU, CUDA/MPS unavailable; main Python3.12 env unchanged.
+# Pymatgen is used by main-environment geometry preparation, not this encoder.

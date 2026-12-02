@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "elapsed_seconds": 17.39685749995988,
+  "outer_splits": 58,
+  "train_only_transform_fits": 330,
+  "estimator_fits": 636,
+  "neural_backbone_supervised_updates": 0,
+  "final_neural_alpha": 0.0,
+  "roundtrip_passed": true,
+  "protocol_sha256": "4a869cae0d6caf17183f4cbce9553f5b08e5ffd4a7a15184212d46bd0d2c0040",
+  "embedding_manifest_sha256": "b3077258ae8e59001caf3b9406eed51431ddc90ba22ccdea92fb737158b949db",
+  "encoder_independent_of_barrier_labels": true,
+  "neural_result_kind": "frozen published neural encoder + linear Ridge barrier readout; not full published migration-model reproduction",
+  "output_sha256": {
+    "ordered_subset_splits.csv": "c4878ec60e4f273a871ceb54524169c3ff1dff8c2123a1c83cde93ae41c6ffff",
+    "fit_lineage.csv": "2f91eb590098bb17eeb4b0f46458436d13f86bf6aa1f1dc368ce98322b40972a",
+    "final_training_only_ensemble_selection.csv": "1ab1482c6e0426327c94da5ae4a8c2872a979cfc49c00a28bb2c1d73883f3731",
+    "ensemble_inner_selection.csv": "54faf2dfa3262a25913f8f6022a431c3b5cb2ba6165c607ffd0cfefaeae245b6",
+    "group_metrics.csv": "460ef3edba0898d5ad0ee4fba07e9159368fe124e7cf6f54801bbed0560c4bdd",
+    "fold_predictions.csv": "93caa133992b3bc980fd4088215220694218430544b58f2347feec3aa43771b7",
+    "ensemble_crossfit_lineage.csv": "d234a364a9651fae8ceb0b65840d232a144fb584b103a59a2ca6b6dedaf9eddd",
+    "transform_lineage.csv": "b0e640deddcfa066ef598c4e8508d6dc9c4b0060ab9a46551b9f0071d20aeee0",
+    "hybrid_model_comparison.csv": "e715fe6b57c44249b7616d90bb3b11141893e4fa68392a6ccfc6c06d8f989207"
+  }
+}

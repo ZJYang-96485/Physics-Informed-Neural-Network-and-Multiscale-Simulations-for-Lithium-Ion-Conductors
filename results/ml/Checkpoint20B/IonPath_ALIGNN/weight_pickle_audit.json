@@ -1,0 +1,16 @@
+{
+  "declared_globals": [
+    "__builtin__ dict",
+    "__builtin__ getattr",
+    "collections OrderedDict",
+    "collections defaultdict",
+    "torch FloatStorage",
+    "torch LongStorage",
+    "torch._utils _rebuild_parameter",
+    "torch._utils _rebuild_tensor_v2",
+    "torch.optim.adamw AdamW",
+    "torch.optim.lr_scheduler OneCycleLR"
+  ],
+  "uncompressed_bytes": 52858103,
+  "pickle_bytes": 141271
+}

@@ -1,0 +1,59 @@
+{
+  "status": "failed",
+  "tests": [
+    {
+      "test": "frozen_repeat",
+      "passed": true,
+      "maximum_embedding_difference": 0.0,
+      "absolute_tolerance": 0.0
+    },
+    {
+      "test": "atom_permutation_and_mover_tracking",
+      "passed": true,
+      "maximum_embedding_difference": 2.384185791015625e-06,
+      "absolute_tolerance": 2e-05
+    },
+    {
+      "test": "rigid_translation",
+      "passed": true,
+      "maximum_embedding_difference": 0.0,
+      "absolute_tolerance": 2e-05
+    },
+    {
+      "test": "independent_periodic_images",
+      "passed": false,
+      "maximum_embedding_difference": 0.7498025894165039,
+      "absolute_tolerance": 2e-05
+    },
+    {
+      "test": "rigid_rotation",
+      "passed": false,
+      "maximum_embedding_difference": 2.5928020477294922e-05,
+      "absolute_tolerance": 2e-05
+    },
+    {
+      "test": "published_graph_adapter_comparison",
+      "passed": true,
+      "published_edges": 696,
+      "adapter_edges": 696,
+      "maximum_embedding_difference": 0.0
+    },
+    {
+      "test": "bulk_model_frozen_and_eval",
+      "passed": true
+    },
+    {
+      "test": "target_input_rejected",
+      "passed": true
+    }
+  ],
+  "source_structure_key": "Devi2025:9:initial",
+  "nodes": 29,
+  "seconds": 1.9432738750474527,
+  "device": "cpu",
+  "CUDA_available": false,
+  "MPS_available": false,
+  "memory_estimate": "Model parameters ~17.5 MB float32; graph and line-graph activations dominate; graph-at-a-time CPU inference, no autograd.",
+  "barrier_finetuning_executed": false,
+  "property_outputs_not_barriers": true
+}

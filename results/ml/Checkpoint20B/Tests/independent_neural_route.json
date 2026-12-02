@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "scientific_purpose": "Standalone neural route must not call tabular model loader",
+  "tabular_loader_prohibited": true,
+  "joint_route_numerical_equality": true,
+  "result": {
+    "target": "reported known-path DFT migration barrier",
+    "units": "eV",
+    "status": "exploratory_not_promoted",
+    "predictions": {
+      "MPT_frozen_probe": 1.3111223463758046
+    },
+    "flags": [
+      "Developmental barrier estimate; not conductivity, synthesis feasibility, or an experimentally validated material ranking"
+    ],
+    "uncertainty_calibrated": false
+  }
+}

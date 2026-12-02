@@ -1,0 +1,13 @@
+# Controlled tabular experiment
+
+The immutable `training_protocol.json` records ten inherited recipes plus six bounded weighting/interaction sensitivities, nine descriptive block comparisons, seeds and inner selection. No Cartesian search or outer-score tuning was performed. All58 outer splits pass the declared overlap gates.
+
+For a training partition with N paths and G groups, equal-group weights are w_i=N/(G n_g); tempered weights are n_g^(−1/2) normalized to mean1. Weighted median minimizes training weighted absolute loss, averaging the two boundary minimizers at an exact half-weight tie. All weights are recomputed in each current fit, including inner folds and group-deletion fits. `fit_lineage.csv` records effective weight counts and actual features.
+
+An XGBoost tree partitions descriptor space with threshold decisions and assigns a constant value to each terminal leaf. The ensemble is Ê(x)=b+Σ_t η f_t(x), where each f_t is a shallow regression tree. The regularized objective is Σ_i w_i L(y_i,Ê_i)+Σ_t[γT_t+λ||v_t||²/2+α||v_t||₁]. Recipes compare squared, absolute and pseudo-Huber loss, conservative tree depths, a linear booster, and group-cross-fitted Ridge residuals. Min-child weight constrains Hessian mass, not a fixed row count.
+
+Disjoint chemistry/geometry interaction sets prevent cross-set features sharing a tree path. The prespecified motif sensitivity allows ion×coordination, chemistry×anion clearance and hop/cage interactions in separate exhaustive blocks. No monotonic relationship is imposed. See [XGBoost's official interaction documentation](https://xgboost.readthedocs.io/en/stable/tutorials/feature_interaction_constraint.html). Constraints restrict fitted feature combinations; they are not proofs of a transport equation.
+
+There are6,078 recorded estimator fits in the completed scientific evaluation, including bounded inner selection, controls, ablations, residual bases, group deletions, seeds and final refit. Only ten to23 primary validation units are available, so this computational count is not a statistical sample-size gain. The threefold/LOGO procedures, fold and group metrics, raw negatives and uncalibrated diagnostics remain reviewable. Training used about105s on this host.
+
+The independent native model and numerical transform round-trip exactly. Its manifest remains exploratory; [root comparison](../Checkpoint20B_Model_Comparison_Report.md) and [error analysis](error_analysis.md) define the limits. `train_xgboost.py` in the parent directory is the reproducible entry point. Zero warnings were emitted; a header-only CSV format correction is documented with the original manifest/bytes preserved in `format_history_v1/`.

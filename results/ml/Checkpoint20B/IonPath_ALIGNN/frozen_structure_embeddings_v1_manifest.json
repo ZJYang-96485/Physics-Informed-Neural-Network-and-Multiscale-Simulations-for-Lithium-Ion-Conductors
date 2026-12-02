@@ -1,0 +1,1784 @@
+{
+  "status": "complete",
+  "structures": [
+    {
+      "key": "Devi2025:6:initial",
+      "nodes": 207,
+      "edges": 5064,
+      "line_edges": 124848,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:6:final",
+      "nodes": 207,
+      "edges": 5056,
+      "line_edges": 124450,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:6:interpolated:1",
+      "nodes": 207,
+      "edges": 5060,
+      "line_edges": 124644,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:6:interpolated:2",
+      "nodes": 207,
+      "edges": 5056,
+      "line_edges": 124466,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:6:interpolated:3",
+      "nodes": 207,
+      "edges": 5056,
+      "line_edges": 124454,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:9:initial",
+      "nodes": 29,
+      "edges": 696,
+      "line_edges": 16844,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:9:final",
+      "nodes": 29,
+      "edges": 696,
+      "line_edges": 16864,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:18:initial",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147468,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:18:final",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147468,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:18:interpolated:1",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147490,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:18:interpolated:2",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147494,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:18:interpolated:3",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147490,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:44:initial",
+      "nodes": 191,
+      "edges": 4628,
+      "line_edges": 112200,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:44:final",
+      "nodes": 191,
+      "edges": 4640,
+      "line_edges": 112800,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:63:initial",
+      "nodes": 379,
+      "edges": 9096,
+      "line_edges": 220764,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:63:final",
+      "nodes": 379,
+      "edges": 9096,
+      "line_edges": 220768,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:63:interpolated:1",
+      "nodes": 379,
+      "edges": 9096,
+      "line_edges": 220784,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:63:interpolated:2",
+      "nodes": 379,
+      "edges": 9096,
+      "line_edges": 220770,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:63:interpolated:3",
+      "nodes": 379,
+      "edges": 9096,
+      "line_edges": 220792,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:74:initial",
+      "nodes": 127,
+      "edges": 3048,
+      "line_edges": 73568,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:74:final",
+      "nodes": 127,
+      "edges": 3048,
+      "line_edges": 73568,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:77:initial",
+      "nodes": 127,
+      "edges": 3052,
+      "line_edges": 73772,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:77:final",
+      "nodes": 127,
+      "edges": 3048,
+      "line_edges": 73584,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:77:interpolated:1",
+      "nodes": 127,
+      "edges": 3050,
+      "line_edges": 73648,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:77:interpolated:2",
+      "nodes": 127,
+      "edges": 3050,
+      "line_edges": 73660,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:77:interpolated:3",
+      "nodes": 127,
+      "edges": 3050,
+      "line_edges": 73650,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:84:initial",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147480,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:84:final",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147460,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:84:interpolated:1",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147474,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:84:interpolated:2",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147484,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:84:interpolated:3",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147480,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:84:interpolated:4",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147460,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:85:initial",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54838,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:85:final",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54838,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:85:interpolated:1",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54842,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:85:interpolated:2",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54844,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:85:interpolated:3",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54842,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:91:initial",
+      "nodes": 255,
+      "edges": 6298,
+      "line_edges": 156480,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:91:final",
+      "nodes": 255,
+      "edges": 6300,
+      "line_edges": 156566,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:91:interpolated:1",
+      "nodes": 255,
+      "edges": 6298,
+      "line_edges": 156486,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:91:interpolated:2",
+      "nodes": 255,
+      "edges": 6300,
+      "line_edges": 156608,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:91:interpolated:3",
+      "nodes": 255,
+      "edges": 6298,
+      "line_edges": 156486,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:95:initial",
+      "nodes": 55,
+      "edges": 1412,
+      "line_edges": 36728,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:95:final",
+      "nodes": 55,
+      "edges": 1412,
+      "line_edges": 36728,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:95:interpolated:1",
+      "nodes": 55,
+      "edges": 1410,
+      "line_edges": 36588,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:95:interpolated:2",
+      "nodes": 55,
+      "edges": 1420,
+      "line_edges": 37110,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:95:interpolated:3",
+      "nodes": 55,
+      "edges": 1410,
+      "line_edges": 36588,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:95:interpolated:4",
+      "nodes": 55,
+      "edges": 1412,
+      "line_edges": 36728,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:100:initial",
+      "nodes": 29,
+      "edges": 696,
+      "line_edges": 16842,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:100:final",
+      "nodes": 29,
+      "edges": 696,
+      "line_edges": 16836,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:110:initial",
+      "nodes": 351,
+      "edges": 8424,
+      "line_edges": 202580,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:110:final",
+      "nodes": 351,
+      "edges": 8424,
+      "line_edges": 202580,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:110:interpolated:1",
+      "nodes": 351,
+      "edges": 8424,
+      "line_edges": 202598,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:110:interpolated:2",
+      "nodes": 351,
+      "edges": 8424,
+      "line_edges": 202600,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:110:interpolated:3",
+      "nodes": 351,
+      "edges": 8424,
+      "line_edges": 202604,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:121:initial",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54838,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:121:final",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54838,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:121:interpolated:1",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54832,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:121:interpolated:2",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54842,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:121:interpolated:3",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54832,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:124:initial",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249222,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:124:final",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249222,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:124:interpolated:1",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249246,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:124:interpolated:2",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249276,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:124:interpolated:3",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249248,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:124:interpolated:4",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249222,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:151:initial",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65494,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:151:final",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65494,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:153:initial",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147468,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:153:final",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147468,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:153:interpolated:1",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147470,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:153:interpolated:2",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147486,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:153:interpolated:3",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147488,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:153:interpolated:4",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147468,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:163:initial",
+      "nodes": 191,
+      "edges": 4628,
+      "line_edges": 112200,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:163:final",
+      "nodes": 191,
+      "edges": 4638,
+      "line_edges": 112698,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:163:interpolated:1",
+      "nodes": 191,
+      "edges": 4634,
+      "line_edges": 112506,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:163:interpolated:2",
+      "nodes": 191,
+      "edges": 4632,
+      "line_edges": 112412,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:163:interpolated:3",
+      "nodes": 191,
+      "edges": 4634,
+      "line_edges": 112506,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:171:initial",
+      "nodes": 255,
+      "edges": 6224,
+      "line_edges": 153780,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:171:final",
+      "nodes": 255,
+      "edges": 6224,
+      "line_edges": 153788,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:171:interpolated:1",
+      "nodes": 255,
+      "edges": 6220,
+      "line_edges": 153562,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:171:interpolated:2",
+      "nodes": 255,
+      "edges": 6222,
+      "line_edges": 153640,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:171:interpolated:3",
+      "nodes": 255,
+      "edges": 6222,
+      "line_edges": 153664,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:204:initial",
+      "nodes": 191,
+      "edges": 4640,
+      "line_edges": 112800,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:204:final",
+      "nodes": 191,
+      "edges": 4638,
+      "line_edges": 112698,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:204:interpolated:1",
+      "nodes": 191,
+      "edges": 4646,
+      "line_edges": 113124,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:204:interpolated:2",
+      "nodes": 191,
+      "edges": 4644,
+      "line_edges": 113026,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:204:interpolated:3",
+      "nodes": 191,
+      "edges": 4646,
+      "line_edges": 113114,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:205:initial",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147468,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:205:final",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147468,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:205:interpolated:1",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147468,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:205:interpolated:2",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147486,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:205:interpolated:3",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147468,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:208:initial",
+      "nodes": 383,
+      "edges": 9208,
+      "line_edges": 224854,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:208:final",
+      "nodes": 383,
+      "edges": 9208,
+      "line_edges": 224822,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:213:initial",
+      "nodes": 29,
+      "edges": 696,
+      "line_edges": 16792,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:213:final",
+      "nodes": 29,
+      "edges": 696,
+      "line_edges": 16774,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:218:initial",
+      "nodes": 223,
+      "edges": 5472,
+      "line_edges": 134690,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:218:final",
+      "nodes": 223,
+      "edges": 5472,
+      "line_edges": 134688,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:218:interpolated:1",
+      "nodes": 223,
+      "edges": 5464,
+      "line_edges": 134292,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:218:interpolated:2",
+      "nodes": 223,
+      "edges": 5464,
+      "line_edges": 134298,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:218:interpolated:3",
+      "nodes": 223,
+      "edges": 5462,
+      "line_edges": 134196,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:238:initial",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65316,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:238:final",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65316,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:252:initial",
+      "nodes": 383,
+      "edges": 9206,
+      "line_edges": 224818,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:252:final",
+      "nodes": 383,
+      "edges": 9208,
+      "line_edges": 224860,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:280:initial",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65318,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:280:final",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65330,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:280:interpolated:1",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65340,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:280:interpolated:2",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65348,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:280:interpolated:3",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65316,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:287:initial",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54838,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:287:final",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54838,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:287:interpolated:1",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54842,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:287:interpolated:2",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54844,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:287:interpolated:3",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54842,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:289:initial",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65424,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:289:final",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65434,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:289:interpolated:1",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65420,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:289:interpolated:2",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65432,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:289:interpolated:3",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65422,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:315:initial",
+      "nodes": 191,
+      "edges": 4636,
+      "line_edges": 112602,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:315:final",
+      "nodes": 191,
+      "edges": 4640,
+      "line_edges": 112800,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:315:interpolated:1",
+      "nodes": 191,
+      "edges": 4642,
+      "line_edges": 112928,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:315:interpolated:2",
+      "nodes": 191,
+      "edges": 4642,
+      "line_edges": 112914,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:315:interpolated:3",
+      "nodes": 191,
+      "edges": 4638,
+      "line_edges": 112728,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:318:initial",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65494,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:335:initial",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249222,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:335:final",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249222,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:335:interpolated:1",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249240,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:335:interpolated:2",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249242,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:335:interpolated:3",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249240,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:338:final",
+      "nodes": 29,
+      "edges": 696,
+      "line_edges": 16842,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:341:initial",
+      "nodes": 319,
+      "edges": 7656,
+      "line_edges": 185118,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:341:final",
+      "nodes": 319,
+      "edges": 7656,
+      "line_edges": 185118,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:356:final",
+      "nodes": 379,
+      "edges": 9096,
+      "line_edges": 220750,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:356:interpolated:1",
+      "nodes": 379,
+      "edges": 9096,
+      "line_edges": 220796,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:356:interpolated:2",
+      "nodes": 379,
+      "edges": 9096,
+      "line_edges": 220836,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:356:interpolated:3",
+      "nodes": 379,
+      "edges": 9096,
+      "line_edges": 220786,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:358:initial",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249222,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:358:final",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249222,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:358:interpolated:1",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249246,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:358:interpolated:2",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249220,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:358:interpolated:3",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249242,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:372:initial",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54838,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:372:final",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54838,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:372:interpolated:1",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54832,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:372:interpolated:2",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54842,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:372:interpolated:3",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54832,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:376:initial",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147460,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:376:final",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147460,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:376:interpolated:1",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147462,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:376:interpolated:2",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147470,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:376:interpolated:3",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147462,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:381:initial",
+      "nodes": 319,
+      "edges": 7656,
+      "line_edges": 185098,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:381:final",
+      "nodes": 319,
+      "edges": 7656,
+      "line_edges": 185098,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:402:final",
+      "nodes": 29,
+      "edges": 696,
+      "line_edges": 16824,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:420:initial",
+      "nodes": 47,
+      "edges": 1128,
+      "line_edges": 27466,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:420:final",
+      "nodes": 47,
+      "edges": 1128,
+      "line_edges": 27546,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:436:initial",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54838,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:436:final",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54838,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:436:interpolated:1",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54842,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:436:interpolated:2",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54844,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:436:interpolated:3",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54842,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:442:initial",
+      "nodes": 207,
+      "edges": 5064,
+      "line_edges": 124848,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:442:final",
+      "nodes": 207,
+      "edges": 5066,
+      "line_edges": 124976,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:442:interpolated:1",
+      "nodes": 207,
+      "edges": 5068,
+      "line_edges": 125068,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:442:interpolated:2",
+      "nodes": 207,
+      "edges": 5068,
+      "line_edges": 125066,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:442:interpolated:3",
+      "nodes": 207,
+      "edges": 5068,
+      "line_edges": 125062,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:455:initial",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147480,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:455:final",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147480,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:455:interpolated:1",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147504,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:455:interpolated:2",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147518,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:455:interpolated:3",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147504,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:455:interpolated:4",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147480,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:456:initial",
+      "nodes": 127,
+      "edges": 3048,
+      "line_edges": 73552,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:456:final",
+      "nodes": 127,
+      "edges": 3048,
+      "line_edges": 73568,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:456:interpolated:1",
+      "nodes": 127,
+      "edges": 3048,
+      "line_edges": 73564,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:456:interpolated:2",
+      "nodes": 127,
+      "edges": 3048,
+      "line_edges": 73564,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:456:interpolated:3",
+      "nodes": 127,
+      "edges": 3048,
+      "line_edges": 73562,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:464:final",
+      "nodes": 29,
+      "edges": 696,
+      "line_edges": 16854,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:466:initial",
+      "nodes": 225,
+      "edges": 5504,
+      "line_edges": 136750,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:466:final",
+      "nodes": 225,
+      "edges": 5496,
+      "line_edges": 136348,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:466:interpolated:1",
+      "nodes": 225,
+      "edges": 5504,
+      "line_edges": 136738,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:466:interpolated:2",
+      "nodes": 225,
+      "edges": 5502,
+      "line_edges": 136626,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:466:interpolated:3",
+      "nodes": 225,
+      "edges": 5502,
+      "line_edges": 136636,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:476:initial",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65446,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:476:final",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65448,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:476:interpolated:1",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65426,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:476:interpolated:2",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65432,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:476:interpolated:3",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65440,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:477:initial",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147480,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:477:final",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147480,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:477:interpolated:1",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147486,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:477:interpolated:2",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147502,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:477:interpolated:3",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147486,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:483:initial",
+      "nodes": 225,
+      "edges": 5640,
+      "line_edges": 143754,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:483:final",
+      "nodes": 225,
+      "edges": 5640,
+      "line_edges": 143754,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:483:interpolated:1",
+      "nodes": 225,
+      "edges": 5646,
+      "line_edges": 144054,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:483:interpolated:2",
+      "nodes": 225,
+      "edges": 5644,
+      "line_edges": 143930,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:483:interpolated:3",
+      "nodes": 225,
+      "edges": 5646,
+      "line_edges": 144054,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:484:initial",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147480,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:484:final",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147460,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:484:interpolated:1",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147482,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:484:interpolated:2",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147490,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:484:interpolated:3",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147474,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:484:interpolated:4",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147460,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:485:initial",
+      "nodes": 127,
+      "edges": 3048,
+      "line_edges": 73552,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:485:final",
+      "nodes": 127,
+      "edges": 3048,
+      "line_edges": 73568,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:485:interpolated:1",
+      "nodes": 127,
+      "edges": 3048,
+      "line_edges": 73580,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:485:interpolated:2",
+      "nodes": 127,
+      "edges": 3048,
+      "line_edges": 73610,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:485:interpolated:3",
+      "nodes": 127,
+      "edges": 3048,
+      "line_edges": 73580,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:488:initial",
+      "nodes": 351,
+      "edges": 8424,
+      "line_edges": 202580,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:488:final",
+      "nodes": 351,
+      "edges": 8424,
+      "line_edges": 202580,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:488:interpolated:1",
+      "nodes": 351,
+      "edges": 8424,
+      "line_edges": 202598,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:488:interpolated:2",
+      "nodes": 351,
+      "edges": 8424,
+      "line_edges": 202600,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:488:interpolated:3",
+      "nodes": 351,
+      "edges": 8424,
+      "line_edges": 202604,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:508:initial",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249222,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:508:final",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249222,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:508:interpolated:1",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249220,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:508:interpolated:2",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249210,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:508:interpolated:3",
+      "nodes": 431,
+      "edges": 10344,
+      "line_edges": 249226,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:510:initial",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65434,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:510:final",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65434,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:510:interpolated:1",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65422,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:510:interpolated:2",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65468,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:510:interpolated:3",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65440,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:549:initial",
+      "nodes": 447,
+      "edges": 10852,
+      "line_edges": 264074,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:549:final",
+      "nodes": 447,
+      "edges": 10854,
+      "line_edges": 264184,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:549:interpolated:1",
+      "nodes": 447,
+      "edges": 10854,
+      "line_edges": 264176,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:549:interpolated:2",
+      "nodes": 447,
+      "edges": 10854,
+      "line_edges": 264176,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:549:interpolated:3",
+      "nodes": 447,
+      "edges": 10854,
+      "line_edges": 264184,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:555:initial",
+      "nodes": 191,
+      "edges": 4636,
+      "line_edges": 112602,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:555:final",
+      "nodes": 191,
+      "edges": 4638,
+      "line_edges": 112698,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:555:interpolated:1",
+      "nodes": 191,
+      "edges": 4638,
+      "line_edges": 112728,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:555:interpolated:2",
+      "nodes": 191,
+      "edges": 4640,
+      "line_edges": 112820,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:555:interpolated:3",
+      "nodes": 191,
+      "edges": 4638,
+      "line_edges": 112728,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:567:final",
+      "nodes": 379,
+      "edges": 9096,
+      "line_edges": 220750,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:567:interpolated:1",
+      "nodes": 379,
+      "edges": 9096,
+      "line_edges": 220784,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:567:interpolated:2",
+      "nodes": 379,
+      "edges": 9096,
+      "line_edges": 220810,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:567:interpolated:3",
+      "nodes": 379,
+      "edges": 9096,
+      "line_edges": 220776,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:577:initial",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147460,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:577:final",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147460,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:577:interpolated:1",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147456,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:577:interpolated:2",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147452,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:577:interpolated:3",
+      "nodes": 255,
+      "edges": 6120,
+      "line_edges": 147456,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:614:initial",
+      "nodes": 113,
+      "edges": 2712,
+      "line_edges": 65494,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:618:initial",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54838,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:618:final",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54838,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:618:interpolated:1",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54832,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:618:interpolated:2",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54842,
+      "finite": true
+    },
+    {
+      "key": "Devi2025:618:interpolated:3",
+      "nodes": 95,
+      "edges": 2280,
+      "line_edges": 54832,
+      "finite": true
+    }
+  ],
+  "seconds": 425.9252429580083,
+  "barrier_supervised_encoder_updates": 0,
+  "hidden_features": 256,
+  "graph_policy": "fractional coordinates wrapped before author kNN12 cutoff8\u00c5; numerical kth-shell tie tolerance1e-8\u00c5",
+  "property_head_units": "raw pretraining output space; head order/scalers not independently verified, not interpreted as barriers",
+  "torch": "2.2.1",
+  "dgl": "1.1.3",
+  "seed": 404
+}

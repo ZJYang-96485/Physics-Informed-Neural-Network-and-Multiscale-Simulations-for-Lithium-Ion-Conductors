@@ -1,0 +1,12 @@
+# Reproducible environments and rebuildable runtime caches; retain scientific outputs.
+.venv/
+__pycache__/
+*.py[cod]
+.cache/
+.mpl_cache/
+.dgl_cache/
+.pip_cache/
+.ipynb_checkpoints/
+inference_runtime/
+.jupyter_runtime/
+.ipython/

@@ -1,0 +1,289 @@
+{
+  "status": "passed",
+  "frozen_original_files": 1379,
+  "HEAD": "3c11f6e4824305ed472a3f2b14095c826db5e417",
+  "only_CP20B_worktree_changes": true,
+  "required_deliverables_present": 37,
+  "scientific_test_checks_passed": 25,
+  "independent_neural_route_passed": true,
+  "fresh_kernel_passed": true,
+  "weight_checksums_verified": true,
+  "third_party_blobs_verified": 18,
+  "AST_parsed_sources": 21,
+  "local_review_links_checked": 13,
+  "unknown_papers_not_inferred": 76,
+  "primary_memberships_unchanged": true,
+  "csv_inventory": [
+    {
+      "path": "Model_Comparison_v1.csv",
+      "rows": 77,
+      "columns": 10
+    },
+    {
+      "path": "Data/02_B61_Feature_Redundancy.csv",
+      "rows": 3,
+      "columns": 4
+    },
+    {
+      "path": "Data/02_B61_Group_Feature_Distributions.csv",
+      "rows": 385,
+      "columns": 10
+    },
+    {
+      "path": "Data/02_Broad_Endpoint_Features.csv",
+      "rows": 619,
+      "columns": 63
+    },
+    {
+      "path": "Data/02_Curated_Database_v3.csv",
+      "rows": 773,
+      "columns": 19
+    },
+    {
+      "path": "Data/02_FPDeErr154_Review.csv",
+      "rows": 154,
+      "columns": 16
+    },
+    {
+      "path": "Data/02_Feature_Coverage.csv",
+      "rows": 72,
+      "columns": 5
+    },
+    {
+      "path": "Data/02_Feature_Registry_v3.csv",
+      "rows": 35,
+      "columns": 20
+    },
+    {
+      "path": "Data/02_Original619_Record_Audit.csv",
+      "rows": 619,
+      "columns": 17
+    },
+    {
+      "path": "Hybrid/ensemble_crossfit_lineage.csv",
+      "rows": 174,
+      "columns": 4
+    },
+    {
+      "path": "Hybrid/ensemble_inner_selection.csv",
+      "rows": 290,
+      "columns": 12
+    },
+    {
+      "path": "Hybrid/final_training_only_ensemble_selection.csv",
+      "rows": 5,
+      "columns": 8
+    },
+    {
+      "path": "Hybrid/fit_lineage.csv",
+      "rows": 636,
+      "columns": 12
+    },
+    {
+      "path": "Hybrid/fold_predictions.csv",
+      "rows": 4291,
+      "columns": 18
+    },
+    {
+      "path": "Hybrid/group_metrics.csv",
+      "rows": 981,
+      "columns": 12
+    },
+    {
+      "path": "Hybrid/hybrid_model_comparison.csv",
+      "rows": 84,
+      "columns": 13
+    },
+    {
+      "path": "Hybrid/numeric_precision_replay_comparison.csv",
+      "rows": 12,
+      "columns": 5
+    },
+    {
+      "path": "Hybrid/ordered_subset_splits.csv",
+      "rows": 58,
+      "columns": 7
+    },
+    {
+      "path": "Hybrid/transform_lineage.csv",
+      "rows": 330,
+      "columns": 6
+    },
+    {
+      "path": "Hybrid/serialization_failure_v1/ensemble_crossfit_lineage.csv",
+      "rows": 174,
+      "columns": 4
+    },
+    {
+      "path": "Hybrid/serialization_failure_v1/ensemble_inner_selection.csv",
+      "rows": 290,
+      "columns": 12
+    },
+    {
+      "path": "Hybrid/serialization_failure_v1/fold_predictions.csv",
+      "rows": 4291,
+      "columns": 18
+    },
+    {
+      "path": "Hybrid/serialization_failure_v1/group_metrics.csv",
+      "rows": 981,
+      "columns": 12
+    },
+    {
+      "path": "Hybrid/serialization_failure_v1/hybrid_model_comparison.csv",
+      "rows": 84,
+      "columns": 13
+    },
+    {
+      "path": "Hybrid/serialization_failure_v1/ordered_subset_splits.csv",
+      "rows": 58,
+      "columns": 7
+    },
+    {
+      "path": "IonPath_ALIGNN/embedding_manifest.csv",
+      "rows": 61,
+      "columns": 9
+    },
+    {
+      "path": "IonPath_ALIGNN/novelty_attribution.csv",
+      "rows": 9,
+      "columns": 4
+    },
+    {
+      "path": "IonPath_ALIGNN/pathway_audit.csv",
+      "rows": 61,
+      "columns": 23
+    },
+    {
+      "path": "Validation/01_Framework_Identity_Audit.csv",
+      "rows": 773,
+      "columns": 6
+    },
+    {
+      "path": "Validation/01_Relationship_Edge_Registry.csv",
+      "rows": 3767,
+      "columns": 9
+    },
+    {
+      "path": "Validation/01_Validation_Split_Manifest.csv",
+      "rows": 58,
+      "columns": 17
+    },
+    {
+      "path": "Validation/broad_transfer_exclusions.csv",
+      "rows": 8640,
+      "columns": 6
+    },
+    {
+      "path": "Validation/broad_transfer_purge_audit.csv",
+      "rows": 174,
+      "columns": 11
+    },
+    {
+      "path": "Validation/cathode_modeling_table.csv",
+      "rows": 61,
+      "columns": 204
+    },
+    {
+      "path": "Validation/group_assignments.csv",
+      "rows": 773,
+      "columns": 19
+    },
+    {
+      "path": "Validation/group_assignments_v1.csv",
+      "rows": 773,
+      "columns": 18
+    },
+    {
+      "path": "Validation/relationship_edges.csv",
+      "rows": 3767,
+      "columns": 9
+    },
+    {
+      "path": "Validation/split_manifest.csv",
+      "rows": 58,
+      "columns": 17
+    },
+    {
+      "path": "XGBoost/delete_group_manifest.csv",
+      "rows": 590,
+      "columns": 5
+    },
+    {
+      "path": "XGBoost/feature_ablation.csv",
+      "rows": 63,
+      "columns": 13
+    },
+    {
+      "path": "XGBoost/final_training_only_selection.csv",
+      "rows": 16,
+      "columns": 9
+    },
+    {
+      "path": "XGBoost/fit_lineage.csv",
+      "rows": 6078,
+      "columns": 12
+    },
+    {
+      "path": "XGBoost/fit_warnings.csv",
+      "rows": 0,
+      "columns": 2
+    },
+    {
+      "path": "XGBoost/fold_metrics.csv",
+      "rows": 1792,
+      "columns": 12
+    },
+    {
+      "path": "XGBoost/fold_predictions.csv",
+      "rows": 13298,
+      "columns": 20
+    },
+    {
+      "path": "XGBoost/group_metrics.csv",
+      "rows": 2900,
+      "columns": 13
+    },
+    {
+      "path": "XGBoost/inner_selection.csv",
+      "rows": 928,
+      "columns": 12
+    },
+    {
+      "path": "XGBoost/interaction_sensitivity.csv",
+      "rows": 21,
+      "columns": 13
+    },
+    {
+      "path": "XGBoost/ion_metrics.csv",
+      "rows": 436,
+      "columns": 13
+    },
+    {
+      "path": "XGBoost/model_comparison.csv",
+      "rows": 218,
+      "columns": 13
+    },
+    {
+      "path": "XGBoost/outer_selection.csv",
+      "rows": 58,
+      "columns": 9
+    },
+    {
+      "path": "XGBoost/stratified_errors.csv",
+      "rows": 654,
+      "columns": 14
+    },
+    {
+      "path": "XGBoost/weighting_sensitivity.csv",
+      "rows": 64,
+      "columns": 13
+    },
+    {
+      "path": "XGBoost/format_history_v1/fit_warnings.csv",
+      "status": "preserved historical zero-warning file; superseded by header-valid current output"
+    }
+  ],
+  "git_status": "?? results/ml/Checkpoint20B/\n",
+  "source_version_note": "Delivery source hashes include documented metadata/overwrite/CSV-format guards added after completed numerical runs; immutable scientific protocol and outcome hashes are retained."
+}
