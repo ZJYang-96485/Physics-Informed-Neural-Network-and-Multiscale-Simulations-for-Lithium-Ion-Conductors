@@ -1,0 +1,6 @@
+# Runtime caches are not review evidence. Keep scientific CSVs,figures,source
+# metadata and the small representative archives/images visible for review.
+__pycache__/
+runtime/
+.ipynb_checkpoints/
+*.build.sqlite

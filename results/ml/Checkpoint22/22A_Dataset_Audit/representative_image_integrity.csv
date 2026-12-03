@@ -1,0 +1,3 @@
+file,sha256,bytes,n_images,shape_zyx_json,voxel_um,display_DPI_not_voxel,physical_xyz_um_json,labels_json,phase_definition,all_frames_checked,crystallographic_orientation_available
+nmc-1-uncal-blackisporepluscbd.tif,ba011cd30b969e4d7eee3207401f0266a1c840097c757d3f1560893286282f05,12293074,367,"[367, 581, 613]",0.398,True,"[243.97400000000002, 231.238, 146.066]","{""0"": 78807698, ""1"": 51900453}",0:pore+CBD;1:AM,True,False
+nmc-1-uncal-withcbd-w001-binarized.tif,f0a0232ed8a380615911b7fe8eabc4c0fe6d75070b101153bf88beeb60900c03,3819484,252,"[252, 252, 252]",0.398,True,"[100.296, 100.296, 100.296]","{""0"": 7518137, ""1"": 6607074, ""2"": 1877797}",0:pore;1:AM;2:synthetic CBD,True,False

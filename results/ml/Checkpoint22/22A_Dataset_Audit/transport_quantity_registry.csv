@@ -1,0 +1,10 @@
+quantity,units,definition,required_context,prohibited_shortcut
+DFT_profile_energy_range,eV,max(E_images)-min(E_images),static source path; not universally max(E)-E_initial,no direct conversion to a rate or conductivity
+directional_hopping_rate,1/s,directional equilibrium-to-saddle rate at T,"matched state energies/free energies,prefactors,mechanism,detailed balance",single hop not a material diffusivity
+tracer_diffusion,m2/s,single-particle long-time displacement statistic,"carrier basis,dimensionality,T,SOC and finite-time limits",not collective charge diffusion without correlation evidence
+collective_charge_diffusion,m2/s,collective charge-current displacement statistic,complete physically parameterized process and matching carrier normalization,not chemical diffusion without thermodynamic/ambipolar evidence
+chemical_diffusion,m2/s,chemical-potential-driven concentration relaxation,"phase,SOC,T,thermodynamic factor,electronic/ambipolar conditions and method",GITT fits do not directly give charge mobility
+particle_effective_diffusion,m2/s,defined solid-particle homogenized transport coefficient/tensor,"solid anisotropy,grain orientations,boundaries,cracks,SOC and BC",cannot infer from pore random walks
+pore_effective_diffusion,m2/s,effective diffusion through selected pore-phase domain,"intrinsic pore diffusion,saturation,porosity,CBD permeability and BC",not solid-particle Li diffusion
+electrode_effective_conductivity,S/m,effective ionic response of a defined composite and direction,"electrolyte system,T,saturation,phase conductivities,contacts and BC",not electronic conduction; solid-state contacts differ from liquid pores
+solid_electrolyte_sigma_reported,S/cm,source-reported nominal RT electrolyte conductivity,per-record measurement protocol/T/phase usually missing locally,S/cm to S/m factor100; does not change physical domain

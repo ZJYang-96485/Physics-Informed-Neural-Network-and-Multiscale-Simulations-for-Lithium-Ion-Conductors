@@ -1,0 +1,39 @@
+{
+  "LiTraj_paths": 1681,
+  "LiTraj_material_ids": 867,
+  "LiTraj_coordinate_groups": 826,
+  "DFT_internal_minimum": 262,
+  "BVSE122k_paired_substitution_differences": 1681,
+  "current_cathode_paths": 61,
+  "cathode_ions": {
+    "Na": 33,
+    "Li": 28
+  },
+  "cathode_frameworks": 23,
+  "cathode_historical_groups": 10,
+  "cathode_papers": 12,
+  "cathode_strict_components": 4,
+  "experimental_inventory": 906,
+  "experimental_verified_structure_training": 159,
+  "new_verified_atomic_to_microstructure_links": 0,
+  "new_material_mobility_targets": 0,
+  "trained_models": 0,
+  "new_simulations": 0,
+  "notes": "Counts refer to source-qualified registries,not independent cathode training examples; no source counts are summed as one ML population.",
+  "relational_table_counts": {
+    "source_registry": 21,
+    "materials_phases": 2399,
+    "processing_conditions": 7,
+    "record_contexts": 7020,
+    "electrode_samples": 13,
+    "particle_samples": 0,
+    "grain_records": 0,
+    "atomistic_structures": 2105,
+    "migration_paths": 3981,
+    "kinetic_networks": 7,
+    "transport_labels": 8249,
+    "microstructure_features": 49,
+    "imaging_records": 10,
+    "crosswalk_registry": 1747
+  }
+}

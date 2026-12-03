@@ -1,0 +1,8 @@
+quality_class,evidence_requirement,caveat
+Q1_source_verified,"original bytes/checksum,source identity/units/method verified",does not certify phase/specimen linkage or model readiness
+Q2_link_verified,Q1 plus exact source specimen/coordinate/path correspondence as appropriate,never awarded from formula or title similarity
+Q3_target_ready,"Q2 plus target definition,T/SOC/carrier basis,protocol and required uncertainty/context",none of new imaging sources has a complete atomic-to-electrode transport tuple
+P_preprocessing,source accessible but indexing/registration/segmentation needed,rendered images alone cannot replace indexed orientation arrays
+V_verification,source/phase/license/download or protocol unresolved,"retain as lead,do not silently admit"
+S_simulation,geometry or incomplete rates exist but physical target missing,zero labels until independently validated calculation exists
+O_out_of_domain,valid observations for another system/quantity,OBELiX conductivity is not cathode conductivity

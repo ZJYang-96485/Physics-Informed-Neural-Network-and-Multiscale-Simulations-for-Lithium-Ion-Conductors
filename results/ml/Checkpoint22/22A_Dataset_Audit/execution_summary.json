@@ -1,0 +1,47 @@
+{
+  "checkpoint": "22A",
+  "status": "audit_complete_handoff_only",
+  "started_UTC": "2026-12-02T20:37:56.719605+00:00",
+  "completed_UTC": "2026-12-02T21:13:37.237747+00:00",
+  "elapsed_wall_seconds": 2140.518142,
+  "elapsed_wall_minutes": 35.67530236666666,
+  "time_basis": "actual wall time since repository preservation baseline,not a claim of scheduled research hours",
+  "git_HEAD": "f8e71fb3889a1b376f72875d576dffd2fa6ff8f3",
+  "prior_CP21_manifest_files_verified": 433,
+  "all_preservation_baseline_files_unchanged": true,
+  "only_new_checkpoint_untracked": true,
+  "staged_files": 0,
+  "tests": {
+    "tests_run": 23,
+    "failures": 0,
+    "errors": 0,
+    "successful": true,
+    "failed_tests": []
+  },
+  "notebook": {
+    "executed_code_cells": 7,
+    "errors": 0,
+    "seconds": 2.5010733329690993,
+    "interpreter": "/Users/zhy/Downloads/battery_ml_starter/.venv/bin/python"
+  },
+  "source_responses_or_cached_snapshots": 13,
+  "bounded_acquired_source_bytes": 19133266,
+  "full_EBSD_libraries_downloaded": false,
+  "figures_png": 2,
+  "figures_svg": 2,
+  "trained_models": 0,
+  "new_physical_simulations": 0,
+  "new_cross_scale_transport_tuples": 0,
+  "commit_push": false,
+  "remaining_limitations": [
+    "No verified atomic-to-imaged-particle-to-electrode transport tuple",
+    "No numeric3D EBSD orientation array acquired; representative processed2D area2 has rendered images only",
+    "A geometry endpoints404;D direct publisher403 and no actual1200cases acquired",
+    "Large UCL/Wang source arrays not downloaded",
+    "No qualified real-material mobility label or new transport fit"
+  ],
+  "data_provenance_manifest_sha256": "200ce2e1d6570cad22540d532f3e37b4b6a7419a770c078948fe6e619a854209",
+  "manifest_rows": 108,
+  "new_audit_bytes": 39626468,
+  "disk_free_bytes": 21526364160
+}

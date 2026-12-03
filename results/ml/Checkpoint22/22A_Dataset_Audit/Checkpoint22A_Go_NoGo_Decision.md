@@ -1,0 +1,34 @@
+# Checkpoint 22A — Decision and Checkpoint22B handoff
+
+**GO:** a small, evidence-gated multiscale physics framework using existing tools and one pilot at a time. **NO-GO:** end-to-end cathode transport ML, full BVSE pretraining, new neural architectures, automatic atomic/image joins or a synthesis-qualified material ranking. This checkpoint ends here for review.
+
+## Answers to the ten assessment questions
+
+1. **Reliable immediately?** The verified LiTraj1,681-path source-domain energy-range cohort, paired original BVSE inputs, original source references, current61-path exploratory cathode cohort and existing numerical tools can be reused within their stated scope. MP voltage/capacity/stability and NLR reported coating/loading metadata are useful separate evidence. Electrolyte conductivity controls require the existing quality gates; they are not cathode labels.
+2. **Genuine multiscale microstructure?** NLR supplies experimental electrode skeletons with reconstructed CBD; BIL supplies raw experimental EBSD patterns but no acquired numeric3D grain map; UCL offers experimental particle cracking stacks. Fuchs supplies experimentally informed **synthetic** particle/grain geometry if its files are recovered. Wang's EBSD source is promising for cycling-dependent lattice information after file verification.
+3. **Experimental versus generated?** EBSD patterns and CT intensities are observations; segmentations are image-processed products; NLR CBD is computational reconstruction. Fuchs and the reported1,200 LCO cases are generated geometries; the latter transport labels are random-walk simulations. These evidence classes remain separate.
+4. **What can link to current atomistic transport?** Existing1,681 DFT↔paired BVSE paths have verified correspondence. Existing58 cathode/LiTraj leads contain1 host-coordinate candidate but0 verified full vacancy/path matches. None of the new microstructure specimens has an established DFT link.
+5. **Particle effective diffusion?** Geometry sources can supply future domains, but no current source supplies a complete validated combination of solid diffusion tensor,SOC,orientation,GB/crack and surface conditions with a particle-scale target. Particle simulation is conditional on those parameters.
+6. **Electrode transport?** NLR is the practical geometric pilot for pore transport after preprocessing and independent electrolyte/BC specification. D's reported LCO cases are a potential simulated pore-transport comparator after actual file acquisition. Neither is currently a verified solid-particle diffusion or effective experimental electrode-conductivity dataset.
+7. **Missing variables?** Grain lattice orientations/confidence,GB transport,complete rate networks/prefactors,defect concentration,SOC-dependent free energies,thermodynamic factors,solid diffusion anisotropy,electrolyte conductivity/T/saturation,CBD permeability,interfaces,processing pressure and matched uncertainties.
+8. **Best generalization strategy?** Add independent phase-/path-verified cathode frameworks and matched specimens, improve mechanistically necessary inputs, enforce source/structure/specimen grouping and keep simple controls. More correlated paths or patches and a larger architecture do not solve the current gap.
+9. **What physics in22B?** First specify separate atomic charge/tracer/chemical and pore/particle/electrode target contracts. Then perform bounded feasibility and convergence work only after each input gate passes; proposals below are not calculations already executed.
+10. **What models to retain?** Preserve CP21's independent XGBoost pipeline, frozen feature registry, verified BVSE residual input and nested grouped preprocessing/OOF interfaces. Retain GP/RF/median controls. Preserve IonPath-ALIGNN/AIGINN endpoint/virtual-midpoint graph construction, frozen encoder/readouts, occupancy handling where applicable and training-only embedding/PCA interfaces. Negative cathode/transfer results remain essential controls. Existing evidence does not justify full122k backbone training, broad unfreezing or a new architecture.
+
+## Prioritized22B requirements
+
+| Priority | Work package | Required inputs / acceptance gate |
+|---|---|---|
+| P0 | Freeze quantity and scale contracts | Distinct units,carrier basis,T,SOC,phase,BC and evidence class; reuse CP18 ontology/conversion gates |
+| P1 | NLR electrode pore-transport pilot | Start with verified representative geometry; inspect resolution/CBD sensitivity,define saturation/direction/BC and intrinsic pore D or conductivity; compare normalized effective response and RVE/convergence before scaling |
+| P1 | One atomic mobility feasibility audit | Reuse Li2MnSiO4/mp-559240 source mapping and CP18 configuration/KMC tooling; confirm relevant vacancy/SOC phase,missing hops,common-state energies and prefactors before any rate calculation. Do not assume existing profile maxima are converged saddles |
+| P2 | Small grain-orientation preprocessing pilot | Seek indexed BIL data first; if unavailable,index a small raw region with explicit calibration/symmetry/confidence; verify slice registration before3D misorientation/connectivity |
+| P2 | Conditional particle transport specification | Use explicit anisotropic solid tensors and interface/GB assumptions with verified orientation/geometry; distinguish tracer,charge and chemical diffusion; report uncertainty rather than assign unmeasured values |
+| P3 | Recovery/benchmark sources | Request restored Fuchs geometry and exact D LCO parameter/output files/license; selectively acquire UCL/Wang data only after storage and metadata checks |
+| P4 | Validation and cross-scale handoff | Accept a coupled tuple only with actual phase/specimen correspondence; otherwise label scenario synthetic. Reserve independent specimens/source groups before future model selection |
+
+No new simulation is authorized or launched by this report. A feasible senior-design first result is an uncertainty-aware electrode geometry/transport sensitivity study alongside a separately gated atomic mobility pilot; it is not yet a fitted universal multiscale predictor. If rate inputs or orientation cannot be secured,22B should document the blocked interface and keep the feasible scale-specific calculation separate.
+
+## Execution and remaining limits
+
+The scripts were executed locally; exact test outcomes, bytes and elapsed time are recorded in `execution_summary.json`. Source failures are preserved: advertised Fuchs geometry endpoints404 and direct LCO publisher request403. Large3D EBSD, UCL stacks and Wang source files were deliberately not downloaded; licenses/file metadata were checked first. The requirement to obtain a complete cross-scale training population is **not** declared achieved. What is complete is the investigation, verified metadata/representative acquisition, relational audit and readiness handoff. No earlier files were overwritten and no commit or push was made.

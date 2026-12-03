@@ -1,0 +1,28 @@
+test_01_preserve_original_sources_and_prior_checkpoints (__main__.Integrity.test_01_preserve_original_sources_and_prior_checkpoints) ... ok
+test_02_relational_integrity (__main__.Integrity.test_02_relational_integrity) ... ok
+test_03_all_required_tables_exist (__main__.Integrity.test_03_all_required_tables_exist) ... ok
+test_04_no_invented_particles_grains_or_kinetic_targets (__main__.Integrity.test_04_no_invented_particles_grains_or_kinetic_targets) ... ok
+test_05_dataset_membership_not_inflated (__main__.Integrity.test_05_dataset_membership_not_inflated) ... ok
+test_06_exact_original_literature_labels_preserved (__main__.Integrity.test_06_exact_original_literature_labels_preserved) ... ok
+test_07_original_litraj_target_and_directional_values (__main__.Integrity.test_07_original_litraj_target_and_directional_values) ... ok
+test_08_fidelity_and_quantity_are_separate (__main__.Integrity.test_08_fidelity_and_quantity_are_separate) ... ok
+test_09_no_formula_matching_or_label_pooling (__main__.Integrity.test_09_no_formula_matching_or_label_pooling) ... ok
+test_10_schema_rejects_unverified_pair_eligibility (__main__.Integrity.test_10_schema_rejects_unverified_pair_eligibility) ... ok
+test_11_schema_rejects_label_pooling (__main__.Integrity.test_11_schema_rejects_label_pooling) ... ok
+test_12_experimental_no_assumed_exact_temperature (__main__.Integrity.test_12_experimental_no_assumed_exact_temperature) ... ok
+test_13_experimental_missing_protocol_and_uncertainty (__main__.Integrity.test_13_experimental_missing_protocol_and_uncertainty) ... ok
+test_14_units_do_not_change_domain (__main__.Integrity.test_14_units_do_not_change_domain) ... ok
+test_15_all_contexts_have_required_provenance (__main__.Integrity.test_15_all_contexts_have_required_provenance) ... ok
+test_16_coordinate_locators_and_source_hashes (__main__.Integrity.test_16_coordinate_locators_and_source_hashes) ... ok
+test_17_NLR_labels_and_frame_counts (__main__.Integrity.test_17_NLR_labels_and_frame_counts) ... ok
+test_18_NLR_source_fractions_and_family_scope (__main__.Integrity.test_18_NLR_source_fractions_and_family_scope) ... ok
+test_19_BIL_namespace_and_representative (__main__.Integrity.test_19_BIL_namespace_and_representative) ... ok
+test_20_NO_extra_simulations_or_transport_conversions (__main__.Integrity.test_20_NO_extra_simulations_or_transport_conversions) ... ok
+test_21_csv_exports_equal_sql_tables (__main__.Integrity.test_21_csv_exports_equal_sql_tables) ... ok
+test_22_prior_feature_registry_preserved (__main__.Integrity.test_22_prior_feature_registry_preserved) ... ok
+test_23_actual_acquisition_bytes_and_formats (__main__.Integrity.test_23_actual_acquisition_bytes_and_formats) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 1.582s
+
+OK

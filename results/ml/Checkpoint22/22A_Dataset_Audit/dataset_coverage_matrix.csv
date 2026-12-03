@@ -1,0 +1,13 @@
+dataset,local_inventory_count,independence_reference_count,scale,mobile_ion,target,atomic_identity,microstructure,lattice_orientation,processing,temperature,SOC,readiness
+LiTraj_DFT,1681,867.0,atomic,Li,DFT profile range,yes,none,no,no,static barrier; no T,not experimental SOC,ready_source_domain
+Devi619_current61,61,23.0,atomic,Li/Na,literature DFT barrier,endpoints; heterogeneous source protocols,none,no,no,paper-specific,vacancy/composition only,exploratory_only
+OBELiX_training,449,,pellet/bulk,Li,nominal RT conductivity,159 verified structure pairs,not recorded,not recorded,not recorded,nominal RT only,not cathode SOC,control_domain_only
+Caltech_Laskowski,457,,pellet/bulk,Li (verify originals),reported conductivity,not verified,not recorded,not recorded,not recorded,requires source review,not cathode SOC,requires_verification
+CP18_candidates,7,7.0,atomic network,Li,zero qualified transport labels,yes for candidate tooling,none,no,no,not a real transport campaign,one-vacancy/source contexts,simulation_required
+GITT_EIS,2953381,1.0,electrode electrochemistry,Li,raw voltage/current/time; no validated D,no,not linked,no,cell metadata only,25C nominal / measured T columns,mapping requires review,preprocessing_required
+A_NMC811,0,,grain/particle,Li,no transport labels,no exact atomic link,virtual grain geometry advertised,no verified public lattice orientation,not verified,not reported,not reported,source_verification_required
+B_NLR,7,1.0,electrode,Li,geometry only in acquired files,no,2 representative segmented crops,none,calendering and loading only,not in image metadata,not established,preprocessing_then_simulation
+C_BIL,128,,multi-scale imaging catalogue,varies; selected cathodes Li,imaging; no linked transport labels,no atomic correspondence,raw3DEBSD metadata;2D rendered images obtained,indexing required; no numeric orientation map acquired,catalogue context only,record-specific,pristine for scan98,preprocessing_required
+D_LCO1200,0,,synthetic electrode,Li,reported pore effective diffusion/tortuosity,no,1200 reported;0 acquired,none established,"generator parameters reported, files unverified",definition not verified,not solid SOC transport,source_verification_required
+E_UCL4D,0,1.0,particle/electrode imaging,Li,cracking/geometry,no,2 registered-state source stacks listed; not acquired,none established,pristine/charged metadata,not normalized,voltage-to-SOC requires protocol,selective_acquisition_required
+E_EBSDstrain,0,,grain/particle with electrochemistry,Li,strain and electrochemical source data,no,EBSD ZIP listed; not acquired,raw/indexed format not yet verified,cycling states in paper,30C electrochemistry in paper,paper-specific,selective_acquisition_required

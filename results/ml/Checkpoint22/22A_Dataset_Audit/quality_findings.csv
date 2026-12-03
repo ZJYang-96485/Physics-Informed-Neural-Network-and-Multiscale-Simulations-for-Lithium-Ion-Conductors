@@ -1,0 +1,15 @@
+topic,count_or_value,evidence,handling
+LiTraj IDs,41,excess literal IDs relative to coordinate blocking groups,group all equivalent parents; not a count of 41 independently proven duplicate phases
+LiTraj target semantics,262,internal minimum below both endpoints in archived profiles,preserve range labels; use independently justified directional rates for KMC
+BVSE source inputs,14525,"all source frames verified on known parents,none complete optimized paths",reuse source representation only; do not invent optimized trajectory labels
+BVSE scalar substitution,1681,paired preconditioner differs from separate BVSE122k em at1e-8 eV,retain separate source/protocol fields
+Cathode independence,4,strict dependency components for61paths,adding paths to same component does not add independent chemistries
+Experimental protocol missing,906,0 normalized rows record measurement method or uncertainty,review original papers; missing uncertainty is not zero uncertainty
+Repeated nominal OBELiX phases,45,45 formula/spacegroup nominal groups;16 exceed1dex and6 exceed2dex,"possible protocol/processing/phase differences,not automatically inconsistent measurements"
+Partial occupancy structure rows,126,126 structured-training rows flagged partial occupancy in prior audit,reuse occupancy-aware handling; no rounding into ordered atomic phases
+NLR resolution,398,nm isotropic physical voxel spacing; TIFF72dpi is display metadata,do not calibrate using DPI or claim subvoxel CBD directly observed
+NLR sample independence,4,"four loading-designation families;7conditions,onechemistry",cal/uncal partners and variants grouped conservatively
+BIL namespace,14,gallery scan14=3D EDS;Zenodo dataset14=EBSD slice14 in scan98,"use source namespace and sampleID,not ambiguous integers"
+BIL processed representative,6,"area2 archive lists six rendered image files,no numeric Euler/quaternion maps",not ready for quantitative lattice orientation/misorientation
+Full cross-scale samples,0,no exact atomic-to-imaged-particle-to-electrode transport tuple verified,keep phase assertions source-qualified; plan explicit bridge experiments/simulations
+Historical empty file,1,CP20B/XGBoost/format_history_v1/fit_warnings.csv is empty,"parse-error entry is an empty warning log,not corrupted scientific data"

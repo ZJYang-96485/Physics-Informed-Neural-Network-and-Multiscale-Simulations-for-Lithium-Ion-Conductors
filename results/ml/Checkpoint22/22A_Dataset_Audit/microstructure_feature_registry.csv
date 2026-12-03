@@ -1,0 +1,23 @@
+feature,scale,units,reuse_class,required_inputs,source_coverage,limitation
+grain_size_distribution,grain,um,requires image processing,grain-resolved segmentation and physical calibration,"A or C; A actual files unavailable, C indexing needed",segmentation and resolution dependence
+grain_aspect_ratio,grain,1,requires image processing,grain labels,A virtual geometry or indexed C,shape-axis orientation is not a lattice axis
+crystallographic_orientation,grain,quaternion or Euler radians,available in source data but not yet extracted,"indexed EBSD with phase, symmetry, detector/scan/reference convention",C raw patterns; E_EBSDstrain format verification needed,IPF colour images do not supply a unique numeric orientation
+GB_misorientation,grain,rad,requires image processing,indexed neighboring grains and crystal symmetry,C after indexing/registration,crystal symmetry and reference frame essential
+GB_area_connectivity,grain,um2;1,requires image processing,registered 3D grain segmentation,C3D or A morphology (no lattice misorientation),2D boundaries are not 3D areas
+GB_mobility,grain,m2/s,requires additional simulation,chemistry/SOC/GB character and validated GB transport mechanism,none presently verified,bulk hop barriers do not determine GB mobility
+particle_size_shape,particle,um;1,requires image processing,calibrated particle segmentation,B representative CT; E_UCL4D; A if restored,CBD/pores and subvoxel grains unresolved
+radial_morphological_orientation,particle,rad,requires image processing,grain shape axes relative to particle center,A after acquisition,not crystallographic texture
+internal_crack_fraction,particle,1,requires image processing,registered pristine/charged scans and segmentation,E_UCL4D metadata verified,changes below voxel resolution censored; distinguish preparation artifacts
+phase_distribution_SOC,particle,1; SOC,unavailable or unsupported,co-registered chemically indexed images at known SOC,potential BIL diffraction modalities; not verified for selected volumes,absorption-CT contrast is not phase/SOC identification
+coating_thickness,electrode,um,existing and reusable,NLR source materials table,B seven conditions,sample coating thickness differs from downloaded crop depth
+active_areal_loading,electrode,mg/cm2,existing and reusable,NLR source materials table,B seven conditions,loading is not transport coefficient
+recipe_porosity_AM_CBD,electrode,1,existing and reusable,NLR source recipe and thickness,B seven conditions,"recipe-derived, not independently imaged three-phase fraction"
+image_porosity,electrode,1,requires image processing,segmented crop with true pore/CBD distinction,B simulated 3-phase variant,binary label0 includes CBD; reconstructed-CBD uncertainty retained
+pore_size_connectivity_bottleneck,electrode,um;1,requires image processing,3D pore segmentation and boundary definition,B representative 3-phase crop,398nm voxel limits; synthetic CBD model changes pathways
+CBD_distribution,electrode,1,existing but requiring correction,source reconstruction parameter omega and ROI,B numerical CBD variants,correct interpretation from directly observed to computational reconstruction
+calendering,electrode,boolean,existing and reusable,NLR source designation,B seven conditions / four loading families,pressure/speed/temperature absent; not seven independent chemistries
+pore_tortuosity_factor,electrode,1,requires additional simulation,pore-phase boundary conditions and intrinsic D convention,B; D after acquisition,not streamline path-length ratio; do not assume Bruggeman identity
+pore_effective_diffusivity,electrode,m2/s,requires additional simulation,"registered pore geometry, intrinsic pore D,T,BC",B; D reported but no cases obtained,pore random walkers do not measure solid-particle Li diffusion
+particle_effective_diffusivity_tensor,particle,m2/s,requires additional simulation,"solid D tensor,SOC,orientation,GB/cracks,surface BC",no fully parameterized current source,geometry-only orientation averaging is insufficient
+electrode_effective_ionic_conductivity,electrode,S/m,requires additional simulation,"electrolyte conductivity,T,saturation,CBD permeability/interface model",B geometry with independent electrolyte metadata required,not direct cathode bulk conductivity
+solid_state_composite_contacts,electrode,um2;1,unavailable or unsupported,"AM/SSE/contact segmentation,chemistry,stack pressure",none verified in selected sources,liquid pore libraries cannot be relabeled as solid electrolyte composites
