@@ -1,0 +1,43 @@
+{
+  "reviewed_UTC": "2026-12-03T07:38:22.348094+00:00",
+  "scope": "Primary-source browser review supplement to file retrieval receipts;not an exhaustive browser-request counter",
+  "records": [
+    {
+      "URL": "https://doi.org/10.1002/anie.200701144",
+      "status": "primary landing page and graphical abstract reviewed",
+      "paraphrase": "LLZO is reported as a solid electrolyte with cubic garnet context;no cathode role established."
+    },
+    {
+      "URL": "https://www.sciencedirect.com/science/article/pii/0022459684901464",
+      "status": "primary abstract available through search result;direct DOI open failed",
+      "paraphrase": "Li3.3Mo6S8 neutron structure has Li disorder over inner/outer site rings;ordered FP vacancy realization not linked."
+    },
+    {
+      "URL": "https://www.sciencedirect.com/science/article/abs/pii/S1385894725080234",
+      "status": "primary search abstract reviewed;direct open failed",
+      "paraphrase": "2025 Li2VSiO5 paper identifies an intercalation/conversion anode;exact source phase not verified. Separate symmetric-cell cathode-use lead was not independently recovered from accessible abstract."
+    },
+    {
+      "URL": "https://doi.org/10.1039/C6CP01581F",
+      "status": "inherited CP22E literature lead;direct original primary retrieval403;author-manuscript403;HAL catalog retrieved",
+      "paraphrase": "Family electrode evidence is provisional for two source ICSDs;HAL provides no manuscript file."
+    },
+    {
+      "URL": "https://www.osti.gov/servlets/purl/1265668",
+      "status": "original author manuscript retrieved and read;PDF page3/Table1 rendered and inspected",
+      "paraphrase": "Alpha-I LiVOPO4 parent metric and rechargeable cycling established;complete ordered source parent coordinates not recovered;Table2 concerns Li2 compound."
+    },
+    {
+      "URL": "https://doi.org/10.1107/S1600536812035040",
+      "status": "existing CP18 experimental reconstruction/basis audit reused;new original CIF request403 and COD lookup timeout",
+      "paraphrase": "Pmn21 experimental parent is a16-atom basis,distinct from32-atom MP source basis;no new exact defect/SOC evidence."
+    }
+  ],
+  "short_original_excerpt": {
+    "URL": "https://ndownloader.figshare.com/files/68156152",
+    "JSON_pointer": "/dft_calculation_metadata/metadata_source",
+    "excerpt": "the legacy exported results did not contain embedded calculation metadata.",
+    "scope": "source-wide metadata statement;not record-specific DFT input"
+  },
+  "uncompleted": "No accessible original per-run reference archive or exact candidate CIF recovered;do not infer public nonexistence from access errors."
+}

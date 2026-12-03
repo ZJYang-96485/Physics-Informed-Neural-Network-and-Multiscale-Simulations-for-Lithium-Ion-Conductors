@@ -1,0 +1,18 @@
+workstream,stage_or_population,missing_input,current_evidence,next_resolution
+pilot,F01,Exact defect/SOC phase stability,Parent synthesis does not demonstrate Li1.9375 phase under intended electrochemical conditions,phase/thermodynamic review
+pilot,F02,Licensed PAW identity/version;VASP release;XC/+U;cutoff;k mesh;SCF accuracy,Unspecified;no run-ready INCAR or inferred numerical U,protocol benchmark
+pilot,F02,Pmn21 magnetic/occupation/polaron branch,P21/n MAGNDATA1.78 must not be transferred to this polymorph,four existing seeds plus localization/state review
+pilot,F03,Charge compensation and NELECT,Neutral Li removal gives a formal oxidation hole;PAW valence and actual localization must be established,electron accounting and charge/spin diagnostics
+pilot,F04,Independent stable endpoint basins,Archived endpoint Cartesian forces0.0756-0.0971 eV/Angstrom exceed proposed0.005,independent relaxations and stable-mode checks
+pilot,F05,Converged directional saddle and NEB protocol,Sampled maximum not verified TS;optimizer/spring/tangent/climbing history needed,future NEB after endpoint approval
+pilot,F07,Compatible IS/FS/TS full spectra,No accepted spectra;endpoint-spectrum reuse unapproved,two-size finite differences and numerical mode audit
+pilot,F09,Missing mechanisms and globally coherent rates,Four geometric orbits missing;exact reference winding rank0;no accepted rates,complete state/path network and finite-cell/truncation checks
+external,all93,Original record-linked input/edge/convergence bundle,Source-wide metadata recovered;original run files not linked,unsent author-request draft
+external,all11,Training-parent independence,Approximate relationships10;unresolved1;none cleared,source parent/cell/defect/path evidence
+cathode,eight leads,"Exact experimental CIF,ordered source and role/SOC mapping",No exact source-phase cathode match,targeted accessible CIF/original ICSD citation
+microstructure,linkage,exact phase/composition,Unmatched FP-DeErr/Li2MnSiO4 versus NLR NMC532 or NMC811;RVE qualification remains separate,matched specimen/phase dataset and accepted atomic transport
+microstructure,linkage,specimen-level particle geometry,Unmatched FP-DeErr/Li2MnSiO4 versus NLR NMC532 or NMC811;RVE qualification remains separate,matched specimen/phase dataset and accepted atomic transport
+microstructure,linkage,crystallographic orientation,Unmatched FP-DeErr/Li2MnSiO4 versus NLR NMC532 or NMC811;RVE qualification remains separate,matched specimen/phase dataset and accepted atomic transport
+microstructure,linkage,grain boundary properties,Unmatched FP-DeErr/Li2MnSiO4 versus NLR NMC532 or NMC811;RVE qualification remains separate,matched specimen/phase dataset and accepted atomic transport
+microstructure,linkage,matched SOC and temperature,Unmatched FP-DeErr/Li2MnSiO4 versus NLR NMC532 or NMC811;RVE qualification remains separate,matched specimen/phase dataset and accepted atomic transport
+microstructure,linkage,matched atomic and particle transport quantities,Unmatched FP-DeErr/Li2MnSiO4 versus NLR NMC532 or NMC811;RVE qualification remains separate,matched specimen/phase dataset and accepted atomic transport

@@ -1,0 +1,128 @@
+{
+  "finished_UTC": "2026-12-03T07:41:10.107160+00:00",
+  "test_count": 24,
+  "passed": 24,
+  "failed": 0,
+  "tests": [
+    {
+      "test": "exact93 population retained",
+      "passed": true,
+      "detail": "No additions/deletions or ID reassignment"
+    },
+    {
+      "test": "no admission inferred",
+      "passed": true,
+      "detail": "All93 partial and pending clarification"
+    },
+    {
+      "test": "complete record evidence registry",
+      "passed": true,
+      "detail": "30 auditable fields per record"
+    },
+    {
+      "test": "source-wide scope kept distinct",
+      "passed": true,
+      "detail": "No published method relabeled record-specific"
+    },
+    {
+      "test": "93 source edges independently recomputed",
+      "passed": true,
+      "detail": "Certified triclinic MIC agrees with preserved source-only vectors;651 final image identities/energies/force arrays verified"
+    },
+    {
+      "test": "documented106 materials reproduced",
+      "passed": true,
+      "detail": "Four independent source/DFT endpoint variants"
+    },
+    {
+      "test": "nominal-species scope reconciled",
+      "passed": true,
+      "detail": "Distinct from prior17 fractional discrepancies"
+    },
+    {
+      "test": "all15 flagged pairs and11 paths retained",
+      "passed": true,
+      "detail": "No silent screening deletion"
+    },
+    {
+      "test": "approximate matches not certified exact",
+      "passed": true,
+      "detail": "10 approximate/1 unresolved;all remain excluded"
+    },
+    {
+      "test": "mapped periodic edge integer closure",
+      "passed": true,
+      "detail": "Diagnostic mapping only;not an exact-path label"
+    },
+    {
+      "test": "complete training group exclusion plan",
+      "passed": true,
+      "detail": "No executed purge/refit;aliases retained"
+    },
+    {
+      "test": "phase evidence cannot promote family matches",
+      "passed": true,
+      "detail": "Eight ICSD leads/nine paths;0 source-exact cathodes"
+    },
+    {
+      "test": "frozen conditional route unexecuted",
+      "passed": true,
+      "detail": "Separate from preserved strict policy"
+    },
+    {
+      "test": "pilot reuses existing queue",
+      "passed": true,
+      "detail": "Nine-stage specification,not a new transport implementation"
+    },
+    {
+      "test": "no unapproved endpoint-spectrum reuse",
+      "passed": true,
+      "detail": "Exact arithmetic,not force calculations or hours"
+    },
+    {
+      "test": "physical target remains absent",
+      "passed": true,
+      "detail": "No conductivity or mobility label fabricated"
+    },
+    {
+      "test": "microstructure separated",
+      "passed": true,
+      "detail": "No FP/NLR/NMC811 artificial join"
+    },
+    {
+      "test": "six pinned upstream files byte verified",
+      "passed": true,
+      "detail": "Original upstream generation notebooks inspected,never executed"
+    },
+    {
+      "test": "retrieval hashes and redirect redaction",
+      "passed": true,
+      "detail": "30 scripted attempts;retained success hashes verified"
+    },
+    {
+      "test": "bounded prefix,no duplicate archive",
+      "passed": true,
+      "detail": "No remote structures/energies imported from current deposit"
+    },
+    {
+      "test": "analysis code imports no estimators",
+      "passed": true,
+      "detail": "Read-only structure/evidence math and review execution only"
+    },
+    {
+      "test": "executed review notebook",
+      "passed": true,
+      "detail": "7 executed review code cells"
+    },
+    {
+      "test": "report local links resolve",
+      "passed": true,
+      "detail": "Eight report links checked"
+    },
+    {
+      "test": "prior files and HEAD preserved",
+      "passed": true,
+      "detail": "43120 protected files;no changes outside22F"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "documented_materials": 106,
+  "local_reproduction": [
+    {
+      "variant": "unrelaxed_initial",
+      "source_entries": 109,
+      "matched_material_groups": 106,
+      "source_coordinate_version": "preserved repository archive",
+      "volume_scaling_enabled": true
+    },
+    {
+      "variant": "unrelaxed_final",
+      "source_entries": 109,
+      "matched_material_groups": 106,
+      "source_coordinate_version": "preserved repository archive",
+      "volume_scaling_enabled": true
+    },
+    {
+      "variant": "DFT_initial",
+      "source_entries": 109,
+      "matched_material_groups": 106,
+      "source_coordinate_version": "preserved repository archive",
+      "volume_scaling_enabled": true
+    },
+    {
+      "variant": "DFT_final",
+      "source_entries": 109,
+      "matched_material_groups": 106,
+      "source_coordinate_version": "preserved repository archive",
+      "volume_scaling_enabled": true
+    }
+  ],
+  "documented_nominal_species_mismatch_paths": 9,
+  "documented_nominal_species_mismatch_ICSDs": 5,
+  "local_nominal_species_mismatch_paths": 9,
+  "local_nominal_species_mismatch_ICSDs": 5,
+  "CP22E_fractional_mismatch_materials": 17,
+  "interpretation": "CP22E17 normalized-composition differences and author9 absent-species paths use different definitions;neither source label is overwritten",
+  "current_deposit_archive_downloaded": false
+}

@@ -1,0 +1,42 @@
+{
+  "policy_id": "CP22F_conditional_v1",
+  "frozen_UTC": "2026-12-03T07:21:55.524293+00:00",
+  "execution_authorized": false,
+  "predictions_executed": 0,
+  "population": "93 recovery candidates, not an admitted population; full154 retained",
+  "target": "sampled DFT profile range max(E)-min(E), eV; endpoint-referenced barriers reported separately",
+  "mandatory_gates": [
+    "Immutable source hashes, record IDs, ordered species, lattice, source endpoint pair and mobile-ion identity",
+    "Exact endpoint/path correspondence to the published DFT reference, including explicit periodic edge and atom mapping; archive or independently certified pre-target edge plus separately documented orientation/target compatibility",
+    "Pretarget features only from supplied unrelaxed inputs, with full feature-generation provenance; no relaxed target/TS/forces/energies in predictors",
+    "Independent parent/path overlap adjudication, conservative exclusion of all11 unresolved flagged FP paths, and whole LiTraj structure-group blocking for any eventual overlap-removal protocol",
+    "No unreviewed inference of original pristine parent, site occupancy, alternate route or winding from target trajectory",
+    "Frozen model states; GP/RF only if pre-existing saved states exist (currently absent); no refit exception authorized here",
+    "Before execution: reviewer-approved candidate-level gate registry with reasons; no selective removal based on model error or source barrier",
+    "Retain internal-minimum profiles and report target semantics; report group-balanced metrics, domain coverage and all exclusions without tuning on external labels"
+  ],
+  "tolerable_only_if_mandatory_gates_pass": [
+    "Missing original INCAR/KPOINTS/POTCAR identifiers",
+    "Missing run-specific U/MAGMOM or convergence histories, with published methodology and uncertainty disclosed"
+  ],
+  "unacceptable": [
+    "Ambiguous periodic edge or source-target path",
+    "Unresolved training-parent overlap",
+    "Post-target predictive features",
+    "Merged UMA and DFT labels",
+    "Invented protocol metadata"
+  ],
+  "label": "Published-source, cross-protocol DFT stress test",
+  "prohibited_claims": [
+    "strict external validation",
+    "experimental validation",
+    "same-protocol model accuracy",
+    "cathode-design qualification"
+  ],
+  "current_admitted_records": 0,
+  "current_unresolved_gates": "Original parent/edge/path-choice provenance and cross-population independence not fully certified. MIC consistency alone does not close these gates.",
+  "future_route_defensible_in_principle": true,
+  "current_execution_GO": false,
+  "strict_external_admitted": 0,
+  "exact_BVSE_pairs": 0
+}

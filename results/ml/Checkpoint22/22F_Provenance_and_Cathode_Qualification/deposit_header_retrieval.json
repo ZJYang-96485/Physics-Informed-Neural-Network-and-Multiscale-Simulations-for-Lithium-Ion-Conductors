@@ -1,0 +1,24 @@
+{
+  "requested_URL": "https://ndownloader.figshare.com/files/68156152",
+  "attempted_UTC": "2026-12-03T07:12:40.723533+00:00",
+  "requested_range": "bytes=0-16383",
+  "maximum_compressed_bytes_read": 16384,
+  "full_archive_downloaded": false,
+  "remote_structures_or_targets_imported": false,
+  "HTTP_status": 206,
+  "Content_Range": "bytes 0-16383/10238726",
+  "compressed_bytes_read": 16384,
+  "compressed_prefix_sha256": "5a7c8027097a90dfbeb916a04af6f584b9836297c2bec39a678c001de851dc16",
+  "resolved_URL_without_temporary_query": "https://44c1cec316ec56bca76dfd65d2882b20.r2.cloudflarestorage.com/figshare-com-storage/68156152/ion_migration_neb_reference.json.gz",
+  "status": "root metadata recovered",
+  "leading_root_keys": [
+    "common_pathway_keys",
+    "component",
+    "dataset_name",
+    "dataset_scope",
+    "dft_calculation_metadata",
+    "excluded_pathways"
+  ],
+  "full_deposit_SHA256_verified": false,
+  "local_output": "sources/Figshare_v2_recovered_root_metadata.json"
+}

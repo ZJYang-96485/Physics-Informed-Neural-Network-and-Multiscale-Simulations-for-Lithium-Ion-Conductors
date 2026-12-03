@@ -1,0 +1,32 @@
+{
+  "started_UTC": "2026-12-03T06:51:48.301117+00:00",
+  "finished_UTC": "2026-12-03T07:41:10.648533+00:00",
+  "elapsed_seconds": 2962.347416,
+  "elapsed_scope": "actual wall-clock preparation/retrieval/review time,not compute allocation",
+  "git_HEAD": "356758cc4a7aac15276d03e892f4352aa24e4234",
+  "checkpoint": "22F",
+  "scripted_HTTP_attempts": 30,
+  "retrieval_attempt_registry": "execution_attempts.json",
+  "notebook_executed": true,
+  "verification_test_count": 24,
+  "verification_passed": 24,
+  "fully_recovered93": 0,
+  "strict_external_admitted": 0,
+  "conditional_external_admitted": 0,
+  "exact_cathode_phases": 0,
+  "model_trainings": 0,
+  "model_refits": 0,
+  "predictions": 0,
+  "physical_simulation_jobs": 0,
+  "contacts_sent": 0,
+  "commits": 0,
+  "pushes": 0,
+  "incomplete": [
+    "Original93 parent/edge/reference-run inputs and convergence histories not recovered",
+    "All11 possible overlaps lack exact identity/independence clearance",
+    "Eight literature leads lack exact source-phase/defect/SOC cathode correspondence",
+    "Li2MnSiO4 electronic states,independent stable endpoints,verified saddle/spectra/rates absent",
+    "No matched atomic-to-microstructure specimen or qualified RVE"
+  ],
+  "next_action": "Stop for review;unsent author draft and staged physical-input specification available"
+}

@@ -1,0 +1,171 @@
+{
+  "scripted_HTTP_attempts": 30,
+  "unique_scripted_URLs": 20,
+  "scripted_HTTP_successes": 7,
+  "initial_environment_DNS_failures": 10,
+  "retry_policy": "one retry only for initial sandbox DNS failures after approved public-network access;genuine HTTP/timeouts not retried",
+  "failed_scripted_requests": [
+    {
+      "kind": "figshare_metadata",
+      "URL": "https://api.figshare.com/v2/articles/33332610",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "kind": "arxiv_supplement_inventory",
+      "URL": "https://arxiv.org/src/2609.05714v3",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "kind": "Li6CuB4O10_primary",
+      "URL": "https://pubs.rsc.org/en/content/articlehtml/2016/cp/c6cp01581f",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "kind": "Li6CuB4O10_SI",
+      "URL": "https://www.rsc.org/suppdata/c6/cp/c6cp01581f/c6cp01581f1.pdf",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "kind": "LiVOPO4_SI",
+      "URL": "https://pubs.acs.org/doi/suppl/10.1021/acs.chemmater.5b02609/suppl_file/cm5b02609_si_001.pdf",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "kind": "Li6CuB4O10_crystallography_SI",
+      "URL": "https://pubs.acs.org/doi/suppl/10.1021/ic4015724/suppl_file/ic4015724_si_001.pdf",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "kind": "Li6VCl8_thermal_battery",
+      "URL": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/16485/Irvine_2018_JES_TransitionMetals_CCBY_VoR.pdf?sequence=1",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "kind": "Li2VSiO5_SI",
+      "URL": "https://pubs.acs.org/doi/suppl/10.1021/acs.chemmater.3c00395/suppl_file/cm3c00395_si_001.pdf",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "kind": "LiTiPO5_framework_paper",
+      "URL": "https://ceder.berkeley.edu/publications/2022_kyujung_NatureMaterials_cornersharng_conductors.pdf",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "kind": "Li2MnSiO4_experimental_CIF",
+      "URL": "https://journals.iucr.org/e/issues/2012/09/00/wm2658/wm2658sup1.cif",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "kind": "arxiv_supplement_inventory",
+      "URL": "https://arxiv.org/src/2609.05714v3",
+      "error_type": "ReadError",
+      "error": "file could not be opened successfully:\n- method gz: ReadError('not a gzip file')\n- method bz2: ReadError('not a bzip2 file')\n- method xz: ReadError('not an lzma file')\n- method tar: ReadError('invalid header')"
+    },
+    {
+      "kind": "Li6CuB4O10_primary",
+      "URL": "https://pubs.rsc.org/en/content/articlehtml/2016/cp/c6cp01581f",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "Li6CuB4O10_SI",
+      "URL": "https://www.rsc.org/suppdata/c6/cp/c6cp01581f/c6cp01581f1.pdf",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "kind": "LiVOPO4_SI",
+      "URL": "https://pubs.acs.org/doi/suppl/10.1021/acs.chemmater.5b02609/suppl_file/cm5b02609_si_001.pdf",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "Li6CuB4O10_crystallography_SI",
+      "URL": "https://pubs.acs.org/doi/suppl/10.1021/ic4015724/suppl_file/ic4015724_si_001.pdf",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "Li2VSiO5_SI",
+      "URL": "https://pubs.acs.org/doi/suppl/10.1021/acs.chemmater.3c00395/suppl_file/cm3c00395_si_001.pdf",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "Li2MnSiO4_experimental_CIF",
+      "URL": "https://journals.iucr.org/e/issues/2012/09/00/wm2658/wm2658sup1.cif",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "RSC_author_manuscript",
+      "URL": "https://pubs.rsc.org/en/content/getauthorversionpdf/C6CP01581F",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "COD_CuBorates2013",
+      "URL": "https://www.crystallography.net/cod/result?doi=10.1021%2Fic4015724&format=json",
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "kind": "COD_CuBorate2006",
+      "URL": "https://www.crystallography.net/cod/result?doi=10.1021%2Fja0633114&format=json",
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "kind": "COD_LiVOPO4_2015",
+      "URL": "https://www.crystallography.net/cod/result?doi=10.1021%2Facs.chemmater.5b02609&format=json",
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "kind": "COD_Li2VSiO5_2023",
+      "URL": "https://www.crystallography.net/cod/result?doi=10.1021%2Facs.chemmater.3c00395&format=json",
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "kind": "COD_Sato2012",
+      "URL": "https://www.crystallography.net/cod/result?doi=10.1107%2FS1600536812035040&format=json",
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    }
+  ],
+  "pinned_GitHub_file_requests": 6,
+  "GitHub_tree_branch_release_requests": 3,
+  "bounded_deposit_prefix_requests": 1,
+  "bounded_compressed_bytes": 16384,
+  "count_scope": "Exact scripted/tool retrieval accounting;additional browser primary-page/search reviews are recorded separately in source_review_notes.json,not falsely counted as HTTP file transfers",
+  "notebook_execution": {
+    "started_UTC": "2026-12-03T07:40:31.374283+00:00",
+    "finished_UTC": "2026-12-03T07:40:32.309496+00:00",
+    "executed": true,
+    "code_cells": 7,
+    "errors": 0,
+    "transport": "IPC",
+    "scope": "read-only review tables/figures;no physical or model execution"
+  },
+  "PDF_parsing_note": "Poppler font-weight warnings on Jun2022;extracted title/DOI checked;LiVOPO4 Table1 rendered and inspected",
+  "upstream_byte_note": "Two notebooks had connector-added final newline;removed it and verified original Git blob SHA1 for all six files",
+  "operations_not_performed": [
+    "model training/refit",
+    "external predictions",
+    "DFT/NEB/phonon",
+    "MD/KMC",
+    "author contact",
+    "git commit/push"
+  ]
+}
