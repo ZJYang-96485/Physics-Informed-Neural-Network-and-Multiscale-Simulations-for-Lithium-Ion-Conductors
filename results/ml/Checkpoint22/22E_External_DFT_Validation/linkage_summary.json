@@ -1,0 +1,23 @@
+{
+  "exact_LiTraj_parent_groups": [],
+  "LiTraj_paths_to_purge_if_external_validation_qualified": 0,
+  "exact_parent_overlap_FP_paths": 0,
+  "unresolved_LiTraj_FP_paths": 11,
+  "endpoint_union_groups": 109,
+  "conservative_parent_blocking_groups": 106,
+  "source_ICSD_identifiers": 109,
+  "original619_reconstructable_endpoint_union_parents": 468,
+  "crosswalk_rows": 396,
+  "seconds": 158.98949745902792,
+  "exact_BVSE_external_pairs": 0,
+  "matching_tolerances": {
+    "tight_ltol": 1e-05,
+    "tight_stol": 1e-05,
+    "tight_angle_deg": 0.001,
+    "blocking_ltol": 0.05,
+    "blocking_stol": 0.05,
+    "blocking_angle_deg": 2,
+    "scale": false,
+    "attempt_supercell": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "compressed_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+  "uncompressed_sha256": "f673135dd05b42371f23de1f89e3cd14729605c5ddd2f3672376785d8c88b4bf",
+  "published_checksum_verified": true,
+  "active_paths": 154,
+  "materials_by_source_ICSD": 109,
+  "complete_images": 1078,
+  "ions": {
+    "Li": 109,
+    "Na": 45
+  },
+  "excluded_records": {
+    "113548|10": {
+      "active_benchmark": false,
+      "additional_dft_energy_and_forces_found": false,
+      "additional_structure_found": true,
+      "observed_complete_dft_images": 6,
+      "provenance_status": "unresolved",
+      "reason": "irrecoverable DFT-NEB image-count protocol mismatch",
+      "required_dft_images": 7
+    }
+  },
+  "original_metadata": {
+    "note": "Preserved as-is from the legacy DFT-NEB source; no additional DFT calculation metadata was present in the source to carry forward."
+  },
+  "seconds": 4.423065708018839,
+  "new_dataset_downloads": 0
+}

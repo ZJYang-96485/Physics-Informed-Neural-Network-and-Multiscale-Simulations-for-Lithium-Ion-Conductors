@@ -1,0 +1,19 @@
+branch,parameter,value,paper_section,evidence_scope,reference,per_record_parameter_verified
+DFT,code,VASP,4.3,source-wide; version and per-run files unavailable,https://arxiv.org/pdf/2609.05714v3,False
+DFT,XC,PBE with PAW; MP-style U where applicable,4.3,"individual U, POTCAR hashes, magnetic initialization unavailable",https://arxiv.org/pdf/2609.05714v3,False
+DFT,energy_cutoff_eV,520,4.3,source-wide,https://arxiv.org/pdf/2609.05714v3,False
+DFT,spin_polarization,enabled,4.3,cross-protocol difference from nonspin LiTraj,https://arxiv.org/pdf/2609.05714v3,False
+DFT,Gaussian_smearing_width_eV,0.05,4.3,source-wide,https://arxiv.org/pdf/2609.05714v3,False
+DFT,kpoint_convention,Gamma-centered pymatgen meshes,4.3,actual meshes/density unavailable,https://arxiv.org/pdf/2609.05714v3,False
+DFT_endpoints,fixed_cell_shape_and_volume,true,4.4,source-wide; individual relaxation histories absent,https://arxiv.org/pdf/2609.05714v3,False
+DFT_endpoints,electronic_convergence_eV,1e-6,4.4,source-wide,https://arxiv.org/pdf/2609.05714v3,False
+DFT_endpoints,ionic_energy_convergence_eV,1e-4,4.4,energy criterion; not 0.002eV/A force criterion,https://arxiv.org/pdf/2609.05714v3,False
+DFT_endpoints,max_ionic_steps,1000,4.4,completion is not per-record convergence proof,https://arxiv.org/pdf/2609.05714v3,False
+DFT_NEB,images_including_endpoints,7,4.4,also verified recordwise for all154,https://arxiv.org/pdf/2609.05714v3,True
+DFT_NEB,force_criterion_eV_A,0.05,4.4,independently stated for DFT here; not copied from FP workflow,https://arxiv.org/pdf/2609.05714v3,False
+DFT_NEB,max_steps,1000,4.4,per-record iteration histories missing,https://arxiv.org/pdf/2609.05714v3,False
+DFT_NEB,optimizer_spring_tangent_climbing_status,unavailable,4.4,do not fill using FP protocol,https://arxiv.org/pdf/2609.05714v3,False
+FP_endpoints,force_criterion_eV_A,0.002,4.7,FP-only endpoint threshold,https://arxiv.org/pdf/2609.05714v3,False
+FP_endpoints,max_steps,500,4.7,FP workflow only,https://arxiv.org/pdf/2609.05714v3,False
+FP_NEB,force_criterion_eV_A,0.05,4.7,separate FP protocol,https://arxiv.org/pdf/2609.05714v3,False
+FP_NEB,max_steps,1000,4.7,separate FP protocol,https://arxiv.org/pdf/2609.05714v3,False

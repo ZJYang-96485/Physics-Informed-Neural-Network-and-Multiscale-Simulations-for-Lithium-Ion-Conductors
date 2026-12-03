@@ -1,0 +1,43 @@
+{
+  "paths": 154,
+  "Li": 109,
+  "Na": 45,
+  "source_ICSD_identifiers": 109,
+  "strict_parent_coordinate_groups": 109,
+  "conservative_parent_blocking_groups": 106,
+  "documented_material_count": 106,
+  "admission_counts": {
+    "conditional on missing metadata": 146,
+    "quarantined: ambiguous periodic edge": 6,
+    "quarantined: unresolved orientation": 2
+  },
+  "strict_external_Li_paths": 0,
+  "exact_BVSE_pairs": 0,
+  "conditional_Li_scalar_paths": 104,
+  "verified_cathode_phases": 0,
+  "role_leads_reviewed": 8,
+  "Li_paths_passing_limited_source_input_overlap_screen": 93,
+  "phase_bibliographies_missing": 101,
+  "retrospective_queue": 25,
+  "prospective_geometric_queue": 33,
+  "mobility_steps": 14,
+  "candidate": "mp-559240",
+  "accepted_physical_rates": 0,
+  "new_model_fits": 0,
+  "predictions_executed": 0,
+  "incomplete_tasks": [
+    "strict external generalization metrics cannot be established",
+    "per-material original phase bibliography/experimental linkage unresolved",
+    "original DFT winding and per-run convergence provenance missing",
+    "GP/RF fitted-state export unavailable under current refit restriction"
+  ],
+  "decisions": {
+    "target_reconstruction": "GO",
+    "conditional_features": "GO with provenance limits",
+    "external_validation": "NO-GO",
+    "TaskC_external": "NO-GO",
+    "verified_cathode_merge": "NO-GO",
+    "physical_mobility": "NO-GO",
+    "microstructure_linkage": "NO-GO"
+  }
+}

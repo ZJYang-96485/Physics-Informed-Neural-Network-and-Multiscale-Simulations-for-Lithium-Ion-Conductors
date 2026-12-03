@@ -1,0 +1,94 @@
+{
+  "status": "bounded audit completed;strict external evaluation and physical target qualification remain NO-GO",
+  "started_UTC": "2026-12-03T05:25:49.479072+00:00",
+  "completed_UTC": "2026-12-03T06:34:17.462467+00:00",
+  "started_local": "2026-12-02T23:25:49.479072-06:00",
+  "completed_local": "2026-12-03T00:34:17.462467-06:00",
+  "measured_wall_elapsed_seconds": 4107.983395,
+  "timing_scope": "from fresh preservation-baseline completion to final verification;includes analysis and blocked notebook attempts;not a CPU or DFT cost estimate",
+  "git_HEAD": "a3e67f8b5fa7ce976213623183a71eea762d7659",
+  "initial_status_before_first_22E_file": "clean",
+  "preservation_baseline_status": "?? results/ml/Checkpoint22/22E_External_DFT_Validation/\n",
+  "prior_files_preserved": 43030,
+  "prior_manifest_checks": 43113,
+  "changed_prior_files": 0,
+  "historical_HEAD_assertions_called": false,
+  "tests": {
+    "tests_run": 31,
+    "failures": 0,
+    "errors": 0,
+    "reused_original_test_classes": [
+      "tests/transport/test_checkpoint18_tst_kmc.py::TSTIntegrity",
+      "tests/transport/test_checkpoint18_transport_ontology.py::TransportOntology",
+      "tests/transport/test_checkpoint18_batch_periodic.py::BatchPeriodic",
+      "tests/transport/test_checkpoint18_balance_graph.py::GlobalBalance"
+    ],
+    "model_fits": 0,
+    "physical_simulations": 0,
+    "note": "Only synthetic numerical unit tests are reused;no material rate or KMC trajectory created."
+  },
+  "notebook": {
+    "code_cells": 8,
+    "executed_code_cells": 8,
+    "embedded_figures": 3,
+    "errors": 0,
+    "kernel_python": "/Users/zhy/Downloads/battery_ml_starter/.venv/bin/python"
+  },
+  "scientific_counts": {
+    "paths": 154,
+    "Li": 109,
+    "Na": 45,
+    "source_ICSD_identifiers": 109,
+    "strict_parent_coordinate_groups": 109,
+    "conservative_parent_blocking_groups": 106,
+    "documented_material_count": 106,
+    "admission_counts": {
+      "conditional on missing metadata": 146,
+      "quarantined: ambiguous periodic edge": 6,
+      "quarantined: unresolved orientation": 2
+    },
+    "strict_external_Li_paths": 0,
+    "exact_BVSE_pairs": 0,
+    "conditional_Li_scalar_paths": 104,
+    "verified_cathode_phases": 0,
+    "role_leads_reviewed": 8,
+    "Li_paths_passing_limited_source_input_overlap_screen": 93,
+    "phase_bibliographies_missing": 101,
+    "retrospective_queue": 25,
+    "prospective_geometric_queue": 33,
+    "mobility_steps": 14,
+    "candidate": "mp-559240",
+    "accepted_physical_rates": 0,
+    "new_model_fits": 0,
+    "predictions_executed": 0,
+    "incomplete_tasks": [
+      "strict external generalization metrics cannot be established",
+      "per-material original phase bibliography/experimental linkage unresolved",
+      "original DFT winding and per-run convergence provenance missing",
+      "GP/RF fitted-state export unavailable under current refit restriction"
+    ],
+    "decisions": {
+      "target_reconstruction": "GO",
+      "conditional_features": "GO with provenance limits",
+      "external_validation": "NO-GO",
+      "TaskC_external": "NO-GO",
+      "verified_cathode_merge": "NO-GO",
+      "physical_mobility": "NO-GO",
+      "microstructure_linkage": "NO-GO"
+    }
+  },
+  "input_manifest_rows": 55,
+  "artifact_manifest_rows": 86,
+  "input_manifest_sha256": "25c886efbaaff36c0b196b23fc7e207d1390125c86c6d51229e47133c33aa6d5",
+  "artifact_manifest_sha256": "8a9f541897661debc3ae7ea709205afd95f760a80d42a7ba2af3611359bc4e52",
+  "artifact_manifest_self_exclusions": [
+    "artifact_provenance_manifest.csv",
+    "execution_summary.json"
+  ],
+  "new_model_fits": 0,
+  "new_inference_predictions": 0,
+  "additional_dataset_downloads": 0,
+  "physical_DFT_NEB_MD_KMC_runs": 0,
+  "commit_or_push": false,
+  "ready_for_user_review": true
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "operation": "notebook execution",
+    "transport": "TCP",
+    "status": "environment restriction",
+    "reason": "local socket bind denied by sandbox;no cells executed"
+  },
+  {
+    "operation": "notebook execution",
+    "transport": "IPC",
+    "status": "environment restriction",
+    "reason": "local Unix-socket bind also denied by sandbox;no cells executed"
+  },
+  {
+    "operation": "final notebook execution",
+    "transport": "IPC",
+    "status": "completed",
+    "local_socket_exception_used": true,
+    "code_cells": 8,
+    "errors": 0
+  }
+]

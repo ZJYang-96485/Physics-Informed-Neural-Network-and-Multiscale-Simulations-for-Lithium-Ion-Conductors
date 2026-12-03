@@ -1,0 +1,14 @@
+{
+  "tests_run": 31,
+  "failures": 0,
+  "errors": 0,
+  "reused_original_test_classes": [
+    "tests/transport/test_checkpoint18_tst_kmc.py::TSTIntegrity",
+    "tests/transport/test_checkpoint18_transport_ontology.py::TransportOntology",
+    "tests/transport/test_checkpoint18_batch_periodic.py::BatchPeriodic",
+    "tests/transport/test_checkpoint18_balance_graph.py::GlobalBalance"
+  ],
+  "model_fits": 0,
+  "physical_simulations": 0,
+  "note": "Only synthetic numerical unit tests are reused;no material rate or KMC trajectory created."
+}

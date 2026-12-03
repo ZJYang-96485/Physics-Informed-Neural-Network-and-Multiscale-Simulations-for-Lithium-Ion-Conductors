@@ -1,0 +1,11 @@
+# Checkpoint 22E — Source qualification
+
+The existing compressed and uncompressed archive bytes match the published SHA-256 values. All 154 active keys are present, with 1078 finite energy/force images; the separately documented excluded 113548|10 record remains excluded rather than being invented or repaired. See [source verification](source_verification.json) and the [official checksum/schema documentation](https://github.com/mogroupumd/FP-DeErr/blob/main/Ion_migration_NEB/data/README.md).
+
+**Protocol clarification from the primary paper:** §§4.3–4.4 specify VASP/PAW/PBE, 520 eV, spin polarization, MP-style U where applicable, 0.05 eV Gaussian smearing and Gamma-centered meshes. DFT endpoints use fixed cells, electronic 1e-6 eV/ionic-energy 1e-4 eV criteria and 1000 steps; DFT-NEB is explicitly assigned 0.05 eV/Å and 1000 steps. §4.7 separately assigns the FP endpoint relaxation 0.002 eV/Å and 500 steps. Thus the brief's warning against simply copying FP settings is appropriate, but the DFT-NEB values are independently supported, and 0.002 eV/Å is not a documented DFT endpoint threshold. [Paper, pp.41 and 45](https://arxiv.org/pdf/2609.05714v3).
+
+The [protocol registry](source_protocol_registry.csv) distinguishes those source-wide facts from missing per-run evidence: actual k meshes, U/magnetic states, POTCAR/version hashes, optimizer/spring/tangent/climbing settings, ionic histories and NEB convergence logs. The raw metadata explicitly lacks those details. Finite final forces neither reconstruct ionic-energy convergence nor prove a projected NEB residual. They are recorded, not used to impose the FP endpoint force threshold on DFT.
+
+The source endpoints, finalized target DFT images and DFT-on-FP diagnostics remain separate. Only full_fp_neb_input feeds the conditional descriptor generator. No second archive or additional scientific dataset was downloaded. [Public schema and branch definitions](https://github.com/mogroupumd/FP-DeErr/blob/main/Ion_migration_NEB/README.md).
+
+Record decisions are in [pathway_admission_registry.csv](pathway_admission_registry.csv). Conditional status is a conservative CP22E policy for a qualified reference benchmark, not a finding that the published energies are invalid. A future explicitly conditional stress-test policy would need separate review.
