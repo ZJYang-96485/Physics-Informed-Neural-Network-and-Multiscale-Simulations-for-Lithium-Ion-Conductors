@@ -1,0 +1,58 @@
+{
+  "scripted_document_requests": 9,
+  "successful_documents": 6,
+  "failed_document_requests": [
+    {
+      "URL": "https://pubs.rsc.org/en/content/articlepdf/2017/ra/c7ra03528d",
+      "path": "sources/Zhao2017_strain.pdf",
+      "attempted_UTC": "2026-12-03T08:11:41.747796+00:00",
+      "status": "not recovered",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 403: Forbidden",
+      "sha256": null,
+      "bytes": 0
+    },
+    {
+      "URL": "https://pubs.rsc.org/en/content/articlepdf/2021/ra/d1ra00642h",
+      "path": "sources/LMS2021_surface.pdf",
+      "attempted_UTC": "2026-12-03T08:11:41.986760+00:00",
+      "status": "not recovered",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 403: Forbidden",
+      "sha256": null,
+      "bytes": 0
+    },
+    {
+      "URL": "https://journals.iucr.org/e/issues/2012/09/00/wm2658/index.html",
+      "path": "sources/Sato2012_phase.html",
+      "attempted_UTC": "2026-12-03T08:11:42.031555+00:00",
+      "status": "not recovered",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 403: Forbidden",
+      "sha256": null,
+      "bytes": 0
+    }
+  ],
+  "pinned_QE_document_requests": 4,
+  "QE_tree_inventory_requests": 1,
+  "public_UPF_prefix_requests": 4,
+  "maximum_UPF_bytes_per_request": 16384,
+  "total_UPF_prefix_bytes_read": 65536,
+  "full_UPF_payloads_saved": 0,
+  "attempts_scope": "exact scripted and recorded GitHub requests;primary browser review is separately documented in sources/literature_web_evidence.json",
+  "local_environment_issue": "Initial direct sysctl denied by sandbox;read-only escalation succeeded. MPI available;no authorized VASP.",
+  "structure_issue_resolved": "Unaligned archive comparison initially differed due to source centering;one exact full-species translation/permutation now verified unchanged across both endpoints.",
+  "physical_execution_gate": "Explicit user prohibition until separateQE protocol/PP qualification and approval;no timing job launched",
+  "physical_runs": 0,
+  "DFT_failures": 0,
+  "physical_job_restarts": 0,
+  "notebook_execution": {
+    "started_UTC": "2026-12-03T08:34:30.524776+00:00",
+    "finished_UTC": "2026-12-03T08:34:31.507386+00:00",
+    "executed": true,
+    "transport": "IPC",
+    "code_cells": 6,
+    "errors": 0,
+    "scope": "review reads only;no physical jobs or model execution"
+  }
+}

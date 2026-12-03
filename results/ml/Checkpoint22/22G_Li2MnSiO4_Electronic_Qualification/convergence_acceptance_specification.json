@@ -1,0 +1,53 @@
+{
+  "policy_id": "CP22G_preexecution_acceptance_v1",
+  "status": "frozen review specification;not a converged electronic protocol",
+  "proposed_max_atomic_force_norm_eV_A": 0.005,
+  "proposed_QE_force_component_target_eV_A": 0.002886751345948129,
+  "proposed_QE_forc_conv_thr_Ry_bohr": 0.00011227675142854177,
+  "direct_norm_target_conversion_Ry_bohr": 0.00019446903798301586,
+  "force_warning": "QE7.6 checks each Cartesian component;using the direct norm conversion alone can permit norm up to sqrt(3)*target. Always parse maximum3-vector norm separately.",
+  "physical_constants": {
+    "Ry_eV": 13.60569312299,
+    "bohr_A": 0.529177210544
+  },
+  "numerical_energy_change_target_meV_atom": 1.0,
+  "numerical_force_change_target_eV_A": 0.001,
+  "magnetic_relative_energy_change_target_meV_formula_unit": 2.0,
+  "competitive_seed_policy": "Within2meV/FU or the larger observed numerical uncertainty;retain all compatible low states. Four seeds do not establish exhaustive ground state.",
+  "proposed_parent_residual_stress_kbar": 1.0,
+  "SCF_energy_accuracy_probe_eV_per_cell": [
+    1e-06,
+    1e-07,
+    1e-08
+  ],
+  "QE_conv_thr_sensitivity_Ry": [
+    1e-08,
+    1e-09,
+    1e-10
+  ],
+  "SCF_stopping_note": "QE conv_thr is an extensive estimated SCF error,not VASP EDIFF;both require observed energy/force/occupation stability",
+  "ionic_energy_change_proposal_eV_per_cell": 1e-05,
+  "smearing_sensitivity_proposal_eV": [
+    0.1,
+    0.05,
+    0.03
+  ],
+  "smearing_policy": "Gaussian only if needed to establish convergence;test insulating fixed occupations after electron count/branch verified;identical convention for compared endpoints",
+  "empty_band_policy": "determine from actual PAW valences and occupations;do not guess nbnd",
+  "job_iteration_caps_proposed": {
+    "SCF": 200,
+    "parent_ionic": 150,
+    "endpoint_ionic": 250
+  },
+  "force_or_state_fail_action": "stop and preserve failed branch;no automatic advance on normal termination",
+  "window": {
+    "enabled": false,
+    "target_active_hours": [
+      8,
+      10
+    ],
+    "hard_limit_hours": 12,
+    "physical_jobs_authorized": false,
+    "cap_note": "No clock or GPU budget started;after future approval obey actual allocation and timed feasibility of each next job"
+  }
+}

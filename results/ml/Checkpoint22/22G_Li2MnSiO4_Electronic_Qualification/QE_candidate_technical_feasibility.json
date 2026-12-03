@@ -1,0 +1,31 @@
+{
+  "status": "feasible in principle;unapproved and unbenchmarked",
+  "candidate_header_count": 4,
+  "candidate_ZVALs": {
+    "Li": 3.0,
+    "Mn": 15.0,
+    "Si": 4.0,
+    "O": 6.0
+  },
+  "conditional_candidate_electron_counts": {
+    "parent32": 196.0,
+    "pristine128": 784.0,
+    "defect127": 781.0
+  },
+  "electron_counts_are_approved": false,
+  "maximum_header_recommended_ecutwfc_Ry": 102.51178879,
+  "maximum_header_recommended_ecutrho_Ry": 410.04715516,
+  "cutoff_note": "Header minima are not solid-state material convergence. The Li semicore candidate is hard;review softer catalog alternatives/published tests before an approved timing benchmark. Do not promise127-atom GPU fit or runtime.",
+  "full_UPF_payloads_stored": 0,
+  "full_UPF_hashes_verified": 0,
+  "PP_approval": false,
+  "engine_protocol_approval": false,
+  "numerical_U_transfer_from_VASP_validated": false,
+  "physical_jobs_authorized": false,
+  "next_requirements": [
+    "fullUPF integrity/header/orbital checks and published generation/ghost-state/test provenance",
+    "WSL2 actual binary/hash/build/MPI/CUDA/GPU/memory and disk audit",
+    "explicit approval of this separateQE cohort and qualified pseudopotentials",
+    "after approval:short32-atom timing+cutoff/SCF/mesh/magnetic/U benchmarks before any127-atom job"
+  ]
+}

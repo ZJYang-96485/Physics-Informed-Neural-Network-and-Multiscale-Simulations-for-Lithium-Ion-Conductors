@@ -1,0 +1,44 @@
+{
+  "reviewed_UTC": "2026-12-03T08:28:18.376696+00:00",
+  "source_scope": "primary browser evidence supplement;access levels are explicit,not downloaded full-text claims",
+  "records": [
+    {
+      "DOI": "10.1039/C7RA03528D",
+      "URL": "https://pubs.rsc.org/en/content/articlepdf/2017/ra/c7ra03528d",
+      "access": "Primary indexed PDF methods;direct PDF retrieval blocked",
+      "paraphrase": "PBE-GGA PAW;explicit Ueff=(U-J)=5eV;500eV cutoff;2x2x2 mesh for their2x2x2 supercell;their0.02eV/A force threshold is not our acceptance target."
+    },
+    {
+      "DOI": "10.1039/D1RA00642H",
+      "URL": "https://pubs.rsc.org/en/content/articlepdf/2021/ra/d1ra00642h",
+      "access": "Primary indexed PDF/PMC methods;direct PDF blocked and PMC browser challenge",
+      "paraphrase": "Pmn21 bulk/surface PBE+U study reports U3eV after band-gap sensitivity;not an established dilute-polaron/transport calibration."
+    },
+    {
+      "DOI": "10.1039/C2TA01363K",
+      "URL": "https://pubs.rsc.org/en/content/articlehtml/2013/ta/c2ta01363k",
+      "access": "Primary abstract reviewed;full main text did not load",
+      "paraphrase": "Predicts magnetic-state switching and polymorph changes under delithiation;no numerical U inferred from this abstract."
+    },
+    {
+      "DOI": "10.1039/C3TA00111C",
+      "URL": "https://researchportal.bath.ac.uk/en/publications/defect-chemistry-and-lithium-ion-migration-in-polymorphs-of-the-c/",
+      "access": "Author-institution primary publication record/abstract and DOI reviewed",
+      "paraphrase": "Classical atomistic simulations of four polymorphs;not newDFT or evidence of present-cell localized holes."
+    },
+    {
+      "DOI": "10.1038/srep03452",
+      "URL": "https://www.nature.com/articles/srep03452",
+      "access": "Primary full text retrieved and reviewed",
+      "paraphrase": "Phase mixtures and impurity effects constrain interpretation of low-temperature magnetic data;no exactPmn21 spin pattern transferred."
+    },
+    {
+      "DOI": "10.1039/C4TA03367A",
+      "URL": "https://smeng.ucsd.edu/wp-content/uploads/New-insights-into-the-electrochemical-performance-of-Li2MnSiO4_-effect-of-cationic-substitutions.pdf",
+      "access": "Primary author-hosted PDF retrieved;page2 methods rendered and visually inspected",
+      "paraphrase": "Literal effectiveU4eV/J1eV wording preserved;do not invent Ueff implementation. Deep-delithiation coordination changes are not exact dilute-vacancy evidence."
+    }
+  ],
+  "pinned_QE_docs": "QE76_retrieval_receipts.json identifies four exact Git blobs;live website syntax was corroborating,not assumed identical to installedWSL binary.",
+  "PP_scope": "Officialcatalog plus bounded UPFheader metadata;no fullUPF hash or approval claimed."
+}

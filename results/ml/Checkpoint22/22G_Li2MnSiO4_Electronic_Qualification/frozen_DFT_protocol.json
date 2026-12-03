@@ -1,0 +1,32 @@
+{
+  "protocol_id": "CP22G_review_specification_v1",
+  "frozen_UTC": "2026-12-03T08:15:28.205775+00:00",
+  "selected_engine": null,
+  "selected_executable": null,
+  "VASP_version": null,
+  "QE_version": "7.6 user-reported;official tag documentation inspected",
+  "VASP_PAW_identities_verified": false,
+  "QE_PAW_payloads_verified": false,
+  "XC_proposed": "spin-polarized PBE control and separately qualified PBE+U",
+  "selected_Ueff_eV": null,
+  "proposed_Hubbard_projectors": "QE ortho-atomic,subject to PAW orbital/force/stress and occupation qualification",
+  "selected_ENCUT_eV": null,
+  "selected_ecutwfc_Ry": null,
+  "selected_ecutrho_Ry": null,
+  "selected_kmesh": null,
+  "selected_smearing": null,
+  "NELECT_parent32": null,
+  "NELECT_supercell128": null,
+  "NELECT_defect127": null,
+  "electron_count_expressions": {
+    "parent32": "8*Z_Li+4*Z_Mn+4*Z_Si+16*Z_O",
+    "pristine128": "32*Z_Li+16*Z_Mn+16*Z_Si+64*Z_O",
+    "defect127": "31*Z_Li+16*Z_Mn+16*Z_Si+64*Z_O"
+  },
+  "charge_convention": "remove one neutral Li;net cell charge0;derive electrons from actual approved valences;no arbitrary charged correction",
+  "parent_cell_proposal": "full parent relaxation after cutoff/mesh/state benchmark;preserve structural identities/rebuild mappings",
+  "defect_cell_proposal": "same accepted parent supercell for IS and FS;fixed common cell and identical electronic branch policy",
+  "accepted_electronic_protocol": false,
+  "explicit_approval_for_physical_execution": false,
+  "PAW_filename_or_code_name_does_not_imply_approval": true
+}

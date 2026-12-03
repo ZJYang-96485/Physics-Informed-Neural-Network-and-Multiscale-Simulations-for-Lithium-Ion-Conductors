@@ -1,0 +1,18 @@
+# Checkpoint 22G — Ten final decisions
+
+|   No. | Required decision                        | Answer                                                                                                                                                                                         |
+|------:|:-----------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|     1 | Converged 32-atom protocol?              | No. No physical benchmark is authorized or executed.                                                                                                                                           |
+|     2 | Competitive magnetic states?             | Unknown. FM, ferrimagnetic and two AFM initializations are prepared; none has a new energy or final moment.                                                                                    |
+|     3 | Defensible chosen U?                     | No U selected. PBE control and Ueff 3/5 eV are review-only sensitivity candidates, not portable calibrated QE values.                                                                          |
+|     4 | Electronically defined 127-atom vacancy? | Geometry and neutral-removal accounting are defined. The electronic solution is unobserved.                                                                                                    |
+|     5 | Mn/O hole localization understood?       | No. Formal oxidation hole only; four geometric Mn-localization candidates do not establish polarons.                                                                                           |
+|     6 | Independently stable IS and FS?          | No. Two unrelaxed candidates are reconstructed; neither was independently relaxed.                                                                                                             |
+|     7 | Compatible electronic branches?          | Not established. No state energies, occupations, moments or charge/spin densities were calculated.                                                                                             |
+|     8 | First Li3-to-5 NEB ready?                | NO-GO. Separate review remains mandatory even after future endpoint success.                                                                                                                   |
+|     9 | Additional work before NEB?              | Qualified approved engine/PP cohort; timed 32-atom sequential convergence and seed/U study; common-cell IS/FS relaxation and state/basin checks.                                               |
+|    10 | Next-stage resources?                    | WSL/GPU memory and storage, full PP cutoffs and measured SCF timings remain unverified here. No core/GPU-hour forecast. Future 8–10-hour window, hard 12-hour cap, starts only after approval. |
+
+**Overall category: NO-GO.** Structural, crystallographic, literature, seed and alternative-engine feasibility preparation succeeded. No defensible converged electronic protocol or independently relaxed endpoint pair exists. This is distinct from a failed DFT job: no physical calculation was authorized or launched.
+
+Review the [executed notebook](Checkpoint22G_Review.ipynb), [execution summary](execution_summary.json), [tests](verification_tests.json), [preservation verification](preservation_verification.json) and [artifact manifest](artifact_provenance_manifest.csv). Stop here before NEB, phonons or any physical benchmark.

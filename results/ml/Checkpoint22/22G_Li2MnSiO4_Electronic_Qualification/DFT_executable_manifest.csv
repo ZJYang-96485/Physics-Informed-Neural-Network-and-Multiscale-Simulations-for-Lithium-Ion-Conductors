@@ -1,0 +1,14 @@
+executable,path,available,role
+vasp_std,,False,requested engine
+vasp_gam,,False,requested engine
+vasp_ncl,,False,requested engine
+vasp,,False,requested engine
+mpirun,/opt/homebrew/bin/mpirun,True,MPI/scheduler/other engine;not a method substitution
+mpiexec,/opt/homebrew/bin/mpiexec,True,MPI/scheduler/other engine;not a method substitution
+sbatch,,False,MPI/scheduler/other engine;not a method substitution
+squeue,,False,MPI/scheduler/other engine;not a method substitution
+sinfo,,False,MPI/scheduler/other engine;not a method substitution
+srun,,False,MPI/scheduler/other engine;not a method substitution
+qsub,,False,MPI/scheduler/other engine;not a method substitution
+qstat,,False,MPI/scheduler/other engine;not a method substitution
+pw.x,,False,MPI/scheduler/other engine;not a method substitution

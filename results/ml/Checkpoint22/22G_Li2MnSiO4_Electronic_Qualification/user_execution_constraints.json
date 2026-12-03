@@ -1,0 +1,36 @@
+{
+  "recorded_UTC": "2026-12-03T08:28:17.925922+00:00",
+  "source": "explicit user reply during CP22G",
+  "VASP_installation_authorized": false,
+  "licensed_POTCAR_directory_available": false,
+  "UIUC_HPC_profile_available": false,
+  "scheduler_configuration_available": false,
+  "approved_VASP_allocation_available": false,
+  "user_reported_environment": {
+    "OS": "WSL2 Ubuntu",
+    "engine": "Quantum ESPRESSO7.6",
+    "executable": "~/q-e/bin/pw.x",
+    "GPU": "NVIDIA RTX5080",
+    "GPU_toolchain": "NVIDIA HPC SDK and CUDA previously verified by user",
+    "existing_approved_PP": "pseudopotentials/C.pbe-n-kjpaw_psl.1.0.0.UPF",
+    "approved_PP_elements": [
+      "C"
+    ]
+  },
+  "local_session_verification": {
+    "OS": "macOS/Darwin arm64",
+    "WSL_access": false,
+    "WSL_executable_verified_here": false,
+    "RTX5080_verified_here": false,
+    "reported_home_path_expanded_on_macOS": false
+  },
+  "authorized_now": [
+    "structural/crystallographic preparation",
+    "primary literature review",
+    "magnetic-state preparation",
+    "QE feasibility audit"
+  ],
+  "explicit_future_approval_required": true,
+  "physical_calculations_authorized_now": false,
+  "no_silent_engine_substitution": true
+}

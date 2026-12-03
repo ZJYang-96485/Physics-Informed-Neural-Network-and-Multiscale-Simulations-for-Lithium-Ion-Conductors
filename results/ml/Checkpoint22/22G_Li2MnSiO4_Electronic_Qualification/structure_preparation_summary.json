@@ -1,0 +1,49 @@
+{
+  "parent_atoms": 32,
+  "experimental_atoms": 16,
+  "pristine_supercell_atoms": 128,
+  "endpoint_atoms": 127,
+  "modeled_Li": 31,
+  "nominal_vacancy_fraction": 0.03125,
+  "experimental_SOC": null,
+  "native_Li_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "native_Mn_indices": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "source_full_supercell_index": 12,
+  "target_full_supercell_index": 20,
+  "moving_endpoint_atom_index": 12,
+  "native_Li_motion": "3->5",
+  "vacancy_motion": "5->3",
+  "explicit_periodic_image": [
+    0,
+    0,
+    0
+  ],
+  "explicit_hop_vector_A": [
+    -2.5244009200000006,
+    1.8385148300000005,
+    -0.01186132000000064
+  ],
+  "explicit_hop_length_A": 3.122959730118037,
+  "only_one_atom_changes": true,
+  "identity_order_preserved": true,
+  "DFT_accepted_parent": false,
+  "DFT_endpoint_relaxations": 0,
+  "NEB_ready": false,
+  "geometry_not_target_data": true,
+  "existing_archive_path": "/Users/zhy/Downloads/battery_ml_starter/results/ml/Checkpoint21/Data/sources/nebDFT2k.zip",
+  "existing_archive_sha256": "b7a99d89337902e9e1da319f57547170fdb132bf15bf6ffef03a0140e2207d7f"
+}

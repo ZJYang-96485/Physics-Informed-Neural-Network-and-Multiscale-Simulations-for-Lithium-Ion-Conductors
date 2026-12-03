@@ -1,0 +1,92 @@
+[
+  {
+    "URL": "https://smeng.ucsd.edu/wp-content/uploads/New-insights-into-the-electrochemical-performance-of-Li2MnSiO4_-effect-of-cationic-substitutions.pdf",
+    "path": "sources/Saracibar2015.pdf",
+    "attempted_UTC": "2026-12-03T08:11:36.099099+00:00",
+    "HTTP_status": 200,
+    "content_type": "application/pdf",
+    "status": "retrieved",
+    "sha256": "15d1c74c0bc82972d7e691e7852e7c9897bbdaeac886e840fd16e37e3b4f1e28",
+    "bytes": 1099852
+  },
+  {
+    "URL": "https://pubs.rsc.org/en/content/articlepdf/2017/ra/c7ra03528d",
+    "path": "sources/Zhao2017_strain.pdf",
+    "attempted_UTC": "2026-12-03T08:11:41.747796+00:00",
+    "status": "not recovered",
+    "error_type": "HTTPError",
+    "error": "HTTP Error 403: Forbidden",
+    "sha256": null,
+    "bytes": 0
+  },
+  {
+    "URL": "https://www.nature.com/articles/srep03452",
+    "path": "sources/Bini2013_magnetism.html",
+    "attempted_UTC": "2026-12-03T08:11:41.890930+00:00",
+    "HTTP_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "status": "retrieved",
+    "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+    "bytes": 3038
+  },
+  {
+    "URL": "https://pubs.rsc.org/en/content/articlepdf/2021/ra/d1ra00642h",
+    "path": "sources/LMS2021_surface.pdf",
+    "attempted_UTC": "2026-12-03T08:11:41.986760+00:00",
+    "status": "not recovered",
+    "error_type": "HTTPError",
+    "error": "HTTP Error 403: Forbidden",
+    "sha256": null,
+    "bytes": 0
+  },
+  {
+    "URL": "https://journals.iucr.org/e/issues/2012/09/00/wm2658/index.html",
+    "path": "sources/Sato2012_phase.html",
+    "attempted_UTC": "2026-12-03T08:11:42.031555+00:00",
+    "status": "not recovered",
+    "error_type": "HTTPError",
+    "error": "HTTP Error 403: Forbidden",
+    "sha256": null,
+    "bytes": 0
+  },
+  {
+    "URL": "https://pseudopotentials.quantum-espresso.org/legacy_tables/ps-library/li",
+    "path": "sources/PSlibrary_li.html",
+    "attempted_UTC": "2026-12-03T08:11:42.084329+00:00",
+    "HTTP_status": 200,
+    "content_type": "text/html;charset=UTF-8",
+    "status": "retrieved",
+    "sha256": "3d10dc14157c3f2f094bd1e60d94bcd94f5bda0d8d94eddab2b47ecc49df7721",
+    "bytes": 14121
+  },
+  {
+    "URL": "https://pseudopotentials.quantum-espresso.org/legacy_tables/ps-library/mn",
+    "path": "sources/PSlibrary_mn.html",
+    "attempted_UTC": "2026-12-03T08:11:42.855269+00:00",
+    "HTTP_status": 200,
+    "content_type": "text/html;charset=UTF-8",
+    "status": "retrieved",
+    "sha256": "90ef004fd4ff409d1513f3016099fcdae44e3f05fb54a1af8a22a63a4325b849",
+    "bytes": 8917
+  },
+  {
+    "URL": "https://pseudopotentials.quantum-espresso.org/legacy_tables/ps-library/si",
+    "path": "sources/PSlibrary_si.html",
+    "attempted_UTC": "2026-12-03T08:11:43.719359+00:00",
+    "HTTP_status": 200,
+    "content_type": "text/html;charset=UTF-8",
+    "status": "retrieved",
+    "sha256": "00d9e9773218a54b12081259ea92838ac45e76047b5fbdd8231e4cd6addb9e0a",
+    "bytes": 14805
+  },
+  {
+    "URL": "https://pseudopotentials.quantum-espresso.org/legacy_tables/ps-library/o",
+    "path": "sources/PSlibrary_o.html",
+    "attempted_UTC": "2026-12-03T08:11:44.592993+00:00",
+    "HTTP_status": 200,
+    "content_type": "text/html;charset=UTF-8",
+    "status": "retrieved",
+    "sha256": "6df125db4bded51e25fc5678910ab050bda5569ec84adabdc0295824679f662a",
+    "bytes": 12108
+  }
+]

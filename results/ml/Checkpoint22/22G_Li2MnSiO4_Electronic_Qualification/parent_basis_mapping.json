@@ -1,0 +1,69 @@
+{
+  "MP_atoms": 32,
+  "experimental_atoms": 16,
+  "experimental_to_MP_basis_matrix": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      -1,
+      0
+    ],
+    [
+      -2,
+      0,
+      0
+    ]
+  ],
+  "fractional_translation": [
+    0.06375506248492525,
+    -0.49999990621952206,
+    -0.49999990616657985
+  ],
+  "transformed_experimental_permutation": [
+    1,
+    0,
+    3,
+    2,
+    7,
+    6,
+    5,
+    4,
+    8,
+    10,
+    9,
+    11,
+    14,
+    15,
+    13,
+    12,
+    17,
+    16,
+    19,
+    18,
+    21,
+    20,
+    23,
+    22,
+    29,
+    28,
+    27,
+    26,
+    25,
+    24,
+    31,
+    30
+  ],
+  "MP_volume_per_atom_A3": 10.949564583203767,
+  "experimental_volume_per_atom_A3": 10.523252074192811,
+  "MP_minus_experimental_volume_per_atom_percent": 4.051147934168031,
+  "affine_RMS_A": 0.009219443484151173,
+  "affine_max_A": 0.014067303767027904,
+  "reproduced_phase_prototype": true,
+  "exact_coordinate_identity": false,
+  "previous_checkpoint_basis_choice_preserved": true,
+  "note": "Symmetry-equivalent translation/permutation may differ from CP18;this independently verified map is recorded without editing it."
+}

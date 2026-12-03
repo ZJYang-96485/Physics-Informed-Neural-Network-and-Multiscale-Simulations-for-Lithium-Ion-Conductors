@@ -1,0 +1,143 @@
+{
+  "verified_UTC": "2026-12-03T08:35:00.894574+00:00",
+  "test_count": 27,
+  "passed": 27,
+  "failed": 0,
+  "tests": [
+    {
+      "test": "correct32/128/127 populations",
+      "passed": true,
+      "detail": "No synthetic energy or force is attached"
+    },
+    {
+      "test": "original parent geometry/order preserved",
+      "passed": true,
+      "detail": "New site properties only;source untouched"
+    },
+    {
+      "test": "bijective128 replica mapping",
+      "passed": true,
+      "detail": "Every native atom maps to four integer replicas"
+    },
+    {
+      "test": "integer replica closure",
+      "passed": true,
+      "detail": "Recomputed from native and supercell coordinates"
+    },
+    {
+      "test": "same atom identities and order",
+      "passed": true,
+      "detail": "Final occupied-site identity distinguished from original moving-atom identity"
+    },
+    {
+      "test": "one explicitLi mover",
+      "passed": true,
+      "detail": "All126 other atoms stationary in candidate endpoints"
+    },
+    {
+      "test": "native edge and zeroimage preserved",
+      "passed": true,
+      "detail": "No MIC replacement or geometric midpoint substitute"
+    },
+    {
+      "test": "shared centering/permutation matches archive",
+      "passed": true,
+      "detail": "Common IS-derived transform also verifiesFS;not independent permutations"
+    },
+    {
+      "test": "prototype not exact coordinate claim",
+      "passed": true,
+      "detail": "16atom experimental and32atom MP bases remain distinct"
+    },
+    {
+      "test": "four CP18 seed classes propagated",
+      "passed": true,
+      "detail": "No inferred final spin state or exhaustiveness claim"
+    },
+    {
+      "test": "QE spin aliases consistent",
+      "passed": true,
+      "detail": "Short distinct labels;allMn aliases require same PP/U"
+    },
+    {
+      "test": "geometric hole proposals not assigned",
+      "passed": true,
+      "detail": "No O-centered state or MnIII conclusion generated"
+    },
+    {
+      "test": "neutral vacancy and unknown experimentalSOC",
+      "passed": true,
+      "detail": "No arbitrary charged-cell correction or approvedNELECT"
+    },
+    {
+      "test": "four boundedPP metadata prefixes",
+      "passed": true,
+      "detail": "Prefix hash is not a full-file identity or approval"
+    },
+    {
+      "test": "conditional candidate electron counts",
+      "passed": true,
+      "detail": "Only inspected candidate headers;not approved electron counts"
+    },
+    {
+      "test": "explicit execution gate closed",
+      "passed": true,
+      "detail": "User steering respected;no VASP/QE substitution or launch"
+    },
+    {
+      "test": "forcecomponent conversion protects vectornorm",
+      "passed": true,
+      "detail": "Catches direct-unit-conversion-only acceptance failure"
+    },
+    {
+      "test": "exact kmesh folding proposals",
+      "passed": true,
+      "detail": "Even parent dimensions avoid unmatched reciprocal sampling"
+    },
+    {
+      "test": "no fabricated physical results",
+      "passed": true,
+      "detail": "Four actual-result CSVs contain zero data rows;planned proposals are separate"
+    },
+    {
+      "test": "zero physical resource usage",
+      "passed": true,
+      "detail": "Not-started separated from failed/incomplete"
+    },
+    {
+      "test": "U and phase boundaries retained",
+      "passed": true,
+      "detail": "No invented unique U or P21n spin order"
+    },
+    {
+      "test": "officialQE76 documentation byte verified",
+      "passed": true,
+      "detail": "Four exact source Git blobs;not evidence of installed WSL binary"
+    },
+    {
+      "test": "no actualDFT decks orPP payloads",
+      "passed": true,
+      "detail": "Geometry JSONs and review specs only;no execution engine available or approved"
+    },
+    {
+      "test": "no modelimports",
+      "passed": true,
+      "detail": "Only structure/evidence analysis and review execution"
+    },
+    {
+      "test": "executed notebook without errors",
+      "passed": true,
+      "detail": "6 review-only code cells"
+    },
+    {
+      "test": "prior files andHEAD preserved",
+      "passed": true,
+      "detail": "43206 protected files"
+    },
+    {
+      "test": "nine report local links valid",
+      "passed": true,
+      "detail": "Reports resolve locally;testlog written on successful completion"
+    }
+  ]
+}

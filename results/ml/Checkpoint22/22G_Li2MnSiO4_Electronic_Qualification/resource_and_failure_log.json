@@ -1,0 +1,20 @@
+{
+  "audited_UTC": "2026-12-03T08:07:47.032905+00:00",
+  "DFT_jobs": 0,
+  "core_hours": 0,
+  "DFT_wall_seconds": 0,
+  "DFT_peak_memory_bytes": null,
+  "SCF_iterations": 0,
+  "ionic_steps": 0,
+  "queue_wait_seconds": 0,
+  "failed_DFT_calculations": 0,
+  "completed_DFT_calculations": 0,
+  "incomplete_DFT_calculations": 0,
+  "preflight_blockers": [
+    "VASP executable not located in bounded paths",
+    "license/use authorization not verified",
+    "approved PAW identities/ZVAL/hash absent",
+    "no identified scheduler allocation"
+  ],
+  "scope": "not started is distinct from failed or incomplete;MPI availability does not supply VASP"
+}

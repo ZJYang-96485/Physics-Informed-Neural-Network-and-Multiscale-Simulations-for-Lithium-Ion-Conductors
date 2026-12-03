@@ -1,0 +1,4 @@
+branch_id,XC,Ueff_eV,role,evidence,executed,selected,relative_energy_across_U_allowed,projector,energy_eV
+PBE_control,PBE,0.0,spin-polarized diagnostic control;not an accepted final protocol,unmodified PBE control requested by CP22G,False,False,False,not selected;ortho-atomic proposed for review,
+PBEU3_candidate,PBE+U,3.0,lower literature-supported sensitivity point,10.1039/D1RA00642H;requalification needed for QE projector/PAW,False,False,False,not selected;ortho-atomic proposed for review,
+PBEU5_candidate,PBE+U,5.0,bulk-migration literature-supported sensitivity point,10.1039/C7RA03528D;requalification needed for QE projector/PAW,False,False,False,not selected;ortho-atomic proposed for review,

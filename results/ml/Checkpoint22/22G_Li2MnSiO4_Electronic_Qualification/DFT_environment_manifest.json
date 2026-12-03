@@ -1,0 +1,151 @@
+{
+  "audited_UTC": "2026-12-03T08:07:46.953937+00:00",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "architecture": "arm64",
+  "logical_cpus": 8,
+  "physical_cpus": 8,
+  "memory_bytes": 17179869184,
+  "storage_total_bytes": 494384795648,
+  "storage_free_bytes": 26538622976,
+  "memory_probe": {
+    "command": [
+      "/usr/sbin/sysctl",
+      "-n",
+      "hw.memsize"
+    ],
+    "returncode": 0,
+    "stdout": "17179869184",
+    "stderr": ""
+  },
+  "CPU_probe": {
+    "command": [
+      "/usr/sbin/sysctl",
+      "-n",
+      "hw.physicalcpu"
+    ],
+    "returncode": 0,
+    "stdout": "8",
+    "stderr": ""
+  },
+  "MPI_version_probe": {
+    "command": [
+      "/opt/homebrew/bin/mpirun",
+      "--version"
+    ],
+    "returncode": 0,
+    "stdout": "mpirun (Open MPI) 5.0.11\n\nReport bugs to https://www.open-mpi.org/community/help/",
+    "stderr": ""
+  },
+  "executables": {
+    "vasp_std": null,
+    "vasp_gam": null,
+    "vasp_ncl": null,
+    "vasp": null,
+    "mpirun": "/opt/homebrew/bin/mpirun",
+    "mpiexec": "/opt/homebrew/bin/mpiexec",
+    "sbatch": null,
+    "squeue": null,
+    "sinfo": null,
+    "srun": null,
+    "qsub": null,
+    "qstat": null,
+    "pw.x": null
+  },
+  "configuration": {
+    "VASP_PP_PATH": {
+      "present": false,
+      "value": null
+    },
+    "VASP_COMMAND": {
+      "present": false,
+      "value": null
+    },
+    "ASE_VASP_COMMAND": {
+      "present": false,
+      "value": null
+    },
+    "VASP_SCRIPT": {
+      "present": false,
+      "value": null
+    },
+    "POTCAR_PATH": {
+      "present": false,
+      "value": null
+    },
+    "SLURM_CLUSTER_NAME": {
+      "present": false,
+      "value": null
+    },
+    "SLURM_JOB_ID": {
+      "present": false,
+      "value": null
+    },
+    "PBS_JOBID": {
+      "present": false,
+      "value": null
+    },
+    "VASP_LICENSE_FILE": {
+      "present": false,
+      "value": null
+    }
+  },
+  "checked_directories": [
+    {
+      "path": "/Users/zhy/Downloads/battery_ml_starter",
+      "exists": true
+    },
+    {
+      "path": "/Users/zhy/bin",
+      "exists": false
+    },
+    {
+      "path": "/Users/zhy/.local/bin",
+      "exists": true
+    },
+    {
+      "path": "/Users/zhy/vasp",
+      "exists": false
+    },
+    {
+      "path": "/Users/zhy/VASP",
+      "exists": false
+    },
+    {
+      "path": "/Users/zhy/pseudopotentials",
+      "exists": false
+    },
+    {
+      "path": "/opt/homebrew/share/vasp",
+      "exists": false
+    },
+    {
+      "path": "/usr/local/bin",
+      "exists": true
+    },
+    {
+      "path": "/opt/homebrew/bin",
+      "exists": true
+    }
+  ],
+  "explicit_PAW_directories": [],
+  "SSH_configuration_scope": {
+    "config_exists": true,
+    "host_block_count": 1,
+    "scheduler_or_cluster_alias_identified": false,
+    "remote_connections_attempted": 0,
+    "credentials_read": false
+  },
+  "VASP_executable_found": false,
+  "VASP_license_verified": false,
+  "approved_PAW_identity_verified": false,
+  "authorized_DFT_environment": false,
+  "scheduler_allocation_verified": false,
+  "existing_project_scheduler_template_found": false,
+  "decision": "NO-GO: no verified VASP+PAW+authorization/allocation bundle available",
+  "engine_switch": false,
+  "software_or_PAW_installed": false,
+  "DFT_jobs_started": 0,
+  "timing_benchmark_executed": false,
+  "resource_prediction_available": false,
+  "environment_query_note": "Initial direct sysctl was sandbox denied;this script can run under read-only escalation to capture actual hardware;absence from bounded paths is not proof of no installation anywhere"
+}
