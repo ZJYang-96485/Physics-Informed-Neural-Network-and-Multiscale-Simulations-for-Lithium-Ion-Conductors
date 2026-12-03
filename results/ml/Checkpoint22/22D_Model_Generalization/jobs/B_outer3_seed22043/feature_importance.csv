@@ -1,0 +1,27 @@
+task,outer_fold,seed,selected_recipe,feature_name,training_mean_abs_SHAP_eV,explanation_target
+B,3,22043,XGB_sym_pseudo,robust_hop_length_A,0.08498051017522812,direct DFT range
+B,3,22043,XGB_sym_pseudo,feat_mobile_ion_density_1e22_cm3,0.011438953690230846,direct DFT range
+B,3,22043,XGB_sym_pseudo,feat_volume_per_atom_A3,0.033097147941589355,direct DFT range
+B,3,22043,XGB_sym_pseudo,cp19_host_Z_mean,0.0017950795590877533,direct DFT range
+B,3,22043,XGB_sym_pseudo,cp19_host_Z_std,0.010026576928794384,direct DFT range
+B,3,22043,XGB_sym_pseudo,feat_host_fraction_O,0.0014294489519670606,direct DFT range
+B,3,22043,XGB_sym_pseudo,feat_host_fraction_F,0.0,direct DFT range
+B,3,22043,XGB_sym_pseudo,feat_host_fraction_P,0.005297561176121235,direct DFT range
+B,3,22043,XGB_sym_pseudo,sym_radial_distortion,0.00233108620159328,direct DFT range
+B,3,22043,XGB_sym_pseudo,sym_anion_Q4,0.0012050324585288763,direct DFT range
+B,3,22043,XGB_sym_pseudo,sym_site_voronoi_A3,0.019028065726161003,direct DFT range
+B,3,22043,XGB_sym_pseudo,voro_min3_A3,0.10234181582927704,direct DFT range
+B,3,22043,XGB_sym_pseudo,voro_max3_A3,0.003434547921642661,direct DFT range
+B,3,22043,XGB_sym_pseudo,voro_mid_to_endpoint_mean,0.22317029535770416,direct DFT range
+B,3,22043,XGB_sym_pseudo,voro_relative_endpoint_asymmetry,0.01654885523021221,direct DFT range
+B,3,22043,XGB_sym_pseudo,segment_clearance_all_A,0.004150760360062122,direct DFT range
+B,3,22043,XGB_sym_pseudo,segment_covalent_clearance_A,0.006884884554892778,direct DFT range
+B,3,22043,XGB_sym_pseudo,edge_length_A,0.03975311294198036,direct DFT range
+B,3,22043,XGB_sym_pseudo,sym_face_effective_CN,0.0064658960327506065,direct DFT range
+B,3,22043,XGB_sym_pseudo,e21_midpoint_face_effective_CN,0.003510409267619252,direct DFT range
+B,3,22043,XGB_sym_pseudo,sym_abs_delta_anion_CN,0.0,direct DFT range
+B,3,22043,XGB_sym_pseudo,e21_midpoint_covalent_radius_A_solid_angle_mean,0.012777995318174362,direct DFT range
+B,3,22043,XGB_sym_pseudo,e21_midpoint_covalent_radius_A_solid_angle_std,0.06773913651704788,direct DFT range
+B,3,22043,XGB_sym_pseudo,e21_midpoint_electronegativity_solid_angle_mean,0.00820305198431015,direct DFT range
+B,3,22043,XGB_sym_pseudo,e21_midpoint_Z_solid_angle_std,0.038411855697631836,direct DFT range
+B,3,22043,XGB_sym_pseudo,e21_midpoint_H1_persistence_max_A,0.003461319487541914,direct DFT range

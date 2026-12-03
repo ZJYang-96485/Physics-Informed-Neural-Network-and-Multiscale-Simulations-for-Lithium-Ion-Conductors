@@ -1,0 +1,5 @@
+task,method,nominal_coverage,row_coverage,whole_group_coverage,mean_width_eV,coverage_basis,exchangeability_external_verified
+B,full-training GP mean +/-1.96conditionalSD,0.95,0.916716240333135,0.8692493946731235,1.1989189548628036,row nominal;conditional GP SD not empirically calibrated,False
+B,proper-train GP + group-max split-conformal,0.9,0.942296252230815,0.9007263922518159,1.4811201219530736,simultaneous within a new exchangeable structure group;single-source external exchangeability unverified,False
+C,full-training GP mean +/-1.96conditionalSD,0.95,0.925639500297442,0.8861985472154964,1.1989140680027006,row nominal;conditional GP SD not empirically calibrated,False
+C,proper-train GP + group-max split-conformal,0.9,0.9506246281975015,0.9116222760290557,1.4611487395058418,simultaneous within a new exchangeable structure group;single-source external exchangeability unverified,False

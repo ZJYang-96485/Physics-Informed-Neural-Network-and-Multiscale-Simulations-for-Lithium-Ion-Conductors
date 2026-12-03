@@ -1,0 +1,6 @@
+original_feature,symmetry_safe_feature,definition,initial_column,final_column,valid_pct,endpoint_changes,units,target_DFT_required,available_before_NEB
+cp19_initial_radial_distortion,sym_radial_distortion,(initial+final)/2,x20_initial_radial_distortion,x20_final_radial_distortion,100.0,1269,dimensionless,False,True
+cp19_initial_anion_q4,sym_anion_Q4,(initial+final)/2,x20_initial_Q4,x20_final_Q4,100.0,1270,dimensionless,False,True
+cp19_initial_point_voronoi_A3,sym_site_voronoi_A3,(initial+final)/2,e21_initial_voronoi_A3,e21_final_voronoi_A3,100.0,1439,angstrom^3,False,True
+e21_initial_face_effective_CN,sym_face_effective_CN,(initial+final)/2,e21_initial_face_effective_CN,e21_final_face_effective_CN,100.0,1406,dimensionless,False,True
+delta_anion_proxy_CN_3p0,sym_abs_delta_anion_CN,abs(final-initial),e21_initial_anion_proxy_CN_3p0,e21_final_anion_proxy_CN_3p0,100.0,318,dimensionless,False,True

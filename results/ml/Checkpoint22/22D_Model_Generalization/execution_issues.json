@@ -1,0 +1,17 @@
+{
+  "resolved": [
+    {
+      "issue": "Duplicate UTC keyword in controller event logging after first job completed.",
+      "resolution": "Dictionary merge in logger;completed job and measured charges retained;no model fit repeated."
+    },
+    {
+      "issue": "Live50%availableRAM guard stopped C outer0 after168fit calls.",
+      "resolution": "Preserve failed attempt and charges;isolate remaining seeds and reduce reversal-copy memory;statistical design unchanged."
+    },
+    {
+      "issue": "Repeated identical graph PCA fits created avoidable CPU/RAM allocations.",
+      "resolution": "Share only label-free graph transforms keyed by exact training indices across heads;node PCA remains virtual-branch and training-partition specific;no change to features or statistical design."
+    }
+  ],
+  "unresolved": []
+}

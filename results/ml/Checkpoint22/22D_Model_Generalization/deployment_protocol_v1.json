@@ -1,0 +1,14 @@
+{
+  "frozen_UTC": "2026-12-03T04:18:09.716692+00:00",
+  "purpose": "all-data exploratory inference refits;not OOF performance and not a promoted design-qualified model",
+  "tasks": [
+    "B",
+    "C"
+  ],
+  "seed": 22041,
+  "inner_folds": 3,
+  "assignment_sha256": "17ca58a35fb9ed10555a7f18f1cf7918d32826691cb762519b514431102a6d0c",
+  "candidate_set": "same frozen primary XGB and neural sets;no outer-test results used",
+  "budget": "shares original7200s/3500fit budget;skip and report if exhausted",
+  "outer_scores_inspected_before_this_registration": false
+}

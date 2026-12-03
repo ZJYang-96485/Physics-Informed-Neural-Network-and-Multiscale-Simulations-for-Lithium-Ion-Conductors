@@ -1,0 +1,12 @@
+{
+  "successful": true,
+  "model_fits": 0,
+  "checks": 15,
+  "historical_metric_rows": 591,
+  "taskA": "61paths;4conservative components;existing D_conservative_LOGO reused",
+  "source_encoder_sha256": "9b9649407df3d11f8a671946fd63da8231c494814516576b2823b985190048a9",
+  "feature_registry_sha256": "89dc29930a0deab6ea8edbf61e9d8e0902c94350315c1af8ab06671d596a0fe7",
+  "target_contract_sha256": "b4c798acd6dac79dcb9e6163ec735c49673bd1172bfc317dc4cf977b4bc731bf",
+  "interfaces": "XGB native and standalone neural readouts executed from saved weights;no graph re-encoding",
+  "old_backbone_loading_evidence": "strict319tensor compatibility preserved and hash verified;no repeated DGL extraction"
+}

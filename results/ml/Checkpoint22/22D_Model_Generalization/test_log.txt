@@ -1,0 +1,20 @@
+test_actual_fit_lineage_excludes_outer_records (__main__.GeneralizationTests.test_actual_fit_lineage_excludes_outer_records) ... ok
+test_calibration_labels_excluded_from_fit (__main__.GeneralizationTests.test_calibration_labels_excluded_from_fit) ... ok
+test_complete_oof_population_every_model_seed (__main__.GeneralizationTests.test_complete_oof_population_every_model_seed) ... ok
+test_endpoint_aliases_reverse_and_exact_inherited_definitions (__main__.GeneralizationTests.test_endpoint_aliases_reverse_and_exact_inherited_definitions) ... ok
+test_endpoint_reversal_and_resource_limits (__main__.GeneralizationTests.test_endpoint_reversal_and_resource_limits) ... ok
+test_frozen_outer_inner_and_purge_assignments (__main__.GeneralizationTests.test_frozen_outer_inner_and_purge_assignments) ... ok
+test_immutable_sources_and_frozen_protocol (__main__.GeneralizationTests.test_immutable_sources_and_frozen_protocol) ... ok
+test_inner_selection_and_ensemble_weights_replayed (__main__.GeneralizationTests.test_inner_selection_and_ensemble_weights_replayed) ... ok
+test_metrics_and_group_bootstrap_replayed (__main__.GeneralizationTests.test_metrics_and_group_bootstrap_replayed) ... ok
+test_no_identifiers_or_posttarget_features (__main__.GeneralizationTests.test_no_identifiers_or_posttarget_features) ... ok
+test_preprocessing_does_not_fit_on_test_rows (__main__.GeneralizationTests.test_preprocessing_does_not_fit_on_test_rows) ... ok
+test_residual_target_training_only_mock (__main__.GeneralizationTests.test_residual_target_training_only_mock) ... ok
+test_saved_models_roundtrip_on_actual_outer_rows (__main__.GeneralizationTests.test_saved_models_roundtrip_on_actual_outer_rows) ... ok
+test_shared_graph_PCA_equals_original_transform (__main__.GeneralizationTests.test_shared_graph_PCA_equals_original_transform) ... ok
+test_targets_pairs_populations (__main__.GeneralizationTests.test_targets_pairs_populations) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 13.723s
+
+OK

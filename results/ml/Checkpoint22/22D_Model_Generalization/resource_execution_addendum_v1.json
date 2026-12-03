@@ -1,0 +1,14 @@
+{
+  "frozen_UTC": "2026-12-03T04:23:27.647830+00:00",
+  "reason": "C outer0 memory guard triggered;retain partial results and all charged fits/time",
+  "changes": [
+    "one isolated process per remaining seed",
+    "reverse only held-out bank arrays instead of full population",
+    "incrementally save completed-seed lineage"
+  ],
+  "statistical_protocol_changed": false,
+  "candidate_models_changed": false,
+  "outer_scores_inspected": false,
+  "repeated_work": "partial C attempt retained separately;rerun needed because incomplete fit-lineage checkpoint was not written before guard",
+  "budgets_unchanged": true
+}

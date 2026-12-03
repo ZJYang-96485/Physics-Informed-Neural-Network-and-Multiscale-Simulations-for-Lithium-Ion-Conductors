@@ -1,0 +1,180 @@
+{
+  "checkpoint": "22D",
+  "status": "complete;stop for review before next checkpoint",
+  "started_UTC": "2026-12-03T04:02:15.526665+00:00",
+  "completed_UTC": "2026-12-03T05:10:17.811113+00:00",
+  "completed_local": "2026-12-02T23:10:17.811113-06:00",
+  "user_timezone": "America/Chicago",
+  "elapsed_project_wall_seconds": 4082.284448,
+  "model_budget": {
+    "worker_wall_seconds": 7200,
+    "fit_calls": 3500,
+    "max_worker_RSS_bytes": 1700000000,
+    "max_live_fraction_available_RAM": 0.5
+  },
+  "actual_worker_wall_seconds": 1266.855859208852,
+  "actual_estimator_optimizer_fit_calls": 2659,
+  "dummy_and_raw_prediction_evaluations_not_counted_as_estimator_fits": true,
+  "preprocessing_fits_not_counted_as_model_fits": true,
+  "worker_sampled_CPU_seconds": 1272.602729408,
+  "CPU_scope": "worker CPU including preprocessing;not a claim of total session CPU",
+  "peak_worker_RSS_bytes": 1708933120,
+  "successful_worker_peak_RSS_bytes": 1635614720,
+  "maximum_memory_fraction_all_attempts": 0.5166887928984704,
+  "maximum_memory_fraction_successful_attempts": 0.4845872671475205,
+  "completed_jobs": 43,
+  "planned_completed_jobs": 43,
+  "total_attempts": 44,
+  "resource_guarded_attempts": 1,
+  "failed_attempt_evidence_retained": true,
+  "incomplete_tasks": [],
+  "baseline_replay": {
+    "successful": true,
+    "model_fits": 0,
+    "checks": 15,
+    "historical_metric_rows": 591,
+    "taskA": "61paths;4conservative components;existing D_conservative_LOGO reused",
+    "source_encoder_sha256": "9b9649407df3d11f8a671946fd63da8231c494814516576b2823b985190048a9",
+    "feature_registry_sha256": "89dc29930a0deab6ea8edbf61e9d8e0902c94350315c1af8ab06671d596a0fe7",
+    "target_contract_sha256": "b4c798acd6dac79dcb9e6163ec735c49673bd1172bfc317dc4cf977b4bc731bf",
+    "interfaces": "XGB native and standalone neural readouts executed from saved weights;no graph re-encoding",
+    "old_backbone_loading_evidence": "strict319tensor compatibility preserved and hash verified;no repeated DGL extraction"
+  },
+  "integration_tests": {
+    "successful": true,
+    "tests": 15,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 13.72315508290194,
+    "real_model_training_performed_by_tests": false,
+    "residual_target_unit_test": "mocked estimator;not counted as empirical model fit"
+  },
+  "inference_smoke": {
+    "successful": true,
+    "checks": [
+      "actual frozen encoder reproduces existing N1 and N2 candidate encodings",
+      "all27 primary symmetric features reproduce under actual endpoint/translation reversal",
+      "B target payload rejected",
+      "B Na transfer rejected",
+      "C target payload rejected",
+      "C Na transfer rejected",
+      "unmatched BVSE rejected",
+      "interface module imports no neural or XGBoost model until the requested family is used"
+    ],
+    "predictions": [
+      {
+        "task": "B",
+        "family": "XGBoost",
+        "prediction_eV": 0.915841817855835,
+        "reverse_prediction_eV": 0.915841817855835,
+        "endpoint_reversal_pass": true,
+        "interpretation": "all-data research refit;not OOF evaluation"
+      },
+      {
+        "task": "B",
+        "family": "AIGINN",
+        "prediction_eV": 0.9462398886680603,
+        "reverse_prediction_eV": 0.9462399482727051,
+        "endpoint_reversal_pass": true,
+        "interpretation": "all-data research refit;not OOF evaluation"
+      },
+      {
+        "task": "C",
+        "family": "XGBoost",
+        "prediction_eV": 0.7308072447776794,
+        "reverse_prediction_eV": 0.7308072447776794,
+        "endpoint_reversal_pass": true,
+        "interpretation": "all-data research refit;not OOF evaluation"
+      },
+      {
+        "task": "C",
+        "family": "AIGINN",
+        "prediction_eV": 0.7340209484100342,
+        "reverse_prediction_eV": 0.7340209484100342,
+        "endpoint_reversal_pass": true,
+        "interpretation": "all-data research refit;not OOF evaluation"
+      }
+    ],
+    "seconds": 15.498169624945149,
+    "new_encoder_fits": 0,
+    "new_graph_encodings": 2,
+    "backbone_updates": 0,
+    "prior_checkpoint_runtime_files_written": false
+  },
+  "notebook_execution": {
+    "executed_code_cells": 10,
+    "errors": 0,
+    "seconds": 15.727088291896507,
+    "mode": "saved-result review;zero model fits or physical simulations",
+    "interpreter": "/Users/zhy/Downloads/battery_ml_starter/.venv/bin/python"
+  },
+  "scientific_figures": 6,
+  "scientific_reports": 9,
+  "source_labels_unchanged": true,
+  "new_independent_DFT_records": 0,
+  "new_dataset_downloads": 0,
+  "new_package_installations": 0,
+  "new_backbone_training_runs": 0,
+  "new_full122k_pretraining_runs": 0,
+  "new_atomic_MD_KMC_PFM_jobs": 0,
+  "new_microstructure_atomistic_training_tuples": 0,
+  "commit_count": 0,
+  "push_count": 0,
+  "protected_previous_files_unchanged": 42230,
+  "source_HEAD_unchanged": "29e206d7c52177cc14f896168cf941801f5a9b9d",
+  "promotion_assessment": [
+    {
+      "task": "B",
+      "model": "XGB_selected",
+      "comparator_set": "GP;RF",
+      "promote_as_reproducibly_better": false,
+      "scope": "single-source unseen-coordinate-group research model only;never cathode design or conductivity qualification"
+    },
+    {
+      "task": "B",
+      "model": "AIGINN_selected",
+      "comparator_set": "GP;RF",
+      "promote_as_reproducibly_better": false,
+      "scope": "single-source unseen-coordinate-group research model only;never cathode design or conductivity qualification"
+    },
+    {
+      "task": "B",
+      "model": "Inner_selected_ensemble",
+      "comparator_set": "GP;RF;XGB_selected;AIGINN_selected",
+      "promote_as_reproducibly_better": false,
+      "scope": "single-source unseen-coordinate-group research model only;never cathode design or conductivity qualification"
+    },
+    {
+      "task": "C",
+      "model": "XGB_selected",
+      "comparator_set": "GP;RF;Residual_RF",
+      "promote_as_reproducibly_better": false,
+      "scope": "single-source unseen-coordinate-group research model only;never cathode design or conductivity qualification"
+    },
+    {
+      "task": "C",
+      "model": "AIGINN_selected",
+      "comparator_set": "GP;RF;Residual_RF",
+      "promote_as_reproducibly_better": false,
+      "scope": "single-source unseen-coordinate-group research model only;never cathode design or conductivity qualification"
+    },
+    {
+      "task": "C",
+      "model": "Inner_selected_ensemble",
+      "comparator_set": "GP;RF;Residual_RF;XGB_selected;AIGINN_selected",
+      "promote_as_reproducibly_better": false,
+      "scope": "single-source unseen-coordinate-group research model only;never cathode design or conductivity qualification"
+    }
+  ],
+  "provenance": {
+    "input_rows": 91,
+    "output_rows": 792,
+    "input_manifest_sha256": "594e9055a7b0a3a2ee043b721519733d6459376b466813d72ad7714249849036",
+    "artifact_manifest_sha256": "4fd0ad3d71753f82c0c5ead5240fdb9da6da4d027fa016ca4f30fc41221b3654",
+    "artifact_manifest_exclusions": [
+      "artifact_provenance_manifest.csv",
+      "execution_summary.json"
+    ],
+    "reason": "avoid self-reference/circular hashing;execution summary records both manifest hashes"
+  }
+}

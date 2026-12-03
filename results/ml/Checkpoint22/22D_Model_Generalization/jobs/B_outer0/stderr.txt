@@ -1,0 +1,4 @@
+/Users/zhy/Downloads/battery_ml_starter/results/ml/Checkpoint21/IonPath_ALIGNN/readouts.py:27: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  data['structure_equivalence_group']=data.structure_group
+/Users/zhy/Downloads/battery_ml_starter/results/ml/Checkpoint21/IonPath_ALIGNN/readouts.py:28: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  parents=pd.read_csv(OUT/'Data/LiTraj_Structure_Manifest.csv').set_index('material_id');data['composition_group']=data.material_id.map(parents.composition_group)

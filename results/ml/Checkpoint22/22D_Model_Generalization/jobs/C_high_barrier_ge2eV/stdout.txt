@@ -1,0 +1,18 @@
+{
+  "task": "C",
+  "split_id": "high_barrier_ge2eV",
+  "mode": "sensitivity",
+  "seconds": 4.667651459109038,
+  "estimator_fit_calls": 8,
+  "status": "completed",
+  "peak_RSS_bytes": 636305408,
+  "CPU_user_seconds": 6.155486,
+  "CPU_system_seconds": 0.73996,
+  "model_protocol_sha256": "30e093df1e06e1483e61a38378ca2556523cc38cbc43082f48f667ee1a0cd729",
+  "implementation_hashes_at_start": {
+    "model_worker.py": "0dac61dcf1fbb29f38c34ac31e0e03da019f1d463ab3a6f51cc1fc43cd76cc22",
+    "common.py": "4f8eda7cae57439afbf1e24bc29cfdd7bd4689d9ac758666c83b893ad3733ff0",
+    "feature_rules.py": "51b5d71678183c381333483607151c348ccf562400fc59caef794e81a0d03632",
+    "preflight.py": "850b404810d58a29f0337e62dcdf211e2de4df7a6cfb4e558f613d3c5fe2f98b"
+  }
+}

@@ -1,0 +1,6 @@
+task,outer_fold,seed,model_id,n,max_absolute_prediction_change_eV,tolerance_eV,passed,definition
+C,4,22042,Frozen_Ridge,340,0.0,2e-05,True,exchange endpoint-derived mean/abs representation and permute entire real-node banks;physics aliases symmetric;translation reversal preserves edge length
+C,4,22042,Regularized_MLP,340,0.0,2e-05,True,exchange endpoint-derived mean/abs representation and permute entire real-node banks;physics aliases symmetric;translation reversal preserves edge length
+C,4,22042,Virtual_Attention,340,4.76837158203125e-07,2e-05,True,exchange endpoint-derived mean/abs representation and permute entire real-node banks;physics aliases symmetric;translation reversal preserves edge length
+C,4,22042,Gated_Physics,340,0.0,2e-05,True,exchange endpoint-derived mean/abs representation and permute entire real-node banks;physics aliases symmetric;translation reversal preserves edge length
+C,4,22042,Path_MLP,340,0.0,2e-05,True,exchange endpoint-derived mean/abs representation and permute entire real-node banks;physics aliases symmetric;translation reversal preserves edge length

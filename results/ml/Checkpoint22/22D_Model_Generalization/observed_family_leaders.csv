@@ -1,0 +1,7 @@
+task,family,observed_fixed_model,group_MAE_eV,pooled_MAE_eV,input_status
+B,XGBoost fixed controls/refinements,XGB_sym_depth3,0.2609451047649676,0.26171040525495,symmetry-safe pre-target
+B,AIGINN fixed readouts,Gated_Physics,0.2996456542840042,0.3132760679696652,symmetry-safe pre-target
+B,Classical comparators,GP,0.2433807693578012,0.2353556173734448,symmetry-safe pre-target
+C,XGBoost fixed controls/refinements,XGB_original_recipe,0.2411765185853141,0.2401726152476709,legacy orientation-dependent control
+C,AIGINN fixed readouts,Gated_Physics,0.2475598708875055,0.2515658296561894,symmetry-safe pre-target
+C,Classical comparators,GP,0.2264138512244412,0.2211275548617917,symmetry-safe pre-target

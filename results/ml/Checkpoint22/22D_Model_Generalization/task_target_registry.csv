@@ -1,0 +1,6 @@
+task,paths,ions,primary_groups,target,action
+A,61.0,28Li;33Na,4.0,original reported literature DFT Em;do not silently reinterpret its directional/range convention,reuse verified CP21 D_conservative_LOGO predictions;no new tuning
+B,1681.0,Li only,826.0,"original PBE max(image energies)-min(image energies),eV",nested5outer/3inner group validation
+C,1681.0,Li only,826.0,"same original PBE profile range as B,eV",exact paired preconditioner only;direct vs residual prediction
+D,,separate retrospective,,original post-target diagnostic only,preserved;no prospective admission
+E,0.0,future,0.0,mobility/conductivity require accepted kinetics and transport,not trained

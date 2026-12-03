@@ -1,0 +1,12 @@
+{
+  "task": "C",
+  "records": 1681,
+  "groups": 826,
+  "XGB_recipe": "XGB_sym_depth3",
+  "AIGINN_readout": "Path_MLP",
+  "selection": "all-data inner-group validation only;never all-data fit scores or outer results",
+  "status": "exploratory inference refit;promotion assessed separately",
+  "uses_target_path": false,
+  "backbone_updates": 0,
+  "model_contract_sha256": "82482cd6a58f98b35abec41d1347b54bb31171666d887057c02301981a817559"
+}

@@ -1,0 +1,23 @@
+{
+  "frozen_UTC": "2026-12-03T04:18:50.583941+00:00",
+  "outer_scores_inspected": false,
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 22204,
+  "primary_comparisons": [
+    "XGB_selected-GP",
+    "XGB_selected-RF",
+    "AIGINN_selected-GP",
+    "AIGINN_selected-RF",
+    "Inner_selected_ensemble-XGB_selected",
+    "Inner_selected_ensemble-AIGINN_selected",
+    "Inner_selected_ensemble-GP",
+    "Inner_selected_ensemble-RF",
+    "Residual_XGB_depth3-XGB_sym_depth3",
+    "Residual_XGB_pseudo-XGB_sym_pseudo",
+    "Residual_RF-RF",
+    "Path_MLP-Regularized_MLP"
+  ],
+  "promotion_rule": "at least0.005eV lower seed-averaged equal-group MAE,paired95%group-bootstrap upper bound below0,and improvement in each of3seeds against each strongest applicable GP/RF comparator;ensemble must also beat both selected individuals;no architecture/configuration changes after outer inspection",
+  "new_split_not_external_validation": true,
+  "all_unfavorable_results_retained": true
+}

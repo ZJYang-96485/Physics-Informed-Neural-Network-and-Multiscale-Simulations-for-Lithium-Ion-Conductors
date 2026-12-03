@@ -1,0 +1,7 @@
+task,model,comparator_set,promote_as_reproducibly_better,scope
+B,XGB_selected,GP;RF,False,single-source unseen-coordinate-group research model only;never cathode design or conductivity qualification
+B,AIGINN_selected,GP;RF,False,single-source unseen-coordinate-group research model only;never cathode design or conductivity qualification
+B,Inner_selected_ensemble,GP;RF;XGB_selected;AIGINN_selected,False,single-source unseen-coordinate-group research model only;never cathode design or conductivity qualification
+C,XGB_selected,GP;RF;Residual_RF,False,single-source unseen-coordinate-group research model only;never cathode design or conductivity qualification
+C,AIGINN_selected,GP;RF;Residual_RF,False,single-source unseen-coordinate-group research model only;never cathode design or conductivity qualification
+C,Inner_selected_ensemble,GP;RF;Residual_RF;XGB_selected;AIGINN_selected,False,single-source unseen-coordinate-group research model only;never cathode design or conductivity qualification

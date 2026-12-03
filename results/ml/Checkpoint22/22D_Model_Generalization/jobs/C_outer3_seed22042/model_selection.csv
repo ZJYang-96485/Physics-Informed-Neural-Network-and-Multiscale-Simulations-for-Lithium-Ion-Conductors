@@ -1,0 +1,20 @@
+task,outer_fold,seed,candidate,inner_group_MAE_eV,selected_XGB,selected_AIGINN,selected_classical,ensemble_neural_weight,selection_target_records,outer_targets_used
+C,3,22042,Median,0.5003561548575696,False,False,False,0.25,outer training only,False
+C,3,22042,GP,0.2411026137577885,False,False,True,0.25,outer training only,False
+C,3,22042,RF,0.2493598186679298,False,False,False,0.25,outer training only,False
+C,3,22042,XGB_sym_pseudo,0.2564760678091774,True,False,False,0.25,outer training only,False
+C,3,22042,XGB_sym_depth3,0.2563789480756904,False,False,False,0.25,outer training only,False
+C,3,22042,XGB_original_recipe,0.2567176317154006,False,False,False,0.25,outer training only,False
+C,3,22042,XGB_Core_ablation,0.27169102728091277,False,False,False,0.25,outer training only,False
+C,3,22042,XGB_NoVoronoi_ablation,0.2687881015301229,False,False,False,0.25,outer training only,False
+C,3,22042,XGB_NoTopology_ablation,0.26615935900325954,False,False,False,0.25,outer training only,False
+C,3,22042,Raw_BVSE,0.6382715019425598,False,False,False,0.25,outer training only,False
+C,3,22042,Linear_BVSE,0.3130096394431903,False,False,False,0.25,outer training only,False
+C,3,22042,Residual_XGB_depth3,0.26831190314429976,False,False,False,0.25,outer training only,False
+C,3,22042,Residual_XGB_pseudo,0.2981308468631597,False,False,False,0.25,outer training only,False
+C,3,22042,Residual_RF,0.25986040027724605,False,False,False,0.25,outer training only,False
+C,3,22042,Frozen_Ridge,0.3031453786524942,False,False,False,0.25,outer training only,False
+C,3,22042,Regularized_MLP,0.30259067344712925,False,False,False,0.25,outer training only,False
+C,3,22042,Virtual_Attention,0.2583921137041246,False,False,False,0.25,outer training only,False
+C,3,22042,Gated_Physics,0.25228276193392063,False,True,False,0.25,outer training only,False
+C,3,22042,Path_MLP,0.2652297499634341,False,False,False,0.25,outer training only,False

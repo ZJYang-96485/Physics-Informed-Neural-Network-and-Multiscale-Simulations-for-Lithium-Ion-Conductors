@@ -1,0 +1,17 @@
+task,candidate,inner_group_MAE_eV,selected_XGB,selected_AIGINN,selection
+B,XGB_sym_pseudo,0.2684559256223303,True,False,all-data inner3fold;not outer-performance selection
+B,XGB_sym_depth3,0.26540565608038,False,False,all-data inner3fold;not outer-performance selection
+B,Frozen_Ridge,0.4921304731242754,False,False,all-data inner3fold;not outer-performance selection
+B,Regularized_MLP,0.47198304852086453,False,False,all-data inner3fold;not outer-performance selection
+B,Virtual_Attention,0.3084423559738798,False,False,all-data inner3fold;not outer-performance selection
+B,Gated_Physics,0.30059358876221826,False,False,all-data inner3fold;not outer-performance selection
+B,Path_MLP,0.30159430791656094,False,True,all-data inner3fold;not outer-performance selection
+C,XGB_sym_pseudo,0.2507864716675445,False,False,all-data inner3fold;not outer-performance selection
+C,XGB_sym_depth3,0.24299704282051254,True,False,all-data inner3fold;not outer-performance selection
+C,Residual_XGB_depth3,0.2653017837947825,False,False,all-data inner3fold;not outer-performance selection
+C,Residual_XGB_pseudo,0.29143069281783585,False,False,all-data inner3fold;not outer-performance selection
+C,Frozen_Ridge,0.2954548841118526,False,False,all-data inner3fold;not outer-performance selection
+C,Regularized_MLP,0.284461313240989,False,False,all-data inner3fold;not outer-performance selection
+C,Virtual_Attention,0.25009470342246637,False,False,all-data inner3fold;not outer-performance selection
+C,Gated_Physics,0.24799857235466713,False,False,all-data inner3fold;not outer-performance selection
+C,Path_MLP,0.24477371976399304,False,True,all-data inner3fold;not outer-performance selection

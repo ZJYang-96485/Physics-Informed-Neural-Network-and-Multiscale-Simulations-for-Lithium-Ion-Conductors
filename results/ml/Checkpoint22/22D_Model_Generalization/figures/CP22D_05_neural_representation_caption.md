@@ -1,0 +1,5 @@
+Path conditioning improves the matched regularized neural readout on both tasks; 7 of 96 multiple-offset pairs have numerically indistinguishable N1 inputs.
+
+N1 mean/absolute endpoint differences, nearest real-node attention and the gated head retain the existing frozen published ALIGNN backbone. The bounded PathMLP adds only three existing edge inputs to the regularized readout; no new graph architecture or backbone training is introduced. Right:96 coordinate-audited wrapped-endpoint pairs with multiple periodic translations. The L₂ threshold 10⁻⁴ is a numerical collision diagnostic; exact zeros are plotted at 1 e−12 for visibility. Edge-length variation can remain when endpoint N1 embeddings coincide. Target-label spread is a retrospective diagnostic only. Readout performance is descriptive and architecture selection remains inner-only.
+
+Existing LiTraj PBE/paired-preconditioner cohort: [Dembitskiy et al. (2025)](https://doi.org/10.1038/s41524-025-01571-z). 1,681 paths, 826 coordinate groups; no external experimental validation.

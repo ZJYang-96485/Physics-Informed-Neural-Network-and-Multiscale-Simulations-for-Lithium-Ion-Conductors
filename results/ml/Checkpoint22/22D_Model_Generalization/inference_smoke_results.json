@@ -1,0 +1,52 @@
+{
+  "successful": true,
+  "checks": [
+    "actual frozen encoder reproduces existing N1 and N2 candidate encodings",
+    "all27 primary symmetric features reproduce under actual endpoint/translation reversal",
+    "B target payload rejected",
+    "B Na transfer rejected",
+    "C target payload rejected",
+    "C Na transfer rejected",
+    "unmatched BVSE rejected",
+    "interface module imports no neural or XGBoost model until the requested family is used"
+  ],
+  "predictions": [
+    {
+      "task": "B",
+      "family": "XGBoost",
+      "prediction_eV": 0.915841817855835,
+      "reverse_prediction_eV": 0.915841817855835,
+      "endpoint_reversal_pass": true,
+      "interpretation": "all-data research refit;not OOF evaluation"
+    },
+    {
+      "task": "B",
+      "family": "AIGINN",
+      "prediction_eV": 0.9462398886680603,
+      "reverse_prediction_eV": 0.9462399482727051,
+      "endpoint_reversal_pass": true,
+      "interpretation": "all-data research refit;not OOF evaluation"
+    },
+    {
+      "task": "C",
+      "family": "XGBoost",
+      "prediction_eV": 0.7308072447776794,
+      "reverse_prediction_eV": 0.7308072447776794,
+      "endpoint_reversal_pass": true,
+      "interpretation": "all-data research refit;not OOF evaluation"
+    },
+    {
+      "task": "C",
+      "family": "AIGINN",
+      "prediction_eV": 0.7340209484100342,
+      "reverse_prediction_eV": 0.7340209484100342,
+      "endpoint_reversal_pass": true,
+      "interpretation": "all-data research refit;not OOF evaluation"
+    }
+  ],
+  "seconds": 15.498169624945149,
+  "new_encoder_fits": 0,
+  "new_graph_encodings": 2,
+  "backbone_updates": 0,
+  "prior_checkpoint_runtime_files_written": false
+}

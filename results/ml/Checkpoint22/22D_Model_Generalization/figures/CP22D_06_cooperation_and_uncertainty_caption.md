@@ -1,0 +1,5 @@
+Most inner selections assign zero neural contribution, and cooperation does not beat the strongest GP comparator. Group calibration improves whole-group coverage but yields broad intervals.
+
+Top:signed errors from seed-mean path predictions visualize complementarity; all quantitative comparisons remain seed-specific. Lower left:ensemble weights are chosen using inner-group OOF predictions only, with zero neural contribution allowed. Lower right:95% conditional-GP intervals have a row-level nominal reference; 90% group-max split-conformal intervals use a separate proper-training GP and calibration-only structure groups, with a whole-group nominal reference. External group exchangeability is unverified. Neither seed spread nor model disagreement is calibrated uncertainty for an arbitrary new material. Cooperation must beat the strongest individual comparator, not merely one component.
+
+Existing LiTraj PBE/paired-preconditioner cohort: [Dembitskiy et al. (2025)](https://doi.org/10.1038/s41524-025-01571-z). 1,681 paths, 826 coordinate groups; no external experimental validation.

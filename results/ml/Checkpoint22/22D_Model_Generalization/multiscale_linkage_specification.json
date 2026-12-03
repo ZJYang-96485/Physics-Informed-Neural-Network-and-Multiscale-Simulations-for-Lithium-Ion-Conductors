@@ -1,0 +1,39 @@
+{
+  "status": "future linkage specification only;zero accepted complete atomic-particle-electrode tuples",
+  "prohibited_join": "NLR NMC532 pore factors must never be assigned to LiTraj,NMC811 or Li2MnSiO4 by family/formula similarity",
+  "mandatory_identity_keys": [
+    "exact specimen/parent identity",
+    "phase and crystal-structure correspondence",
+    "composition and Li/Na occupancy/SOC",
+    "defect/vacancy/charge and magnetic state",
+    "temperature and pressure",
+    "source/protocol/fidelity and quantity contract"
+  ],
+  "atomic_to_kinetics": [
+    "direction-specific activation free energies",
+    "stable-state free energies",
+    "attempt frequencies and transition-state mode verification",
+    "complete connected event network,occupancies and correlation model"
+  ],
+  "kinetics_to_particle": [
+    "matched phase/SOC/T",
+    "collective versus tracer quantity defined",
+    "particle dimensions and morphology",
+    "numeric grain orientations/boundaries and registration",
+    "surface/interface kinetics and uncertainty"
+  ],
+  "particle_to_electrode": [
+    "matched specimen/processing lineage",
+    "phase-resolved 3D particle/CBD/pore geometry",
+    "validated saturation/electrolyte properties",
+    "representative through-thickness/specimen coverage",
+    "independent transport/electrochemical validation"
+  ],
+  "design_and_synthesis": [
+    "phase stability under actual T/chemical potential/SOC",
+    "verified synthesis recipe,atmosphere and processing",
+    "phase purity and practical electrochemical validation"
+  ],
+  "current_microstructure_evidence": "22A registry,22B physical contracts and22C local FVM/RVE failure retained separately;no fusion or new labels",
+  "model_fusion_permitted_now": false
+}
