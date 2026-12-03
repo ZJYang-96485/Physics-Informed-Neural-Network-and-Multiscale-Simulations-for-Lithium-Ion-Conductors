@@ -1,0 +1,13 @@
+gate,passed,evidence_or_missing_input,source
+parent_phase_identity,True,Sato2012 Pmn21 parent coordinate match retained;not a vacancy phase-stability certificate,10.1107/S1600536812035040;CP18 parent-phase audit
+exact_archived_path_geometry,True,two source paths have verified mover/order/periodic mapping,CP18 path integrity;independent source re-read in this checkpoint
+vacancy_count_and_carrier_basis,True,"one vacancy,32 source Li sites,31 modeled Li;not an experimental SOC calibration",source-cell states and original source structures
+experimentally_relevant_SOC_and_phase_stability,False,nominal Li31Mn16Si16O64 does not establish equilibrium defect population or stable SOC phase,no matched finite-SOC phase/thermodynamic evidence
+common_DFT_magnetic_polaron_protocol,False,nonspin source reference cannot establish a unique Mn magnetic/electronic ground-state network,existing CP18 protocol and charge-state review
+independent_relaxed_endpoint_basins,False,archived endpoints have nonzero residual forces and no verified stable-mode spectra,CP18 endpoint ledger and current source re-read
+network_kinetic_closure,False,128/320 geometric directed events at4/4.5A;accepted rates0;distance cutoff not a rate bound,current atomic_network_completeness.csv
+compatible_endpoint_free_energies,False,accepted state G absent for all32 ideal configurations,CP18 source-cell states
+converged_saddles_and_mode_signs,False,sampled profile maxima lack accepted one-imaginary-mode verification,no accepted saddle spectrum
+attempt_frequencies_and_phonon_convergence,False,no accepted material Vineyard/free-energy rate inputs,CP18 phonon error/readiness
+physical_detailed_balance,False,no accepted forward/reverse rates or common-state free energies,synthetic identity tests validate code only
+real_material_KMC_or_corrector,False,all preceding physical gates must pass before a material target,CP18 target contract retained unchanged

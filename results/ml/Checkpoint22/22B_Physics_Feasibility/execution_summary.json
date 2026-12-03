@@ -1,0 +1,173 @@
+{
+  "checkpoint": "22B",
+  "status": "bounded_physics_feasibility_complete;stop_for_review",
+  "started_UTC": "2026-12-03T01:57:50.855948+00:00",
+  "completed_UTC": "2026-12-03T02:29:57.630778+00:00",
+  "completed_America_Chicago": "2026-12-02T20:29:57.630778-06:00",
+  "elapsed_wall_seconds": 1926.77483,
+  "elapsed_wall_minutes": 32.11291383333334,
+  "time_basis": "actual wall time since preservation baseline;not a claim of scheduled project hours",
+  "git_HEAD": "b3bb1e7746e4e6acb0898d1fe2548f92ed1991db",
+  "protected_prior_files": 2096,
+  "all_CP17_to_CP22A_files_unchanged": true,
+  "CP22A_prior_manifest_rows_verified": 108,
+  "only_new_checkpoint_untracked": true,
+  "staged_files": 0,
+  "models_trained": 0,
+  "DFT_NEB_jobs_launched": 0,
+  "MD_campaigns": 0,
+  "real_material_KMC_runs": 0,
+  "PFM_solver_built": false,
+  "particle_material_predictions": 0,
+  "new_ML_training_rows": 0,
+  "tests": {
+    "total_passed": 81,
+    "suites": {
+      "new_physics_tests.json": {
+        "tests": 20,
+        "failures": 0,
+        "errors": 0,
+        "successful": true,
+        "seconds": 0.07252099993638694,
+        "synthetic_only": true
+      },
+      "existing_CP18_test_results.json": {
+        "successful": true,
+        "tests": 39,
+        "suites": [
+          {
+            "file": "test_checkpoint18_tst_kmc.py",
+            "returncode": 0,
+            "tests": 14,
+            "seconds": 3.652395792072639,
+            "successful": true
+          },
+          {
+            "file": "test_checkpoint18_transport_ontology.py",
+            "returncode": 0,
+            "tests": 5,
+            "seconds": 0.20621254201978445,
+            "successful": true
+          },
+          {
+            "file": "test_checkpoint18_periodic_corrector.py",
+            "returncode": 0,
+            "tests": 6,
+            "seconds": 0.75766949984245,
+            "successful": true
+          },
+          {
+            "file": "test_detailed_balance.py",
+            "returncode": 0,
+            "tests": 3,
+            "seconds": 0.1888010420370847,
+            "successful": true
+          },
+          {
+            "file": "test_checkpoint18_conversion_contract.py",
+            "returncode": 0,
+            "tests": 3,
+            "seconds": 0.18850408284924924,
+            "successful": true
+          },
+          {
+            "file": "test_checkpoint18_geometry.py",
+            "returncode": 0,
+            "tests": 8,
+            "seconds": 0.5030341248493642,
+            "successful": true
+          }
+        ],
+        "real_material_simulations": 0
+      },
+      "integration_test_results.json": {
+        "tests": 22,
+        "failures": 0,
+        "errors": 0,
+        "successful": true
+      }
+    }
+  },
+  "notebook": {
+    "executed_code_cells": 8,
+    "errors": 0,
+    "seconds": 1.7486764171626419,
+    "calculation_mode": "reviews saved physical results;does not rerun69case pilot",
+    "interpreter": "/Users/zhy/Downloads/battery_ml_starter/.venv/bin/python"
+  },
+  "pore_pilot": {
+    "status": "bounded_pore_feasibility_complete",
+    "solver_cases": 69,
+    "accepted_numerical_cases": 66,
+    "unaccepted_cases": [
+      "three_phase_w001:96:(78, 78, 78):base:insulating:r1:tol1e-05:z",
+      "three_phase_w001:96:(78, 78, 78):base:insulating:r1:tol1e-05:y",
+      "three_phase_w001:96:(78, 78, 78):base:insulating:r1:tol1e-05:x"
+    ],
+    "solver_seconds": 134.70624532923102,
+    "total_seconds": 144.59014516696334,
+    "full_native_volumes_solved": false,
+    "whole_volume_geometry_analyzed": true,
+    "registered_reconstruction_comparison": true,
+    "RVE_all_tests_pass": false,
+    "grid_refinement_all_pass": true,
+    "absolute_material_D_or_sigma_assigned": false,
+    "scope": "finite native-resolution ROIs with explicit boundary/scenario assumptions;not measured electrode transport"
+  },
+  "scientific_assessment": {
+    "normalized_directional_primary_w001": {
+      "z": 0.2382481316903718,
+      "y": 0.2695907021697576,
+      "x": 0.2521704999829916
+    },
+    "normalized_directional_primary_binary": {
+      "z": 0.3797422129836689,
+      "y": 0.4092954123393695,
+      "x": 0.3848988513635706
+    },
+    "reconstruction_relative_change_range": {
+      "min": -0.20920270855164413,
+      "max": -0.16920437851590098
+    },
+    "boundary_condition_relative_change_range": {
+      "min": 0.030795669397910563,
+      "max": 0.07157134321718228
+    },
+    "failed_RVE_tests": 9,
+    "total_RVE_tests": 12,
+    "grid_2_to_3_relative_changes": {
+      "grid_refinement_2_to_3:z": 0.01341894026088,
+      "grid_refinement_2_to_3:y": 0.0076037369158769,
+      "grid_refinement_2_to_3:x": 0.0082516305112708
+    },
+    "solver_primary_all_accepted": true,
+    "loose_tolerance_cases_rejected": 3,
+    "independent_direct_reference_max_difference": 1.383332337567822e-11,
+    "particle_material_predictions": 0,
+    "new_ML_training_rows": 0
+  },
+  "atomic_accepted_rates": 0,
+  "orientation_indexing_attempted": false,
+  "new_source_image_bytes": 4112398,
+  "EBSD_range_probe_bytes": 30519,
+  "full_EBSD_archive_downloaded": false,
+  "figures": {
+    "PNG": 4,
+    "SVG": 4,
+    "visually_reviewed": true,
+    "captions_and_attribution": true
+  },
+  "input_manifest_rows": 54,
+  "artifact_manifest_rows": 85,
+  "artifact_manifest_sha256": "ec68b2f5b83f8419f7abcd53ed7085e03db2bbc29b9be7aac9530a0f6d2f9dbd",
+  "new_artifact_bytes": 6590322,
+  "disk_free_bytes": 25819762688,
+  "commit_push": false,
+  "remaining_limits": [
+    "Finite ROIs fail representative-volume qualification;full native volume transport not solved",
+    "No absolute D0/kappa0 or matched wetting/saturation/conductivity experiment",
+    "No accepted atomic state free energies/rates/prefactors or stable finite-SOC kinetic model",
+    "No calibrated numeric grain orientation field or particle transport parameters",
+    "PFM interface specified;material thermodynamic/kinetic/elastic inputs missing"
+  ]
+}

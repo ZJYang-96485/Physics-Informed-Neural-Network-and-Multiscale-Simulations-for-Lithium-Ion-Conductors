@@ -1,0 +1,19 @@
+{
+  "status": "bounded_pore_feasibility_complete",
+  "solver_cases": 69,
+  "accepted_numerical_cases": 66,
+  "unaccepted_cases": [
+    "three_phase_w001:96:(78, 78, 78):base:insulating:r1:tol1e-05:z",
+    "three_phase_w001:96:(78, 78, 78):base:insulating:r1:tol1e-05:y",
+    "three_phase_w001:96:(78, 78, 78):base:insulating:r1:tol1e-05:x"
+  ],
+  "solver_seconds": 134.70624532923102,
+  "total_seconds": 144.59014516696334,
+  "full_native_volumes_solved": false,
+  "whole_volume_geometry_analyzed": true,
+  "registered_reconstruction_comparison": true,
+  "RVE_all_tests_pass": false,
+  "grid_refinement_all_pass": true,
+  "absolute_material_D_or_sigma_assigned": false,
+  "scope": "finite native-resolution ROIs with explicit boundary/scenario assumptions;not measured electrode transport"
+}

@@ -1,0 +1,9 @@
+requirement,status,exact_missing_input
+raw_patterns,public raw slice listed;full archive not acquired,Zenodo17944360;bounded probe records actual server outcome
+numeric_orientations,not present in verified processed area2 archive,six rendered IPF/FSD/band-contrast images only;area1 uninspected
+pattern_center_detector_sample_calibration,not verified in acquired files,"need PC convention,tilts,pattern dimensions and any spatial PC dependence"
+crystal_phase_symmetry_lattice,"chemistry known,NMC811;indexing phase model not verified",need phase/lattice/point-group definition and candidate phases
+orientation_reference_frame,not verified numerically,"need crystal-to-sample direction,Bunge/other Euler convention,units,handedness"
+index_confidence_and_masks,not acquired,need confidence/reliability maps and nonindexed phase masks
+slice_registration,not verified,"need slice order,coordinates,FIB corrections and registered fiducials"
+grain_reconstruction_misorientation,not computed,"needs numeric orientation plus symmetry-aware grouping,thresholds and3D registration"

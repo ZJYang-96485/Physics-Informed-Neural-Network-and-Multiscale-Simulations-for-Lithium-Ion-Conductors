@@ -1,0 +1,28 @@
+{
+  "version": "22B-v1",
+  "material_tensor": null,
+  "grain_orientation_field": null,
+  "grain_boundary_parameters": null,
+  "status": "material_particle_calculation_blocked;mathematical_rotation_verified_synthetically",
+  "input_quantity_must_be_explicit": [
+    "tracer D",
+    "collective charge D",
+    "chemical D"
+  ],
+  "rotation": "D_particle=R_crystal_to_particle*D_crystal*R.T",
+  "grain_interface": "normal flux conserved;chemical potential/partition conditions and interface transfer law explicitly supplied",
+  "boundary_resistance_example": "for partition-free concentration law,j=P_c*(c1-c2),P_c[m/s],R_c=1/P_c[s/m]",
+  "layered_analytic_limits": "perfect interfaces:D_normal=1/<1/D>;D_parallel=<D>;finite R_c:D_normal=L/(sum(Lg/Dg)+sum(R_c))",
+  "effective_tensor_rule": "solve boundary-value/cell problems;orientation average alone is not generally effective transport",
+  "cracks": "must specify dry/blocked,electrolyte-wetted or electronically disconnected;do not always increase ionic transport",
+  "phase_boundaries": "chemical-potential continuity/partition plus kinetic interface law;SOC dependent",
+  "required_validation": [
+    "tensor rotation/symmetry/PSD",
+    "layered series/parallel limits",
+    "mass conservation",
+    "proper tensor/interface flux discretization",
+    "mesh and BC convergence",
+    "independent particle experiment"
+  ],
+  "source_compatibility": "no DFT/img specimen match exists;only conditional scenarios until verified"
+}

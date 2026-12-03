@@ -1,0 +1,30 @@
+{
+  "version": "22B-v1",
+  "solver_built": false,
+  "c_units": "mol/m3",
+  "F_units": "J",
+  "mu_units": "J/mol",
+  "functional": "F=int[f(c,eta,T)+0.5*kappa_c|grad c|^2+0.5*kappa_eta|grad eta|^2+0.5(eps-eps0):C:(eps-eps0)]dV+surface_terms",
+  "concentration_equation": "dc/dt=div(M(c,eta,T) grad(deltaF/deltac))",
+  "phase_equation": "deta/dt=-L_eta deltaF/deltaeta",
+  "elastic_equation": "div(stress)=0 with specified mechanical boundary conditions",
+  "flux": "j=-M grad(mu_chem),in mol/(m2*s)",
+  "mobility_units": "mol2/(J*m*s)",
+  "phase_coefficient_units": "m3/(J*s)",
+  "closed_system_dissipation": "dF/dt=-int[(grad mu).M.(grad mu)+L_eta*(deltaF/deltaeta)^2]dV<=0 for positive M,L and consistent no-work/no-flux boundaries",
+  "open_system": "include surface reaction flux,chemical/electrical work and current constraints;closed-system energy decay need not hold under driving",
+  "required_output": [
+    "c(x,t)",
+    "eta(x,t)",
+    "stress/strain",
+    "phase/crack geometry under separately defined model",
+    "typed transport inputs to electrochemical model"
+  ],
+  "missing_material_parameters": "see PFM_parameter_registry_v1.csv",
+  "forbidden_shortcuts": [
+    "electrical mobility substituted for M",
+    "profile energy range substituted for D",
+    "geometric pore factor substituted for solid particle D",
+    "one constant D used for arbitrary SOC without evidence"
+  ]
+}

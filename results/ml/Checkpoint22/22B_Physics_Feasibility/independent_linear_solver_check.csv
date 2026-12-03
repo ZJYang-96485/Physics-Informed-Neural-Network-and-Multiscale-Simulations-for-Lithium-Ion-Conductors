@@ -1,0 +1,4 @@
+source,axis,CG_factor,direct_factor,absolute_difference,both_numerically_accepted,validation_scope
+NLRw001 central16^3 ROI;not an RVE,z,0.45333008295620636,0.4533300829513942,4.8121506779352785e-12,True,independent linear solver on same assembled PDE;analytical tests separately verify assembly
+NLRw001 central16^3 ROI;not an RVE,y,0.43723669095849793,0.43723669097233125,1.383332337567822e-11,True,independent linear solver on same assembled PDE;analytical tests separately verify assembly
+NLRw001 central16^3 ROI;not an RVE,x,0.48722673179334813,0.4872267317884612,4.886924198643783e-12,True,independent linear solver on same assembled PDE;analytical tests separately verify assembly

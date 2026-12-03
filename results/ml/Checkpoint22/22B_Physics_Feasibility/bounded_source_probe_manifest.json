@@ -1,0 +1,27 @@
+{
+  "scope": "single1-UNCAL reconstruction plus bounded existing EBSD source-directory audit",
+  "started_UTC": "2026-12-03T02:07:41.742747+00:00",
+  "no_full_EBSD_archive": true,
+  "CBD_variant": {
+    "status": "cached_original",
+    "url": "https://www.nlr.gov/media/docs/libraries/tsdc/caebat/nmc-1-uncal-withcbd-w099-binarized.tif",
+    "path": "sources/nmc-1-uncal-withcbd-w099-binarized.tif",
+    "bytes": 4112398,
+    "sha256": "f935125370c1f943cee3e723cf7c95e07ca7be3aefb32fb198c3daa836e289cf"
+  },
+  "EBSD_probe": {
+    "status": "directory_inspected",
+    "url": "https://zenodo.org/api/records/17944360/files/3D_EBSD_CathodeParticle_RawPatterns_Slice%2014.zip/content",
+    "full_archive_bytes": 1706587959,
+    "fetched_bytes": 30519,
+    "members": [
+      {
+        "name": "3D_EBSD_CathodeParticle_RawPatterns_Slice (14).up2",
+        "uncompressed_bytes": 2215383106,
+        "compressed_bytes": 1706587721,
+        "CRC32": "49bf20a0"
+      }
+    ],
+    "small_metadata_extracted": []
+  }
+}

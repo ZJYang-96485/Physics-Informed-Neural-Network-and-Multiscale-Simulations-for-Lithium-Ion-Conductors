@@ -1,0 +1,19 @@
+gate,value,limit,passed,definition
+RVE_size:binary_combined:z,0.03458914504965444,0.05,True,absolute difference divided by larger absolute value;missing runs fail gate
+RVE_location:binary_combined:z,0.09145705030530575,0.05,False,range over three predetermined locations divided by largest value
+RVE_size:binary_combined:y,0.01546568530523526,0.05,True,absolute difference divided by larger absolute value;missing runs fail gate
+RVE_location:binary_combined:y,0.07911440345019354,0.05,False,range over three predetermined locations divided by largest value
+RVE_size:binary_combined:x,0.07934032732290296,0.05,False,absolute difference divided by larger absolute value;missing runs fail gate
+RVE_location:binary_combined:x,0.10901517656842111,0.05,False,range over three predetermined locations divided by largest value
+RVE_size:three_phase_w001:z,0.0696793200345826,0.05,False,absolute difference divided by larger absolute value;missing runs fail gate
+RVE_location:three_phase_w001:z,0.237797787514811,0.05,False,range over three predetermined locations divided by largest value
+RVE_size:three_phase_w001:y,0.0554368450644673,0.05,False,absolute difference divided by larger absolute value;missing runs fail gate
+RVE_location:three_phase_w001:y,0.2555779264522782,0.05,False,range over three predetermined locations divided by largest value
+RVE_size:three_phase_w001:x,0.014536816328904002,0.05,True,absolute difference divided by larger absolute value;missing runs fail gate
+RVE_location:three_phase_w001:x,0.24557962403280234,0.05,False,range over three predetermined locations divided by largest value
+grid_refinement_2_to_3:z,0.01341894026088,0.03,True,absolute difference divided by larger absolute value;missing runs fail gate
+solver_tolerance_1e-5_to_1e-10:z,0.0002755272521584171,0.001,True,absolute difference divided by larger absolute value;missing runs fail gate
+grid_refinement_2_to_3:y,0.007603736915876936,0.03,True,absolute difference divided by larger absolute value;missing runs fail gate
+solver_tolerance_1e-5_to_1e-10:y,9.450090647971646e-05,0.001,True,absolute difference divided by larger absolute value;missing runs fail gate
+grid_refinement_2_to_3:x,0.008251630511270806,0.03,True,absolute difference divided by larger absolute value;missing runs fail gate
+solver_tolerance_1e-5_to_1e-10:x,0.0001621226651400348,0.001,True,absolute difference divided by larger absolute value;missing runs fail gate

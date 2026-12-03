@@ -1,0 +1,22 @@
+quantity,scale,units,definition,required_inputs,prohibited_shortcut
+DFT_profile_range,atomic,eV,max(E_images)-min(E_images),static sampled source profile; preserve LiTraj original label,not a directional free-energy barrier
+directional_activation_free_energy,atomic,eV,G_saddle-G_initial,"same phase,configuration,T,protocol and validated saddle",not inferred from a profile range
+hopping_rate,atomic,1/s,nu_ij*exp(-DeltaG_ij/(kB*T)),"consistent prefactor/free-energy convention,detailed balance,defects,T,SOC",do not double-count vibrational entropy
+jump_diffusivity,atomic,m2/s,sum_j(k_ij*dr_ij outer dr_ij)/2 under defined state average,explicit model and state probabilities,uncorrelated jump moment is not general long-time transport
+tracer_diffusion_tensor,atomic,m2/s,lim sum_i<dr_i outer dr_i>/(2*N*t),"unwrapped trajectories,ion basis,phase,T,SOC,convergence",no Haven ratio assumed
+collective_charge_diffusion_tensor,atomic,m2/s,lim<(sum_i dr_i) outer(sum_i dr_i)>/(2*N*t),all modeled monovalent mobile ions;complete validated dynamics,"N counts modeled ions,not vacancies"
+charge_mobility_tensor,atomic,m2/(V*s),abs(q)*D_sigma/(kB*T),same carrier basis and T,CP18 returns cm2/(V*s);factor1e4 explicitly tracked
+isotropic_charge_mobility,atomic,m2/(V*s),abs(q)*trace(D_sigma)/(3*kB*T),full3D average including blocked directions,do not average only nonzero eigenvalues
+ionic_conductivity_tensor,atomic or homogeneous phase,S/m,n*q*q*D_sigma/(kB*T),"same current,phase,T,SOC,independent carrier density",S/cm to S/m factor100;no automatic cathode inference
+Haven_ratio,atomic,1,D_tracer/D_sigma under declared scalar/directional convention,"same model,carrier normalization,T,SOC",not a generic QENS jump correlation factor;do not assume1
+chemical_diffusion,particle/phase,m2/s,M*(dmu_chem/dc),single-phase linear Fickian limit and matched thermodynamic/electronic conditions,not charge diffusion without evidence
+local_crystal_diffusion_tensor,grain,m2/s,symmetric positive-semidefinite tensor in a declared crystal frame,"quantity must be tracer/charge/chemical explicitly;phase,T,SOC",no material tensor presently verified
+particle_frame_tensor,grain,m2/s,R_g*D_crystal*R_g.T,proper orthogonal crystal-to-particle rotation and verified convention,morphological shape axes/IPF colour are not R_g
+grain_boundary_transfer,grain interface,m/s,j_normal=P_c*(c1-c2) for the stated simple partition-free model,"interface chemistry,partitioning,thickness and direction",R_c=1/P_c in s/m;chemical-potential formulation differs
+particle_effective_diffusion,particle,m2/s,boundary-response-derived tensor/coefficient for a specified particle,"anisotropy,GB,cracks,SOC,phase and surface BC",not automatically arithmetic orientation average
+pore_effective_factor,electrode pores,1,mean_J_alpha/(D0*DeltaC/L_alpha),normalized scalar steady diffusion;full accessible phase saturated;AM impermeable,no independent D0 assumed
+tortuosity_factor,electrode pores,1,epsilon_accessible/(D_eff_alpha/D0),single common intrinsic D0 on the accessible mask;total volume normalization,not squared and not path-length geometric tortuosity
+pore_effective_diffusivity,electrode pores,m2/s,D0*(D_eff_alpha/D0),"independent intrinsic electrolyte diffusivity,T,saturation and definition",not solid-particle Li diffusion
+electrode_effective_ionic_conductivity,electrode,S/m,kappa0*geometry_factor only for matching linear conduction model,"independent kappa0,saturation,phase conductance,BC",images alone do not provide measured conductivity
+PFM_concentration,particle/PFM,mol/m3,dc/dt=div(M*grad(mu_chem)),chemical potential in J/mol;M in mol2/(J*m*s),M is not electrical mobility
+PFM_phase_order,particle/PFM,1,deta/dt=-L_eta*deltaF/deltaeta,F in J;functional derivative in J/m3;L_eta in m3/(J*s),not a completed phase-field solver

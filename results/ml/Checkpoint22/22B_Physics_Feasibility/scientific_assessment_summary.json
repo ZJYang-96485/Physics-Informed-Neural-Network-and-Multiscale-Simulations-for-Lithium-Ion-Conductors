@@ -1,0 +1,32 @@
+{
+  "normalized_directional_primary_w001": {
+    "z": 0.2382481316903718,
+    "y": 0.2695907021697576,
+    "x": 0.2521704999829916
+  },
+  "normalized_directional_primary_binary": {
+    "z": 0.3797422129836689,
+    "y": 0.4092954123393695,
+    "x": 0.3848988513635706
+  },
+  "reconstruction_relative_change_range": {
+    "min": -0.20920270855164413,
+    "max": -0.16920437851590098
+  },
+  "boundary_condition_relative_change_range": {
+    "min": 0.030795669397910563,
+    "max": 0.07157134321718228
+  },
+  "failed_RVE_tests": 9,
+  "total_RVE_tests": 12,
+  "grid_2_to_3_relative_changes": {
+    "grid_refinement_2_to_3:z": 0.01341894026088,
+    "grid_refinement_2_to_3:y": 0.0076037369158769,
+    "grid_refinement_2_to_3:x": 0.0082516305112708
+  },
+  "solver_primary_all_accepted": true,
+  "loose_tolerance_cases_rejected": 3,
+  "independent_direct_reference_max_difference": 1.383332337567822e-11,
+  "particle_material_predictions": 0,
+  "new_ML_training_rows": 0
+}

@@ -1,0 +1,17 @@
+# Checkpoint22B — Executive report
+
+**A defensible bounded pore-transport result is available. A representative whole-electrode coefficient and real-material charge-mobility target remain unavailable.** This checkpoint implements scale-specific quantity contracts,reuses CP18 physics tools,and stops at the scientific handoff to22C. No ML training,DFT/NEB job,material KMC,MD campaign or PFM solver was run.
+
+For the central96³ native-voxel ROI of the NLR NMC532 three-phase omega0.01 reconstruction,the dimensionless directional factors are **0.238 through thickness,0.270 and0.252 in plane**, with impermeable AM/CBD and insulating side faces. The domain is38.208µm on each side;these are finite-volume geometry results under assumed complete pore accessibility/saturation,not measured diffusivity or conductivity.
+
+The small alternative omega0.99 reconstruction was acquired for the same1-UNCAL condition. Its AM mask matches all252³ voxels exactly,permitting a registered reconstruction comparison. Its normalized transport is **17–21% lower** on the same96³ ROI,with a small simultaneous porosity change. Pore-like CBD instead of impermeable CBD increases the baseline response by approximately52–63% under that explicit conditional accessibility scenario. These sensitivities cannot be inferred by subtracting the unrelated binary crop from the three-phase crop. [NLR source and label definitions](https://www.nlr.gov/transportation/battery-microstructure-library-data).
+
+**RVE gate failed:** 9 of12 predefined size/location checks exceeded5%. Three predetermined72³ pore ROIs vary by approximately24–26% relative to their largest response. The native whole252³/613×581×367 volumes were analyzed geometrically but not solved in full. Do not scale to all seven NLR conditions or present these ROI values as a material property.
+
+Numerical checks were stronger than a linear-solver stopping flag. 66 of69 planned solves passed conservation/energy/maximum-principle gates;three loose-tolerance diagnostics failed physical numerical gates and remain in the outputs. Local refinement of one fixed32³ staircase geometry changes results by0.76–1.34% from2× to3× subdivision,below the predefined3% criterion. This verifies a bounded local discretization study,not convergence of an entire native electrode image or recovery of subvoxel pores.
+
+Li2MnSiO4/mp-559240 still has **zero accepted rates or state free energies**. At4.5Å the geometric source-cell graph has320 directed events and6 undirected orbits;only4 exact directed archived references and2 referenced orbits exist. Stable vacancy basins,saddle modes,prefactors,finite-SOC stability and kinetic closure are unverified. No mobility prediction was fabricated.
+
+The bounded EBSD ZIP-directory inspection fetched30,519bytes and found one large compressedUP2 member,no separate small calibration/indexing files. No calibrated local pattern subset or numeric orientation map was verified;indexing remains blocked. Tensor rotation and phase-field coupling are specified and synthetically tested,with missing material parameters explicit.
+
+**Verification:** 20 new synthetic physics tests and39 unchanged CP18 tests passed. Additional result/provenance checks and actual elapsed timing are recorded in `integration_test_results.json` and `execution_summary.json`. All prior CP17–22A files remain unchanged. Review the executed notebook,the eight reports,source/quantity contracts,CSV results,figures and manifests. No commit or push was made.

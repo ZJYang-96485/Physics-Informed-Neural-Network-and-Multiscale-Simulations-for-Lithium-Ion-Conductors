@@ -1,0 +1,4 @@
+volume,origin_zyx_json,ROI_size_vox,distance_domain_zyx,distance_definition,boundary_uncensored_fraction,clearance_mean_um,clearance_p10_um,clearance_median_um,clearance_p90_um
+binary_combined,"[135, 242, 258]",96,"[176, 176, 176]",voxel-center Euclidean distance to nearest nonaccessible voxel center;not hydraulic radius,1.0,1.350322143694199,0.398,1.194,2.51717301749403
+three_phase_w001,"[78, 78, 78]",96,"[176, 176, 176]",voxel-center Euclidean distance to nearest nonaccessible voxel center;not hydraulic radius,1.0,1.057363648945327,0.398,0.8899550550449163,2.029409766409928
+three_phase_w099,"[78, 78, 78]",96,"[176, 176, 176]",voxel-center Euclidean distance to nearest nonaccessible voxel center;not hydraulic radius,1.0,0.8626354856395047,0.398,0.6893562214124133,1.640996038995829

@@ -1,0 +1,10 @@
+{
+  "existing_binary_vs_three_phase_registered": false,
+  "comparison": "not attempted;different crop sizes/source domains",
+  "w001_w099_same_shape": true,
+  "active_material_mask_identical": true,
+  "active_material_mismatched_voxels": 0,
+  "pores_reassigned_voxels": 1896404,
+  "paired_comparison_permitted": true,
+  "evidence": "matching source condition/crop dimensions and bitwise identical AM voxel mask;valid registered reconstruction comparison,not experimental CBD truth"
+}

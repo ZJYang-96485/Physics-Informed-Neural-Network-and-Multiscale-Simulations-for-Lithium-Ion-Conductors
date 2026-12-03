@@ -1,0 +1,25 @@
+test_conductance_scaling (__main__.ContinuumPhysics.test_conductance_scaling) ... ok
+test_conservation_energy_and_maximum_principle (__main__.ContinuumPhysics.test_conservation_energy_and_maximum_principle) ... ok
+test_disconnected_reservoir_pockets_carry_no_current (__main__.ContinuumPhysics.test_disconnected_reservoir_pockets_carry_no_current) ... ok
+test_empty_phase_is_not_failed_cg (__main__.ContinuumPhysics.test_empty_phase_is_not_failed_cg) ... ok
+test_homogeneous_all_axes_and_BCs (__main__.ContinuumPhysics.test_homogeneous_all_axes_and_BCs) ... ok
+test_independent_direct_linear_solver (__main__.ContinuumPhysics.test_independent_direct_linear_solver) ... ok
+test_matrix_is_symmetric_and_positive (__main__.ContinuumPhysics.test_matrix_is_symmetric_and_positive) ... ok
+test_nonconverged_solution_is_not_accepted (__main__.ContinuumPhysics.test_nonconverged_solution_is_not_accepted) ... ok
+test_periodic_seam_connectivity_is_handled (__main__.ContinuumPhysics.test_periodic_seam_connectivity_is_handled) ... ok
+test_series_layers_harmonic_and_parallel_arithmetic (__main__.ContinuumPhysics.test_series_layers_harmonic_and_parallel_arithmetic) ... ok
+test_solid_added_cannot_increase_conductance (__main__.ContinuumPhysics.test_solid_added_cannot_increase_conductance) ... ok
+test_solid_plane_blocks_exactly (__main__.ContinuumPhysics.test_solid_plane_blocks_exactly) ... ok
+test_straight_channel_has_porosity_factor_and_unit_tortuosity (__main__.ContinuumPhysics.test_straight_channel_has_porosity_factor_and_unit_tortuosity) ... ok
+test_thin_cell_half_boundary_resistance (__main__.ContinuumPhysics.test_thin_cell_half_boundary_resistance) ... ok
+test_unknown_budget_and_invalid_coefficients (__main__.ContinuumPhysics.test_unknown_budget_and_invalid_coefficients) ... ok
+test_Haven_and_chemical_diffusion_not_assumed (__main__.ParticleAndAtomicContracts.test_Haven_and_chemical_diffusion_not_assumed) ... ok
+test_anisotropic_tensor_rotation_and_eigenvalues (__main__.ParticleAndAtomicContracts.test_anisotropic_tensor_rotation_and_eigenvalues) ... ok
+test_existing_TST_detailed_balance_identity (__main__.ParticleAndAtomicContracts.test_existing_TST_detailed_balance_identity) ... ok
+test_mobility_units_and_blocked_direction (__main__.ParticleAndAtomicContracts.test_mobility_units_and_blocked_direction) ... ok
+test_rotation_rejects_reflection_and_nonPSD (__main__.ParticleAndAtomicContracts.test_rotation_rejects_reflection_and_nonPSD) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.072s
+
+OK

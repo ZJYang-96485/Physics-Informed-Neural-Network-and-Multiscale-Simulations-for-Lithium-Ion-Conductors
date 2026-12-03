@@ -1,0 +1,78 @@
+{
+  "version": "22B-v1",
+  "frozen_before_physical_results": true,
+  "source_condition": "NLR NMC5321-UNCAL only",
+  "voxel_um": 0.398,
+  "array_order": "z,y,x;source page in-plane1=x,in-plane2=y,through-thickness=z",
+  "crop_relationship": "existing binary and three-phase crops are not registered",
+  "quantity": "D_eff_alpha/D0 normalized by total sample cross-section",
+  "pore_labels": {
+    "binary_accessibility": "0=pore+CBD geometric scenario,not true pore",
+    "three_phase": "0=true segmented pore,1=AM,2=reconstructed CBD"
+  },
+  "boundary_conditions": {
+    "primary": "concentration1/0 on opposing normal faces;insulating transverse faces;impermeable internal solids",
+    "sensitivity": "same normal Dirichlet faces;periodic transverse faces;not a full-periodic corrector"
+  },
+  "numerical_method": "cell-centered conservative finite volume;symmetric graph Laplacian;harmonic face conductance;half-cell boundary resistance;CG and Jacobi",
+  "total_concentration_drop": 1.0,
+  "D0": "not specified;normalized unit coefficient only",
+  "CBD_scenarios": [
+    "impermeable CBD",
+    "pore-like CBD coefficient=D0 as conditional accessibility upper comparison under0<=D_CBD/D0<=1"
+  ],
+  "bounds": {
+    "max_linear_unknowns": 1500000,
+    "max_iterations": 3000,
+    "max_seconds_per_solve": 90,
+    "max_solver_seconds_total": 900,
+    "max_geometry_distance_voxels": 16100000,
+    "one_thread_numeric_libraries": true
+  },
+  "tolerances": {
+    "primary_CG_rtol": 1e-08,
+    "sensitivity_CG_rtol": 1e-05,
+    "tight_CG_rtol": 1e-10,
+    "flux_balance_relative": 2e-05,
+    "energy_flux_relative": 2e-05,
+    "numerical_refinement_relative_target": 0.03,
+    "RVE_size_and_location_relative_target": 0.05
+  },
+  "native_ROI_sizes_vox": [
+    48,
+    72,
+    96
+  ],
+  "primary_ROI_size": 96,
+  "location_sensitivity": {
+    "size": 72,
+    "centers_relative": [
+      [
+        0.3,
+        0.3,
+        0.3
+      ],
+      [
+        0.7,
+        0.7,
+        0.7
+      ]
+    ]
+  },
+  "numerical_refinement": {
+    "native_voxel_ROI": 32,
+    "refinements": [
+      1,
+      2,
+      3
+    ],
+    "interpretation": "same staircase phase geometry subdivided;this does not recover unresolved physical pores"
+  },
+  "segmentation_sensitivity": "one-voxel6-neighbor occlusion;three-phase dilation limited to CBD;native source files unchanged",
+  "alternate_reconstruction": "omega0.99 optionally acquired<=6MB,paired analysis only if AM mask is identical to omega0.01",
+  "RVE_rule": "convergence must pass size and location tests in every direction;otherwise only finite-ROI feasibility,not material property",
+  "no_absolute_diffusivity_or_conductivity": true,
+  "no_real_material_KMC_without_all_CP18_gates": true,
+  "no_model_training": true,
+  "no_PFM_solver": true
+}

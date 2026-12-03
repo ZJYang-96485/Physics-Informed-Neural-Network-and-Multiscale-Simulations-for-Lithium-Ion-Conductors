@@ -1,0 +1,49 @@
+{
+  "successful": true,
+  "tests": 39,
+  "suites": [
+    {
+      "file": "test_checkpoint18_tst_kmc.py",
+      "returncode": 0,
+      "tests": 14,
+      "seconds": 3.652395792072639,
+      "successful": true
+    },
+    {
+      "file": "test_checkpoint18_transport_ontology.py",
+      "returncode": 0,
+      "tests": 5,
+      "seconds": 0.20621254201978445,
+      "successful": true
+    },
+    {
+      "file": "test_checkpoint18_periodic_corrector.py",
+      "returncode": 0,
+      "tests": 6,
+      "seconds": 0.75766949984245,
+      "successful": true
+    },
+    {
+      "file": "test_detailed_balance.py",
+      "returncode": 0,
+      "tests": 3,
+      "seconds": 0.1888010420370847,
+      "successful": true
+    },
+    {
+      "file": "test_checkpoint18_conversion_contract.py",
+      "returncode": 0,
+      "tests": 3,
+      "seconds": 0.18850408284924924,
+      "successful": true
+    },
+    {
+      "file": "test_checkpoint18_geometry.py",
+      "returncode": 0,
+      "tests": 8,
+      "seconds": 0.5030341248493642,
+      "successful": true
+    }
+  ],
+  "real_material_simulations": 0
+}

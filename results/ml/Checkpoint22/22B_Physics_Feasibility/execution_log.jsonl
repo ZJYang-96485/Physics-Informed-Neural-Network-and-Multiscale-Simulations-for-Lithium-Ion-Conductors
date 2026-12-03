@@ -1,0 +1,14 @@
+{"UTC": "2026-12-03T01:57:54.000947+00:00", "event": "preflight_frozen", "protected_files": 2096, "CP22A_verified": 108, "git_HEAD": "b3bb1e7746e4e6acb0898d1fe2548f92ed1991db"}
+{"UTC": "2026-12-03T01:59:46.248587+00:00", "event": "contracts_frozen", "quantities": 21, "interfaces": 8, "protocol_sha256": "ae2273dfe9ea0bb6202acbbc7c99a2d2470546b892a14ce8ffe69635ad8634a2"}
+{"UTC": "2026-12-03T02:00:38.713903+00:00", "event": "bounded_source_probe", "CBD_status": "not_acquired", "EBSD_status": "range_probe_blocked"}
+{"UTC": "2026-12-03T02:02:32.866399+00:00", "event": "bounded_source_probe", "CBD_status": "downloaded", "EBSD_status": "range_probe_blocked"}
+{"UTC": "2026-12-03T02:03:45.126160+00:00", "event": "new_numerical_tests", "tests": 20, "failures": 0, "errors": 0, "successful": true, "seconds": 0.07252099993638694, "synthetic_only": true}
+{"UTC": "2026-12-03T02:07:42.429599+00:00", "event": "bounded_source_probe", "CBD_status": "cached_original", "EBSD_status": "directory_inspected"}
+{"UTC": "2026-12-03T02:08:44.277775+00:00", "event": "pore_pilot_complete", "status": "bounded_pore_feasibility_complete", "solver_cases": 69, "accepted_numerical_cases": 66, "unaccepted_cases": ["three_phase_w001:96:(78, 78, 78):base:insulating:r1:tol1e-05:z", "three_phase_w001:96:(78, 78, 78):base:insulating:r1:tol1e-05:y", "three_phase_w001:96:(78, 78, 78):base:insulating:r1:tol1e-05:x"], "solver_seconds": 134.70624532923102, "total_seconds": 144.59014516696334, "full_native_volumes_solved": false, "whole_volume_geometry_analyzed": true, "registered_reconstruction_comparison": true, "RVE_all_tests_pass": false, "grid_refinement_all_pass": true, "absolute_material_D_or_sigma_assigned": false, "scope": "finite native-resolution ROIs with explicit boundary/scenario assumptions;not measured electrode transport"}
+{"UTC": "2026-12-03T02:10:23.832178+00:00", "event": "atomic_and_interface_audit_complete", "candidate": "mp-559240", "accepted_rates": 0, "material_KMC": false, "source_paths_rechecked": 2, "orientation_indexing": false}
+{"UTC": "2026-12-03T02:10:29.096362+00:00", "event": "existing_CP18_tests", "tests": 39, "successful": true}
+{"UTC": "2026-12-03T02:14:46.088030+00:00", "event": "results_summarized", "RVE_tests_failed": 9, "primary_accepted": true}
+{"UTC": "2026-12-03T02:22:24.879154+00:00", "event": "figures_created", "PNG": 4, "SVG": 4, "source_attribution": true}
+{"UTC": "2026-12-03T02:26:04.924750+00:00", "event": "integration_tests", "tests": 22, "failures": 0, "errors": 0, "successful": true}
+{"UTC": "2026-12-03T02:27:09.977532+00:00", "event": "figures_created", "PNG": 4, "SVG": 4, "source_attribution": true}
+{"UTC": "2026-12-03T02:29:57.630857+00:00", "event": "checkpoint22B_complete", "elapsed_wall_seconds": 1926.77483, "tests": 81, "pilot_cases": 69, "numerically_accepted": 66, "RVE_pass": false, "material_KMC": false, "models_trained": 0, "commit_push": false}

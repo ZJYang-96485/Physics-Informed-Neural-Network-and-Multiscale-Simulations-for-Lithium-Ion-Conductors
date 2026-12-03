@@ -1,0 +1,28 @@
+{
+  "status": "quantitative_indexing_blocked_on_current_verified_inputs",
+  "raw_archive_probe": {
+    "status": "directory_inspected",
+    "url": "https://zenodo.org/api/records/17944360/files/3D_EBSD_CathodeParticle_RawPatterns_Slice%2014.zip/content",
+    "full_archive_bytes": 1706587959,
+    "fetched_bytes": 30519,
+    "members": [
+      {
+        "name": "3D_EBSD_CathodeParticle_RawPatterns_Slice (14).up2",
+        "uncompressed_bytes": 2215383106,
+        "compressed_bytes": 1706587721,
+        "CRC32": "49bf20a0"
+      }
+    ],
+    "small_metadata_extracted": []
+  },
+  "installed_optional_packages": {
+    "kikuchipy": false,
+    "pyebsdindex": false,
+    "h5py": false
+  },
+  "indexing_attempted": false,
+  "reason": "No verified calibrated pattern subset or numeric orientation map in local evidence;no guessed PC/tilts/lattice imposed",
+  "rendered_IPF_inversion_performed": false,
+  "full_EBSD_archive_downloaded": false,
+  "new_indexing_dependencies_installed": false
+}

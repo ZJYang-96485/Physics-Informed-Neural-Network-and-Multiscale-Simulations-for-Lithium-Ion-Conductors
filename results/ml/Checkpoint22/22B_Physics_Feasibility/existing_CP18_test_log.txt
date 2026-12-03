@@ -1,0 +1,89 @@
+test_checkpoint18_tst_kmc.py
+test_categorical_events_and_exponential_physical_time (test_checkpoint18_tst_kmc.KMCIntegrity.test_categorical_events_and_exponential_physical_time) ... ok
+test_finite_density_collective_diffusion (test_checkpoint18_tst_kmc.KMCIntegrity.test_finite_density_collective_diffusion) ... ok
+test_fixed_horizon_censoring_and_absorption (test_checkpoint18_tst_kmc.KMCIntegrity.test_fixed_horizon_censoring_and_absorption) ... ok
+test_no_duplicate_events_or_fractional_labels (test_checkpoint18_tst_kmc.KMCIntegrity.test_no_duplicate_events_or_fractional_labels) ... ok
+test_periodic_unwrapping_and_ion_conservation (test_checkpoint18_tst_kmc.KMCIntegrity.test_periodic_unwrapping_and_ion_conservation) ... ok
+test_single_particle_anisotropic_analytical_diffusion (test_checkpoint18_tst_kmc.KMCIntegrity.test_single_particle_anisotropic_analytical_diffusion) ... ok
+test_two_state_time_occupancy_and_bounded_motion (test_checkpoint18_tst_kmc.KMCIntegrity.test_two_state_time_occupancy_and_bounded_motion) ... ok
+test_acoustic_translation_subspace_identification (test_checkpoint18_tst_kmc.TSTIntegrity.test_acoustic_translation_subspace_identification) ... ok
+test_class_degeneracy_and_edge_multiplicity (test_checkpoint18_tst_kmc.TSTIntegrity.test_class_degeneracy_and_edge_multiplicity) ... ok
+test_explicit_translation_modes_and_soft_modes (test_checkpoint18_tst_kmc.TSTIntegrity.test_explicit_translation_modes_and_soft_modes) ... ok
+test_harmonic_free_energy_balance_with_unequal_prefactors (test_checkpoint18_tst_kmc.TSTIntegrity.test_harmonic_free_energy_balance_with_unequal_prefactors) ... ok
+test_hessian_mass_weighting_and_isotopes (test_checkpoint18_tst_kmc.TSTIntegrity.test_hessian_mass_weighting_and_isotopes) ... ok
+test_hz_angular_and_wavenumber_conventions (test_checkpoint18_tst_kmc.TSTIntegrity.test_hz_angular_and_wavenumber_conventions) ... ok
+test_invalid_spectra_and_nan (test_checkpoint18_tst_kmc.TSTIntegrity.test_invalid_spectra_and_nan) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 2.666s
+
+OK
+
+
+test_checkpoint18_transport_ontology.py
+test_correlated_haven_conversion_not_unity_assumption (test_checkpoint18_transport_ontology.TransportOntology.test_correlated_haven_conversion_not_unity_assumption) ... ok
+test_ideal_lattice_gas_chemical_and_charge_are_distinct (test_checkpoint18_transport_ontology.TransportOntology.test_ideal_lattice_gas_chemical_and_charge_are_distinct) ... ok
+test_invalid_tensors_are_not_silently_projected (test_checkpoint18_transport_ontology.TransportOntology.test_invalid_tensors_are_not_silently_projected) ... ok
+test_m2_to_cm2_and_full_space_scalarization (test_checkpoint18_transport_ontology.TransportOntology.test_m2_to_cm2_and_full_space_scalarization) ... ok
+test_missing_factors_never_become_conversions (test_checkpoint18_transport_ontology.TransportOntology.test_missing_factors_never_become_conversions) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+
+
+test_checkpoint18_periodic_corrector.py
+test_bounded_site_reference_offsets_change_raw_jump_variance_but_not_long_time_transport (test_checkpoint18_periodic_corrector.PeriodicCorrector.test_bounded_site_reference_offsets_change_raw_jump_variance_but_not_long_time_transport) ... ok
+test_one_site_quotient_keeps_winding_self_hops (test_checkpoint18_periodic_corrector.PeriodicCorrector.test_one_site_quotient_keeps_winding_self_hops) ... ok
+test_one_vacancy_tensor_equals_exact_exclusion_collective_tensor_times_N (test_checkpoint18_periodic_corrector.PeriodicCorrector.test_one_vacancy_tensor_equals_exact_exclusion_collective_tensor_times_N) ... ok
+test_pair_derivative_matches_finite_difference_without_ML_fitting (test_checkpoint18_periodic_corrector.PeriodicCorrector.test_pair_derivative_matches_finite_difference_without_ML_fitting) ... ok
+test_parallel_bonds_give_harmonic_mean_and_slow_bond_sensitivity (test_checkpoint18_periodic_corrector.PeriodicCorrector.test_parallel_bonds_give_harmonic_mean_and_slow_bond_sensitivity) ... ok
+test_rotation_and_global_rate_scale (test_checkpoint18_periodic_corrector.PeriodicCorrector.test_rotation_and_global_rate_scale) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.014s
+
+OK
+
+
+test_detailed_balance.py
+test_balance (test_detailed_balance.TestBalance.test_balance) ... ok
+test_equilibrium_two_site (test_detailed_balance.TestBalance.test_equilibrium_two_site) ... ok
+test_kra (test_detailed_balance.TestBalance.test_kra) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+
+test_checkpoint18_conversion_contract.py
+test_ambipolar_and_shared_current_approval_must_be_boolean (test_checkpoint18_conversion_contract.ConversionApprovalContract.test_ambipolar_and_shared_current_approval_must_be_boolean) ... ok
+test_missing_reference_or_complex_tensor_rejected (test_checkpoint18_conversion_contract.ConversionApprovalContract.test_missing_reference_or_complex_tensor_rejected) ... ok
+test_nonboolean_common_flags_never_approve_quantity_conversions (test_checkpoint18_conversion_contract.ConversionApprovalContract.test_nonboolean_common_flags_never_approve_quantity_conversions) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+
+
+test_checkpoint18_geometry.py
+unittest.case.FunctionTestCase (test_skew_mic_rejects_fractional_rounding) ... ok
+unittest.case.FunctionTestCase (test_random_skew_images_match_certified_search) ... ok
+unittest.case.FunctionTestCase (test_periodic_rank_and_reverse_requirements) ... ok
+unittest.case.FunctionTestCase (test_disconnected_chains_are_not_a_sheet) ... ok
+unittest.case.FunctionTestCase (test_non_axis_aligned_chain_is_one_dimensional) ... ok
+unittest.case.FunctionTestCase (test_cubic_symmetry_orbits_and_periodic_self_hops) ... /Users/zhy/Downloads/battery_ml_starter/.venv/lib/python3.12/site-packages/spglib/spg.py:438: DeprecationWarning: Set OLD_ERROR_HANDLING to false and catch the errors directly.
+  _set_no_error(_throw)
+/Users/zhy/Downloads/battery_ml_starter/.venv/lib/python3.12/site-packages/spglib/spg.py:354: DeprecationWarning: Set OLD_ERROR_HANDLING to false and catch the errors directly.
+  _set_no_error()
+ok
+unittest.case.FunctionTestCase (test_clearance_proxy_has_documented_host_only_definition) ... ok
+unittest.case.FunctionTestCase (test_invalid_cell_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.096s
+
+OK
