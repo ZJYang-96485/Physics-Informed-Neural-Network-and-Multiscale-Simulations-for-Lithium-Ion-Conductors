@@ -1,0 +1,3 @@
+The eight 126³ blocks tile 100% of the acquired image; they remain separate boundary-driven calculations of one specimen.
+
+Frozen eight-octant layout on original NMC532 1-UNCAL omega = 0.01 mid-octant slices. Array order is z, y, x; physical spacing 398 nm. Nested ROIs are centered in each octant; largest 126³ cubes cover 100.0% of the acquired image. The blocks are one specimen, not eight independent electrodes, and separate reservoir-driven solves do not equal a full 252³ solve. Source:DOE/NLR/ALLIANCE,[NLR library](https://www.nlr.gov/transportation/battery-microstructure-library-data); complete original notice retained in NLR_source_notice.txt.

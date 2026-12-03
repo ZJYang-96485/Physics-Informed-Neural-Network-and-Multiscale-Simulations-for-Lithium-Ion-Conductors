@@ -1,0 +1,15 @@
+{
+  "unresolved_issues": [],
+  "resolved_issues": [
+    {
+      "scope": "review notebook only",
+      "issue": "First notebook execution hit pandas aggregation attribute collision with a source column named axis.",
+      "resolution": "Rename axis to direction only in the in-memory display table;no CSV or physical result changed."
+    },
+    {
+      "scope": "controller resume handling",
+      "issue": "Completed-study re-entry could reset the segmentation-gate status and rewrite saved tables.",
+      "resolution": "Preserve loaded gate status and return before writes when every planned case is already recorded;verified137files unchanged and zero added cases/time."
+    }
+  ]
+}

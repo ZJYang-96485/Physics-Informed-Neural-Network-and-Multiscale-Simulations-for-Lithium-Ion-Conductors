@@ -1,0 +1,105 @@
+{
+  "version": "22C-v1",
+  "frozen_UTC": "2026-12-03T03:16:03.003366+00:00",
+  "selected_before_new_transport_results": true,
+  "largest_ROI_vox": 126,
+  "native_ROI_sizes": [
+    96,
+    112,
+    126
+  ],
+  "resource_qualification": "passed",
+  "condition": "NLR NMC5321-UNCAL only",
+  "independent_electrode_specimens": 1,
+  "image_shape_zyx": [
+    252,
+    252,
+    252
+  ],
+  "voxel_um": 0.398,
+  "imaged_thickness_um": 100.296,
+  "nominal_coating_thickness_um": 160,
+  "physical_extent_fraction_of_nominal_thickness": 0.62685,
+  "source_sha256": {
+    "w001": "f0a0232ed8a380615911b7fe8eabc4c0fe6d75070b101153bf88beeb60900c03",
+    "w099": "f935125370c1f943cee3e723cf7c95e07ca7be3aefb32fb198c3daa836e289cf"
+  },
+  "AM_masks_identical": true,
+  "octant_split_voxel": 126,
+  "largest_ROI_coverage_fraction": 1.0,
+  "blocks_are_full_image_tiles": true,
+  "normal_boundaries": "unit-normalized concentration reservoirs at opposing voxel faces",
+  "primary_side_BC": "insulating",
+  "sensitivity_side_BC": "periodic;not a full-periodic corrector",
+  "AM_and_CBD_impermeable": true,
+  "D0_assigned": false,
+  "existing_solver_path": "results/ml/Checkpoint22/22B_Physics_Feasibility/pore_fvm.py",
+  "existing_solver_sha256": "efba9c9c8980a8d3e0f81c13017dcbd1cf25aa77a1ee7aed111d97637737d4bf",
+  "reuse_solver_unchanged": true,
+  "numerical": {
+    "CG_rtol": 1e-08,
+    "max_iterations": 3000,
+    "max_unknowns": 1500000,
+    "max_seconds_per_solve": 90,
+    "total_execution_budget_seconds": 1800,
+    "conservative_time_accounting": "sum of parent-measured worker wall time,including startup and source reading;persisted across resume",
+    "minimum_remaining_seconds_to_start": 92,
+    "live_memory_fraction_limit": 0.5,
+    "resource_poll_seconds": 0.05,
+    "physical_flux_relative_limit": 2e-05,
+    "energy_flux_relative_limit": 2e-05,
+    "concentration_range": [
+      -1e-07,
+      1.0000001
+    ]
+  },
+  "memory_estimator": {
+    "formula": "192MiB +600*accessible_voxel_count+48*ROI_voxel_count bytes",
+    "interpretation": "conservative solver-process planning estimate;actual RSS is monitored independently;not a mathematical allocation bound",
+    "full252_estimated_peak_bytes": 5480353176,
+    "full252_unknown_upper_bound": 7518137,
+    "full252_allowed": false,
+    "available_at_registration_bytes": 3738222592,
+    "physical_RAM_bytes": 17179869184,
+    "CPU_count": 8,
+    "free_disk_bytes": 27926085632
+  },
+  "criteria": {
+    "size": "abs(f_large-f_small)/max(abs(f_large),abs(f_small))<=.05 for every block/direction",
+    "location": "(max-min)/max<=.05 in every direction across all8largest blocks",
+    "BC": "symmetric relative difference<=.05 for every paired block/direction",
+    "CBD": "symmetric relative difference<=.05 for every paired block/direction;otherwise retain separate reconstruction-conditioned results",
+    "standard_deviation": "sample descriptive SD,ddof=1;not inferential uncertainty",
+    "no_inferential_CIs": true,
+    "numerical_acceptance_required_for_all_promoted_cases": true,
+    "whole_coating_qualified": false
+  },
+  "segmentation": {
+    "octants": [
+      "O000",
+      "O111"
+    ],
+    "scenarios": [
+      "occluded_one_voxel",
+      "dilate_pore_into_CBD"
+    ],
+    "AM_dilation_permitted": false,
+    "execute_only_after_all_required_cases_attempted_and_primary_cases_accepted": true,
+    "budget_gate": "remaining wall allowance at least92s and projected12-case cost within allowance;no expansion beyond12cases"
+  },
+  "planned_case_counts": {
+    "primary": 72,
+    "CBD": 24,
+    "BC": 24,
+    "segmentation": 12
+  },
+  "preregistration_file_hashes": {
+    "roi_sampling_manifest.csv": "164806275bad6b0ec46e5ae9c82bf1b354cd9f183deeca432c046df550e88a3a",
+    "case_manifest.csv": "80a0e90d5912624588c338f5b0e0745c85fe633a79349c00d5f4bf27c06a058b",
+    "ROI_resource_estimates.csv": "4224e035e785731fabb7094298c7e7169608cc576ef9b5f56419b3b090a59abe",
+    "source_registry.csv": "b6b5319829f2bdf6337ee021fed2fb9f811dab8a7c9b95cd2dc81b28645c4a02"
+  },
+  "no_training": true,
+  "no_atomic_or_PFM_simulations": true,
+  "no_commits_or_pushes": true
+}

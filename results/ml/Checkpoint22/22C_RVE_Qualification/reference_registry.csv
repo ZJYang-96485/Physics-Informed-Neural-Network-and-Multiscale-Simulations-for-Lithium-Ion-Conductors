@@ -1,0 +1,5 @@
+reference,url,role,new_data_downloaded
+DOE/NLR Battery Microstructure Library,https://www.nlr.gov/transportation/battery-microstructure-library-data,existing pairedNMC5321-UNCAL geometries;source registry retains original hashes,False
+Usseglio-Viretta et al.(2018),https://doi.org/10.1149/2.0731814jes,primary reconstruction/microstructure context;not new labels,False
+"Cooper et al.(2016),TauFactor",https://doi.org/10.1016/j.softx.2016.09.002,primary normalized voxel-domain transport context;our solver remains unchanged22B,False
+Usseglio-Viretta et al.(2025),https://doi.org/10.1149/1945-7111/adee50,parameter vs electrochemical representativity;no external sizes or rate thresholds imported,False

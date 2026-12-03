@@ -1,0 +1,127 @@
+{
+  "checkpoint": "22C",
+  "status": "completed;stop for review before22D",
+  "decision": "NO-GO \u2014 Representative-volume qualification not achieved",
+  "started_UTC": "2026-12-03T03:14:12.333201+00:00",
+  "completed_UTC": "2026-12-03T03:44:47.804876+00:00",
+  "completed_local": "2026-12-02T21:44:47.804876-06:00",
+  "user_timezone": "America/Chicago",
+  "elapsed_project_wall_seconds": 1835.471675,
+  "charged_worker_wall_seconds": 1022.3115384203847,
+  "solver_reported_seconds": 920.3879170429427,
+  "wall_budget_seconds": 1800,
+  "planned_calculations": 132,
+  "attempted": 132,
+  "accepted": 132,
+  "rejected_attempted": 0,
+  "incomplete_calculations": 0,
+  "incomplete_tasks": [],
+  "peak_worker_RSS_bytes": 745422848,
+  "maximum_estimated_or_observed_fraction_of_available_RAM": 0.3191489378203109,
+  "largest_ROI_vox": 126,
+  "scientific_gates": [
+    {
+      "gate": "A_numerical_required_cases",
+      "passed": true,
+      "checks": 120,
+      "failed": 0,
+      "criterion": "all120required cases accepted;failures/missing remain visible"
+    },
+    {
+      "gate": "B_size_each_block_direction",
+      "passed": false,
+      "checks": 24,
+      "failed": 9,
+      "criterion": "largest two nested native sizes;each of24pairs<=5%"
+    },
+    {
+      "gate": "C_spatial_each_direction",
+      "passed": false,
+      "checks": 3,
+      "failed": 3,
+      "criterion": "(max-min)/max<=5% across8largest blocks in every direction"
+    },
+    {
+      "gate": "D_boundary_robustness",
+      "passed": true,
+      "checks": 24,
+      "failed": 0,
+      "criterion": "symmetric paired BC difference<=5% for all24pairs"
+    },
+    {
+      "gate": "E_CBD_robustness",
+      "passed": false,
+      "checks": 24,
+      "failed": 24,
+      "criterion": "symmetric paired reconstruction difference<=5% for all24pairs"
+    },
+    {
+      "gate": "F_whole_coating_physical_coverage",
+      "passed": false,
+      "checks": 1,
+      "failed": 1,
+      "criterion": "100.296um imaged thickness<160um nominal coating;no automatic full-coating qualification"
+    }
+  ],
+  "analytical_tests": {
+    "successful": true,
+    "tests": 20,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 0.06896045897156,
+    "test_source": "results/ml/Checkpoint22/22B_Physics_Feasibility/test_physics.py",
+    "test_source_sha256": "885d6569c5afbb8390b5facf0a38f093920fee8006ac6afb6840edb96602b34f",
+    "solver_sha256": "efba9c9c8980a8d3e0f81c13017dcbd1cf25aa77a1ee7aed111d97637737d4bf",
+    "old_main_and_old_HEAD_assertion_called": false,
+    "independent_reference": "CP22B independent_linear_solver_check.csv retained and hash verified;no new solver implementation"
+  },
+  "integration_tests": {
+    "successful": true,
+    "tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 1.4093344998545945,
+    "calculation_mode": "integrity and saved-result verification;no transport or training rerun"
+  },
+  "resume_verification": {
+    "successful": true,
+    "UTC": "2026-12-03T03:41:35.765120+00:00",
+    "files_checked": 137,
+    "files_changed": 0,
+    "additional_attempts": 0,
+    "additional_charged_worker_seconds": 0,
+    "charged_worker_wall_seconds": 1022.3115384203847,
+    "segmentation_gate_preserved": "permitted_primary_passed_and_budget_remaining",
+    "controller_stdout": "Registered study already complete;no cases rerun,no results or time charges changed.",
+    "note": "Completed-study resume guard hardened after physical execution;FVM,case masks and calculated results unchanged."
+  },
+  "executed_review_notebook": {
+    "executed_code_cells": 8,
+    "errors": 0,
+    "seconds": 3.882319208001718,
+    "calculation_mode": "review saved physical results;does not rerun132case study",
+    "interpreter": "/Users/zhy/Downloads/battery_ml_starter/.venv/bin/python"
+  },
+  "embedded_scientific_figures": 6,
+  "protected_previous_files_unchanged": 2185,
+  "git_HEAD_unchanged": "c1d9bc7147896fd9048f596aba6348920559482e",
+  "new_dataset_downloads": 0,
+  "new_package_installations": 0,
+  "new_ML_training_rows": 0,
+  "model_training_runs": 0,
+  "atomic_or_MD_or_PFM_jobs": 0,
+  "full252_sparse_solve_performed": false,
+  "commits": 0,
+  "pushes": 0,
+  "source_and_output_provenance": {
+    "input_rows": 24,
+    "artifact_rows": 210,
+    "input_manifest_sha256": "d61fca0eadb37e4aa2ee068b47f242917ecfa0bcf2d9ef5588a458d7980c8ee5",
+    "artifact_manifest_sha256": "fb356502c4c030fedbc082871b399a02aeaf7d6033acd177129d1780251426a4",
+    "artifact_manifest_exclusions": [
+      "artifact_provenance_manifest.csv",
+      "execution_summary.json"
+    ],
+    "exclusion_reason": "avoids self-reference and circular summary/manifest hashing;summary records both manifest hashes"
+  }
+}

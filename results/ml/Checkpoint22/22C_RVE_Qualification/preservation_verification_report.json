@@ -1,0 +1,21 @@
+{
+  "verified_UTC": "2026-12-03T03:44:47.804876+00:00",
+  "git_HEAD": "c1d9bc7147896fd9048f596aba6348920559482e",
+  "protected_previous_files": 2185,
+  "missing_or_changed_previous_files": [],
+  "all_previous_files_unchanged": true,
+  "prior_manifest_and_baseline_rows_verified": {
+    "results/ml/Checkpoint22/22A_Dataset_Audit/data_provenance_manifest.csv": 108,
+    "results/ml/Checkpoint22/22B_Physics_Feasibility/input_provenance_manifest.csv": 54,
+    "results/ml/Checkpoint22/22B_Physics_Feasibility/artifact_provenance_manifest.csv": 85,
+    "results/ml/Checkpoint22/22A_Dataset_Audit/preservation_baseline_v1.json": 2008,
+    "results/ml/Checkpoint22/22B_Physics_Feasibility/preservation_baseline.json": 2096
+  },
+  "historical_HEAD_assertions_called": false,
+  "existing_FVM_sha256": "efba9c9c8980a8d3e0f81c13017dcbd1cf25aa77a1ee7aed111d97637737d4bf",
+  "existing_FVM_unchanged": true,
+  "source_TIFFs_unchanged": true,
+  "tracked_worktree_unchanged": true,
+  "staging_area_empty": true,
+  "commit_or_push_performed": false
+}
