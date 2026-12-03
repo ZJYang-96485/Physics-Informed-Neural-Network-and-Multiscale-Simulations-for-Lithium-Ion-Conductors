@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>PSLIBRARY QUICK-HELP | Welcome to pslibrary</title>
+<meta name="generator" content="Jekyll v3.9.2" />
+<meta property="og:title" content="PSLIBRARY QUICK-HELP" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="A library of ultrasoft and PAW pseudopotentials" />
+<meta property="og:description" content="A library of ultrasoft and PAW pseudopotentials" />
+<link rel="canonical" href="https://dalcorso.github.io/pslibrary/pslibrary_help.html" />
+<meta property="og:url" content="https://dalcorso.github.io/pslibrary/pslibrary_help.html" />
+<meta property="og:site_name" content="Welcome to pslibrary" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="PSLIBRARY QUICK-HELP" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"A library of ultrasoft and PAW pseudopotentials","headline":"PSLIBRARY QUICK-HELP","url":"https://dalcorso.github.io/pslibrary/pslibrary_help.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link rel="preload" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&display=swap" as="style" type="text/css" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#157878">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="stylesheet" href="/pslibrary/assets/css/style.css?v=835dd6477c90fa9d59524914de50901d4be73e36">
+    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/pslibrary/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  </head>
+  <body>
+    <a id="skip-to-content" href="#content">Skip to the content.</a>
+
+    <header class="page-header" role="banner">
+      <h1 class="project-name">PSLIBRARY QUICK-HELP</h1>
+      <h2 class="project-tagline">A library of ultrasoft and PAW pseudopotentials</h2>
+      
+        <a href="https://github.com/dalcorso/pslibrary" class="btn">View on GitHub</a>
+      
+      
+    </header>
+
+    <main id="content" class="main-content" role="main">
+      <h1 id="pslibrary-quick-help">PSLIBRARY QUICK-HELP</h1>
+
+<p align="justify"> To generate the pseudopotentials of <code>pslibrary</code> 
+you need
+the <code>ld1.x</code> code of the <a href="http://www.quantum-espresso.org">Quantum ESPRESSO (QE)</a> distribution (to compile it, type <code style="font-family:monospace;">./configure</code> and <code>make ld1</code> in the main QE directory). 
+Download from the <a href="https://dalcorso.github.io/pslibrary">pslibrary home page</a> 
+the file <code>pslibrary.version.tar.gz</code> (the last stable version is <code>1.0.0</code>). Put
+the file in a directory
+and unpack it with the command:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>tar -xzvf ./pslibrary.version.tar.gz
+</code></pre></div></div>
+<p align="justify"> A directory, <code>pslibrary.version</code>, is created. 
+Enter in this directory
+and write the path of the main QE directory in the file <code>QE_path</code>.
+To generate the <code>pz</code>, <code>pbe</code>, <code>rel-pz</code>, and <code>rel-pbe</code> pseudopotentials for all elements
+just type</p>
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>./make_all_ps
+</code></pre></div></div>
+<p align="justify"> To generate the pseudopotential of one element, open 
+the file <code>make_ps</code> and substitute the string <code>'all'</code> with the name of the element
+(<code>'Cu'</code>, <code>'H.'</code>, etc.) before typing 
+<code>./make_all_ps</code>. To generate
+the pseudopotentials for other functionals enter in the directory with the
+functional name and type</p>
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>. ../make_ps 
+</code></pre></div></div>
+<p>The pseudopotentials are saved in the directory 
+<code>dft/PSEUDOPOTENTIALS</code>, where
+<code>dft</code> is the functional name.
+For more information see the <code>AAREADME</code> file in the <code>pslibrary.version</code> directory.</p>
+
+<p>Need help to choose the PP? Read <a href="http://dalcorso.github.io/pslibrary/PP_list.html">here</a>.</p>
+
+
+
+      <footer class="site-footer">
+        
+          <span class="site-footer-owner"><a href="https://github.com/dalcorso/pslibrary">pslibrary</a> is maintained by <a href="https://github.com/dalcorso">dalcorso</a>.</span>
+        
+        <span class="site-footer-credits">This page was generated by <a href="https://pages.github.com">GitHub Pages</a>.</span>
+      </footer>
+    </main>
+  </body>
+</html>

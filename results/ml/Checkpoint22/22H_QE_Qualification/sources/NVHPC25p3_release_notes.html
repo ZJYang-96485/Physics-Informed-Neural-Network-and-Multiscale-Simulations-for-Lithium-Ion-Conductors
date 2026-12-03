@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NVIDIA HPC SDK Release Notes &mdash; HPC SDK Release Notes 25.3 documentation</title>
+      <link rel="stylesheet" href="_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="_static/copybutton.css" type="text/css" />
+      <link rel="stylesheet" href="_static/design-style.b7bb847fb20b106c3d81b95245e65545.min.css" type="text/css" />
+      <link rel="stylesheet" href="_static/omni-style.css" type="text/css" />
+      <link rel="stylesheet" href="_static/api-styles.css" type="text/css" />
+    <link rel="shortcut icon" href="_static/favicon.ico"/>
+  <!--[if lt IE 9]>
+    <script src="_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
+        <script src="_static/jquery.js"></script>
+        <script src="_static/underscore.js"></script>
+        <script src="_static/doctools.js"></script>
+        <script src="_static/mermaid-init.js"></script>
+        <script src="_static/clipboard.min.js"></script>
+        <script src="_static/copybutton.js"></script>
+        <script src="_static/design-tabs.js"></script>
+        <script src="_static/geoip/geoip.js"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="prev" title="Contents" href="contents.html" />
+ 
+<script src="//assets.adobedtm.com/5d4962a43b79/c1061d2c5e7b/launch-191c2462b890.min.js"></script>
+ 
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="contents.html">
+            <img src="_static/acc-comp-logo.png" class="logo" alt="Logo"/>
+          </a>
+
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1 current"><a class="current reference internal" href="#">1. What’s New</a></li>
+<li class="toctree-l1"><a class="reference internal" href="#release-component-versions">2. Release Component Versions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="#supported-platforms">3. Supported Platforms</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#platform-requirements-for-the-hpc-sdk">3.1. Platform Requirements for the HPC SDK</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#supported-cuda-toolchain-versions">3.2. Supported CUDA Toolchain Versions</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="#known-limitations">4. Known Limitations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="#deprecations-and-changes">5. Deprecations and Changes</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="contents.html">HPC SDK Release Notes</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+
+
+<li><a href="contents.html" class="icon icon-home"></a> &raquo;</li>
+  
+<li>NVIDIA HPC SDK Release Notes</li>
+
+      <li class="wy-breadcrumbs-aside">
+      </li>
+<li class="wy-breadcrumbs-aside">
+
+
+  <span>v25.3 |</span>
+
+
+
+  <a href="../pdf/hpc-sdk253rn.pdf" class="reference external">PDF</a>
+
+
+
+  <span>|</span>
+
+
+
+  <a href="https://docs.nvidia.com/hpc-sdk/archive/index.html" class="reference external">Archive</a>
+
+
+  <span>&nbsp;</span>
+</li>
+
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <p class="rubric-h1 rubric">NVIDIA HPC SDK Release Notes</p>
+<section id="what-s-new">
+<h1><span class="section-number">1. </span>What’s New<a class="headerlink" href="#what-s-new" title="Permalink to this headline"></a></h1>
+<p>Welcome to version 25.3 of the NVIDIA HPC SDK, a comprehensive suite
+of compilers and libraries enabling developers to program the entire HPC
+platform, from the GPU foundation to the CPU and out through the interconnect.
+The 25.3 release of the HPC SDK includes component updates as well as
+important functionality and performance improvements.</p>
+<ul class="simple">
+<li><p>The HPC SDK now supports NVIDIA Blackwell GPUs via the integration of CUDA
+12.8, the addition of compute capabilities <code class="docutils literal notranslate"><span class="pre">-gpu=cc100</span></code> and
+<code class="docutils literal notranslate"><span class="pre">-gpu=cc120</span></code> to the HPC Compilers, and updated library and communications
+components.</p></li>
+<li><p>The <code class="docutils literal notranslate"><span class="pre">-nvmalloc</span></code> option is now enabled by default on all Arm systems when
+building executables with the HPC Compilers. Please refer to the <a class="reference external" href="https://docs.nvidia.com/hpc-sdk/compilers/hpc-compilers-user-guide/index.html#linking-with-the-nvmalloc-library">HPC
+Compilers User’s Guide</a>
+for more information.</p></li>
+<li><p>The 25.3 release of nvfortran has been updated to include the option
+<code class="docutils literal notranslate"><span class="pre">-fmax-errors=&lt;n&gt;</span></code>.</p></li>
+<li><p>The <code class="docutils literal notranslate"><span class="pre">-M[no]-acle-intrinsics</span></code> option is no longer available beginning with
+the 25.3 release of nvc++ and nvfortran.</p></li>
+<li><p>The <code class="docutils literal notranslate"><span class="pre">-acc=[no]routinepar</span></code> has been added to nvc/nvc++ for inferring the parallelism
+level clauses (e.g. gang, worker, vector) in the OpenACC implicit routine
+directives. The inference is implemented as per <a class="reference external" href="https://www.openacc.org/sites/default/files/inline-images/Specification/OpenACC-TR-24-1.pdf">OpenACC TR 24-1</a>
+and it is applied to regular functions in addition to C++ lambdas.</p></li>
+</ul>
+</section>
+<section id="release-component-versions">
+<h1><span class="section-number">2. </span>Release Component Versions<a class="headerlink" href="#release-component-versions" title="Permalink to this headline"></a></h1>
+<p>The NVIDIA HPC SDK 25.3 release contains the following versions of
+each component:</p>
+<table class="table-no-stripes colwidths-given docutils align-default" id="id1">
+<caption><span class="caption-text">Table 1. HPC SDK Release Components</span><a class="headerlink" href="#id1" title="Permalink to this table"></a></caption>
+<colgroup>
+<col style="width: 23%" />
+<col style="width: 20%" />
+<col style="width: 17%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"></th>
+<th class="head" colspan="2"><p>Linux_x86_64</p></th>
+<th class="head" colspan="2"><p>Linux_aarch64</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p>CUDA 11.8</p></td>
+<td><p>CUDA 12.8</p></td>
+<td><p>CUDA 11.8</p></td>
+<td><p>CUDA 12.8</p></td>
+</tr>
+<tr class="row-odd"><td><p>nvc++</p></td>
+<td colspan="2"><p>25.3</p></td>
+<td colspan="2"><p>25.3</p></td>
+</tr>
+<tr class="row-even"><td><p>nvc</p></td>
+<td colspan="2"><p>25.3</p></td>
+<td colspan="2"><p>25.3</p></td>
+</tr>
+<tr class="row-odd"><td><p>nvfortran</p></td>
+<td colspan="2"><p>25.3</p></td>
+<td colspan="2"><p>25.3</p></td>
+</tr>
+<tr class="row-even"><td><p>nvcc</p></td>
+<td><p>11.8.89</p></td>
+<td><p>12.8.90</p></td>
+<td><p>11.8.89</p></td>
+<td><p>12.8.90</p></td>
+</tr>
+<tr class="row-odd"><td><p>NCCL</p></td>
+<td><p>2.18.5</p></td>
+<td><p>2.25.1</p></td>
+<td><p>2.19.3</p></td>
+<td><p>2.25.1</p></td>
+</tr>
+<tr class="row-even"><td><p>NVSHMEM</p></td>
+<td><p>3.2.5</p></td>
+<td><p>3.2.5</p></td>
+<td><p>N/A</p></td>
+<td><p>3.2.5</p></td>
+</tr>
+<tr class="row-odd"><td><p>cuBLAS</p></td>
+<td><p>11.11.4.17</p></td>
+<td><p>12.8.4.1</p></td>
+<td><p>11.11.3.6</p></td>
+<td><p>12.8.4.1</p></td>
+</tr>
+<tr class="row-even"><td><p>cuBLASMp</p></td>
+<td><p>0.2.1</p></td>
+<td><p>0.4.0</p></td>
+<td><p>0.2.1</p></td>
+<td><p>0.4.0</p></td>
+</tr>
+<tr class="row-odd"><td><p>cuFFT</p></td>
+<td><p>10.9.0.58</p></td>
+<td><p>11.3.3.83</p></td>
+<td><p>10.9.0.58</p></td>
+<td><p>11.3.3.83</p></td>
+</tr>
+<tr class="row-even"><td><p>cuFFTMp</p></td>
+<td><p>11.2.6</p></td>
+<td><p>11.4.0</p></td>
+<td><p>N/A</p></td>
+<td><p>11.4.0</p></td>
+</tr>
+<tr class="row-odd"><td><p>cuRAND</p></td>
+<td><p>10.3.0.86</p></td>
+<td><p>10.3.9.90</p></td>
+<td><p>10.3.0.86</p></td>
+<td><p>10.3.9.90</p></td>
+</tr>
+<tr class="row-even"><td><p>cuSOLVER</p></td>
+<td><p>11.4.1.48</p></td>
+<td><p>11.7.3.90</p></td>
+<td><p>11.4.1.48</p></td>
+<td><p>11.7.3.90</p></td>
+</tr>
+<tr class="row-odd"><td><p>cuSOLVERMp</p></td>
+<td><p>0.5.1.0</p></td>
+<td><p>0.6.0.0</p></td>
+<td><p>0.5.1.0</p></td>
+<td><p>0.6.0.0</p></td>
+</tr>
+<tr class="row-even"><td><p>cuSPARSE</p></td>
+<td><p>11.7.5.86</p></td>
+<td><p>12.5.8.93</p></td>
+<td><p>11.7.5.86</p></td>
+<td><p>12.5.8.93</p></td>
+</tr>
+<tr class="row-odd"><td><p>cuTENSOR</p></td>
+<td><p>2.1.0</p></td>
+<td><p>2.1.0</p></td>
+<td><p>2.1.0</p></td>
+<td><p>2.1.0</p></td>
+</tr>
+<tr class="row-even"><td><p>Nsight Compute</p></td>
+<td colspan="2"><p>2025.1.0</p></td>
+<td colspan="2"><p>2025.1.0</p></td>
+</tr>
+<tr class="row-odd"><td><p>Nsight Systems</p></td>
+<td colspan="2"><p>2025.1.1</p></td>
+<td colspan="2"><p>2025.1.1</p></td>
+</tr>
+<tr class="row-even"><td><p>HPC-X</p></td>
+<td><p>2.14</p></td>
+<td><p>2.22.1</p></td>
+<td><p>2.14</p></td>
+<td><p>2.22.1</p></td>
+</tr>
+<tr class="row-odd"><td><p>OpenBLAS</p></td>
+<td colspan="2"><p>0.3.23</p></td>
+<td colspan="2"><p>0.3.23</p></td>
+</tr>
+<tr class="row-even"><td><p>Scalapack</p></td>
+<td colspan="3"><p>2.2.0</p></td>
+<td><p>2.2.0</p></td>
+</tr>
+<tr class="row-odd"><td><p>Thrust</p></td>
+<td><p>1.15.1</p></td>
+<td><p>2.7.0</p></td>
+<td><p>1.15.1</p></td>
+<td><p>2.7.0</p></td>
+</tr>
+<tr class="row-even"><td><p>CUB</p></td>
+<td><p>1.15.1</p></td>
+<td><p>2.7.0</p></td>
+<td><p>1.15.1</p></td>
+<td><p>2.7.0</p></td>
+</tr>
+<tr class="row-odd"><td><p>libcu++</p></td>
+<td><p>1.8.1</p></td>
+<td><p>2.7.0</p></td>
+<td><p>1.8.1</p></td>
+<td><p>2.7.0</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="supported-platforms">
+<h1><span class="section-number">3. </span>Supported Platforms<a class="headerlink" href="#supported-platforms" title="Permalink to this headline"></a></h1>
+<section id="platform-requirements-for-the-hpc-sdk">
+<h2><span class="section-number">3.1. </span>Platform Requirements for the HPC SDK<a class="headerlink" href="#platform-requirements-for-the-hpc-sdk" title="Permalink to this headline"></a></h2>
+<table class="table-no-stripes docutils align-default" id="id2">
+<caption><span class="caption-text">Table 2. HPC SDK Platform Requirements</span><a class="headerlink" href="#id2" title="Permalink to this table"></a></caption>
+<colgroup>
+<col style="width: 15%" />
+<col style="width: 33%" />
+<col style="width: 32%" />
+<col style="width: 19%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Architecture</p></th>
+<th class="head"><p>Linux Distributions</p></th>
+<th class="head"><p>Minimum gcc/glibc Toolchain</p></th>
+<th class="head"><p>Minimum CUDA Driver</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>x86_64</p></td>
+<td><div class="line-block">
+<div class="line">RHEL/CentOS/Rocky 8.0 - 8.10</div>
+<div class="line">RHEL/Rocky 9.2 - 9.4</div>
+<div class="line">OpenSUSE Leap 15.4 - 15.4</div>
+<div class="line">SLES 15SP3, 15SP4, 15SP5, 15SP6</div>
+<div class="line">Ubuntu 18.04, 20.04, 22.04, 24.04</div>
+<div class="line">Debian 10-12</div>
+</div>
+</td>
+<td><div class="line-block">
+<div class="line">Fortran, C, and up to C++17: 7.5</div>
+<div class="line">C++20: 10.1</div>
+<div class="line">C++23: 12.1</div>
+</div>
+</td>
+<td><p>450.36.06</p></td>
+</tr>
+<tr class="row-odd"><td><p>aarch64</p></td>
+<td><div class="line-block">
+<div class="line">RHEL/CentOS/Rocky 8.0 - 8.10</div>
+<div class="line">Rocky 9.2 - 9.3</div>
+<div class="line">Ubuntu 20.04, 22.04, 24.04</div>
+<div class="line">SLES 15SP6</div>
+<div class="line">Amazon Linux 2023</div>
+</div>
+</td>
+<td><div class="line-block">
+<div class="line">Fortran, C, and up to C++17: 7.5</div>
+<div class="line">C++20: 10.1</div>
+<div class="line">C++23: 12.1</div>
+</div>
+</td>
+<td><p>450.36.06</p></td>
+</tr>
+</tbody>
+</table>
+<p>Programs generated by the HPC Compilers for x86_64 processors require a minimum
+of AVX instructions, which includes Sandy Bridge and newer CPUs from Intel, as
+well as Bulldozer and newer CPUs from AMD. The HPC SDK includes support for
+v8.1+ Server Class Arm CPUs that meet the requirements appendix E specified in
+the SBSA 7.1 specification.</p>
+<p>The HPC Compilers are compatible with gcc and g++ and use the GCC C and C++
+libraries; the minimum compatible versions of GCC are listed in the table in
+Section 3. The minimum system requirements for CUDA and NVIDIA Math Library
+requirements are available in the <a class="reference external" href="https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html">NVIDIA CUDA Toolkit documentation</a>.</p>
+</section>
+<section id="supported-cuda-toolchain-versions">
+<h2><span class="section-number">3.2. </span>Supported CUDA Toolchain Versions<a class="headerlink" href="#supported-cuda-toolchain-versions" title="Permalink to this headline"></a></h2>
+<p>The NVIDIA HPC SDK uses elements of the CUDA toolchain when building programs
+for execution with NVIDIA GPUs. Every HPC SDK installation package puts the
+required CUDA components into an installation directory called
+[install-prefix]/[arch]/[nvhpc-version]/cuda.</p>
+<p>An NVIDIA CUDA GPU device driver must be installed on a system with a GPU before
+you can run a program compiled for the GPU on that system. The NVIDIA HPC SDK
+does not contain CUDA drivers. You must download and install the appropriate
+<a class="reference external" href="http://www.nvidia.com/cuda">CUDA driver from NVIDIA</a> , including the <a class="reference external" href="https://docs.nvidia.com/deploy/cuda-compatibility/index.html#cuda-compatibility">CUDA
+Compatibility Platform</a>
+if that is required.</p>
+<p>The nvaccelinfo tool prints the CUDA Driver version in its output. You can use
+it to find out which version of the CUDA Driver is installed on your system.</p>
+<p>The NVIDIA HPC SDK 25.3 includes the following CUDA toolchain versions:</p>
+<ul class="simple">
+<li><p>CUDA 11.8</p></li>
+<li><p>CUDA 12.8u1</p></li>
+</ul>
+<p>The minimum required CUDA driver versions are listed in the table in Section 3.1.</p>
+</section>
+</section>
+<section id="known-limitations">
+<h1><span class="section-number">4. </span>Known Limitations<a class="headerlink" href="#known-limitations" title="Permalink to this headline"></a></h1>
+<p>The following are recommendations for more effectively using the HPC SDK and its
+components when unexpected behavior or suboptimal performance is encountered.</p>
+<ul class="simple">
+<li><p>HPC Compilers</p>
+<ul>
+<li><p>Compiling with <code class="docutils literal notranslate"><span class="pre">-g</span></code> disables the ability to mix Blackwell compute
+capabilities with non-Blackwell compute capabilities in the same fat
+binary when using nvfortran. Users can specify only Blackwell support with
+<code class="docutils literal notranslate"><span class="pre">-gpu=cc100</span></code> or <code class="docutils literal notranslate"><span class="pre">-gpu=120</span></code> when <code class="docutils literal notranslate"><span class="pre">-g</span></code> support is needed.</p></li>
+<li><p>For nvfortran, the <code class="docutils literal notranslate"><span class="pre">IOSTAT</span></code> argument of defined input/output procedures
+is expected to be of default kind <code class="docutils literal notranslate"><span class="pre">INTEGER</span></code>. <code class="docutils literal notranslate"><span class="pre">IOSTAT</span></code> declared to be
+other than the default kind may experience undefined behavior at runtime.</p></li>
+<li><p>When a pointer is assigned to an array dummy argument with the target
+attribute, nvfortran may associate the pointer with a copy of the array
+argument instead of the actual argument.</p></li>
+<li><p>Passing an internal procedure as an actual argument to a Fortran subprogram
+is supported by nvfortran provided that the dummy argument is declared as
+an interface block or as a procedure dummy argument. nvfortran does not
+support internal procedures as actual arguments to dummy arguments declared
+external.</p></li>
+<li><p>nvfortran only supports the Fortran 2003 standard maximum of 7 dimensions
+for arrays (Fortran 2008 raised the standard maximum dimensions to 15).
+This limit is defined in the standard CFI_MAX_RANK macro in the
+ISO_Fortran_binding.h C header file.</p></li>
+<li><p>Section “15.5.2.4 Ordinary dummy variables”, constraint C1540 and Note 5 in
+the Fortran 2018 Standard allow Fortran compilers to avoid copy-in/copy-out
+argument passing provided that the actual and corresponding dummy arguments
+have the ASYNCHRONOUS/VOLATILE attribute, and the dummy arguments do not
+have the VALUE attribute. This feature is fully supported in nvfortran with
+BIND(C) interfaces (i.e., Fortran calling C).  Copy-in/copy-out avoidance
+with asynchronous/volatile attributes may not be available in other cases
+with nvfortran.</p></li>
+<li><p>Fortran derived type objects with zero-size derived type allocatable
+components that are used in sourced allocation or allocatable assignment
+may result in a runtime segmentation violation.</p></li>
+<li><p>When using <code class="docutils literal notranslate"><span class="pre">-⁠stdpar</span></code> to accelerate C++ parallel algorithms, the
+algorithm calls cannot include virtual function calls or function calls
+through a function pointer, cannot use C++ exceptions, and must use random
+access iterators (raw pointers as iterators work best). When unified memory
+is not enabled, the algorithm calls can only dereference pointers that
+point to the heap. See the <a class="reference external" href="https://docs.nvidia.com/hpc-sdk/compilers/hpc-compilers-user-guide/index.html#stdpar-use">C++ parallel algorithms documentation</a>
+for more details.</p></li>
+</ul>
+</li>
+<li><p>MPI, HPC-X, and UCX</p>
+<ul>
+<li><p>The HPC SDK 25.3 ships with HPC-X version 2.22 which is incompatible with
+CUDA 12.0 driver (R525). HPC-X 2.20 is available as a fallback for users
+requiring CUDA 12.0. HPC-X 2.20 can be selected by loading the
+<code class="docutils literal notranslate"><span class="pre">nvhpc-hpcx-2.20-cuda12</span></code> environment module. The HPC-X UCC component can
+be re-enabled by setting <code class="docutils literal notranslate"><span class="pre">OMPI_MCA_coll_ucc_enable=1</span></code> environment
+variable.</p></li>
+<li><p>Any program data specified in <code class="docutils literal notranslate"><span class="pre">acc</span> <span class="pre">declare</span> <span class="pre">create</span></code> (and related clauses
+such as <code class="docutils literal notranslate"><span class="pre">copyin</span></code>, <code class="docutils literal notranslate"><span class="pre">device_resident</span></code>) can cause an application crash if
+used in an HPC-X MPI transport.</p></li>
+<li><p>The MPI wrappers in <code class="docutils literal notranslate"><span class="pre">comm_libs/mpi/bin</span></code> automatically detect the CUDA
+driver and select the matching MPI library from <code class="docutils literal notranslate"><span class="pre">comm_libs/X.Y</span></code>.
+Applications that require a full MPI directory hierarchy (e.g., bin,
+include, lib) or are launched via srun should bypass the MPI wrappers by
+loading the <code class="docutils literal notranslate"><span class="pre">nvhpc-hpcx-cuda11</span></code> or the <code class="docutils literal notranslate"><span class="pre">nvhpc-hpcx-cuda12</span></code> environment
+module, depending on the installed CUDA driver version.</p></li>
+<li><p>To use HPC-X, please use the provided environment module files or take care
+to source the hpcx-init.sh script: <code class="docutils literal notranslate"><span class="pre">$</span> <span class="pre">.</span>
+<span class="pre">${NVHPCSDK_HOME}/comm_libs/X.Y/hpcx/latest/hpcx-init.sh</span></code> Then, run the
+hpcx_load function defined by this script: <code class="docutils literal notranslate"><span class="pre">hpcx_load</span></code>. These actions
+will set important environment variables that are needed when running
+HPC-X. The following warning from HPC-X while running an MPI job –
+“WARNING: Open MPI tried to bind a process but failed. This is a warning
+only; your job will continue, though performance may be degraded” – is a
+known issue, and may be suppressed as follows: <code class="docutils literal notranslate"><span class="pre">export</span>
+<span class="pre">OMPI_MCA_hwloc_base_binding_policy=&quot;&quot;</span></code></p></li>
+<li><p>Starting with version 2.17.1, HPC-X does not have performance-optimal
+support for stream-ordered CUDA-allocated memory. In practical terms it
+means that IPC methods such as the MPI calls <code class="docutils literal notranslate"><span class="pre">MPI_Send</span></code> and <code class="docutils literal notranslate"><span class="pre">MPI_Recv</span></code>
+can have significantly degraded throughput when passed data allocated with
+the <code class="docutils literal notranslate"><span class="pre">cudaMallocAsync</span></code> function or its variants. This limitation will be
+removed in a future release.</p></li>
+</ul>
+</li>
+<li><p>Math Libraries</p>
+<ul>
+<li><p>Known issues related to NVPL are described in the <a class="reference external" href="https://docs.nvidia.com/nvpl/">NVPL documentation</a>.</p></li>
+<li><p>Some applications may see failures on Haswell and Broadwell with MKL
+version 2023.1.0 when running certain workloads with 4 or more OpenMP
+threads. The issue is resolved in MKL version 2023.2.0.</p></li>
+<li><p>cuSolverMp has two dependencies on UCC and UCX libraries in the HPC-X
+directory. To execute a program linked against cuSolverMP using CUDA 11.8,
+please use the “nvhpc-hpcx-cuda11” environment module for the HPC-X
+library, or set the environment variable LD_LIBRARY_PATH as follows:
+<code class="docutils literal notranslate"><span class="pre">LD_LIBRARY_PATH=${NVHPCSDK_HOME}/comm_libs/11.8/hpcx/latest/ucc/lib:${NVHPCSDK_HOME}/comm_libs/11.8/hpcx/latest/ucx/lib:$LD_LIBRARY_PATH</span></code></p></li>
+</ul>
+</li>
+</ul>
+</section>
+<section id="deprecations-and-changes">
+<h1><span class="section-number">5. </span>Deprecations and Changes<a class="headerlink" href="#deprecations-and-changes" title="Permalink to this headline"></a></h1>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">CUDA_VISIBLE_DEVICES</span></code> is not supported at compile time when using nvfortran
+to generate GPU device code. The <code class="docutils literal notranslate"><span class="pre">-gpu=ccXY</span></code> option can be used to specify
+the desired code generation on systems with multiple GPU architectures.</p></li>
+<li><p>The Maxwell, Pascal, and Volta architectures are deprecated with CUDA
+12.8, and support will be removed in a future version.</p></li>
+<li><p>Support for using stdpar with C++14 and below has been deprecated; C++17 or
+higher is required when using stdpar.</p></li>
+<li><p>When the next major version of CUDA becomes available, the HPC SDK will ship
+with the newest version of CUDA and CUDA 12.&lt;latest&gt;; CUDA 11.8 will be
+removed from the HPC SDK package and support will be deprecated.</p></li>
+<li><p>The <code class="docutils literal notranslate"><span class="pre">-M[no]-acle-intrinsics</span></code> option is a no-op beginning with version 25.1,
+and has been removed starting with 25.3.</p></li>
+<li><p>The nvvp and nvprof utilities have been deprecated and will be removed from a
+future release of the HPC SDK. Users of nvvp and nvprof <a class="reference external" href="https://docs.nvidia.com/cuda/profiler-users-guide/index.html#migrating-to-nsight-tools-from-visual-profiler-and-nvprof">are recommended</a>
+to use the NSight Systems and NSight Compute applications.</p></li>
+<li><p>The OpenMPI 3 library has been removed from the HPC SDK starting with the
+24.11 release. The OpenMPI 4 library will be removed in a future release.</p></li>
+<li><p>Support for CUDA versions 11.0 and 11.1 has been removed from the HPC SDK
+starting with the 24.11 release.</p></li>
+<li><p>The following flags have been deprecated and should not be used: <code class="docutils literal notranslate"><span class="pre">-Mllvm</span></code>,
+<code class="docutils literal notranslate"><span class="pre">-gpu=stacklimit</span></code>; <code class="docutils literal notranslate"><span class="pre">-gpu=pinned</span></code>, <code class="docutils literal notranslate"><span class="pre">-gpu=[no]managed</span></code>,
+<code class="docutils literal notranslate"><span class="pre">-gpu=[no]unified</span></code> (see <a class="reference external" href="https://docs.nvidia.com/hpc-sdk/compilers/hpc-compilers-user-guide/index.html#gpu-mem-flags">here</a>
+for more info).</p></li>
+<li><p>The following deprecated flags have been removed from the HPC Compilers
+starting with version 24.11:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">-Mcuda</span></code>, replaced by <code class="docutils literal notranslate"><span class="pre">-cuda</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">-Mcudalib</span></code>, replaced by <code class="docutils literal notranslate"><span class="pre">-cudalib</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">-ta</span></code>, replaced by <code class="docutils literal notranslate"><span class="pre">-acc=gpu</span></code></p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p>In a future release, the HPC SDK tar package file name will be extended to
+include the release number, in addition to the version. Automations that
+download and install the HPC SDK from the tar file package may need to be
+updated.</p></li>
+<li><p>Starting with version 24.7, the HPC compilers will not perform reciprocal
+rewrites at optimization level <code class="docutils literal notranslate"><span class="pre">-O3</span></code> or below; reciprocal rewrites are
+enabled with the <code class="docutils literal notranslate"><span class="pre">-Mfprelaxed</span></code> or <code class="docutils literal notranslate"><span class="pre">-Ofast</span></code> options.</p></li>
+<li><p>As of HPC SDK version 24.7 for Arm, UCC collectives were disabled by default
+for the HPC-X package. Users wishing to re-enable UCC collective operations
+can set <code class="docutils literal notranslate"><span class="pre">OMPI_MCA_coll_ucc_enable=1</span></code> in their environment. Performance on
+some systems may depend on whether UCC collectives are enabled or not.</p></li>
+<li><p>The effect of the <code class="docutils literal notranslate"><span class="pre">OMP_NUM_TEAMS</span></code> environment variable was changed in 24.7.
+It now specifies an upper bound on the number of teams, in accordance with the
+OpenMP specification. In previous releases, the number of teams was always set
+to <code class="docutils literal notranslate"><span class="pre">OMP_NUM_TEAMS</span></code>; now the value is decided by the OpenMP runtime and will
+be no greater than <code class="docutils literal notranslate"><span class="pre">OMP_NUM_TEAMS</span></code>. The <code class="docutils literal notranslate"><span class="pre">NVCOMPILER_OMP_CUDA_GRID</span></code>
+environment variable may be used to force a specific number of teams.</p></li>
+<li><p>Support for the Power CPU architecture in the HPC SDK has been discontinued.</p></li>
+<li><p>Support for the Amazon Linux 2 and RHEL 7-based operating systems was
+discontinued in the HPC SDK starting with version 24.9, corresponding with the
+upstream end-of-life (EOL).</p></li>
+<li><p>The GNU extension macros <code class="docutils literal notranslate"><span class="pre">linux</span></code> and <code class="docutils literal notranslate"><span class="pre">unix</span></code> are no longer defined when in
+ANSI mode (e.g., <code class="docutils literal notranslate"><span class="pre">-std=c++17</span></code> or <code class="docutils literal notranslate"><span class="pre">-std=c99</span></code>). If your code is compiled in
+ANSI mode and you rely on either of these macros, you will need to use one of
+the ANSI compliant macros <code class="docutils literal notranslate"><span class="pre">__linux__</span></code> or <code class="docutils literal notranslate"><span class="pre">__unix__</span></code>.</p></li>
+<li><p>Arm (aarch64) only: The 23.9 version of nvfortran changes the calling/return
+sequence for Fortran complex functions to match GNU’s gfortran convention.
+Prior to the 23.9 release, nvfortran functions returned complex values via the
+stack using a “hidden” pointer as the first parameter. Now, complex values are
+returned following the gfortan convention via the floating-point registers.
+All libraries released with NVIDIA HPC SDK for Arm have been updated to follow
+the “gfortran” method. Users linking against Arm’s performance libraries will
+need to use the “gcc” version instead of the “arm” version. All Fortran code,
+including libraries, that uses complex numbers must be recompiled when using
+nvfortran on Arm systems.</p></li>
+<li><p>Support for CUDA Fortran textures is deprecated in CUDA 11.0 and 11.8, and has
+been removed from CUDA 12. The 23.9 release was the last version of the HPC
+Compilers to include support for CUDA Fortran <code class="docutils literal notranslate"><span class="pre">texture</span></code>.</p></li>
+<li><p>The <code class="docutils literal notranslate"><span class="pre">-Minfo=intensity</span></code> option is no longer supported.</p></li>
+<li><p>The <code class="docutils literal notranslate"><span class="pre">CUDA_HOME</span></code> environment variable is ignored by the HPC Compilers. It is
+replaced by <code class="docutils literal notranslate"><span class="pre">NVHPC_CUDA_HOME</span></code>.</p></li>
+<li><p>The <code class="docutils literal notranslate"><span class="pre">-Mipa</span></code> option has been disabled starting with the 23.3 version of the
+HPC Compilers.</p></li>
+<li><p>Starting with version 23.11, the HPC SDK bundles only CUDA 11.8 and the latest
+version of the CUDA 12.x series. Codepaths in the HPC Compilers that support
+CUDA versions older than 11.0 are no longer tested or maintained.</p></li>
+<li><p>cudaDeviceSynchronize() in CUDA Fortran has been deprecated, and support has
+been removed from device code. It is still supported in host code.</p></li>
+<li><p>Starting with the 21.5 version of the NVIDIA HPC SDK, the <code class="docutils literal notranslate"><span class="pre">-cuda</span></code> option for
+NVC++ and NVFORTRAN no longer automatically links the NVIDIA GPU math
+libraries. Please refer to the <code class="docutils literal notranslate"><span class="pre">-cudalib</span></code> option.</p></li>
+<li><p>HPC Compiler support for the Kepler architecture of NVIDIA GPUs was deprecated
+starting with the 21.3 version of the NVIDIA HPC SDK.</p></li>
+</ul>
+<p class="rubric-h1 rubric">Notices</p>
+<p class="rubric-h2 rubric">Notice</p>
+<p>ALL NVIDIA DESIGN SPECIFICATIONS, REFERENCE BOARDS, FILES, DRAWINGS, DIAGNOSTICS, LISTS, AND OTHER DOCUMENTS (TOGETHER AND SEPARATELY, “MATERIALS”) ARE BEING PROVIDED “AS IS.” NVIDIA MAKES NO WARRANTIES, EXPRESSED, IMPLIED, STATUTORY, OR OTHERWISE WITH RESPECT TO THE MATERIALS, AND EXPRESSLY DISCLAIMS ALL IMPLIED WARRANTIES OF NONINFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR A PARTICULAR PURPOSE.</p>
+<p>Information furnished is believed to be accurate and reliable. However, NVIDIA Corporation assumes no responsibility for the consequences of use of such information or for any infringement of patents or other rights of third parties that may result from its use. No license is granted by implication of otherwise under any patent rights of NVIDIA Corporation. Specifications mentioned in this publication are subject to change without notice. This publication supersedes and replaces all other information previously supplied. NVIDIA Corporation products are not authorized as critical components in life support devices or systems without express written approval of NVIDIA Corporation.</p>
+<p class="rubric-h2 rubric">Trademarks</p>
+<p>NVIDIA, the NVIDIA logo, CUDA, CUDA-X, GPUDirect, HPC SDK, NGC, NVIDIA Volta, NVIDIA DGX, NVIDIA Nsight, NVLink, NVSwitch, and Tesla are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries. Other company and product names may be trademarks of the respective companies with which they are associated.</p>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+<img src="_static/NVIDIA-LogoBlack.svg" class="only-light"/>
+<img src="_static/NVIDIA-LogoWhite.svg" class="only-dark"/>
+
+<p class="notices">
+<a href="https://www.nvidia.com/en-us/about-nvidia/privacy-policy/" target="_blank">Privacy Policy</a>
+|
+<a href="https://www.nvidia.com/en-us/about-nvidia/privacy-center/" target="_blank">Manage My Privacy</a>
+|
+<a href="https://www.nvidia.com/en-us/preferences/start/" target="_blank">Do Not Sell or Share My Data</a>
+|
+<a href="https://www.nvidia.com/en-us/about-nvidia/terms-of-service/" target="_blank">Terms of Service</a>
+|
+<a href="https://www.nvidia.com/en-us/about-nvidia/accessibility/" target="_blank">Accessibility</a>
+|
+<a href="https://www.nvidia.com/en-us/about-nvidia/company-policies/" target="_blank">Corporate Policies</a>
+|
+<a href="https://www.nvidia.com/en-us/product-security/" target="_blank">Product Security</a>
+|
+<a href="https://www.nvidia.com/en-us/contact/" target="_blank">Contact</a>
+</p>
+
+<p>
+  Copyright &#169; 2022-2025, NVIDIA Corporation &amp; affiliates. All rights reserved.
+</p>
+
+    <p>
+      <span class="lastupdated">Last updated on Mar 25, 2025.
+      </span></p>
+
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(false);
+      });
+  </script>
+ 
+<script type="text/javascript">if (typeof _satellite !== "undefined"){_satellite.pageBottom();}</script>
+ 
+
+
+</body>
+</html>

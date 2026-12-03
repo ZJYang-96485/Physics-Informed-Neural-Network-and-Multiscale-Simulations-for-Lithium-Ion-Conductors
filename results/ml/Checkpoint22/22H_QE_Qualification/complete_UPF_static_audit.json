@@ -1,0 +1,2368 @@
+{
+  "Li.pbe-s-kjpaw_psl.1.0.0.UPF@3833fa602cd3": {
+    "element": "Li",
+    "UPF_format": "2.0.1 XML",
+    "pseudo_type": "PAW",
+    "ZVAL": 3.0,
+    "functional_PBE": true,
+    "functional_raw": " SLA  PW   PBX  PBC",
+    "relativity": "scalar",
+    "header_recommended_ecutwfc_Ry": 102.51178879,
+    "header_recommended_ecutrho_Ry": 410.04715516,
+    "radial_mesh_size": 1017,
+    "atomic_wavefunctions": 3,
+    "beta_projectors": 4,
+    "augmentation_present": true,
+    "augmentation_metadata": {
+      "q_with_l": "true",
+      "nqf": "0",
+      "nqlc": "3",
+      "shape": "PSQ",
+      "cutoff_r": "-1.000000000000000e0",
+      "cutoff_r_index": "681",
+      "augmentation_epsilon": "1.000000000000000e-12",
+      "l_max_aug": "2"
+    },
+    "radial_arrays_integrity": true,
+    "atomic_reference_states": [
+      {
+        "label": "1S",
+        "l": 0,
+        "occupation": 2.0,
+        "n_attribute": "1",
+        "sample_count": 1017,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "1",
+          "label": "1S",
+          "l": "0",
+          "occupation": "2.000000000000e0",
+          "n": "1",
+          "pseudo_energy": "-3.811225208338e0",
+          "cutoff_radius": "8.000000000000e-1",
+          "ultrasoft_cutoff_radius": "1.000000000000e0"
+        }
+      },
+      {
+        "label": "2S",
+        "l": 0,
+        "occupation": 1.0,
+        "n_attribute": "2",
+        "sample_count": 1017,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "2",
+          "label": "2S",
+          "l": "0",
+          "occupation": "1.000000000000e0",
+          "n": "2",
+          "pseudo_energy": "-2.112504687581e-1",
+          "cutoff_radius": "8.000000000000e-1",
+          "ultrasoft_cutoff_radius": "1.000000000000e0"
+        }
+      },
+      {
+        "label": "2P",
+        "l": 1,
+        "occupation": 0.0,
+        "n_attribute": "2",
+        "sample_count": 1017,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "3",
+          "label": "2P",
+          "l": "1",
+          "occupation": "0.000000000000e0",
+          "n": "2",
+          "pseudo_energy": "-8.011063059995e-2",
+          "cutoff_radius": "8.500000000000e-1",
+          "ultrasoft_cutoff_radius": "1.200000000000e0"
+        }
+      }
+    ],
+    "beta_metadata": [
+      {
+        "index": 1,
+        "l": 0,
+        "sample_count": 1017,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "1",
+          "label": "1S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "659",
+          "cutoff_radius": "8.000000000000e-1",
+          "ultrasoft_cutoff_radius": "1.000000000000e0"
+        }
+      },
+      {
+        "index": 2,
+        "l": 0,
+        "sample_count": 1017,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "2",
+          "label": "2S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "659",
+          "cutoff_radius": "8.000000000000e-1",
+          "ultrasoft_cutoff_radius": "1.000000000000e0"
+        }
+      },
+      {
+        "index": 3,
+        "l": 1,
+        "sample_count": 1017,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "3",
+          "label": "2P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "673",
+          "cutoff_radius": "8.500000000000e-1",
+          "ultrasoft_cutoff_radius": "1.200000000000e0"
+        }
+      },
+      {
+        "index": 4,
+        "l": 1,
+        "sample_count": 1017,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "4",
+          "label": "2P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "673",
+          "cutoff_radius": "8.500000000000e-1",
+          "ultrasoft_cutoff_radius": "1.200000000000e0"
+        }
+      }
+    ],
+    "Mn3d_atomic_wavefunction_present": null,
+    "atomic_reference_occupation_sum": 3.0,
+    "atomic_reference_occupations_are_oxide_occupations": false,
+    "header": {
+      "generated": "Generated using \"atomic\" code by A. Dal Corso  v.6.3",
+      "author": "ADC",
+      "date": " 6Sep2018",
+      "comment": "",
+      "element": "Li",
+      "pseudo_type": "PAW",
+      "relativistic": "scalar",
+      "is_ultrasoft": "true",
+      "is_paw": "true",
+      "is_coulomb": "false",
+      "has_so": "false",
+      "has_wfc": "true",
+      "has_gipaw": "true",
+      "paw_as_gipaw": "true",
+      "core_correction": "false",
+      "functional": " SLA  PW   PBX  PBC",
+      "z_valence": "3.000000000000e0",
+      "total_psenergy": "-1.490453444003e1",
+      "wfc_cutoff": "1.025117887900e2",
+      "rho_cutoff": "4.100471551600e2",
+      "l_max": "1",
+      "l_max_rho": "2",
+      "l_local": "-1",
+      "mesh_size": "1017",
+      "number_of_wfc": "3",
+      "number_of_proj": "4"
+    },
+    "generation_info": "\nGenerated using \"atomic\" code by A. Dal Corso  v.6.3\nAuthor: ADC\nGeneration date:  6Sep2018\nPseudopotential type: PAW\nElement: Li\nFunctional:  SLA  PW   PBX  PBC\n    Suggested minimum cutoff for wavefunctions: 103. Ry\n    Suggested minimum cutoff for charge density: 410. Ry\n    The Pseudo was generated with a Scalar-Relativistic Calculation\n    Local Potential by smoothing AE potential with Bessel fncs, cutoff radius:   0.6000\n    Pseudopotential contains additional information for GIPAW reconstruction.\n    Valence configuration:\n    nl pn  l   occ       Rcut    Rcut US       E pseu\n    1S  1  0  2.00      0.800      1.000    -3.811225\n    2S  2  0  1.00      0.800      1.000    -0.211250\n    2P  2  1  0.00      0.850      1.200    -0.080111\n    Generation configuration:\n    1S  1  0  2.00      0.800      1.000    -3.811241\n    2S  2  0  1.00      0.800      1.000    -0.211252\n    2P  2  1  0.00      0.850      1.200    -0.080111\n    2P  2  1  0.00      0.850      1.200     1.000000\n    Pseudization used: troullier-martins\n\n    ",
+    "generation_input_present": true,
+    "standalone_ghost_state_test_passed": null,
+    "physical_test_executed": false
+  },
+  "Li.pbe-sl-kjpaw_psl.1.0.0.UPF@785699766999": {
+    "element": "Li",
+    "UPF_format": "2.0.1 XML",
+    "pseudo_type": "PAW",
+    "ZVAL": 3.0,
+    "functional_PBE": true,
+    "functional_raw": " SLA  PW   PBX  PBC",
+    "relativity": "scalar",
+    "header_recommended_ecutwfc_Ry": 49.68074002312,
+    "header_recommended_ecutrho_Ry": 324.7383746485,
+    "radial_mesh_size": 1017,
+    "atomic_wavefunctions": 3,
+    "beta_projectors": 4,
+    "augmentation_present": true,
+    "augmentation_metadata": {
+      "q_with_l": "true",
+      "nqf": "0",
+      "nqlc": "3",
+      "shape": "PSQ",
+      "cutoff_r": "-1.000000000000000e0",
+      "cutoff_r_index": "723",
+      "augmentation_epsilon": "1.000000000000000e-12",
+      "l_max_aug": "2"
+    },
+    "radial_arrays_integrity": true,
+    "atomic_reference_states": [
+      {
+        "label": "1S",
+        "l": 0,
+        "occupation": 2.0,
+        "n_attribute": "1",
+        "sample_count": 1017,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "1",
+          "label": "1S",
+          "l": "0",
+          "occupation": "2.000000000000e0",
+          "n": "1",
+          "pseudo_energy": "-3.811226734334e0",
+          "cutoff_radius": "8.000000000000e-1",
+          "ultrasoft_cutoff_radius": "1.550000000000e0"
+        }
+      },
+      {
+        "label": "2S",
+        "l": 0,
+        "occupation": 1.0,
+        "n_attribute": "2",
+        "sample_count": 1017,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "2",
+          "label": "2S",
+          "l": "0",
+          "occupation": "1.000000000000e0",
+          "n": "2",
+          "pseudo_energy": "-2.112512492278e-1",
+          "cutoff_radius": "8.000000000000e-1",
+          "ultrasoft_cutoff_radius": "1.550000000000e0"
+        }
+      },
+      {
+        "label": "2P",
+        "l": 1,
+        "occupation": 0.0,
+        "n_attribute": "2",
+        "sample_count": 1017,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "3",
+          "label": "2P",
+          "l": "1",
+          "occupation": "0.000000000000e0",
+          "n": "2",
+          "pseudo_energy": "-8.011066994273e-2",
+          "cutoff_radius": "8.500000000000e-1",
+          "ultrasoft_cutoff_radius": "2.000000000000e0"
+        }
+      }
+    ],
+    "beta_metadata": [
+      {
+        "index": 1,
+        "l": 0,
+        "sample_count": 1017,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "1",
+          "label": "1S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "693",
+          "cutoff_radius": "8.000000000000e-1",
+          "ultrasoft_cutoff_radius": "1.550000000000e0"
+        }
+      },
+      {
+        "index": 2,
+        "l": 0,
+        "sample_count": 1017,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "2",
+          "label": "2S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "693",
+          "cutoff_radius": "8.000000000000e-1",
+          "ultrasoft_cutoff_radius": "1.550000000000e0"
+        }
+      },
+      {
+        "index": 3,
+        "l": 1,
+        "sample_count": 1017,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "3",
+          "label": "2P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "715",
+          "cutoff_radius": "8.500000000000e-1",
+          "ultrasoft_cutoff_radius": "2.000000000000e0"
+        }
+      },
+      {
+        "index": 4,
+        "l": 1,
+        "sample_count": 1017,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "4",
+          "label": "2P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "715",
+          "cutoff_radius": "8.500000000000e-1",
+          "ultrasoft_cutoff_radius": "2.000000000000e0"
+        }
+      }
+    ],
+    "Mn3d_atomic_wavefunction_present": null,
+    "atomic_reference_occupation_sum": 3.0,
+    "atomic_reference_occupations_are_oxide_occupations": false,
+    "header": {
+      "generated": "Generated using \"atomic\" code by A. Dal Corso  v.6.3",
+      "author": "ADC",
+      "date": " 6Sep2018",
+      "comment": "",
+      "element": "Li",
+      "pseudo_type": "PAW",
+      "relativistic": "scalar",
+      "is_ultrasoft": "true",
+      "is_paw": "true",
+      "is_coulomb": "false",
+      "has_so": "false",
+      "has_wfc": "true",
+      "has_gipaw": "true",
+      "paw_as_gipaw": "true",
+      "core_correction": "false",
+      "functional": " SLA  PW   PBX  PBC",
+      "z_valence": "3.000000000000e0",
+      "total_psenergy": "-1.490453768321e1",
+      "wfc_cutoff": "4.968074002312e1",
+      "rho_cutoff": "3.247383746485e2",
+      "l_max": "1",
+      "l_max_rho": "2",
+      "l_local": "-1",
+      "mesh_size": "1017",
+      "number_of_wfc": "3",
+      "number_of_proj": "4"
+    },
+    "generation_info": "\nGenerated using \"atomic\" code by A. Dal Corso  v.6.3\nAuthor: ADC\nGeneration date:  6Sep2018\nPseudopotential type: PAW\nElement: Li\nFunctional:  SLA  PW   PBX  PBC\n    Suggested minimum cutoff for wavefunctions:  50. Ry\n    Suggested minimum cutoff for charge density: 325. Ry\n    The Pseudo was generated with a Scalar-Relativistic Calculation\n    Local Potential by smoothing AE potential with Bessel fncs, cutoff radius:   1.0000\n    Pseudopotential contains additional information for GIPAW reconstruction.\n    Valence configuration:\n    nl pn  l   occ       Rcut    Rcut US       E pseu\n    1S  1  0  2.00      0.800      1.550    -3.811227\n    2S  2  0  1.00      0.800      1.550    -0.211251\n    2P  2  1  0.00      0.850      2.000    -0.080111\n    Generation configuration:\n    1S  1  0  2.00      0.800      1.550    -3.811241\n    2S  2  0  1.00      0.800      1.550    -0.211252\n    2P  2  1  0.00      0.850      2.000    -0.080111\n    2P  2  1  0.00      0.850      2.000     1.000000\n    Pseudization used: troullier-martins\n\n    ",
+    "generation_input_present": true,
+    "standalone_ghost_state_test_passed": null,
+    "physical_test_executed": false
+  },
+  "Mn.pbe-spn-kjpaw_psl.0.3.1.UPF@138c054b28b6": {
+    "element": "Mn",
+    "UPF_format": "2.0.1 XML",
+    "pseudo_type": "PAW",
+    "ZVAL": 15.0,
+    "functional_PBE": true,
+    "functional_raw": " SLA  PW   PBX  PBC",
+    "relativity": "scalar",
+    "header_recommended_ecutwfc_Ry": 45.72113118728,
+    "header_recommended_ecutrho_Ry": 244.0611667595,
+    "radial_mesh_size": 1187,
+    "atomic_wavefunctions": 4,
+    "beta_projectors": 6,
+    "augmentation_present": true,
+    "augmentation_metadata": {
+      "q_with_l": "true",
+      "nqf": "0",
+      "nqlc": "5",
+      "shape": "PSQ",
+      "cutoff_r": "1.300000000000000e0",
+      "cutoff_r_index": "887",
+      "augmentation_epsilon": "1.000000000000000e-12",
+      "l_max_aug": "4"
+    },
+    "radial_arrays_integrity": true,
+    "atomic_reference_states": [
+      {
+        "label": "3S",
+        "l": 0,
+        "occupation": 2.0,
+        "n_attribute": "1",
+        "sample_count": 1187,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "1",
+          "label": "3S",
+          "l": "0",
+          "occupation": "2.000000000000e0",
+          "n": "1",
+          "pseudo_energy": "-6.311967974625e0",
+          "cutoff_radius": "1.100000000000e0",
+          "ultrasoft_cutoff_radius": "1.700000000000e0"
+        }
+      },
+      {
+        "label": "4S",
+        "l": 0,
+        "occupation": 2.0,
+        "n_attribute": "2",
+        "sample_count": 1187,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "2",
+          "label": "4S",
+          "l": "0",
+          "occupation": "2.000000000000e0",
+          "n": "2",
+          "pseudo_energy": "-3.753456636680e-1",
+          "cutoff_radius": "8.000000000000e-1",
+          "ultrasoft_cutoff_radius": "1.600000000000e0"
+        }
+      },
+      {
+        "label": "3P",
+        "l": 1,
+        "occupation": 6.0,
+        "n_attribute": "2",
+        "sample_count": 1187,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "3",
+          "label": "3P",
+          "l": "1",
+          "occupation": "6.000000000000e0",
+          "n": "2",
+          "pseudo_energy": "-4.012484273926e0",
+          "cutoff_radius": "1.400000000000e0",
+          "ultrasoft_cutoff_radius": "1.900000000000e0"
+        }
+      },
+      {
+        "label": "3D",
+        "l": 2,
+        "occupation": 5.0,
+        "n_attribute": "3",
+        "sample_count": 1187,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "4",
+          "label": "3D",
+          "l": "2",
+          "occupation": "5.000000000000e0",
+          "n": "3",
+          "pseudo_energy": "-4.976304069562e-1",
+          "cutoff_radius": "1.400000000000e0",
+          "ultrasoft_cutoff_radius": "1.600000000000e0"
+        }
+      }
+    ],
+    "beta_metadata": [
+      {
+        "index": 1,
+        "l": 0,
+        "sample_count": 1187,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "1",
+          "label": "3S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "874",
+          "cutoff_radius": "1.100000000000e0",
+          "ultrasoft_cutoff_radius": "1.700000000000e0"
+        }
+      },
+      {
+        "index": 2,
+        "l": 0,
+        "sample_count": 1187,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "2",
+          "label": "4S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "874",
+          "cutoff_radius": "8.000000000000e-1",
+          "ultrasoft_cutoff_radius": "1.600000000000e0"
+        }
+      },
+      {
+        "index": 3,
+        "l": 1,
+        "sample_count": 1187,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "3",
+          "label": "3P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "879",
+          "cutoff_radius": "1.400000000000e0",
+          "ultrasoft_cutoff_radius": "1.900000000000e0"
+        }
+      },
+      {
+        "index": 4,
+        "l": 1,
+        "sample_count": 1187,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "4",
+          "label": "4P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "879",
+          "cutoff_radius": "1.400000000000e0",
+          "ultrasoft_cutoff_radius": "1.900000000000e0"
+        }
+      },
+      {
+        "index": 5,
+        "l": 2,
+        "sample_count": 1187,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "5",
+          "label": "3D",
+          "angular_momentum": "2",
+          "cutoff_radius_index": "874",
+          "cutoff_radius": "1.400000000000e0",
+          "ultrasoft_cutoff_radius": "1.600000000000e0"
+        }
+      },
+      {
+        "index": 6,
+        "l": 2,
+        "sample_count": 1187,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "6",
+          "label": "3D",
+          "angular_momentum": "2",
+          "cutoff_radius_index": "874",
+          "cutoff_radius": "1.400000000000e0",
+          "ultrasoft_cutoff_radius": "1.600000000000e0"
+        }
+      }
+    ],
+    "Mn3d_atomic_wavefunction_present": true,
+    "atomic_reference_occupation_sum": 15.0,
+    "atomic_reference_occupations_are_oxide_occupations": false,
+    "header": {
+      "generated": "Generated using \"atomic\" code by A. Dal Corso  v.6.2.2",
+      "author": "ADC",
+      "date": " 4May2018",
+      "comment": "",
+      "element": "Mn",
+      "pseudo_type": "PAW",
+      "relativistic": "scalar",
+      "is_ultrasoft": "true",
+      "is_paw": "true",
+      "is_coulomb": "false",
+      "has_so": "false",
+      "has_wfc": "true",
+      "has_gipaw": "true",
+      "paw_as_gipaw": "true",
+      "core_correction": "true",
+      "functional": " SLA  PW   PBX  PBC",
+      "z_valence": "1.500000000000e1",
+      "total_psenergy": "-2.858368988093e2",
+      "wfc_cutoff": "4.572113118728e1",
+      "rho_cutoff": "2.440611667595e2",
+      "l_max": "2",
+      "l_max_rho": "4",
+      "l_local": "-1",
+      "mesh_size": "1187",
+      "number_of_wfc": "4",
+      "number_of_proj": "6"
+    },
+    "generation_info": "\nGenerated using \"atomic\" code by A. Dal Corso  v.6.2.2\nAuthor: ADC\nGeneration date:  4May2018\nPseudopotential type: PAW\nElement: Mn\nFunctional:  SLA  PW   PBX  PBC\n    Suggested minimum cutoff for wavefunctions:  46. Ry\n    Suggested minimum cutoff for charge density: 244. Ry\n    The Pseudo was generated with a Scalar-Relativistic Calculation\n    Local Potential by smoothing AE potential with Bessel fncs, cutoff radius:   1.9000\n    Pseudopotential contains additional information for GIPAW reconstruction.\n    Valence configuration:\n    nl pn  l   occ       Rcut    Rcut US       E pseu\n    3S  1  0  2.00      1.100      1.700    -6.311968\n    4S  2  0  2.00      0.800      1.600    -0.375346\n    3P  2  1  6.00      1.400      1.900    -4.012484\n    3D  3  2  5.00      1.400      1.600    -0.497630\n    Generation configuration:\n    3S  1  0  2.00      1.100      1.700    -6.312004\n    4S  2  0  2.00      0.800      1.600    -0.375350\n    3P  2  1  6.00      1.400      1.900    -4.012518\n    4P  3  1  0.00      1.400      1.900     0.400000\n    3D  3  2  5.00      1.400      1.600    -0.497655\n    3D  3  2 -2.00      1.400      1.600    -0.300000\n    Pseudization used: troullier-martins\n\n    ",
+    "generation_input_present": true,
+    "standalone_ghost_state_test_passed": null,
+    "physical_test_executed": false
+  },
+  "O.pbe-n-kjpaw_psl.0.1.UPF@46f8568d7f3d": {
+    "element": "O",
+    "UPF_format": "2.0.1 XML",
+    "pseudo_type": "PAW",
+    "ZVAL": 6.0,
+    "functional_PBE": true,
+    "functional_raw": " SLA  PW   PBX  PBC",
+    "relativity": "scalar",
+    "header_recommended_ecutwfc_Ry": 46.64946111663,
+    "header_recommended_ecutrho_Ry": 186.5978444665,
+    "radial_mesh_size": 1095,
+    "atomic_wavefunctions": 2,
+    "beta_projectors": 4,
+    "augmentation_present": true,
+    "augmentation_metadata": {
+      "q_with_l": "true",
+      "nqf": "0",
+      "nqlc": "3",
+      "shape": "BESSEL",
+      "cutoff_r": "1.200000000000000e0",
+      "cutoff_r_index": "769",
+      "augmentation_epsilon": "1.000000000000000e-12",
+      "l_max_aug": "2"
+    },
+    "radial_arrays_integrity": true,
+    "atomic_reference_states": [
+      {
+        "label": "2S",
+        "l": 0,
+        "occupation": 2.0,
+        "n_attribute": "1",
+        "sample_count": 1095,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "1",
+          "label": "2S",
+          "l": "0",
+          "occupation": "2.000000000000e0",
+          "n": "1",
+          "pseudo_energy": "-1.761149254718e0",
+          "cutoff_radius": "1.000000000000e0",
+          "ultrasoft_cutoff_radius": "1.350000000000e0"
+        }
+      },
+      {
+        "label": "2P",
+        "l": 1,
+        "occupation": 4.0,
+        "n_attribute": "2",
+        "sample_count": 1095,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "2",
+          "label": "2P",
+          "l": "1",
+          "occupation": "4.000000000000e0",
+          "n": "2",
+          "pseudo_energy": "-6.637538848834e-1",
+          "cutoff_radius": "1.000000000000e0",
+          "ultrasoft_cutoff_radius": "1.350000000000e0"
+        }
+      }
+    ],
+    "beta_metadata": [
+      {
+        "index": 1,
+        "l": 0,
+        "sample_count": 1095,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "1",
+          "label": "2S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "761",
+          "cutoff_radius": "1.000000000000e0",
+          "ultrasoft_cutoff_radius": "1.350000000000e0"
+        }
+      },
+      {
+        "index": 2,
+        "l": 0,
+        "sample_count": 1095,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "2",
+          "label": "2S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "761",
+          "cutoff_radius": "1.000000000000e0",
+          "ultrasoft_cutoff_radius": "1.350000000000e0"
+        }
+      },
+      {
+        "index": 3,
+        "l": 1,
+        "sample_count": 1095,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "3",
+          "label": "2P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "761",
+          "cutoff_radius": "1.000000000000e0",
+          "ultrasoft_cutoff_radius": "1.350000000000e0"
+        }
+      },
+      {
+        "index": 4,
+        "l": 1,
+        "sample_count": 1095,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "4",
+          "label": "2P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "761",
+          "cutoff_radius": "1.000000000000e0",
+          "ultrasoft_cutoff_radius": "1.350000000000e0"
+        }
+      }
+    ],
+    "Mn3d_atomic_wavefunction_present": null,
+    "atomic_reference_occupation_sum": 6.0,
+    "atomic_reference_occupations_are_oxide_occupations": false,
+    "header": {
+      "generated": "Generated using \"atomic\" code by A. Dal Corso  v.6.3",
+      "author": "Lorenzo Paulatto, modified by ADC",
+      "date": " 6Sep2018",
+      "comment": "",
+      "element": " O",
+      "pseudo_type": "PAW",
+      "relativistic": "scalar",
+      "is_ultrasoft": "true",
+      "is_paw": "true",
+      "is_coulomb": "false",
+      "has_so": "false",
+      "has_wfc": "true",
+      "has_gipaw": "true",
+      "paw_as_gipaw": "true",
+      "core_correction": "true",
+      "functional": " SLA  PW   PBX  PBC",
+      "z_valence": "6.000000000000e0",
+      "total_psenergy": "-4.115726008988e1",
+      "wfc_cutoff": "4.664946111663e1",
+      "rho_cutoff": "1.865978444665e2",
+      "l_max": "1",
+      "l_max_rho": "2",
+      "l_local": "2",
+      "mesh_size": "1095",
+      "number_of_wfc": "2",
+      "number_of_proj": "4"
+    },
+    "generation_info": "\nGenerated using \"atomic\" code by A. Dal Corso  v.6.3\nAuthor: Lorenzo Paulatto, modified by ADC\nGeneration date:  6Sep2018\nPseudopotential type: PAW\nElement:  O\nFunctional:  SLA  PW   PBX  PBC\n    Suggested minimum cutoff for wavefunctions:  47. Ry\n    Suggested minimum cutoff for charge density: 187. Ry\n    The Pseudo was generated with a Scalar-Relativistic Calculation\n    L component and cutoff radius for Local Potential:  2   1.3000\n    Pseudopotential contains additional information for GIPAW reconstruction.\n    Valence configuration:\n    nl pn  l   occ       Rcut    Rcut US       E pseu\n    2S  1  0  2.00      1.000      1.350    -1.761149\n    2P  2  1  4.00      1.000      1.350    -0.663754\n    Generation configuration:\n    2S  1  0  2.00      1.000      1.350    -1.761144\n    2S  1  0  0.00      1.000      1.350     0.050000\n    2P  2  1  4.00      1.000      1.350    -0.663748\n    2P  2  1  0.00      1.000      1.350     0.050000\n    3D  3  2 -2.00      1.300      1.300     0.150000\n    Pseudization used: troullier-martins\n\n    ",
+    "generation_input_present": true,
+    "standalone_ghost_state_test_passed": null,
+    "physical_test_executed": false
+  },
+  "O.pbe-n-kjpaw_psl.1.0.0.UPF@6d4f573d1f5d": {
+    "element": "O",
+    "UPF_format": "2.0.1 XML",
+    "pseudo_type": "PAW",
+    "ZVAL": 6.0,
+    "functional_PBE": true,
+    "functional_raw": " SLA  PW   PBX  PBC",
+    "relativity": "scalar",
+    "header_recommended_ecutwfc_Ry": 46.64946111663,
+    "header_recommended_ecutrho_Ry": 323.0246528712,
+    "radial_mesh_size": 1095,
+    "atomic_wavefunctions": 2,
+    "beta_projectors": 4,
+    "augmentation_present": true,
+    "augmentation_metadata": {
+      "q_with_l": "true",
+      "nqf": "0",
+      "nqlc": "3",
+      "shape": "PSQ",
+      "cutoff_r": "-1.000000000000000e0",
+      "cutoff_r_index": "769",
+      "augmentation_epsilon": "1.000000000000000e-12",
+      "l_max_aug": "2"
+    },
+    "radial_arrays_integrity": true,
+    "atomic_reference_states": [
+      {
+        "label": "2S",
+        "l": 0,
+        "occupation": 2.0,
+        "n_attribute": "1",
+        "sample_count": 1095,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "1",
+          "label": "2S",
+          "l": "0",
+          "occupation": "2.000000000000e0",
+          "n": "1",
+          "pseudo_energy": "-1.761150095488e0",
+          "cutoff_radius": "1.000000000000e0",
+          "ultrasoft_cutoff_radius": "1.300000000000e0"
+        }
+      },
+      {
+        "label": "2P",
+        "l": 1,
+        "occupation": 4.0,
+        "n_attribute": "2",
+        "sample_count": 1095,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "2",
+          "label": "2P",
+          "l": "1",
+          "occupation": "4.000000000000e0",
+          "n": "2",
+          "pseudo_energy": "-6.637539477823e-1",
+          "cutoff_radius": "9.000000000000e-1",
+          "ultrasoft_cutoff_radius": "1.350000000000e0"
+        }
+      }
+    ],
+    "beta_metadata": [
+      {
+        "index": 1,
+        "l": 0,
+        "sample_count": 1095,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "1",
+          "label": "2S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "759",
+          "cutoff_radius": "1.000000000000e0",
+          "ultrasoft_cutoff_radius": "1.300000000000e0"
+        }
+      },
+      {
+        "index": 2,
+        "l": 0,
+        "sample_count": 1095,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "2",
+          "label": "2S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "759",
+          "cutoff_radius": "1.000000000000e0",
+          "ultrasoft_cutoff_radius": "1.300000000000e0"
+        }
+      },
+      {
+        "index": 3,
+        "l": 1,
+        "sample_count": 1095,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "3",
+          "label": "2P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "761",
+          "cutoff_radius": "9.000000000000e-1",
+          "ultrasoft_cutoff_radius": "1.350000000000e0"
+        }
+      },
+      {
+        "index": 4,
+        "l": 1,
+        "sample_count": 1095,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "4",
+          "label": "2P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "761",
+          "cutoff_radius": "9.000000000000e-1",
+          "ultrasoft_cutoff_radius": "1.350000000000e0"
+        }
+      }
+    ],
+    "Mn3d_atomic_wavefunction_present": null,
+    "atomic_reference_occupation_sum": 6.0,
+    "atomic_reference_occupations_are_oxide_occupations": false,
+    "header": {
+      "generated": "Generated using \"atomic\" code by A. Dal Corso  v.6.3",
+      "author": "ADC",
+      "date": " 6Sep2018",
+      "comment": "",
+      "element": " O",
+      "pseudo_type": "PAW",
+      "relativistic": "scalar",
+      "is_ultrasoft": "true",
+      "is_paw": "true",
+      "is_coulomb": "false",
+      "has_so": "false",
+      "has_wfc": "true",
+      "has_gipaw": "true",
+      "paw_as_gipaw": "true",
+      "core_correction": "true",
+      "functional": " SLA  PW   PBX  PBC",
+      "z_valence": "6.000000000000e0",
+      "total_psenergy": "-4.115726166204e1",
+      "wfc_cutoff": "4.664946111663e1",
+      "rho_cutoff": "3.230246528712e2",
+      "l_max": "1",
+      "l_max_rho": "2",
+      "l_local": "-1",
+      "mesh_size": "1095",
+      "number_of_wfc": "2",
+      "number_of_proj": "4"
+    },
+    "generation_info": "\nGenerated using \"atomic\" code by A. Dal Corso  v.6.3\nAuthor: ADC\nGeneration date:  6Sep2018\nPseudopotential type: PAW\nElement:  O\nFunctional:  SLA  PW   PBX  PBC\n    Suggested minimum cutoff for wavefunctions:  47. Ry\n    Suggested minimum cutoff for charge density: 323. Ry\n    The Pseudo was generated with a Scalar-Relativistic Calculation\n    Local Potential by smoothing AE potential with Bessel fncs, cutoff radius:   1.1000\n    Pseudopotential contains additional information for GIPAW reconstruction.\n    Valence configuration:\n    nl pn  l   occ       Rcut    Rcut US       E pseu\n    2S  1  0  2.00      1.000      1.300    -1.761150\n    2P  2  1  4.00      0.900      1.350    -0.663754\n    Generation configuration:\n    2S  1  0  2.00      1.000      1.300    -1.761144\n    2S  1  0  0.00      1.000      1.300     1.000000\n    2P  2  1  4.00      0.900      1.350    -0.663748\n    2P  2  1  0.00      0.900      1.350     0.050000\n    Pseudization used: troullier-martins\n\n    ",
+    "generation_input_present": true,
+    "standalone_ghost_state_test_passed": null,
+    "physical_test_executed": false
+  },
+  "O.pbe-n-kjpaw_psl.0.1.UPF@7c4b6ed541f8": {
+    "element": "O",
+    "UPF_format": "2.0.1 XML",
+    "pseudo_type": "PAW",
+    "ZVAL": 6.0,
+    "functional_PBE": true,
+    "functional_raw": " SLA  PW   PBX  PBC",
+    "relativity": "scalar",
+    "header_recommended_ecutwfc_Ry": 46.64945256704748,
+    "header_recommended_ecutrho_Ry": 186.5978102681899,
+    "radial_mesh_size": 1095,
+    "atomic_wavefunctions": 2,
+    "beta_projectors": 4,
+    "augmentation_present": true,
+    "augmentation_metadata": {
+      "q_with_l": "T",
+      "nqf": "0",
+      "nqlc": "3",
+      "shape": "BESSEL",
+      "cutoff_r": "1.200000000000000E+000",
+      "cutoff_r_index": "769",
+      "augmentation_epsilon": "1.000000000000000E-012",
+      "l_max_aug": "2"
+    },
+    "radial_arrays_integrity": true,
+    "atomic_reference_states": [
+      {
+        "label": "2S",
+        "l": 0,
+        "occupation": 2.0,
+        "n_attribute": "1",
+        "sample_count": 1095,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "type": "real",
+          "size": "1095",
+          "columns": "4",
+          "index": "1",
+          "label": "2S",
+          "l": "0",
+          "occupation": "2.000000000000000E+000",
+          "n": "1",
+          "pseudo_energy": "-1.761148240382871E+000",
+          "cutoff_radius": "1.000000000000000E+000",
+          "ultrasoft_cutoff_radius": "1.350000000000000E+000"
+        }
+      },
+      {
+        "label": "2P",
+        "l": 1,
+        "occupation": 4.0,
+        "n_attribute": "2",
+        "sample_count": 1095,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "type": "real",
+          "size": "1095",
+          "columns": "4",
+          "index": "2",
+          "label": "2P",
+          "l": "1",
+          "occupation": "4.000000000000000E+000",
+          "n": "2",
+          "pseudo_energy": "-6.637529016132127E-001",
+          "cutoff_radius": "1.000000000000000E+000",
+          "ultrasoft_cutoff_radius": "1.350000000000000E+000"
+        }
+      }
+    ],
+    "beta_metadata": [
+      {
+        "index": 1,
+        "l": 0,
+        "sample_count": 1095,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "type": "real",
+          "size": "1095",
+          "columns": "4",
+          "index": "1",
+          "label": "2S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "761",
+          "cutoff_radius": "1.000000000000000E+000",
+          "ultrasoft_cutoff_radius": "1.350000000000000E+000"
+        }
+      },
+      {
+        "index": 2,
+        "l": 0,
+        "sample_count": 1095,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "type": "real",
+          "size": "1095",
+          "columns": "4",
+          "index": "2",
+          "label": "2S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "761",
+          "cutoff_radius": "1.000000000000000E+000",
+          "ultrasoft_cutoff_radius": "1.350000000000000E+000"
+        }
+      },
+      {
+        "index": 3,
+        "l": 1,
+        "sample_count": 1095,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "type": "real",
+          "size": "1095",
+          "columns": "4",
+          "index": "3",
+          "label": "2P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "761",
+          "cutoff_radius": "1.000000000000000E+000",
+          "ultrasoft_cutoff_radius": "1.350000000000000E+000"
+        }
+      },
+      {
+        "index": 4,
+        "l": 1,
+        "sample_count": 1095,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "type": "real",
+          "size": "1095",
+          "columns": "4",
+          "index": "4",
+          "label": "2P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "761",
+          "cutoff_radius": "1.000000000000000E+000",
+          "ultrasoft_cutoff_radius": "1.350000000000000E+000"
+        }
+      }
+    ],
+    "Mn3d_atomic_wavefunction_present": null,
+    "atomic_reference_occupation_sum": 6.0,
+    "atomic_reference_occupations_are_oxide_occupations": false,
+    "header": {
+      "generated": "Generated using \"atomic\" code by A. Dal Corso  v.5.0.99 svn rev. 10869",
+      "author": "Lorenzo Paulatto, modified by ADC",
+      "date": "10Apr2014",
+      "comment": "",
+      "element": " O",
+      "pseudo_type": "PAW",
+      "relativistic": "scalar",
+      "is_ultrasoft": "T",
+      "is_paw": "T",
+      "is_coulomb": "F",
+      "has_so": "F",
+      "has_wfc": "T",
+      "has_gipaw": "T",
+      "paw_as_gipaw": "T",
+      "core_correction": "T",
+      "functional": " SLA  PW   PBX  PBC",
+      "z_valence": "6.000000000000000E+000",
+      "total_psenergy": "-4.115722745348711E+001",
+      "wfc_cutoff": "4.664945256704748E+001",
+      "rho_cutoff": "1.865978102681899E+002",
+      "l_max": "1",
+      "l_max_rho": "2",
+      "l_local": "2",
+      "mesh_size": "1095",
+      "number_of_wfc": "2",
+      "number_of_proj": "4"
+    },
+    "generation_info": "\n    Generated using \"atomic\" code by A. Dal Corso  v.5.0.99 svn rev. 10869\n    Author: Lorenzo Paulatto, modified by ADC\n    Generation date: 10Apr2014\n    Pseudopotential type: PAW\n    Element:  O\n    Functional:  SLA  PW   PBX  PBC\n\n    Suggested minimum cutoff for wavefunctions:  47. Ry\n    Suggested minimum cutoff for charge density: 187. Ry\n    The Pseudo was generated with a Scalar-Relativistic Calculation\n    L component and cutoff radius for Local Potential:  2   1.3000\n    Pseudopotential contains additional information for GIPAW reconstruction.\n\n    Valence configuration:\n    nl pn  l   occ       Rcut    Rcut US       E pseu\n    2S  1  0  2.00      1.000      1.350    -1.761148\n    2P  2  1  4.00      1.000      1.350    -0.663753\n    Generation configuration:\n    2S  1  0  2.00      1.000      1.350    -1.761143\n    2S  1  0  0.00      1.000      1.350     0.050000\n    2P  2  1  4.00      1.000      1.350    -0.663747\n    2P  2  1  0.00      1.000      1.350     0.050000\n    3D  3  2 -2.00      1.300      1.300     0.150000\n\n    Pseudization used: troullier-martins\n",
+    "generation_input_present": true,
+    "standalone_ghost_state_test_passed": null,
+    "physical_test_executed": false
+  },
+  "Si.pbe-n-rrkjus_psl.1.0.0.UPF@ae3aefd0811f": {
+    "element": "Si",
+    "UPF_format": "2.0.1 XML",
+    "pseudo_type": "USPP",
+    "ZVAL": 4.0,
+    "functional_PBE": true,
+    "functional_raw": "PBE",
+    "relativity": "scalar",
+    "header_recommended_ecutwfc_Ry": 43.74353160781668,
+    "header_recommended_ecutrho_Ry": 174.9741264312667,
+    "radial_mesh_size": 1141,
+    "atomic_wavefunctions": 2,
+    "beta_projectors": 6,
+    "augmentation_present": true,
+    "augmentation_metadata": {
+      "q_with_l": "T",
+      "nqf": "0",
+      "nqlc": "5"
+    },
+    "radial_arrays_integrity": true,
+    "atomic_reference_states": [
+      {
+        "label": "3S",
+        "l": 0,
+        "occupation": 2.0,
+        "n_attribute": "1",
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "type": "real",
+          "size": "1141",
+          "columns": "4",
+          "index": "1",
+          "label": "3S",
+          "l": "0",
+          "occupation": "2.000000000000000E+000",
+          "n": "1",
+          "pseudo_energy": "-7.947277707288829E-001",
+          "cutoff_radius": "1.600000000000000E+000",
+          "ultrasoft_cutoff_radius": "1.800000000000000E+000"
+        }
+      },
+      {
+        "label": "3P",
+        "l": 1,
+        "occupation": 2.0,
+        "n_attribute": "2",
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "type": "real",
+          "size": "1141",
+          "columns": "4",
+          "index": "2",
+          "label": "3P",
+          "l": "1",
+          "occupation": "2.000000000000000E+000",
+          "n": "2",
+          "pseudo_energy": "-2.999646802634566E-001",
+          "cutoff_radius": "1.600000000000000E+000",
+          "ultrasoft_cutoff_radius": "1.800000000000000E+000"
+        }
+      }
+    ],
+    "beta_metadata": [
+      {
+        "index": 1,
+        "l": 0,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "type": "real",
+          "size": "1141",
+          "columns": "4",
+          "index": "1",
+          "label": "3S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000000E+000",
+          "ultrasoft_cutoff_radius": "1.800000000000000E+000"
+        }
+      },
+      {
+        "index": 2,
+        "l": 0,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "type": "real",
+          "size": "1141",
+          "columns": "4",
+          "index": "2",
+          "label": "3S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000000E+000",
+          "ultrasoft_cutoff_radius": "1.800000000000000E+000"
+        }
+      },
+      {
+        "index": 3,
+        "l": 1,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "type": "real",
+          "size": "1141",
+          "columns": "4",
+          "index": "3",
+          "label": "3P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000000E+000",
+          "ultrasoft_cutoff_radius": "1.800000000000000E+000"
+        }
+      },
+      {
+        "index": 4,
+        "l": 1,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "type": "real",
+          "size": "1141",
+          "columns": "4",
+          "index": "4",
+          "label": "3P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000000E+000",
+          "ultrasoft_cutoff_radius": "1.800000000000000E+000"
+        }
+      },
+      {
+        "index": 5,
+        "l": 2,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "type": "real",
+          "size": "1141",
+          "columns": "4",
+          "index": "5",
+          "label": "3D",
+          "angular_momentum": "2",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000000E+000",
+          "ultrasoft_cutoff_radius": "1.800000000000000E+000"
+        }
+      },
+      {
+        "index": 6,
+        "l": 2,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "type": "real",
+          "size": "1141",
+          "columns": "4",
+          "index": "6",
+          "label": "3D",
+          "angular_momentum": "2",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000000E+000",
+          "ultrasoft_cutoff_radius": "1.800000000000000E+000"
+        }
+      }
+    ],
+    "Mn3d_atomic_wavefunction_present": null,
+    "atomic_reference_occupation_sum": 4.0,
+    "atomic_reference_occupations_are_oxide_occupations": false,
+    "header": {
+      "generated": "Generated using \"atomic\" code by A. Dal Corso  v.5.1",
+      "author": "ADC",
+      "date": "10Oct2014",
+      "comment": "",
+      "element": "Si",
+      "pseudo_type": "USPP",
+      "relativistic": "scalar",
+      "is_ultrasoft": "T",
+      "is_paw": "F",
+      "is_coulomb": "F",
+      "has_so": "F",
+      "has_wfc": "F",
+      "has_gipaw": "F",
+      "paw_as_gipaw": "F",
+      "core_correction": "T",
+      "functional": "PBE",
+      "z_valence": "4.000000000000000E+000",
+      "total_psenergy": "-1.102230803678973E+001",
+      "wfc_cutoff": "4.374353160781668E+001",
+      "rho_cutoff": "1.749741264312667E+002",
+      "l_max": "2",
+      "l_max_rho": "4",
+      "l_local": "-1",
+      "mesh_size": "1141",
+      "number_of_wfc": "2",
+      "number_of_proj": "6"
+    },
+    "generation_info": "\n    Generated using \"atomic\" code by A. Dal Corso  v.5.1\n    Author: ADC\n    Generation date: 10Oct2014\n    Pseudopotential type: USPP\n    Element: Si\n    Functional: PBE\n\n    Suggested minimum cutoff for wavefunctions:  44. Ry\n    Suggested minimum cutoff for charge density: 175. Ry\n    The Pseudo was generated with a Scalar-Relativistic Calculation\n    Local Potential by smoothing AE potential with Bessel fncs, cutoff radius:   1.9000\n\n    Valence configuration:\n    nl pn  l   occ       Rcut    Rcut US       E pseu\n    3S  1  0  2.00      1.600      1.800    -0.794728\n    3P  2  1  2.00      1.600      1.800    -0.299965\n    Generation configuration:\n    3S  1  0  2.00      1.600      1.800    -0.794724\n    3S  1  0  0.00      1.600      1.800     6.000000\n    3P  2  1  2.00      1.600      1.800    -0.299964\n    3P  2  1  0.00      1.600      1.800     6.000000\n    3D  3  2  0.00      1.600      1.800     0.100000\n    3D  3  2  0.00      1.600      1.800     0.300000\n\n    Pseudization used: troullier-martins\n",
+    "generation_input_present": true,
+    "standalone_ghost_state_test_passed": null,
+    "physical_test_executed": false
+  },
+  "Si.pbe-n-kjpaw_psl.1.0.0.UPF@8f630aadb550": {
+    "element": "Si",
+    "UPF_format": "2.0.1 XML",
+    "pseudo_type": "PAW",
+    "ZVAL": 4.0,
+    "functional_PBE": true,
+    "functional_raw": " SLA  PW   PBX  PBC",
+    "relativity": "scalar",
+    "header_recommended_ecutwfc_Ry": 43.74353992864,
+    "header_recommended_ecutrho_Ry": 174.9741597146,
+    "radial_mesh_size": 1141,
+    "atomic_wavefunctions": 2,
+    "beta_projectors": 6,
+    "augmentation_present": true,
+    "augmentation_metadata": {
+      "q_with_l": "true",
+      "nqf": "0",
+      "nqlc": "5",
+      "shape": "PSQ",
+      "cutoff_r": "-1.000000000000000e0",
+      "cutoff_r_index": "837",
+      "augmentation_epsilon": "1.000000000000000e-12",
+      "l_max_aug": "4"
+    },
+    "radial_arrays_integrity": true,
+    "atomic_reference_states": [
+      {
+        "label": "3S",
+        "l": 0,
+        "occupation": 2.0,
+        "n_attribute": "1",
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "1",
+          "label": "3S",
+          "l": "0",
+          "occupation": "2.000000000000e0",
+          "n": "1",
+          "pseudo_energy": "-7.947290087120e-1",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      },
+      {
+        "label": "3P",
+        "l": 1,
+        "occupation": 2.0,
+        "n_attribute": "2",
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "2",
+          "label": "3P",
+          "l": "1",
+          "occupation": "2.000000000000e0",
+          "n": "2",
+          "pseudo_energy": "-2.999655923900e-1",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      }
+    ],
+    "beta_metadata": [
+      {
+        "index": 1,
+        "l": 0,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "1",
+          "label": "3S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      },
+      {
+        "index": 2,
+        "l": 0,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "2",
+          "label": "3S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      },
+      {
+        "index": 3,
+        "l": 1,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "3",
+          "label": "3P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      },
+      {
+        "index": 4,
+        "l": 1,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "4",
+          "label": "3P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      },
+      {
+        "index": 5,
+        "l": 2,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "5",
+          "label": "3D",
+          "angular_momentum": "2",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      },
+      {
+        "index": 6,
+        "l": 2,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "6",
+          "label": "3D",
+          "angular_momentum": "2",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      }
+    ],
+    "Mn3d_atomic_wavefunction_present": null,
+    "atomic_reference_occupation_sum": 4.0,
+    "atomic_reference_occupations_are_oxide_occupations": false,
+    "header": {
+      "generated": "Generated using \"atomic\" code by A. Dal Corso  v.6.3",
+      "author": "ADC",
+      "date": " 6Sep2018",
+      "comment": "",
+      "element": "Si",
+      "pseudo_type": "PAW",
+      "relativistic": "scalar",
+      "is_ultrasoft": "true",
+      "is_paw": "true",
+      "is_coulomb": "false",
+      "has_so": "false",
+      "has_wfc": "true",
+      "has_gipaw": "true",
+      "paw_as_gipaw": "true",
+      "core_correction": "true",
+      "functional": " SLA  PW   PBX  PBC",
+      "z_valence": "4.000000000000e0",
+      "total_psenergy": "-4.632900599929e1",
+      "wfc_cutoff": "4.374353992864e1",
+      "rho_cutoff": "1.749741597146e2",
+      "l_max": "2",
+      "l_max_rho": "4",
+      "l_local": "-1",
+      "mesh_size": "1141",
+      "number_of_wfc": "2",
+      "number_of_proj": "6"
+    },
+    "generation_info": "\nGenerated using \"atomic\" code by A. Dal Corso  v.6.3\nAuthor: ADC\nGeneration date:  6Sep2018\nPseudopotential type: PAW\nElement: Si\nFunctional:  SLA  PW   PBX  PBC\n    Suggested minimum cutoff for wavefunctions:  44. Ry\n    Suggested minimum cutoff for charge density: 175. Ry\n    The Pseudo was generated with a Scalar-Relativistic Calculation\n    Local Potential by smoothing AE potential with Bessel fncs, cutoff radius:   1.9000\n    Pseudopotential contains additional information for GIPAW reconstruction.\n    Valence configuration:\n    nl pn  l   occ       Rcut    Rcut US       E pseu\n    3S  1  0  2.00      1.600      1.800    -0.794729\n    3P  2  1  2.00      1.600      1.800    -0.299966\n    Generation configuration:\n    3S  1  0  2.00      1.600      1.800    -0.794725\n    3S  1  0  0.00      1.600      1.800     6.000000\n    3P  2  1  2.00      1.600      1.800    -0.299965\n    3P  2  1  0.00      1.600      1.800     6.000000\n    3D  3  2  0.00      1.600      1.800     0.100000\n    3D  3  2  0.00      1.600      1.800     0.300000\n    Pseudization used: troullier-martins\n\n    ",
+    "generation_input_present": true,
+    "standalone_ghost_state_test_passed": null,
+    "physical_test_executed": false
+  },
+  "Si.pbe-n-rrkjus_psl.1.0.0.UPF@669fb75395a9": {
+    "element": "Si",
+    "UPF_format": "2.0.1 XML",
+    "pseudo_type": "USPP",
+    "ZVAL": 4.0,
+    "functional_PBE": true,
+    "functional_raw": "PBE",
+    "relativity": "scalar",
+    "header_recommended_ecutwfc_Ry": 43.74353992864,
+    "header_recommended_ecutrho_Ry": 174.9741597146,
+    "radial_mesh_size": 1141,
+    "atomic_wavefunctions": 2,
+    "beta_projectors": 6,
+    "augmentation_present": true,
+    "augmentation_metadata": {
+      "q_with_l": "true",
+      "nqf": "0",
+      "nqlc": "5"
+    },
+    "radial_arrays_integrity": true,
+    "atomic_reference_states": [
+      {
+        "label": "3S",
+        "l": 0,
+        "occupation": 2.0,
+        "n_attribute": "1",
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "1",
+          "label": "3S",
+          "l": "0",
+          "occupation": "2.000000000000e0",
+          "n": "1",
+          "pseudo_energy": "-7.947284586734e-1",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      },
+      {
+        "label": "3P",
+        "l": 1,
+        "occupation": 2.0,
+        "n_attribute": "2",
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "2",
+          "label": "3P",
+          "l": "1",
+          "occupation": "2.000000000000e0",
+          "n": "2",
+          "pseudo_energy": "-2.999652065469e-1",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      }
+    ],
+    "beta_metadata": [
+      {
+        "index": 1,
+        "l": 0,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "1",
+          "label": "3S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      },
+      {
+        "index": 2,
+        "l": 0,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "2",
+          "label": "3S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      },
+      {
+        "index": 3,
+        "l": 1,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "3",
+          "label": "3P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      },
+      {
+        "index": 4,
+        "l": 1,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "4",
+          "label": "3P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      },
+      {
+        "index": 5,
+        "l": 2,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "5",
+          "label": "3D",
+          "angular_momentum": "2",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      },
+      {
+        "index": 6,
+        "l": 2,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "6",
+          "label": "3D",
+          "angular_momentum": "2",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      }
+    ],
+    "Mn3d_atomic_wavefunction_present": null,
+    "atomic_reference_occupation_sum": 4.0,
+    "atomic_reference_occupations_are_oxide_occupations": false,
+    "header": {
+      "generated": "Generated using \"atomic\" code by A. Dal Corso  v.6.3",
+      "author": "ADC",
+      "date": " 4Sep2018",
+      "comment": "",
+      "element": "Si",
+      "pseudo_type": "USPP",
+      "relativistic": "scalar",
+      "is_ultrasoft": "true",
+      "is_paw": "false",
+      "is_coulomb": "false",
+      "has_so": "false",
+      "has_wfc": "false",
+      "has_gipaw": "true",
+      "paw_as_gipaw": "false",
+      "core_correction": "true",
+      "functional": "PBE",
+      "z_valence": "4.000000000000e0",
+      "total_psenergy": "-1.102231861995e1",
+      "wfc_cutoff": "4.374353992864e1",
+      "rho_cutoff": "1.749741597146e2",
+      "l_max": "2",
+      "l_max_rho": "4",
+      "l_local": "-1",
+      "mesh_size": "1141",
+      "number_of_wfc": "2",
+      "number_of_proj": "6"
+    },
+    "generation_info": "\nGenerated using \"atomic\" code by A. Dal Corso  v.6.3\nAuthor: ADC\nGeneration date:  4Sep2018\nPseudopotential type: USPP\nElement: Si\nFunctional: PBE\n    Suggested minimum cutoff for wavefunctions:  44. Ry\n    Suggested minimum cutoff for charge density: 175. Ry\n    The Pseudo was generated with a Scalar-Relativistic Calculation\n    Local Potential by smoothing AE potential with Bessel fncs, cutoff radius:   1.9000\n    Pseudopotential contains additional information for GIPAW reconstruction.\n    Valence configuration:\n    nl pn  l   occ       Rcut    Rcut US       E pseu\n    3S  1  0  2.00      1.600      1.800    -0.794728\n    3P  2  1  2.00      1.600      1.800    -0.299965\n    Generation configuration:\n    3S  1  0  2.00      1.600      1.800    -0.794725\n    3S  1  0  0.00      1.600      1.800     6.000000\n    3P  2  1  2.00      1.600      1.800    -0.299965\n    3P  2  1  0.00      1.600      1.800     6.000000\n    3D  3  2  0.00      1.600      1.800     0.100000\n    3D  3  2  0.00      1.600      1.800     0.300000\n    Pseudization used: troullier-martins\n\n    ",
+    "generation_input_present": true,
+    "standalone_ghost_state_test_passed": null,
+    "physical_test_executed": false
+  },
+  "Si.pbe-nl-kjpaw_psl.1.0.0.UPF@4fb30411d7d9": {
+    "element": "Si",
+    "UPF_format": "2.0.1 XML",
+    "pseudo_type": "PAW",
+    "ZVAL": 4.0,
+    "functional_PBE": true,
+    "functional_raw": " SLA  PW   PBX  PBC",
+    "relativity": "scalar",
+    "header_recommended_ecutwfc_Ry": 43.74353992864,
+    "header_recommended_ecutrho_Ry": 174.9741597146,
+    "radial_mesh_size": 1141,
+    "atomic_wavefunctions": 2,
+    "beta_projectors": 4,
+    "augmentation_present": true,
+    "augmentation_metadata": {
+      "q_with_l": "true",
+      "nqf": "0",
+      "nqlc": "3",
+      "shape": "PSQ",
+      "cutoff_r": "-1.000000000000000e0",
+      "cutoff_r_index": "837",
+      "augmentation_epsilon": "1.000000000000000e-12",
+      "l_max_aug": "2"
+    },
+    "radial_arrays_integrity": true,
+    "atomic_reference_states": [
+      {
+        "label": "3S",
+        "l": 0,
+        "occupation": 2.0,
+        "n_attribute": "1",
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "1",
+          "label": "3S",
+          "l": "0",
+          "occupation": "2.000000000000e0",
+          "n": "1",
+          "pseudo_energy": "-7.947290078022e-1",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      },
+      {
+        "label": "3P",
+        "l": 1,
+        "occupation": 2.0,
+        "n_attribute": "2",
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "2",
+          "label": "3P",
+          "l": "1",
+          "occupation": "2.000000000000e0",
+          "n": "2",
+          "pseudo_energy": "-2.999655917207e-1",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      }
+    ],
+    "beta_metadata": [
+      {
+        "index": 1,
+        "l": 0,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "1",
+          "label": "3S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      },
+      {
+        "index": 2,
+        "l": 0,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "2",
+          "label": "3S",
+          "angular_momentum": "0",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      },
+      {
+        "index": 3,
+        "l": 1,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "3",
+          "label": "3P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      },
+      {
+        "index": 4,
+        "l": 1,
+        "sample_count": 1141,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "index": "4",
+          "label": "3P",
+          "angular_momentum": "1",
+          "cutoff_radius_index": "829",
+          "cutoff_radius": "1.600000000000e0",
+          "ultrasoft_cutoff_radius": "1.800000000000e0"
+        }
+      }
+    ],
+    "Mn3d_atomic_wavefunction_present": null,
+    "atomic_reference_occupation_sum": 4.0,
+    "atomic_reference_occupations_are_oxide_occupations": false,
+    "header": {
+      "generated": "Generated using \"atomic\" code by A. Dal Corso  v.6.3",
+      "author": "ADC",
+      "date": " 6Sep2018",
+      "comment": "",
+      "element": "Si",
+      "pseudo_type": "PAW",
+      "relativistic": "scalar",
+      "is_ultrasoft": "true",
+      "is_paw": "true",
+      "is_coulomb": "false",
+      "has_so": "false",
+      "has_wfc": "true",
+      "has_gipaw": "true",
+      "paw_as_gipaw": "true",
+      "core_correction": "true",
+      "functional": " SLA  PW   PBX  PBC",
+      "z_valence": "4.000000000000e0",
+      "total_psenergy": "-4.632900599519e1",
+      "wfc_cutoff": "4.374353992864e1",
+      "rho_cutoff": "1.749741597146e2",
+      "l_max": "1",
+      "l_max_rho": "2",
+      "l_local": "2",
+      "mesh_size": "1141",
+      "number_of_wfc": "2",
+      "number_of_proj": "4"
+    },
+    "generation_info": "\nGenerated using \"atomic\" code by A. Dal Corso  v.6.3\nAuthor: ADC\nGeneration date:  6Sep2018\nPseudopotential type: PAW\nElement: Si\nFunctional:  SLA  PW   PBX  PBC\n    Suggested minimum cutoff for wavefunctions:  44. Ry\n    Suggested minimum cutoff for charge density: 175. Ry\n    The Pseudo was generated with a Scalar-Relativistic Calculation\n    L component and cutoff radius for Local Potential:  2   1.7000\n    Pseudopotential contains additional information for GIPAW reconstruction.\n    Valence configuration:\n    nl pn  l   occ       Rcut    Rcut US       E pseu\n    3S  1  0  2.00      1.600      1.800    -0.794729\n    3P  2  1  2.00      1.600      1.800    -0.299966\n    Generation configuration:\n    3S  1  0  2.00      1.600      1.800    -0.794725\n    3S  1  0  0.00      1.600      1.800     6.000000\n    3P  2  1  2.00      1.600      1.800    -0.299965\n    3P  2  1  0.00      1.600      1.800     6.000000\n    3D  3  2  0.00      1.700      1.700     0.100000\n    Pseudization used: troullier-martins\n\n    ",
+    "generation_input_present": true,
+    "standalone_ghost_state_test_passed": null,
+    "physical_test_executed": false
+  },
+  "li_pbe_v1.4.uspp.F.UPF@02cc4b3810e2": {
+    "element": "Li",
+    "UPF_format": "legacy v1 with multiple root sections",
+    "pseudo_type": "US",
+    "ZVAL": 3.0,
+    "functional_PBE": true,
+    "functional_raw": "SLA  PW   PBX  PBC    PBE  Exchange-Correlation functional",
+    "relativity": "nonrelativistic",
+    "header_recommended_ecutwfc_Ry": null,
+    "header_recommended_ecutrho_Ry": null,
+    "radial_mesh_size": 751,
+    "atomic_wavefunctions": 3,
+    "beta_projectors": 5,
+    "augmentation_present": true,
+    "augmentation_metadata": {},
+    "radial_arrays_integrity": true,
+    "atomic_reference_states": [
+      {
+        "label": "1S",
+        "l": 0,
+        "occupation": 2.0,
+        "sample_count": 751,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1": true
+        }
+      },
+      {
+        "label": "2S",
+        "l": 0,
+        "occupation": 0.55,
+        "sample_count": 751,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1": true
+        }
+      },
+      {
+        "label": "2P",
+        "l": 1,
+        "occupation": 0.0,
+        "sample_count": 751,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1": true
+        }
+      }
+    ],
+    "beta_metadata": [
+      {
+        "index": 1,
+        "l": 0,
+        "sample_count": 541,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 541
+        }
+      },
+      {
+        "index": 2,
+        "l": 0,
+        "sample_count": 541,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 541
+        }
+      },
+      {
+        "index": 3,
+        "l": 0,
+        "sample_count": 541,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 541
+        }
+      },
+      {
+        "index": 4,
+        "l": 1,
+        "sample_count": 541,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 541
+        }
+      },
+      {
+        "index": 5,
+        "l": 1,
+        "sample_count": 541,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 541
+        }
+      }
+    ],
+    "Mn3d_atomic_wavefunction_present": null,
+    "atomic_reference_occupation_sum": 2.55,
+    "atomic_reference_occupations_are_oxide_occupations": false,
+    "header": {
+      "legacy_PP_HEADER": "\n   0                   Version Number\n  Li                   Element\n   US                  Ultrasoft pseudopotential\n    F                  Nonlinear Core Correction\n SLA  PW   PBX  PBC    PBE  Exchange-Correlation functional\n    3.00000000000      Z valence\n  -14.20100306540      Total energy\n    0.00000    0.00000 Suggested cutoff for wfc and rho\n    1                  Max angular momentum component\n  751                  Number of points in mesh\n    3    5             Number of Wavefunctions, Number of Projectors\n Wavefunctions         nl  l   occ\n                       1S  0  2.00\n                       2S  0  0.55\n                       2P  1  0.00\n",
+      "element": "Li",
+      "pseudo_type": "US",
+      "z_valence": 3.0,
+      "mesh_size": 751,
+      "number_of_wfc": 3,
+      "number_of_proj": 5,
+      "functional": "SLA  PW   PBX  PBC    PBE  Exchange-Correlation functional",
+      "relativistic": "nonrelativistic"
+    },
+    "generation_info": "\nGenerated using Vanderbilt code, version   7  3  6                              \nAuthor: kfg        Generation date:    8    4   15                              \nAutomatically converted from original format                                    \n    0        The Pseudo was generated with a Non-Relativistic Calculation\n  1.40000000000E+00    Local Potential cutoff radius\nnl pn  l   occ               Rcut            Rcut US             E pseu\n1S  1  0  2.00      0.00000000000      1.30000000000     -4.06650464100\n2S  2  0  0.55      0.00000000000      1.30000000000     -0.37427544700\n2P  2  1  0.00      0.00000000000      2.00100000000     -0.22854466000\n",
+    "generation_input_present": false,
+    "standalone_ghost_state_test_passed": null,
+    "physical_test_executed": false
+  },
+  "mn_pbe_v1.5.uspp.F.UPF@c5b6117e22f5": {
+    "element": "Mn",
+    "UPF_format": "legacy v1 with multiple root sections",
+    "pseudo_type": "US",
+    "ZVAL": 15.0,
+    "functional_PBE": true,
+    "functional_raw": "SLA  PW   PBX  PBC    PBE  Exchange-Correlation functional",
+    "relativity": "scalar",
+    "header_recommended_ecutwfc_Ry": null,
+    "header_recommended_ecutrho_Ry": null,
+    "radial_mesh_size": 859,
+    "atomic_wavefunctions": 5,
+    "beta_projectors": 6,
+    "augmentation_present": true,
+    "augmentation_metadata": {},
+    "radial_arrays_integrity": true,
+    "atomic_reference_states": [
+      {
+        "label": "3S",
+        "l": 0,
+        "occupation": 2.0,
+        "sample_count": 859,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1": true
+        }
+      },
+      {
+        "label": "3P",
+        "l": 1,
+        "occupation": 6.0,
+        "sample_count": 859,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1": true
+        }
+      },
+      {
+        "label": "4S",
+        "l": 0,
+        "occupation": 1.5,
+        "sample_count": 859,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1": true
+        }
+      },
+      {
+        "label": "3D",
+        "l": 2,
+        "occupation": 5.0,
+        "sample_count": 859,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1": true
+        }
+      },
+      {
+        "label": "4P",
+        "l": 1,
+        "occupation": 0.0,
+        "sample_count": 859,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1": true
+        }
+      }
+    ],
+    "beta_metadata": [
+      {
+        "index": 1,
+        "l": 0,
+        "sample_count": 585,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 585
+        }
+      },
+      {
+        "index": 2,
+        "l": 0,
+        "sample_count": 585,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 585
+        }
+      },
+      {
+        "index": 3,
+        "l": 1,
+        "sample_count": 585,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 585
+        }
+      },
+      {
+        "index": 4,
+        "l": 1,
+        "sample_count": 585,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 585
+        }
+      },
+      {
+        "index": 5,
+        "l": 2,
+        "sample_count": 585,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 585
+        }
+      },
+      {
+        "index": 6,
+        "l": 2,
+        "sample_count": 585,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 585
+        }
+      }
+    ],
+    "Mn3d_atomic_wavefunction_present": true,
+    "atomic_reference_occupation_sum": 14.5,
+    "atomic_reference_occupations_are_oxide_occupations": false,
+    "header": {
+      "legacy_PP_HEADER": "\n   0                   Version Number\n  Mn                   Element\n   US                  Ultrasoft pseudopotential\n    T                  Nonlinear Core Correction\n SLA  PW   PBX  PBC    PBE  Exchange-Correlation functional\n   15.00000000000      Z valence\n -210.27296793400      Total energy\n    0.00000    0.00000 Suggested cutoff for wfc and rho\n    2                  Max angular momentum component\n  859                  Number of points in mesh\n    5    6             Number of Wavefunctions, Number of Projectors\n Wavefunctions         nl  l   occ\n                       3S  0  2.00\n                       3P  1  6.00\n                       4S  0  1.50\n                       3D  2  5.00\n                       4P  1  0.00\n",
+      "element": "Mn",
+      "pseudo_type": "US",
+      "z_valence": 15.0,
+      "mesh_size": 859,
+      "number_of_wfc": 5,
+      "number_of_proj": 6,
+      "functional": "SLA  PW   PBX  PBC    PBE  Exchange-Correlation functional",
+      "relativistic": "scalar"
+    },
+    "generation_info": "\nGenerated using Vanderbilt code, version   7  3  6                              \nAuthor: kfg        Generation date:   16    6   15                              \nAutomatically converted from original format                                    \n    1        The Pseudo was generated with a Scalar-Relativistic Calculation\n  1.45000000000E+00    Local Potential cutoff radius\nnl pn  l   occ               Rcut            Rcut US             E pseu\n3S  3  0  2.00      0.00000000000      1.45000000000     -6.60016099200\n3P  3  1  6.00      0.00000000000      1.45000000000     -4.30139239000\n4S  4  0  1.50      0.00000000000      1.45000000000     -0.61588547900\n3D  3  2  5.00      0.00000000000      1.70000000000     -0.78363640200\n4P  4  1  0.00      0.00000000000      1.45000000000     -0.30420916800\n",
+    "generation_input_present": false,
+    "standalone_ghost_state_test_passed": null,
+    "physical_test_executed": false
+  },
+  "o_pbe_v1.2.uspp.F.UPF@0640f61fa934": {
+    "element": "O",
+    "UPF_format": "legacy v1 with multiple root sections",
+    "pseudo_type": "US",
+    "ZVAL": 6.0,
+    "functional_PBE": true,
+    "functional_raw": "SLA  PW   PBE  PBE     PBE  Exchange-Correlation functional",
+    "relativity": "nonrelativistic",
+    "header_recommended_ecutwfc_Ry": null,
+    "header_recommended_ecutrho_Ry": null,
+    "radial_mesh_size": 737,
+    "atomic_wavefunctions": 2,
+    "beta_projectors": 5,
+    "augmentation_present": true,
+    "augmentation_metadata": {},
+    "radial_arrays_integrity": true,
+    "atomic_reference_states": [
+      {
+        "label": "2S",
+        "l": 0,
+        "occupation": 2.0,
+        "sample_count": 737,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1": true
+        }
+      },
+      {
+        "label": "2P",
+        "l": 1,
+        "occupation": 4.0,
+        "sample_count": 737,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1": true
+        }
+      }
+    ],
+    "beta_metadata": [
+      {
+        "index": 1,
+        "l": 0,
+        "sample_count": 511,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 511
+        }
+      },
+      {
+        "index": 2,
+        "l": 0,
+        "sample_count": 511,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 511
+        }
+      },
+      {
+        "index": 3,
+        "l": 1,
+        "sample_count": 511,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 511
+        }
+      },
+      {
+        "index": 4,
+        "l": 1,
+        "sample_count": 511,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 511
+        }
+      },
+      {
+        "index": 5,
+        "l": 2,
+        "sample_count": 511,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 511
+        }
+      }
+    ],
+    "Mn3d_atomic_wavefunction_present": null,
+    "atomic_reference_occupation_sum": 6.0,
+    "atomic_reference_occupations_are_oxide_occupations": false,
+    "header": {
+      "legacy_PP_HEADER": "\n   0                   Version Number\n  O                    Element\n   US                  Ultrasoft pseudopotential\n    T                  Nonlinear Core Correction\nSLA  PW   PBE  PBE     PBE  Exchange-Correlation functional\n    6.00000000000      Z valence\n  -31.78877677520      Total energy\n    0.00000    0.00000 Suggested cutoff for wfc and rho\n    2                  Max angular momentum component\n  737                  Number of points in mesh\n    2    5             Number of Wavefunctions, Number of Projectors\n Wavefunctions         nl  l   occ\n                       2S  0  2.00\n                       2P  1  4.00\n",
+      "element": "O",
+      "pseudo_type": "US",
+      "z_valence": 6.0,
+      "mesh_size": 737,
+      "number_of_wfc": 2,
+      "number_of_proj": 5,
+      "functional": "SLA  PW   PBE  PBE     PBE  Exchange-Correlation functional",
+      "relativistic": "nonrelativistic"
+    },
+    "generation_info": "\nGenerated using Vanderbilt code, version   7  3  6                              \nAuthor: kfg        Generation date:    3    2 2014                              \nAutomatically converted from original format                                    \n    0        The Pseudo was generated with a Non-Relativistic Calculation\n  1.25000000000E+00    Local Potential cutoff radius\nnl pn  l   occ               Rcut            Rcut US             E pseu\n2S  2  0  2.00      0.00000000000      1.25000000000     -1.75764509000\n2P  2  1  4.00      0.00000000000      1.25000000000     -0.66426119100\n",
+    "generation_input_present": false,
+    "standalone_ghost_state_test_passed": null,
+    "physical_test_executed": false
+  },
+  "si_pbe_v1.uspp.F.UPF@2c4b1bce6f4e": {
+    "element": "Si",
+    "UPF_format": "legacy v1 with multiple root sections",
+    "pseudo_type": "US",
+    "ZVAL": 4.0,
+    "functional_PBE": true,
+    "functional_raw": "SLA  PW   PBE  PBE     PBE  Exchange-Correlation functional",
+    "relativity": "scalar",
+    "header_recommended_ecutwfc_Ry": null,
+    "header_recommended_ecutrho_Ry": null,
+    "radial_mesh_size": 899,
+    "atomic_wavefunctions": 2,
+    "beta_projectors": 6,
+    "augmentation_present": true,
+    "augmentation_metadata": {},
+    "radial_arrays_integrity": true,
+    "atomic_reference_states": [
+      {
+        "label": "3S",
+        "l": 0,
+        "occupation": 2.0,
+        "sample_count": 899,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1": true
+        }
+      },
+      {
+        "label": "3P",
+        "l": 1,
+        "occupation": 2.0,
+        "sample_count": 899,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1": true
+        }
+      }
+    ],
+    "beta_metadata": [
+      {
+        "index": 1,
+        "l": 0,
+        "sample_count": 627,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 627
+        }
+      },
+      {
+        "index": 2,
+        "l": 0,
+        "sample_count": 627,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 627
+        }
+      },
+      {
+        "index": 3,
+        "l": 1,
+        "sample_count": 627,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 627
+        }
+      },
+      {
+        "index": 4,
+        "l": 1,
+        "sample_count": 627,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 627
+        }
+      },
+      {
+        "index": 5,
+        "l": 2,
+        "sample_count": 627,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 627
+        }
+      },
+      {
+        "index": 6,
+        "l": 2,
+        "sample_count": 627,
+        "finite": true,
+        "nonzero": true,
+        "attributes": {
+          "legacy_v1_cutoff_samples": 627
+        }
+      }
+    ],
+    "Mn3d_atomic_wavefunction_present": null,
+    "atomic_reference_occupation_sum": 4.0,
+    "atomic_reference_occupations_are_oxide_occupations": false,
+    "header": {
+      "legacy_PP_HEADER": "\n   0                   Version Number\n  Si                   Element\n   US                  Ultrasoft pseudopotential\n    T                  Nonlinear Core Correction\nSLA  PW   PBE  PBE     PBE  Exchange-Correlation functional\n    4.00000000000      Z valence\n   -9.19868380872      Total energy\n    0.00000    0.00000 Suggested cutoff for wfc and rho\n    2                  Max angular momentum component\n  899                  Number of points in mesh\n    2    6             Number of Wavefunctions, Number of Projectors\n Wavefunctions         nl  l   occ\n                       3S  0  2.00\n                       3P  1  2.00\n",
+      "element": "Si",
+      "pseudo_type": "US",
+      "z_valence": 4.0,
+      "mesh_size": 899,
+      "number_of_wfc": 2,
+      "number_of_proj": 6,
+      "functional": "SLA  PW   PBE  PBE     PBE  Exchange-Correlation functional",
+      "relativistic": "scalar"
+    },
+    "generation_info": "\nGenerated using Vanderbilt code, version   7  3  6                              \nAuthor: kfg        Generation date:   13    5 2013                              \nAutomatically converted from original format                                    \n    1        The Pseudo was generated with a Scalar-Relativistic Calculation\n  1.70000000000E+00    Local Potential cutoff radius\nnl pn  l   occ               Rcut            Rcut US             E pseu\n3S  3  0  2.00      0.00000000000      1.60000000000     -0.79473123500\n3P  3  1  2.00      0.00000000000      1.60000000000     -0.29996179500\n",
+    "generation_input_present": false,
+    "standalone_ghost_state_test_passed": null,
+    "physical_test_executed": false
+  }
+}

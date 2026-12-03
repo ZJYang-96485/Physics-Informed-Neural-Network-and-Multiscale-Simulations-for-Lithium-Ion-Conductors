@@ -1,0 +1,122 @@
+{
+  "protocol_id": "CP22H_QE_benchmark_proposal_v1",
+  "frozen_UTC": "2026-12-03T08:57:48.893400+00:00",
+  "status": "CONDITIONAL;proposal only",
+  "actual_QE_version": null,
+  "actual_binary_path": null,
+  "actual_binary_sha256": null,
+  "actual_build": null,
+  "required_version": "QE7.6 subject to returned diagnostic;officialqe-7.6 docs reused",
+  "recommended_review_set": "SSSP130_efficiency",
+  "recommendation_reason": "exactpublishedfile identities and curateduniform validation;not lowestwavecutoff;densitycost remains material",
+  "proposed_PP_set": [
+    {
+      "element": "Li",
+      "filename": "li_pbe_v1.4.uspp.F.UPF",
+      "full_sha256": "02cc4b3810e28a43b570277840d9631ca24f634d922928200c047b72c0a86bf5",
+      "full_MD5": "e912e257baa3777c20ea3d68f190483c",
+      "ZVAL": 3.0,
+      "pseudo_type": "US",
+      "relativity": "nonrelativistic"
+    },
+    {
+      "element": "Mn",
+      "filename": "mn_pbe_v1.5.uspp.F.UPF",
+      "full_sha256": "c5b6117e22f571895b69dbec8491df6afb2efee1206dad54680881dbd33eb8f0",
+      "full_MD5": "82ef2b46521d7a7d9e736dc3972e4928",
+      "ZVAL": 15.0,
+      "pseudo_type": "US",
+      "relativity": "scalar"
+    },
+    {
+      "element": "Si",
+      "filename": "Si.pbe-n-rrkjus_psl.1.0.0.UPF",
+      "full_sha256": "ae3aefd0811f9499dbc4a72f1f9ae02ef4fc7f3568bf6f559b68668719c69e2b",
+      "full_MD5": "0b0bb1205258b0d07b9f9672cf965d36",
+      "ZVAL": 4.0,
+      "pseudo_type": "USPP",
+      "relativity": "scalar"
+    },
+    {
+      "element": "O",
+      "filename": "O.pbe-n-kjpaw_psl.0.1.UPF",
+      "full_sha256": "7c4b6ed541f83d0afdf5c1d3a8c611340f073f3e2b11e95b7963bb2ee26929aa",
+      "full_MD5": "0234752ac141de4415c5fc33072bef88",
+      "ZVAL": 6.0,
+      "pseudo_type": "PAW",
+      "relativity": "scalar"
+    }
+  ],
+  "independent_source_identity_complete": true,
+  "full_material_qualification": false,
+  "XC": "PBE",
+  "spin_proposal": "collinear nspin2;four CP18 seeds;no fixed netmagnetization or SOC;rebuild everyMn alias with samePP/U",
+  "Ueff_eV_sensitivity": [
+    0,
+    3,
+    5
+  ],
+  "selected_Ueff_eV": null,
+  "Hubbard_projector_proposal": "ortho-atomic",
+  "Hubbard_manifold": "Mn3d for every Mn alias",
+  "add_J_or_J0": false,
+  "conditional_electron_counts": {
+    "parent32": 196,
+    "pristine128": 784,
+    "defect127": 781
+  },
+  "cell_charge_e": 0,
+  "starting_cutoff_proposal_Ry": {
+    "ecutwfc": 65,
+    "ecutrho": 780
+  },
+  "starting_cutoffs_are_converged": false,
+  "cutoff_sequence": "65/780 publishedSSSPeff start;raise wfc andrho separately after an approvedtimingcase;90/1080 precision samefiles sensitivity if budgetpermits",
+  "kmesh_candidates": [
+    {
+      "parent_mesh_json": "[4, 4, 2]",
+      "supercell_mesh_json": "[2, 2, 2]"
+    },
+    {
+      "parent_mesh_json": "[6, 4, 2]",
+      "supercell_mesh_json": "[3, 2, 2]"
+    },
+    {
+      "parent_mesh_json": "[6, 6, 2]",
+      "supercell_mesh_json": "[3, 3, 2]"
+    }
+  ],
+  "smearing_proposals_eV": [
+    0.1,
+    0.05,
+    0.03
+  ],
+  "selected_smearing": null,
+  "SCF_threshold_sensitivity_Ry": [
+    1e-08,
+    1e-09,
+    1e-10
+  ],
+  "selected_SCF_threshold": null,
+  "numerical_acceptance": {
+    "proposed_max_atomic_force_norm_eV_A": 0.005,
+    "proposed_QE_force_component_target_eV_A": 0.002886751345948129,
+    "proposed_QE_forc_conv_thr_Ry_bohr": 0.00011227675142854177,
+    "numerical_energy_change_target_meV_atom": 1.0,
+    "numerical_force_change_target_eV_A": 0.001,
+    "magnetic_relative_energy_change_target_meV_formula_unit": 2.0
+  },
+  "cells": "acceptedparent may relax;IS/FS must share commonacceptedfixedsupercell;rebuild site/periodicmaps after parentrelaxation",
+  "sequence": "environmentqualification->explicitapproval->short32atomtiming->sequentialcutoff/SCF/mesh->4seeds->boundedU->parentrelaxation->independentendpoints->separateNEBreview",
+  "alternative_review_set": "PSL_author_suggested",
+  "alternative_is_different_protocol_cohort": true,
+  "actual_energy_force_or_convergence_results": [],
+  "physical_execution_authorized": false,
+  "benchmark_ready_for_approval": false,
+  "pending_gates": [
+    "actualWSLbinary/version/build/GPU/MPI/memory/storage",
+    "exactfile-specific ghost/transferability limits acknowledged",
+    "explicitreview/approval of proposed32atom benchmark"
+  ],
+  "no_physical_execution_in22H": true
+}

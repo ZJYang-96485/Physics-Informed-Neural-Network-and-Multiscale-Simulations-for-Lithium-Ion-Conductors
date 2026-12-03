@@ -1,0 +1,13 @@
+# Checkpoint 22H — Frozen candidate protocol and preserved acceptance
+
+**The frozen object is a proposal, not a converged or authorized protocol.** [frozen_protocol_proposal.json](frozen_protocol_proposal.json) supplies the exact SSSP 1.3.0 efficiency quartet/full hashes, conditional196/784/781 electron counts, PBE, collinear seeds, ortho-atomic Mn3d proposal and Ueff 0/3/5 sensitivity. Actual executable/version/build fields remain null. Full-file identity is verified; oxide transferability and convergence remain untested.
+
+Published 65/780 Ry is the proposed starting policy, not a converged cutoff. Tighten wavefunction and density cutoffs separately; the same-file90/1080 precision policy is a possible sensitivity reference if measured resources permit. Compare reciprocal meshes inherited from the MP basis: parent[4, 4, 2],[6, 4, 2],[6, 6, 2] fold to[2, 2, 2],[3, 2, 2],[3, 3, 2] in the 2×2×1 cell. These are proposals; rebuild after an accepted parent-cell change. No copied16-atom-cell mesh or silent Gamma-only downgrade is allowed.
+
+Keep CP22G's SCF 1e−8/1e−9/1e−10 Ry and Gaussian0.10/0.05/0.03 eV sensitivity proposals distinct from selected settings. `conv_thr` is extensive estimated SCF error, not VASP EDIFF. Fixed occupations need an independently observed insulating electronic branch and valid electron/band count. Use one final smearing/mesh/PP/U/SCF convention for compared IS and FS.
+
+Preserved acceptance:≤1 meV/atom energy change,≤0.001 eV/Å force change under tightening,≤2 meV/formula-unit relative magnetic precision, and final endpoint **maximum atomic force norm≤0.005 eV/Å**. QE's component criterion does not directly establish that norm. The conservative component target 0.005/√3 eV/Å corresponds to about 1.1227675e−4 Ry/bohr, with a separate vector-norm parser still required. No threshold is claimed achieved.
+
+After actual environment qualification and separate approval: short32-atom timing case; sequential cutoff/SCF/mesh checks; four magnetic seeds; bounded U sensitivity; parent relaxation; rebuild exact defect mappings; independent common-cell IS/FS relaxations; electronic/basin qualification; separate NEB review. Do not average state switching or compare absolute totals across different U/PP cohorts. The author-suggested PSLibrary alternative must be a separately identified cohort.
+
+Remaining approval requirements are explicit: review returned WSL metadata and build correspondence, acknowledge published ghost/transferability limits, accept a concrete bounded 32-atom protocol and resource limit, and obtain user authorization. Nothing in 22H, including a future importer result, launches physical calculations.

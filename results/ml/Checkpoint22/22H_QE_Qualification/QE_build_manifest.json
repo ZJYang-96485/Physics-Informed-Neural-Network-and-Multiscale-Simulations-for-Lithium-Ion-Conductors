@@ -1,0 +1,66 @@
+{
+  "status": "PENDING",
+  "received": false,
+  "checks": [
+    {
+      "check": "WSL2 OS/kernel",
+      "status": "PENDING",
+      "evidence": "Diagnostic postponed by user;no Mac substitute or remote probe."
+    },
+    {
+      "check": "QE executable path/hash",
+      "status": "PENDING",
+      "evidence": "Diagnostic postponed by user;no Mac substitute or remote probe."
+    },
+    {
+      "check": "QE version7.6",
+      "status": "PENDING",
+      "evidence": "Diagnostic postponed by user;no Mac substitute or remote probe."
+    },
+    {
+      "check": "build options and source/binary linkage",
+      "status": "PENDING",
+      "evidence": "Diagnostic postponed by user;no Mac substitute or remote probe."
+    },
+    {
+      "check": "RTX5080/CUDA architecture",
+      "status": "PENDING",
+      "evidence": "Diagnostic postponed by user;no Mac substitute or remote probe."
+    },
+    {
+      "check": "GPU memory",
+      "status": "PENDING",
+      "evidence": "Diagnostic postponed by user;no Mac substitute or remote probe."
+    },
+    {
+      "check": "hostmemory",
+      "status": "PENDING",
+      "evidence": "Diagnostic postponed by user;no Mac substitute or remote probe."
+    },
+    {
+      "check": "MPI implementation",
+      "status": "PENDING",
+      "evidence": "Diagnostic postponed by user;no Mac substitute or remote probe."
+    },
+    {
+      "check": "available storage",
+      "status": "PENDING",
+      "evidence": "Diagnostic postponed by user;no Mac substitute or remote probe."
+    },
+    {
+      "check": "GPU nativecode/PTX",
+      "status": "PENDING",
+      "evidence": "Diagnostic postponed by user;no Mac substitute or remote probe."
+    },
+    {
+      "check": "linked libraries",
+      "status": "PENDING",
+      "evidence": "Diagnostic postponed by user;no Mac substitute or remote probe."
+    }
+  ],
+  "static_environment_qualified": false,
+  "actual_QE_verified": false,
+  "GPU_runtime_verified": false,
+  "physical_execution_authorized": false,
+  "updated_UTC": "2026-12-03T09:13:06.189960+00:00"
+}
