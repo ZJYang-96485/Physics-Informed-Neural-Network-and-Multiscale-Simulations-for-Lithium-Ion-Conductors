@@ -1,0 +1,5 @@
+candidate_id,source_supercell_site,target_supercell_site,brief_image,canonical_supercell_image,CP18_parent_source,CP18_parent_target,CP18_parent_image,target_site_parent_translation,canonical_edge_length_A,literal_brief_edge_length_A,image_conventions_identical,user_resolution_received,mapping_qualified,interpretation
+CP22I_P08,0,8,"[0, 0, 0]","[0, 0, 0]",0,2,"[0, 0, 0]","[0, 0, 0]",3.1766546723196845,3.1766546723196845,True,True,True,Verified exact CP18/CP22F source-cell edge
+CP22I_P16,0,16,"[0, 0, 0]","[0, 0, 0]",0,4,"[0, 0, 0]","[0, 0, 0]",4.46304684235182,4.46304684235182,True,True,True,Verified exact CP18/CP22F source-cell edge
+CP22I_P18,0,18,"[1, 0, 0]","[0, 0, 0]",0,4,"[1, 0, 0]","[1, 0, 0]",4.463038414697857,13.147475972172648,False,True,True,Parent translation already represented by supercell site 18
+CP22I_P25,0,25,"[0, -1, 0]","[0, -1, 0]",0,6,"[0, -1, 0]","[0, 1, 0]",4.399256829349689,4.399256829349689,True,True,True,Verified exact CP18/CP22F source-cell edge

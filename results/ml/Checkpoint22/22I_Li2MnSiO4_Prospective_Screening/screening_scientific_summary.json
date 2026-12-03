@@ -1,0 +1,30 @@
+{
+  "status": "CONDITIONAL",
+  "candidate_paths": 4,
+  "prospective_predictions": 24,
+  "all_features_complete": true,
+  "negative_predictions": 0,
+  "unconditional_candidates": 0,
+  "domain_distances_within_registered_q95": true,
+  "not_calibrated_uncertainty": true,
+  "known_parent_group_count": 1,
+  "known_path_count": 2,
+  "broad_generalization_established": false,
+  "primary_acquisition_order": [
+    "CP22I_P18",
+    "CP22I_P16",
+    "CP22I_P25",
+    "CP22I_P08"
+  ],
+  "alternate_geometric_coverage_order": [
+    "CP22I_P25",
+    "CP22I_P18",
+    "CP22I_P16",
+    "CP22I_P08"
+  ],
+  "ranking_sensitivity_to_network_assumptions": true,
+  "no_DFT_kinetic_rate_network_closed": true,
+  "predicted_quantity": "max sampled DFT profile energy minus min; not directional barrier, rate, diffusion or mobility",
+  "physical_execution_authorized": false,
+  "matched_candidate_microstructure_available": false
+}

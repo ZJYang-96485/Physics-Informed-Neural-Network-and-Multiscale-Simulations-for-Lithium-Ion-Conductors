@@ -1,0 +1,9 @@
+candidate_id,family,training_only_inner_OOF_median_abs_error_eV,seed_range_eV,seed_instability_flag,threshold_labels,confidence_interval
+CP22I_P08,AIGINN,0.1986093710613658,0.02998572587966919,False,Only fold-2 training labels via saved inner OOF predictions,False
+CP22I_P08,XGBoost,0.184765545610162,0.028031349182128906,False,Only fold-2 training labels via saved inner OOF predictions,False
+CP22I_P16,AIGINN,0.1986093710613658,0.07189905643463124,False,Only fold-2 training labels via saved inner OOF predictions,False
+CP22I_P16,XGBoost,0.184765545610162,0.12431800365447998,False,Only fold-2 training labels via saved inner OOF predictions,False
+CP22I_P18,AIGINN,0.1986093710613658,0.0720951557159425,False,Only fold-2 training labels via saved inner OOF predictions,False
+CP22I_P18,XGBoost,0.184765545610162,0.10521399974822998,False,Only fold-2 training labels via saved inner OOF predictions,False
+CP22I_P25,AIGINN,0.1986093710613658,0.06329470872879017,False,Only fold-2 training labels via saved inner OOF predictions,False
+CP22I_P25,XGBoost,0.184765545610162,0.15953516960144065,False,Only fold-2 training labels via saved inner OOF predictions,False

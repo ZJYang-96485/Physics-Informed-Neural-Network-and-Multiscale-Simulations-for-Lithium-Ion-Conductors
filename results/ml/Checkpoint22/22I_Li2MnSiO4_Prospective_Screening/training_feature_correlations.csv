@@ -1,0 +1,11 @@
+method,feature_A,feature_B,training_r,used_for_selection
+pearson,MIC_length_A,edge_length_A,0.9960541475095356,False
+pearson,MIC_length_A,robust_hop_length_A,1.0,False
+pearson,e21_midpoint_covalent_radius_A_solid_angle_mean,e21_midpoint_electronegativity_solid_angle_mean,-0.9221095865796543,False
+pearson,edge_length_A,robust_hop_length_A,0.9960541475095356,False
+pearson,sym_site_voronoi_A3,voro_max3_A3,0.9827216951315231,False
+spearman,MIC_length_A,edge_length_A,0.9980864432061182,False
+spearman,MIC_length_A,robust_hop_length_A,1.0,False
+spearman,e21_midpoint_covalent_radius_A_solid_angle_mean,e21_midpoint_electronegativity_solid_angle_mean,-0.9637159711488057,False
+spearman,edge_length_A,robust_hop_length_A,0.9980864432061182,False
+spearman,sym_site_voronoi_A3,voro_max3_A3,0.9591472947487907,False

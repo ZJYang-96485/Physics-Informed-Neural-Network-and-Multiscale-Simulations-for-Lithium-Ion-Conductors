@@ -1,0 +1,42 @@
+[
+  {
+    "stage": "Preparation audit",
+    "issue": "Saved XGBoost medians are keyed by feature name, not a positional vector",
+    "resolution": "Aligned existing medians by frozen feature names; values unchanged"
+  },
+  {
+    "stage": "Preparation audit",
+    "issue": "Float32 mean accumulation differs from saved StandardScaler float64 accumulation",
+    "resolution": "Independent verification uses float64 accumulation; maximum original difference 4.13e-6; corrected difference zero"
+  },
+  {
+    "stage": "Preparation audit",
+    "issue": "Saved float32 PCA orthogonality residual is about 1.08e-6",
+    "resolution": "Used appropriate 1e-5 static check without changing PCA weights"
+  },
+  {
+    "stage": "Structural domain serialization",
+    "issue": "NumPy integer counts require explicit JSON integer conversion",
+    "resolution": "Cast counts to ordinary integers; no scientific values changed"
+  },
+  {
+    "stage": "First feature extraction memory monitor",
+    "issue": "Sandbox denies child-process enumeration; first extraction completed but its memory sample count is zero",
+    "resolution": "Corrected monitor preserves runner RSS and separately records child resource maximum; repeated eight endpoint encodings, both attempts counted"
+  },
+  {
+    "stage": "Figure/report builder",
+    "issue": "Explicit repository import path needed for periodic geometry helper",
+    "resolution": "Set root import path inside CP22I only"
+  },
+  {
+    "stage": "Figure layout",
+    "issue": "Initial 3D labels and domain legend overlapped at panel boundaries",
+    "resolution": "Added explicit 3D margins/common Cartesian scale and a compact legend; final images visually rechecked"
+  },
+  {
+    "stage": "Verification dependency order",
+    "issue": "Initial report-link check preceded creation of the preservation verification report",
+    "resolution": "Run the actual preservation audit before checking its report link; no placeholder or source changes"
+  }
+]

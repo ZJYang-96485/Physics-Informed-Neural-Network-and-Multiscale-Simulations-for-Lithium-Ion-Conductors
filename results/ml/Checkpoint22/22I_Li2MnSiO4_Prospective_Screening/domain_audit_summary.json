@@ -1,0 +1,20 @@
+{
+  "finished_UTC": "2026-12-03T10:02:16.131240+00:00",
+  "seconds": 6.98380958288908,
+  "training_only_thresholds": true,
+  "heldout_targets_used": false,
+  "policy_sha256": "26c106a5cd567d9f2c16ad27141a3e0ac7bfa01c0b5dff0ff1bcc0daec283f41",
+  "training_records": 1325,
+  "training_groups": 661,
+  "candidate_records": 4,
+  "required_physical_features": 27,
+  "domain_comparisons": 52,
+  "group_resampling_diagnostic_rows": 390,
+  "AIGINN_penultimate_forward_records": 3987,
+  "AIGINN_scalar_predictions_in_domain_audit": 0,
+  "supervised_model_fits": 0,
+  "normalization_scope": "All fold-2 training features only; held-out query groups excluded from each nearest-neighbor reference. This is a support diagnostic, not a CV prediction score.",
+  "scalar_prediction_stage_ready": true,
+  "unconditional_screening_eligible": 0,
+  "peak_self_RSS_bytes": 546897920
+}

@@ -1,0 +1,198 @@
+{
+  "verified_UTC": "2026-12-03T10:21:04.826161+00:00",
+  "test_count": 37,
+  "passed": 37,
+  "failed": 0,
+  "existing_tests": 6,
+  "descriptor_only_reversal_checks": 1,
+  "model_or_encoder_inference_calls": 0,
+  "model_fits": 0,
+  "physical_calculations": 0,
+  "tests": [
+    {
+      "test": "exact outer-training population",
+      "passed": true,
+      "detail": "No mp-559240 or coordinate-equivalent group in fold-2 fitting"
+    },
+    {
+      "test": "complete parent held out",
+      "passed": true,
+      "detail": "Both known records are exactly the complete original group"
+    },
+    {
+      "test": "all saved fit/selection lineages exclude parent",
+      "passed": true,
+      "detail": "Three-seed classical/neural/transform/PCA/epoch IDs checked; every selection MAE independently rederived from training-only inner OOF rows"
+    },
+    {
+      "test": "saved encoder helper unchanged",
+      "passed": true,
+      "detail": "Only dynamic runtime location changes; original inference interface reused"
+    },
+    {
+      "test": "original frozen backbone checksum",
+      "passed": true,
+      "detail": "No fine-tuned or replacement backbone"
+    },
+    {
+      "test": "derived representation cache matches primary frozen embeddings",
+      "passed": true,
+      "detail": "All 1681 endpoint mean/absolute-difference vectors reconstructed; no encoder run"
+    },
+    {
+      "test": "OOF target agreement with CP22F",
+      "passed": true,
+      "detail": "Two original ranges; three seeds and three existing model families"
+    },
+    {
+      "test": "exported models reproduce OOF predictions",
+      "passed": true,
+      "detail": "No new model call in this verification; executed replay table checked"
+    },
+    {
+      "test": "explicit user image resolution",
+      "passed": true,
+      "detail": "Both bases retained; excluded double translation is visible"
+    },
+    {
+      "test": "four ordered source-only endpoint pairs",
+      "passed": true,
+      "detail": "127 atoms, 31 Li, one mover, explicit periodic closure, no target image/energy input"
+    },
+    {
+      "test": "atom identities carried without duplication",
+      "passed": true,
+      "detail": "Original CP22G site identities retained in each independent endpoint pair"
+    },
+    {
+      "test": "no exact/symmetry/reverse training-path promotion",
+      "passed": true,
+      "detail": "All four canonical candidates are new finite-source-cell geometric orbits"
+    },
+    {
+      "test": "candidate orbits disjoint and multiplicities retained",
+      "passed": true,
+      "detail": "Explicit event lists need no extra multiplicity factor"
+    },
+    {
+      "test": "exact saved required features complete",
+      "passed": true,
+      "detail": "No fabricated feature, replacement or imputation"
+    },
+    {
+      "test": "periodic endpoint reversal preserves required inputs",
+      "passed": true,
+      "detail": "One descriptor-only boundary-crossing reversal; zero model inference calls"
+    },
+    {
+      "test": "target information rejected",
+      "passed": true,
+      "detail": "Original validator rejects an injected target-energy field before inference"
+    },
+    {
+      "test": "unpaired BVSE cannot enable Task C",
+      "passed": true,
+      "detail": "No formula/neighbor/122k substitution"
+    },
+    {
+      "test": "missing required feature fails closed",
+      "passed": true,
+      "detail": "Adapter raises before a scalar predictor can run"
+    },
+    {
+      "test": "domain neighbors use only outer training IDs",
+      "passed": true,
+      "detail": "Held-out labels/parent absent from threshold references"
+    },
+    {
+      "test": "training-group resampling diagnostics",
+      "passed": true,
+      "detail": "13 registered spaces/seed combinations, 30 deterministic group-disjoint repetitions"
+    },
+    {
+      "test": "weighted threshold and constant-feature logic",
+      "passed": true,
+      "detail": "Synthetic arithmetic fixtures only; no scientific labels or simulations"
+    },
+    {
+      "test": "physical and latent domain tables complete",
+      "passed": true,
+      "detail": "Numerical support remains distinct from endpoint provenance"
+    },
+    {
+      "test": "global/local coordinate distributions retained",
+      "passed": true,
+      "detail": "1024 original embedding coordinates per candidate; no new representation model"
+    },
+    {
+      "test": "relaxation mismatch explicit",
+      "passed": true,
+      "detail": "Source DFT-workflow endpoints are not automatically certified independent minima"
+    },
+    {
+      "test": "24 exact held-out scalar predictions retained",
+      "passed": true,
+      "detail": "Four candidates \u00d7 two families \u00d7 three original seeds; no all-data weights"
+    },
+    {
+      "test": "means/sample SD/min/max correct",
+      "passed": true,
+      "detail": "Raw outputs preserved; sample SD is not a confidence interval"
+    },
+    {
+      "test": "negative output handling visible",
+      "passed": true,
+      "detail": "No negative output occurred; no clipped or synthetic labels"
+    },
+    {
+      "test": "no unconditional promotion",
+      "passed": true,
+      "detail": "Successful inference and domain support do not establish relaxed-basin validity"
+    },
+    {
+      "test": "geometric winding assumptions remain separate",
+      "passed": true,
+      "detail": "No orbit-based rate transfer or kinetic-network closure"
+    },
+    {
+      "test": "prediction/acquisition ranks are distinct",
+      "passed": true,
+      "detail": "Near-tied exact-reference top tier and alternate third-axis priority both retained"
+    },
+    {
+      "test": "six existing geometry/identifier tests pass",
+      "passed": true,
+      "detail": "Read-only relevant regression checks; no old checkpoint main or simulation"
+    },
+    {
+      "test": "review notebook executed",
+      "passed": true,
+      "detail": "7 review cells; only tables, figures and assertions"
+    },
+    {
+      "test": "equation text intact",
+      "passed": true,
+      "detail": "Literal LaTeX and explicit quantity hierarchy; no escaped control characters"
+    },
+    {
+      "test": "five figures with vector versions and captions",
+      "passed": true,
+      "detail": "UIUC colors, scientific captions, final visual review recorded separately"
+    },
+    {
+      "test": "ten requested reports and valid local links",
+      "passed": true,
+      "detail": "All requested report topics; no prior notebook edited"
+    },
+    {
+      "test": "no fit/optimizer calls in new scripts",
+      "passed": true,
+      "detail": "Saved adapters/weights only; domain statistics are arithmetic diagnostics"
+    },
+    {
+      "test": "CP17\u201322H and HEAD unchanged",
+      "passed": true,
+      "detail": "43382 files checked against fresh full SHA256 baseline"
+    }
+  ]
+}

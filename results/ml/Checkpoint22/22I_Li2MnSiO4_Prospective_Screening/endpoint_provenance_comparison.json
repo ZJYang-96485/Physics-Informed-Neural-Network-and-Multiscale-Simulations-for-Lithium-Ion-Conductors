@@ -1,0 +1,13 @@
+{
+  "fold2_training_paths": 1325,
+  "training_endpoint_records": 2650,
+  "training_provenance": "Original DFT-workflow endpoint configurations; independent relaxation minima/force/magnetic acceptance is not assumed",
+  "candidate_paths": 4,
+  "candidate_endpoint_records": 8,
+  "candidate_DFT_relaxed": 0,
+  "candidate_independently_accepted_stable_basins": 0,
+  "candidate_host_atoms_displaced_from_MP_parent": 0,
+  "matched_training_and_candidate_endpoint_preparation_protocols": 0,
+  "mismatch_quantification": "All candidate endpoint inputs are unrelaxed vacancy proposals; all training inputs have source DFT-workflow provenance. No per-record proof of independently converged defect minima is substituted.",
+  "source_to_candidate_relaxation_shift_estimate": "Unavailable without independently relaxed candidate endpoints; no displacement or energy invented"
+}

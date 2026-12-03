@@ -1,0 +1,156 @@
+{
+  "candidates": 4,
+  "mapping_qualified": 4,
+  "exact_archived_directed_events": 4,
+  "archived_orbit_geometric_events": 96,
+  "all_geometric_events": 320,
+  "all_geometry_topology": {
+    "quotient_component_count": 1,
+    "components": [
+      {
+        "sites": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "winding_rank": 3,
+        "cycle_vectors": [
+          [
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            0,
+            -1
+          ],
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -1,
+            1,
+            0
+          ],
+          [
+            -1,
+            1,
+            1
+          ],
+          [
+            0,
+            -1,
+            -1
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "axis_projections": [
+          true,
+          true,
+          true
+        ]
+      }
+    ],
+    "max_component_dimension": 3,
+    "component_dimensions": [
+      3
+    ],
+    "directed_edge_count": 320,
+    "undirected_edge_count": 160
+  },
+  "independent_endpoints": true,
+  "physical_calculations": 0,
+  "source_images_used": "Endpoints 0 and 6 only; never intermediate coordinates",
+  "pending_image_resolution": false
+}

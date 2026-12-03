@@ -1,0 +1,18 @@
+{
+  "finished_UTC": "2026-12-03T10:03:24.087150+00:00",
+  "seconds": 4.68456054199487,
+  "prospective_scalar_predictions": 24,
+  "XGB_predictions": 12,
+  "AIGINN_predictions": 12,
+  "OOF_replay_predictions": 12,
+  "failed_predictions": 0,
+  "negative_predictions": 0,
+  "peak_observed_process_tree_RSS_bytes": 528072704,
+  "memory_samples": 31,
+  "child_process_inventory_available": false,
+  "RSS_scope": "Runner-only samples when sandbox denies child inventory; not hardware capacity",
+  "actual_model_fits": 0,
+  "backbone_updates": 0,
+  "physical_calculations": 0,
+  "all_data_models_used": false
+}

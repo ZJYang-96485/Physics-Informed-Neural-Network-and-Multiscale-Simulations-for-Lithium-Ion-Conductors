@@ -1,0 +1,28 @@
+{
+  "policy_id": "CP22I_training_only_domain_v1",
+  "frozen_before_candidate_predictions": true,
+  "target_labels_used": false,
+  "training_population": "Exact Task B outer-fold-2 training IDs, 1325 records in 661 parent groups; verify rather than assume counts",
+  "univariate_summary": "min, q01, q05, q25, median, q75, q95, q99, max, missingness; robust deviations use training IQR, then training SD if IQR is zero; constant features are checked explicitly",
+  "multivariate_metric": "Euclidean distance divided by sqrt(number of varying dimensions), after training-only median/IQR (SD fallback) scaling; report nearest record and parent group",
+  "training_only_resampling": {
+    "random_seed": 22109,
+    "repeats": 30,
+    "reference_group_fraction": 0.8,
+    "query_groups_are_disjoint": true,
+    "threshold_unit": "nearest-reference distances for all query records, inverse-query-group-size weighted within each repeat; equal repeat weights",
+    "conditional_quantile": 0.95,
+    "severe_shift_quantile": 0.99
+  },
+  "correlation_diagnostic": "Training Pearson and Spearman pairs with absolute coefficient >= 0.9; no feature selection or model changes",
+  "AIGINN_spaces": ["global endpoint mean", "global endpoint absolute difference", "moving-ion local endpoint mean", "moving-ion local endpoint absolute difference", "saved fold-specific projected graph PCs plus physical inputs", "saved readout penultimate activations"],
+  "structural_provenance_gate": "Unrelaxed MP-derived defect endpoints versus target-source endpoints impose conditional screening at minimum; endpoint convergence and basin stability are not established",
+  "missing_required_input": "No-go; do not impute or create replacement features",
+  "mapping_or_overlap_failure": "No-go until exact edge identity is resolved; no silent periodic-image substitution",
+  "negative_prediction": "Retain raw value and flag physically inadmissible model failure; do not rank as a promising low-energy prediction",
+  "seed_instability": "Flag when three-seed prediction range exceeds the training-only inner-OOF selected-model median absolute error; diagnostic only, not confidence or calibrated uncertainty",
+  "prediction_ranking": "Separate model-specific ascending means among input-qualified nonnegative candidates; retain conditional domain caveats; no synthesized ensemble",
+  "acquisition_ranking": "Network winding-rank gain relative to archived-only geometry first, then connectivity/component gain and directed-event multiplicity; domain distance, model disagreement and bottleneck geometry break ties. No electronic timing or unverified kinetic weights.",
+  "no_go_for_extreme_domain_shift": "Distance above q99 signals severe extrapolation and conditional diagnostics only, not an automatic invalid numerical input; structural/feature contract failures alone suppress inference",
+  "uncertainty_scope": "Seed spread and cross-model disagreement are heuristic diagnostics, not intervals or probability guarantees"
+}

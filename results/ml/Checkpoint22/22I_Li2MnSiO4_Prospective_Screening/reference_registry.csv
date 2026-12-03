@@ -1,0 +1,6 @@
+source,reference,URL,local_evidence,use
+LiTraj original DFT-workflow data,Dembitskiy et al. 2025,https://doi.org/10.1038/s41524-025-01571-z,CP21 cached features and target-free endpoint requests; CP22F reference verification,Migration-target source cohort; sampled profile-range contract retained
+Published ALIGNN representation,Choudhary and DeCost 2021,https://doi.org/10.1038/s41524-021-00650-1,Original CP20B encoder/weights/compatibility registry; CP21 frozen embeddings,Unchanged pretrained bulk encoder; pretraining parent exposure not excluded
+Cached Materials Project parent and CP18 geometry,Existing repository provenance,https://materialsproject.org/materials/mp-559240,CP18 parent/candidate structures and CP22G full-site mapping,Unrelaxed single-vacancy proposals; no new MP request or DFT label
+Existing parent-held-out model fits,Checkpoint 22D,../22D_Model_Generalization/Checkpoint22D_Model_Generalization.ipynb,Three B_outer2_seed22041/22042/22043 jobs and exact model hashes,Reuse only; original inner selection and held-out grouping preserved
+Geometric network and physical protocol,Checkpoints 22F–22H,../22F_Provenance_and_Cathode_Qualification/pilot_six_orbit_evidence_index.csv,Six-orbit index; CP22G mappings; CP22H conditional QE protocol,Acquisition/context only; no rate transfer or physical authorization
