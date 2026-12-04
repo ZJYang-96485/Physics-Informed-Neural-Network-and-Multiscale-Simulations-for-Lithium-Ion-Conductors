@@ -1,0 +1,51 @@
+{
+  "issues": [
+    {
+      "recorded_UTC": "2026-12-04T06:46:46.904928+00:00",
+      "stage": "initial inventory attempt",
+      "status": "stopped and corrected before completion",
+      "reason": "Archive checksum was initially recomputed for each BVEL frame; now computed once. Only the new inventory process was interrupted; no previous checkpoint executed or modified.",
+      "duration_seconds": null,
+      "duration_note": "First attempt not instrumented at substage level; included in total baseline-to-completion wall time."
+    },
+    {
+      "recorded_UTC": "2026-12-04T07:31:58.691066+00:00",
+      "stage": "02 candidate decoder",
+      "status": "corrected before final verification",
+      "reason": "Initial attempt exposed the independent endpoint custom lattice_mat schema; corrected decoder before the completed geometry stage.",
+      "duration_seconds": null,
+      "duration_note": "Earlier attempt not separately retained in stage timings; included in baseline-to-completion elapsed wall time."
+    },
+    {
+      "recorded_UTC": "2026-12-04T07:31:58.691071+00:00",
+      "stage": "06 historical audit",
+      "status": "corrected before final verification",
+      "reason": "Initial strict JSON serialization rejected a missing mobile-ion dictionary key. Explicit not_adjudicated status retained instead of an invalid NaN key.",
+      "duration_seconds": null,
+      "duration_note": "Earlier attempt not separately retained in stage timings; included in baseline-to-completion elapsed wall time."
+    },
+    {
+      "recorded_UTC": "2026-12-04T07:31:58.691073+00:00",
+      "stage": "07 report rendering",
+      "status": "corrected before final verification",
+      "reason": "LaTex source was changed to a raw formatted string before final report generation. Visual QA also corrected overlapping NAMP annotation and marked unresolved LCO mover-specific values.",
+      "duration_seconds": null,
+      "duration_note": "Earlier attempt not separately retained in stage timings; included in baseline-to-completion elapsed wall time."
+    },
+    {
+      "stage": "initial final verification",
+      "status": "test expectations and new descriptive metadata corrected",
+      "reason": "The independent suite exposed a uniform-seven-image test assumption and an all-populations paper-disjointness test assumption. Raw counts show 1253 five-image and 428 seven-image profiles; B remains a shared-paper source domain. New descriptive metadata and expectations were corrected, scientific labels preserved, affected static stages rerun.",
+      "duration_seconds": 9.318,
+      "duration_note": "First full verification-suite elapsed seconds from its unittest log; included in total wall time."
+    },
+    {
+      "recorded_UTC": "2026-12-04T07:49:09.772795+00:00",
+      "stage": "endpoint resume manifest",
+      "status": "resolved and resume verified",
+      "reason": "All 30 endpoint copies were covered by independent registry checks. The stage output list was extended to verify each copied file during resume. A completed static-stage rerun now records all 41 outputs, and the orchestration resumes all seven static stages successfully.",
+      "duration_seconds": null,
+      "duration_note": "Successful recomputation time retained in stage_state.json; all attempts are included in total actual wall time."
+    }
+  ]
+}

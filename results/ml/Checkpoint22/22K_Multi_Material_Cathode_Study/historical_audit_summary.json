@@ -1,0 +1,33 @@
+{
+  "inspected_context_files": 49,
+  "actual_source_schema_audits": 17,
+  "source_619_actual_records": 619,
+  "source_619_mobile_ion_counts": {
+    "Li": 175,
+    "not_adjudicated": 114,
+    "Na": 109,
+    "Mg": 88,
+    "Ca": 72,
+    "K": 34,
+    "Zn": 15,
+    "Al": 6,
+    "Rb": 6
+  },
+  "original_71_actual_rows": 71,
+  "current_61_actual_rows": 61,
+  "historical_71_groups": 11,
+  "current_61_historical_groups": 10,
+  "current_61_strict_components": 4,
+  "historical_rows_newly_removed": 0,
+  "frozen_labels_modified": 0,
+  "publication_619_snapshot_discrepancy": "publication reports 621 values; local pinned snapshot has 619; version/count difference unresolved",
+  "publication_867_snapshot_discrepancy": "LiTraj paper reports 876 structures; local archive/manifests contain 867 literal IDs; unresolved",
+  "complete_index_rows": 16223,
+  "complete_index_rows_are_independent_training_materials": false,
+  "nominal_systems_by_source": {
+    "LiTraj_DFT": 826,
+    "Devi2025_literature": 159,
+    "FPDeErr_quarantined": 109
+  },
+  "quantity_separation": "DFT reported Em/profile range, BVSE individual paths/BVEL thresholds, experimental conductor controls and MP electrode context retained separately"
+}

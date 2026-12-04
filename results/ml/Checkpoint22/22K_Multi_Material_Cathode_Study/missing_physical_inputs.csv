@@ -1,0 +1,10 @@
+descriptor_or_input,candidate_ids,current_status,scientific_role
+vacancy_fraction_and_arrangement,LCO;LFP;NFP_O;LMSO;NVP,atomic counts exist; charge-neutral reference/SOC/site capacity not uniformly certified,"vacancy count, arrangement and carrier population are distinct from elemental mobile fraction"
+local_electronic_state,all,not in current 27 scalars,"polaron position, TM moments, oxidation/charge-state branch and spin treatment"
+connected_path_network,all,incomplete and not rate-qualified,a specified hop cannot determine long-time material transport
+defect_formation_and_blocking,LFP;NFP_O;LMSO,not uniformly source-resolved,antisite populations and vacancy/interstitial equilibria; no invented equilibrium concentrations
+relaxed_candidate_geometry,all,source-only or incomplete qualification,independent defect minima and consistent periodic path images
+hop_direction_relative_to_crystal_axes,LFP;LCO;NFP_O;LMSO,current compact scalars do not explicitly resolve a validated crystallographic transport tensor,orientation-relative path information and symmetry-aware axes; lengths alone are insufficient
+particle_orientation_and_interfaces,all,no exact atomistic-to-imaged-specimen linkage,"orientation, grain-boundary resistance and reaction/CEI parameters"
+Na_exact_BVSE_pairs,NFP_O;NVP,none in current paired LiTraj set,requires separately acquired and geometry-matched Na low-fidelity paths
+NVP_local_path_structures,NVP,zero local DFT paths,full phase/SOC-resolved independent endpoints and convergence/protocol evidence

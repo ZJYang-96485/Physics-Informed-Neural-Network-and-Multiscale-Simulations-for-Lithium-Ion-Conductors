@@ -1,0 +1,33 @@
+{
+  "reviewed_UTC": "2026-12-04T07:31:58.690398+00:00",
+  "method": "Direct visual inspection of all three final PNG figures; corresponding SVG exports retained.",
+  "figures": [
+    {
+      "path": "figures/CP22K_01_material_data_coverage.png",
+      "sha256": "e297bb2a4c83c66a48d2d2ba1b5f73b1e1b28aacb4bdc99f432faf5c163ef3d9",
+      "width_px": 2950,
+      "height_px": 1600,
+      "visually_reviewed": true,
+      "status": "pass",
+      "review": "Readable labels and quantities; no clipping or text/data overlap. UIUC navy/orange. Missing LCO mover and missing NVP path explicitly marked in geometry figure."
+    },
+    {
+      "path": "figures/CP22K_02_geometry_and_source_integrity.png",
+      "sha256": "825cd2840e44a879f7e3c0c7daf676170b75f4128890b61d32b268bc34a2559d",
+      "width_px": 3075,
+      "height_px": 1175,
+      "visually_reviewed": true,
+      "status": "pass",
+      "review": "Readable labels and quantities; no clipping or text/data overlap. UIUC navy/orange. Missing LCO mover and missing NVP path explicitly marked in geometry figure."
+    },
+    {
+      "path": "figures/CP22K_03_generalization_support.png",
+      "sha256": "a17a7c3e6e5ebd2e1f47e3f8eed1e68314e90e92e5e741190866f0bb8f923b57",
+      "width_px": 2750,
+      "height_px": 1150,
+      "visually_reviewed": true,
+      "status": "pass",
+      "review": "Readable labels and quantities; no clipping or text/data overlap. UIUC navy/orange. Missing LCO mover and missing NVP path explicitly marked in geometry figure."
+    }
+  ]
+}

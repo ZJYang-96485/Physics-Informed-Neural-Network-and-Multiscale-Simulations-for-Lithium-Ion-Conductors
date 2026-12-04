@@ -1,0 +1,27 @@
+{
+  "inherited_RVE_decision": "NO-GO \u2014 Representative-volume qualification not achieved",
+  "representative_whole_electrode_coefficient": false,
+  "new_RVE_solvers_executed": 0,
+  "new_FVM_or_PFM_jobs": 0,
+  "new_image_volume_downloads": 0,
+  "current_NLR_chemistry": "NMC532; method analogue only, outside the selected five",
+  "exact_new_atomic_particle_electrode_tuples": 0,
+  "source_native_voxel_um": 0.398,
+  "historical_source_extent_um": 100.296,
+  "nominal_coating_um": 160,
+  "historical_gate_failures": [
+    "B_size_each_block_direction",
+    "C_spatial_each_direction",
+    "E_CBD_robustness",
+    "F_whole_coating_physical_coverage"
+  ],
+  "numerical_orientation_indexing_status": "quantitative_indexing_blocked_on_current_verified_inputs",
+  "selected_material_literature_opportunities": [
+    "LFP anisotropy/phase separation",
+    "LCO tracer orientation plus imaging leads",
+    "NVP porous carbon/GITT pairing"
+  ],
+  "salt_pore_and_solid_lattice_diffusivities_interchangeable": false,
+  "multiplying_NLR_pore_factor_by_unrelated_cathode_hop_barrier_allowed": false,
+  "collection_required": "specimen identity, phase/SOC/temperature, oriented solid microstructure, segmented pore/electrolyte/CBD phases, interface/contact evidence and RVE qualification"
+}

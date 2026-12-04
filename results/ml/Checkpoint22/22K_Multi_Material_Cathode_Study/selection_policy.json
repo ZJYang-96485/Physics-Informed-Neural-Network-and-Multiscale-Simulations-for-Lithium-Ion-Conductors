@@ -1,0 +1,17 @@
+{
+  "selected": [
+    "LMSO",
+    "LFP",
+    "LCO",
+    "NFP_O",
+    "NVP"
+  ],
+  "discovered": 12,
+  "opaque_weighted_score": false,
+  "rationale": "Retain LMSO; add a reference olivine Li/Na pair, layered oxide and NASICON contrast. NVP is explicitly an acquisition member, not a fabricated local training population.",
+  "target_five_member_portfolio": true,
+  "prediction_quality_or_barrier_magnitude_used_for_selection": false,
+  "high_count_VOPO4_not_selected_automatically": true,
+  "NAMP_source_stoichiometry_flag_preserved": true,
+  "scope_change_or_physical_execution_authorized": false
+}

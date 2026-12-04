@@ -1,0 +1,7 @@
+gate,passed,checks,failed,criterion
+A_numerical_required_cases,True,120,0,all120required cases accepted;failures/missing remain visible
+B_size_each_block_direction,False,24,9,largest two nested native sizes;each of24pairs<=5%
+C_spatial_each_direction,False,3,3,(max-min)/max<=5% across8largest blocks in every direction
+D_boundary_robustness,True,24,0,symmetric paired BC difference<=5% for all24pairs
+E_CBD_robustness,False,24,24,symmetric paired reconstruction difference<=5% for all24pairs
+F_whole_coating_physical_coverage,False,1,1,100.296um imaged thickness<160um nominal coating;no automatic full-coating qualification

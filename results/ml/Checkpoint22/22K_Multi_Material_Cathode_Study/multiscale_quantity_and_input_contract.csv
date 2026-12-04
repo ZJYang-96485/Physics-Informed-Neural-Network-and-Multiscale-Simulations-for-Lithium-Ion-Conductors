@@ -1,0 +1,8 @@
+quantity,units,required_inputs,transfer_limit
+individual_DFT_path,eV per event,"independent endpoints, defined charge/defect/magnetic branch and converged common saddle",reported Em or profile range cannot automatically become forward/reverse rates
+elementary_rate,1/s,directional free-energy barrier and prefactor at stated temperature,must satisfy detailed balance with endpoint thermodynamics
+tracer_diffusion_tensor,m2/s,"connected kinetic network, occupancies, correlations and time-scale limit",not a single hop divided by an arbitrary time
+collective_charge_diffusion_and_conductivity,m2/s and S/m,"collective correlations, mobile-carrier convention, number density and charge",tracer/chemical/collective diffusion are distinct
+chemical_particle_transport,m2/s or mobility tensor,"phase free energy, electron/ion coupling, defects and oriented geometry",GITT/EIS apparent D is method and SOC dependent
+pore_phase_transport_factor,dimensionless,"segmented pore/electrolyte volume, physical boundary conditions and RVE checks",CP22C remains NO-GO for representative whole-coating use
+phase_field_particle_model,explicit model units,"free-energy landscape, gradient/elastic coefficients, kinetic mobility and surface reactions",future formulation only; no fitted parameters or PFM simulation here

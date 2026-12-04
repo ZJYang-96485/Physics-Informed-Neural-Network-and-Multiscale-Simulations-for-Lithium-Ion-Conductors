@@ -1,0 +1,25 @@
+{
+  "conclusion": "A shared input/quantity framework is feasible; predictive transport generalization across the five cathodes is not demonstrated.",
+  "existing_models": [
+    "XGBoost with pre-target physical descriptors",
+    "GP using the same scalar representation",
+    "AIGINN project readouts of a frozen published bulk ALIGNN encoder"
+  ],
+  "primary_scalar_features": 27,
+  "frozen_A_paths": 61,
+  "frozen_A_conservative_groups": 4,
+  "frozen_A_historical_groups": 10,
+  "B_paths": 1681,
+  "B_coordinate_groups": 826,
+  "B_mobile_ions": [
+    "Li"
+  ],
+  "B_has_Na_transfer_validation": false,
+  "no_automatic_new_training_admission": true,
+  "new_model_fits": 0,
+  "new_model_inference": 0,
+  "caution": "Numeric feature coverage is not structural integrity or scientific applicability. NAMP source issues are additional reasons to withhold cathode benchmark claims without adjudication.",
+  "paper_holdout_for_B": "impossible within one source protocol/paper; independent external data required",
+  "cross_family_label_harmonization": "reported Em, profile range and experimental diffusion/conductivity remain different targets",
+  "PINN_or_transport_equation_enforcement_claim": false
+}
