@@ -1,0 +1,19 @@
+test_checkpoint18_batch_periodic.py
+test_invalid_geometry_and_search_bounds_rejected (test_checkpoint18_batch_periodic.BatchPeriodic.test_invalid_geometry_and_search_bounds_rejected) ... ok
+test_orthogonal_and_zero_displacement (test_checkpoint18_batch_periodic.BatchPeriodic.test_orthogonal_and_zero_displacement) ... ok
+test_skew_cell_batch_matches_scalar_certificate_and_reduced_lattice (test_checkpoint18_batch_periodic.BatchPeriodic.test_skew_cell_batch_matches_scalar_certificate_and_reduced_lattice) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.322s
+
+OK
+
+test_checkpoint18_identifiers.py
+test_ambiguous_suffix_and_non_MP_identifiers_rejected (test_checkpoint18_identifiers.MPIdentifiers.test_ambiguous_suffix_and_non_MP_identifiers_rejected) ... ok
+test_every_source_parent_round_trips_through_official_alpha_encoding (test_checkpoint18_identifiers.MPIdentifiers.test_every_source_parent_round_trips_through_official_alpha_encoding) ... ok
+test_known_cache_representation_is_exact (test_checkpoint18_identifiers.MPIdentifiers.test_known_cache_representation_is_exact) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.023s
+
+OK

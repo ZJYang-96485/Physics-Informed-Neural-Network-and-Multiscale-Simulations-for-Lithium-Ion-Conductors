@@ -1,0 +1,20 @@
+{
+  "accepted_CP22I_images_preserved": true,
+  "discrepancies": [
+    {
+      "candidate_id": "CP22I_P18",
+      "original_plan_line": "3. Vacancy source 0 \u2192 target 18, image (1,0,0).",
+      "original_plan_file": "/Users/zhy/.codex/attachments/c798385d-dd84-4338-8f93-d9ccb0f264f8/Pasted text.txt",
+      "original_plan_sha256": "37d96ab4aa31a03a9b7c56f02a53156484aa73f308b1c1ff3cf6a6987f6b9146",
+      "discrepancy": "Original brief mixed parent image (1,0,0) with supercell target 18; literal addition double-counts translation",
+      "literal_length_A": 13.147475972172648,
+      "accepted_length_A": 4.463038414697856,
+      "resolution": "User explicitly approved CP22F canonical 4.463 \u00c5 edge during CP22I; retained unchanged in CP22J",
+      "resolution_source": "results/ml/Checkpoint22/22I_Li2MnSiO4_Prospective_Screening/path_image_resolution.json",
+      "new_22J_identity_change": false
+    }
+  ],
+  "CP18_to_22I_direction": "Stored CP18 moving Li travels 0->target with vacancy target->0; CP22I exchanges endpoints to express vacancy 0->target.",
+  "UID_limit": "A Li atom identity is distinct from the site it occupies; the mover retains original UID n0:t0,0,0 while occupying target site in the initial CP22I configuration.",
+  "copied_endpoint_structures": "structures/; derived format only, original inputs remain unchanged"
+}

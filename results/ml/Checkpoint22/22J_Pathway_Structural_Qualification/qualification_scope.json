@@ -1,0 +1,27 @@
+{
+  "checkpoint": "22J",
+  "purpose": "Independent structural and geometric qualification for possible future DFT input preparation",
+  "candidate_ids": ["CP22I_P08", "CP22I_P16", "CP22I_P18", "CP22I_P25"],
+  "coordinate_units": "angstrom; fractional coordinates are dimensionless row vectors",
+  "coordination_cutoffs_A": [2.5, 3.0, 3.5],
+  "local_distortion_definition": "Four nearest O neighbors: radial mean, population SD, CV, quadratic fractional radial deviation; six bond-angle RMS deviations from the ideal tetrahedral angle. These are geometric diagnostics, not an equilibrium or oxidation-state assignment.",
+  "coincidence_tolerance_A": 0.000001,
+  "periodic_validation_tolerance_A": 0.0000000005,
+  "endpoint_source_comparison_tolerance_A": 0.00000005,
+  "symmetry_tolerances_A": [0.0001, 0.001, 0.003, 0.01],
+  "primary_symmetry_tolerance_A": 0.01,
+  "symmetry_reference": "Actual full-species pristine 128-atom source cell; finite-cell symmetry and explicit image lifts; no rate, electronic-state or relaxed-basin equivalence",
+  "intermediate_input_scope": "Only existing CP18 linear and IDPP-only geometric files. Reversing their stored order expresses the CP22I vacancy convention; no interpolation or optimization is run.",
+  "contact_diagnostic": "Report actual nearest Li-O and all-pair distances and fractional compression versus endpoints; no invented universal bond-length rejection threshold",
+  "status_definitions": {
+    "Structurally qualified": "Traceable and consistent identity, periodic geometry and endpoint correspondence, with no unresolved structural qualification issue for the stated preparation scope",
+    "Qualified with limitations": "Geometric identity is verified and usable for further preparation, but unrelaxed/initializer-only structures or other explicit limits prevent equilibrium or physical-path acceptance",
+    "Not qualified": "A demonstrated identity, ordering, periodicity, coincidence or structural-integrity failure invalidates the claimed path",
+    "Insufficient information": "Required source coordinates, identity or structural evidence are unavailable or ambiguous"
+  },
+  "prediction_labels_used": false,
+  "model_fitting_or_inference": false,
+  "physical_calculations": false,
+  "old_checkpoint_modifications": false,
+  "DFT_execution_authorized": false
+}

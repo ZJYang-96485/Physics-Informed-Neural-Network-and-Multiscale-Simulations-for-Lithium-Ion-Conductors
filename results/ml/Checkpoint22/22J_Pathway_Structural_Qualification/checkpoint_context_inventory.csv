@@ -1,0 +1,393 @@
+path,sha256,bytes,use,kind,cell_count,markdown_characters,headings,narrative_excerpt
+Checkpoint18_Complete_Network_Preparation.ipynb,c2e942a4535506fd038a9f8ca004c0dd0c035d0dd410e10b2e60d99e58d56aad,1403164,"Historical scope, provenance and preparation context; no prior checkpoint main executed",notebook narrative; code cells not executed,32,99091,"[""# Checkpoint 18 · Ionic mobility preparation"", ""## Change log — Checkpoint 18"", ""### Physics implementation record"", ""## 1. Reconcile the distributed data"", ""## 2. Explain the 262 barrier differences"", ""## 3. Verify phases before selecting a material"", ""## 4. Enumerate the Li sublattice and exact composition"", ""## 5. Reconstruct a periodic candidate network"", ""## 6. Audit coverage and the missing mechanisms"", ""## 7. Check harmonic transition-state theory"", ""## 8. Enforce detailed balance"", ""## 9. Validate collective KMC transport"", ""## 10. Define the target and remaining calculations"", ""## 11. Prepare structural inputs and quantify availability"", ""## 12. Audit leakage and define a future model"", ""## 13. Apply the grouped training gate"", ""## Complete Checkpoint 18 artifact inventory""]","# Checkpoint 18 · Ionic mobility preparation
+**Decision: target generation remains incomplete.** We have verified source
+pathways and extracted structural inputs; we do not yet have material-level
+charge-mobility labels. This notebook prepares the physics, data and future
+grouped XGBoost design without fitting a model or launching DFT.
+
+The preferred cathode preparation pilot is **Pmn2₁ Li₂MnSiO₄**. A verified
+**Pa–3 Li₂CaSi₂N₄** phase serves only as a **non-cathode methodology backup**.
+Checkpoints 1–17 and `Ionic_Mobility_XGBoost.ipynb` are preserved.
+
+Run all cells with the project Python environment. This notebook checks
+versioned preparation tables and reruns small synthetic physics examples;
+full raw-data regeneration uses the accompanying `checkpoint18_*.py` scripts
+and the separately retained source archives. No network access is needed here.
+## Change log — Checkpoint 18
+
+This records the completed preparation work relative to the preserved
+Checkpoints 1–17. The numbered analysis below remains the short review route;
+implementation details and the complete file inventory are expandable.
+
+<details>
+<summary><strong>Changes by area, evidence and remaining limits</strong></summary>
+
+| Area | Implemented change and result | Evidence / remaining limit |
+| --- | --- | --- |
+| Preservation | Froze 692 historical inputs and kept all earlier notebooks, source labels and code. |"
+results/ml/checkpoint18_candidate_mp559240_target_readiness.md,95a72029195743084e5ec99d1cc42a1daded6ed4d096f8f8e06c2798d527fc81,2896,"Historical scope, provenance and preparation context; no prior checkpoint main executed",historical report inspected,,,"[""# Target readiness: mp-559240""]","# Target readiness: mp-559240
+
+**Status: NOT_READY_TARGET_GENERATION_INCOMPLETE.** Accepted mobility labels: **0** of 3 planned condition rows. These rows are not independent material families.
+
+- Parent formula: Li2MnSiO4; planned vacancy formula: Li31 Mn16 Si16 O64.
+- Phase identity: Pmn21 Li2MnSiO4 parent verified by Sato2012 coordinates.
+- Selection: preferred cathode PREPARATION pilot; not a validated mobility result.
+- Experimental parent-coordinate correspondence verified: True. This does not verify the vacancy state's operating stability or mobility.
+- Primary cathode population eligible by current parent-role screening: True; physical target approval remains absent.
+- Archived DFT paths: 2. A path barrier is not a material mobility label.
+- Declared source electronic cohort: LiTraj_PBE_nonspin_520_Gamma_v1; exact protocol acceptance remains pending.
+- Planned vacancy fraction: 0.03125; structure atom count: 127.
+- Temperatures planned: 300, 400, 500 K; condition validity is not experimentally established here.
+- Configuration/ensemble identity: `PLANNED_ONE_VACANCY_SOURCE_REFERENCE_mp-559240_2c5e3ce41086`.
+- Target physics model: `UNSELECTED_REQUIRES_PHYSICAL_PROTOCOL_REVIEW`; harmonic approximation: `UNSELECTED_REQUIRES_PHYSICAL_PROTOCOL_REVIEW`.
+- Combined proposed numerical feature block: 27/27 finite; missing: none in this numerical block. Geometry/protocol accepta"
+results/ml/checkpoint18_idpp_input_preparation.py,f9d2df771b4aa84588c87f0a3ae185927f5715314e237c9497f0e8a06a1e19b3,6641,"Historical scope, provenance and preparation context; no prior checkpoint main executed","source code inspected, not executed",,,[],"""""""IDPP-only geometric path initializers. NO DFT/MLIP energies or barriers.
+
+Primary method: Smidstrup et al., JCP140,214106(2014),10.1063/1.4878664.
+Uses the installed ASE IDPP implementation and an analytic pair-distance
+objective. Endpoints are the original UNRELAXED proposals and remain fixed.
+All calculators/results are removed before serializing the new initializers.
+These paths must be reconstructed after accepted DFT endpoint relaxation.
+""""""
+import json,sys,time
+from pathlib import Path
+import numpy as np
+import pandas as pd
+from ase.io import read,write
+from ase.mep import NEB
+from ase.mep.neb import idpp_interpolate
+from ase.optimize import MDMin
+
+ROOT=Path(__file__).resolve().parents[2];R=ROOT/'results/ml';sys.path[:0]=[str(ROOT),str(R)]
+from checkpoint18_preflight import verify,sha
+
+
+def min_pair(images):
+    minimum=np.inf
+    for atoms in images:
+        distance=atoms.get_all_distances(mic=True);np.fill_diagonal(distance,np.inf)
+        minimum=min(minimum,float(distance.min()))
+    return minimum
+
+
+def pair_objective(images):
+    a=images[0].get_all_distances(mic=True);b=images[-1].get_all_distances(mic=True);values=[]
+    for i,atoms in enumerate(images):
+        distance=atoms.get_all_distances(mic=True);target=a+(b-a)*i/(len(images)-1)
+        delta=distance-target;np.fill_diagonal(distance,1.)
+        values.append(float(.5*np.sum(delta**2/distance**4)))
+   "
+results/ml/checkpoint19_model_selection_report.md,06052e3c2a1a6e607ebb508becb86cb8c912e8853e0f761da56d2af4355f7e48,5088,"Historical scope, provenance and preparation context; no prior checkpoint main executed",historical report inspected,,,"[""# Checkpoint 19 — model-selection decision""]","# Checkpoint 19 — model-selection decision
+
+The training-only full-B rule selects **M9 / P1_stump**, with 12 retained inputs, 80 trees, depth 1, learning rate 0.05, minimum child weight 5, lambda 20, alpha 0.1, row/column subsampling 0.8, gamma 0, seed 404, one CPU thread and histogram splitting. The estimator is retained as an exploratory, executable artifact because it has compact, audited physical inputs and conservative complexity. It is **not** a validated improvement over the median, and is not selected merely because one outer score is smallest.
+
+Fixed-P0 M9 gives three-fold MAE 0.28197 eV against median 0.28583 eV (1.35% lower), but LOGO 0.29460 against 0.29286 eV. The nested selection procedure gives three-fold 0.28486 and LOGO 0.29489 eV; LOGO group-balanced MAE is 0.26986 against 0.26701 eV. Small three-fold gains are not stable across validation schemes. All primary R² values of the nested procedure are negative. The 5,000-resample paired group-bootstrap LOGO equal-group difference is +0.00285 eV, with conditional nominal 95% range −0.05084 to +0.05269 eV. This resamples saved predictions without refitting and does not provide calibrated uncertainty or guaranteed coverage.
+
+The proper development decision is to freeze this exploratory baseline and wait for independently verified cathode frameworks and path-resolved structural information before increasing complexity"
+Ionic_Mobility_XGBoost.ipynb,60d2ca47d36a05c556742372fd066b69feb6637ba86a5dcb894dd1790ff955d4,663034,"Historical scope, provenance and preparation context; no prior checkpoint main executed",notebook narrative; code cells not executed,56,24671,"[""# DFT-aligned Ionic Mobility XGBoost"", ""## 1. Research objective and literature review"", ""## 2. Target ontology and physical equations"", ""## 3. DFT protocol and provenance"", ""## 4. Reference and citation loading"", ""## 5. Dataset ingestion"", ""## 6. DFT structure validation"", ""## 7. Feature engineering"", ""## 8. Migration network construction"", ""## 9. Transition-state theory"", ""## 10. Detailed balance"", ""## 11. KMC target generation or verified ingestion"", ""## 12. KMC convergence analysis"", ""## 13. Dataset consolidation"", ""## 14. Exploratory data analysis"", ""## 15. Feature selection and ablation"", ""## 16. Median baseline"", ""## 17. Ridge baseline"", ""## 18. XGBoost construction"", ""## 19. Grouped hyperparameter selection"", ""## 20. Model training"", ""## 21. Grouped validation"", ""## 22. SHAP and permutation analysis"", ""## 23. Physical interpretation"", ""## 24. Independent literature validation"", ""## 25. New-material prediction interface"", ""## 26. Model export"", ""## 27. Reproducibility and bibliography"", ""## Full verified reference list""]","# DFT-aligned Ionic Mobility XGBoost
+
+Checkpoint 17. A sequential, executable physics and model-development workflow. The training gate exposes missing material targets; synthetic physics benchmarks remain separate from scientific training data.
+## 1. Research objective and literature review
+
+Predict intrinsic charge mobility for one verified crystalline phase, composition/SOC and temperature. LiTraj supplies a homogeneous reported PBE cohort but only a random subset of migration edges [Dembitskiy2025]. Configuration dependence and correlated transport require a complete rate network [VanDerVen2001]. CP16 found weak framework generalization for endpoint-based barrier models.
+## 2. Target ontology and physical equations
+
+With formal single-species charge $|q|$, $\mathbf v=\boldsymbol\mu\mathbf E$ and $\boldsymbol\sigma=n|q|\boldsymbol\mu$ [Carvalho2022, Introduction and Electric field response].
+
+$$\mathbf D_\sigma=\lim_{t\to\infty}\frac{\langle(\sum_i\Delta\mathbf r_i)\otimes(\sum_i\Delta\mathbf r_i)\rangle}{2Nt},\quad \boldsymbol\mu=\frac{|q|\mathbf D_\sigma}{k_BT},\quad \mu_{iso}=\operatorname{Tr}(\boldsymbol\mu)/3.$$
+
+Collective Einstein transport follows [VanDerVen2001, transport formalism]; the tensor is the Cartesian outer-product generalization. $D^*$ averages individual displacements, $H_R=D^*/D_\sigma$, and $D_{chem}$ additionally depends on thermodynamics [Carvalho202"
+Checkpoint20A_XGBoost_Investigation.ipynb,2a8426587dfafd982ab4decaf63a87305b72920e32ad0bd71a14f5240f2d8724,31107,"Historical scope, provenance and preparation context; no prior checkpoint main executed",notebook narrative; code cells not executed,17,5969,"[""# XGBoost 2.0 — investigation and next-checkpoint preparation"", ""## 1. CP19 audit"", ""## 2. Why generalization is weak"", ""## 3. Endpoint feature engineering"", ""## 4. Independent XGBoost candidate and planned controls"", ""## 5. Three separate prediction tasks"", ""## 6. Expanded, versioned data registry"", ""## 7. Neural-network reference and fair comparison"", ""## 8. Decision and next step""]","# XGBoost 2.0 — investigation and next-checkpoint preparation
+
+**Checkpoint 20A-XGB · senior design**
+
+**Scope confirmed by the user:** prepare the next controlled training checkpoint. No new estimator is fitted, no hyperparameters are selected from new outer predictions, and no improvement is claimed. Existing CP19 scores are reproduced from saved predictions; new experiment rows are explicitly `planned_not_trained` with missing scores.
+## 1. CP19 audit
+
+All61 serialized/interface predictions and three saved outer models replayed; all72 aggregate results recomputed. The12-feature,80-stump final model and original notebook sources remain unchanged. The Appendix outputs were already cleared when this task began. Existing scores below describe historical configurations/procedures, not a fresh test of the final fitted model.
+## 2. Why generalization is weak
+
+Only ten primary connected units are available; C01 supplies32/61 paths. Seven barriers >=1eV have nested LOGO MAE0.868eV. Li/Na chemistry is confounded with source/framework. Source settings and direction conventions are incomplete. Weighted objectives and better stable-site features may help, but cannot create independent data or verify disputed labels.
+## 3. Endpoint feature engineering
+
+The35-column registry contains the frozen12 plus23 endpoint/host candidates. New scalar geometry uses each exact endpoint in its own perio"
+results/ml/Checkpoint20B/Checkpoint20B_Executive_Report.md,65bca6366e1f6230bb1f7f8370b9752ff33df3a0be27d562a3276548ca369223,2074,"Historical scope, provenance and preparation context; no prior checkpoint main executed",historical report inspected,,,"[""# Executive report""]","# Executive report
+
+The integrated system is implemented and tested, but the evidence does **not** yet support reliable unseen-material selection. The useful outcome is an auditable benchmark and a functioning pretrained neural representation, with clear evidence about what fails.
+
+- **Data:**61 established cathode paths,28 Li/33 Na. Separate validation units:10 historical groups,12 papers,23 host-coordinate correspondence groups. The old four conservative components are not four frameworks. All619 original and154 newer source records remain visible; the154 are not pooled into training.
+- **XGBoost:**historical LOGO MAE0.2934eV for nested selection versus0.2929eV for the fold median. Its equal-group MAE is worse,0.2735 versus0.2670eV. Some fixed recipes help, but the selection procedure does not consistently generalize.
+- **Neural:**published bulk-MPT tensors load strictly and generate frozen endpoint features for all61 paths. The tested standalone neural result is a frozen encoder plus Ridge readout—not published full barrier fine-tuning. Its historical LOGO MAE is0.3145eV.
+- **Cooperation:**physical X2 gives0.2897eV; feature fusion gives0.2916eV. A small pooled framework-holdout gain does not improve equal-group error. Training-only final ensemble selection chooses neural weight0. No hybrid is promoted.
+- **Integrity:**25 scientific/software checks pass. Failed periodic-image"
+results/ml/Checkpoint20B/Checkpoint20B_Integrated_Analysis.ipynb,8688cbe1346b6247df7ac671313757948a2908f6599c57bd83bdea6b5f60dc8e,1341207,"Historical scope, provenance and preparation context; no prior checkpoint main executed",notebook narrative; code cells not executed,14,8440,"[""# Checkpoint20B · Integrated migration-barrier analysis"", ""## 1. Complete change record"", ""## 2. Data and validation contract"", ""## 3. Underlying model and geometry"", ""## 4. Actual pretrained neural model"", ""## 5. Matched validation results"", ""## 6. Diagnosis and practical decision"", ""## References and reproducibility""]","# Checkpoint20B · Integrated migration-barrier analysis
+
+**Senior design review.** We implemented independent physics-informed XGBoost and a frozen published neural encoder, then tested whether they complement each other. **Neither the nested XGBoost nor the hybrid has earned promotion.** The target is an individual reported DFT migration barrier for an identified path, in eV; this is not conductivity or a materials-selection guarantee.
+
+This notebook documents all new work and reads verified saved outputs. Earlier notebooks, data, weights and Checkpoints19/20A remain untouched. Detailed audit files are linked below; rerunning this notebook does not train a model.
+## 1. Complete change record
+
+| Area | Implemented this checkpoint | Where to review |
+|---|---|---|
+| Data |619-row source review;467 strict-core descriptor rows;247 Li/Na auxiliary candidates;154 quarantined references |[Data readiness](Checkpoint20B_Data_Readiness_Report.md), `Data/02_*` |
+| Dependence | Typed relationship registry and independent paper/coordinate/old grouping systems;58 split manifests |[Validation](Checkpoint20B_Grouping_and_Validation_Report.md), `Validation/` |
+| XGBoost | Ten inherited + six bounded recipes; nine ablations; median/Ridge/GP; nested selection; native standalone export |[Experiment report](XGBoost/experiment_report.md), `train_xgboost.py` |
+| Neural | Isolated Python3.11 CPU envi"
+results/ml/Checkpoint21/Checkpoint21_Executive_Report.md,b7430ae9608221e3e0e4b9011401b27a80d29bd2b382e5ebbbe014f03c52aae8,11726,"Historical scope, provenance and preparation context; no prior checkpoint main executed",historical report inspected,,,"[""# Checkpoint 21 executive report"", ""## Answers to the requested research questions"", ""### 1. Does literature-derived Voronoi edge engineering improve endpoint prediction?"", ""### 2. Does XGBRF outperform ordinary XGBoost or RF?"", ""### 3. Which local descriptors are stable across structures?"", ""### 4. Does BVSE correction outperform raw BVSE?"", ""### 5. Does XGBoost learn useful DFT corrections on unseen structures?"", ""### 6. Can group weighting improve performance robustly?"", ""### 7. Why are high-barrier predictions difficult?"", ""### 8. Does a trainable neural readout outperform frozen Ridge?"", ""### 9. Does midpoint representation improve prediction?"", ""### 10. Does mobile-ion-conditioned pooling add information?"", ""### 11. Does BVSE pretraining improve DFT fine-tuning?"", ""### 12. Does partial fine-tuning outperform a frozen representation?"", ""### 13. Does the neural model generalize to unseen structures?"", ""### 14. Do graph embeddings improve XGBoost?"", ""### 15. Can XGBoost diagnostics guide neural modifications?"", ""### 16. Are their errors complementary?"", ""### 17. Does a cooperative ensemble improve held-out performance?"", ""### 18. Can disagreement and BVSE/DFT discrepancy prioritize simulations?""]","# Checkpoint 21 executive report
+
+The strongest result is a verified and reusable multi-fidelity foundation: 1,681 unchanged PBE path targets, all 1,681 corresponding BVSE preconditioners, and 14,525 additional known-parent BVSE source inputs with coordinate-based cell verification. The source count remains 867 material IDs and 826 coordinate blocking groups; the paper's 876-structure count is unresolved.
+
+Physical features improve fixed XGBoost on LiTraj from 0.331 to 0.279 eV MAE. Paired BVSE improves parameter-matched XGBoost to 0.256 eV and RF from 0.249 to 0.231 eV. Inner-selected family results are reported separately: the endpoint GP achieves 0.241 eV and BVSE-assisted RF 0.238 eV. These close comparator results prevent a claim that one family is decisively best.
+
+The 61-path cathode population still lacks robust cross-paper generalization. Small BVSE-readout transfer and last-layer fine-tuning pilots have negative R² and do not justify full-scale backbone training. Both XGBoost and IonPath-ALIGNN remain independently executable exploratory families; no conductivity, synthesis-qualified cathode ranking or new simulation result is claimed.
+
+The integrated notebook, UIUC PNG/SVG figures, versioned protocols, OOF predictions, interfaces, negative results and integrity corrections are reviewable in this directory. No earlier checkpoint was overwritten, and no commit/push was"
+results/ml/Checkpoint21/Checkpoint21_Integrated_Analysis.ipynb,783c985c4fc536eea6b0c427f869f41b8a5612b3f2de01ce3f89ebae8a2c0f98,2363347,"Historical scope, provenance and preparation context; no prior checkpoint main executed",notebook narrative; code cells not executed,15,9828,"[""# Checkpoint 21 · Ionic migration prediction"", ""## Prediction contracts and underlying physics"", ""## Physical representation and validation"", ""## IonPath-ALIGNN 1: migration-specific neural readouts"", ""## Cooperative models and actual transfer pilots"", ""## Practical next simulations"", ""## Scientific changes and integrity corrections"", ""## References and reproducibility""]","# Checkpoint 21 · Ionic migration prediction
+<span style=""color: #13294 B"">**Senior design · UIUC · Literature-guided XGBoost 3 and IonPath-ALIGNN 1**</span>
+
+We predict the energy cost associated with a specified ion-migration path. This checkpoint verifies data correspondence, tests physical descriptors and compares independent classical, neural and cooperative models; it does not yet identify synthesis-qualified cathodes or predict conductivity.
+
+**Scope: **61 literature cathode paths remain separate from 1,681 LiTraj PBE paths.14,525 additional BVSE source frames now have verified known-parent geometry, providing lower-fidelity training opportunities rather than new DFT labels. Every result below comes from executed work; the requested 35–45 productive hours and future December 3–10 dates are not claimed completed.
+## Prediction contracts and underlying physics
+
+For one consistent saddle and two stable basins,
+\[
+E_{a,i\rightarrow j}=E^\ddagger-E_i,\qquad E_{a,j\rightarrow i}=E^\ddagger-E_j.
+\]
+The unchanged LiTraj target is instead the archived **whole-profile energy range**:
+\[
+y_{B,C}=\max_k E_k-\min_k E_k.
+\]
+262 profiles contain an internal minimum; this target is therefore not universally a directional activation barrier. Task A keeps its original source-reported barriers; Task D uses actual highest-energy-image geometry retrospectively. Task E transport needs consist"
+results/ml/Checkpoint22/22A_Dataset_Audit/Checkpoint22A_Executive_Report.md,8c5acd7275970ea3eee4ee55bb68839fb7661e8f353e388c663f3672d37a7823,4569,"Historical scope, provenance and preparation context; no prior checkpoint main executed",historical report inspected,,,"[""# Checkpoint 22A — Executive report"", ""## What the audit established"", ""## New source investigation"", ""## What was implemented""]","# Checkpoint 22A — Executive report
+
+**Decision: proceed to a bounded Checkpoint 22B physics-feasibility study; do not begin an integrated multiscale ML model.** The repository has useful atomic-scale supervision and a verified electrode-geometry starting point, but **zero newly verified atomic–particle–electrode transport tuples**. No model or physical simulation was run in this checkpoint.
+
+## What the audit established
+
+| Evidence | Verified scope | Practical meaning |
+|---|---:|---|
+| LiTraj DFT | 1,681 paths; 867 material IDs; 826 coordinate blocking groups | Useful source-domain energy-range prediction; not automatically cathodes or mobility labels |
+| Current literature cathode cohort | 61 paths: 28 Li, 33 Na; 23 framework groups, 12 papers, 4 conservative components | Small effective sample size; preserve exploratory status |
+| BVSE known-parent audit | 14,525 checked source frames on known parents | Reuse representation evidence; not 14,525 complete optimized paths |
+| Experimental conductivity inventory | 906 rows; 159 verified structure-training pairs | Mainly solid-electrolyte controls; no accepted direct cathode conductivity labels |
+| NLR electrode library | 7 NMC532 conditions; 2 representative volumes downloaded and every frame checked | Best near-term electrode geometry source; reconstructed CBD must be explicit |
+| BIL EBSD | Requested dataset14 is raw slice14"
+results/ml/Checkpoint22/22A_Dataset_Audit/Checkpoint22A_Dataset_Audit.ipynb,874faebeb20d254ea46a48ff85ae46d185e5ca377a7aadf214e1c96d9f854228,178323,"Historical scope, provenance and preparation context; no prior checkpoint main executed",notebook narrative; code cells not executed,14,6678,"[""# Checkpoint22A · Multiscale cathode data audit"", ""## 1 · What already exists"", ""## 2 · What the external sources actually provide"", ""## 3 · Relational organization and legitimate links"", ""## 4 · Independence and feature readiness"", ""## 5 · Checkpoint22B handoff and change record""]","# Checkpoint22A · Multiscale cathode data audit
+
+**Outcome:** useful atomic-scale supervision and electrode geometry; **no verified atomic→particle→electrode transport tuple**. Proceed to a bounded physics-feasibility handoff, with integrated multiscale ML on hold.
+
+This notebook documents the repository inspection,source verification,representative files,relational schema,quality findings and validation requirements. No models or physical simulations are run. All previous checkpoints and notebooks are preserved. UIUC navy/orange are used for figures.
+
+[Executive report](Checkpoint22A_Executive_Report.md) · [Source review](Checkpoint22A_Microstructure_Dataset_Review.md) · [Decision and next-stage requirements](Checkpoint22A_Go_NoGo_Decision.md)
+## 1 · What already exists
+
+LiTraj has1,681 Li-only paths on867 IDs/826 coordinate blocking groups. Its original label is the **range of the sampled DFT energy profile**, not universally a directional activation barrier;262 profiles have internal minima. Paired BVSE profiles and the separateBVSE122k labels stay distinct.
+
+The historical71/284 cathode/ion-path tables are preserved. The current gated61-path cathode cohort has28Li/33Na and only4 conservative framework/paper dependency components. OBELiX/Caltech/Laskowski contribute906 inventory rows, but only159 verified structure-training pairs; these are solid-electrolyte controls, not ca"
+results/ml/Checkpoint22/22B_Physics_Feasibility/Checkpoint22B_Executive_Report.md,5dd9bca2edf53ad679829eb450af022279e4a62cf2a1421d53cbfc0a8d58785e,3519,"Historical scope, provenance and preparation context; no prior checkpoint main executed",historical report inspected,,,"[""# Checkpoint22B — Executive report""]","# Checkpoint22B — Executive report
+
+**A defensible bounded pore-transport result is available. A representative whole-electrode coefficient and real-material charge-mobility target remain unavailable.** This checkpoint implements scale-specific quantity contracts,reuses CP18 physics tools,and stops at the scientific handoff to22C. No ML training,DFT/NEB job,material KMC,MD campaign or PFM solver was run.
+
+For the central96³ native-voxel ROI of the NLR NMC532 three-phase omega0.01 reconstruction,the dimensionless directional factors are **0.238 through thickness,0.270 and0.252 in plane**, with impermeable AM/CBD and insulating side faces. The domain is38.208µm on each side;these are finite-volume geometry results under assumed complete pore accessibility/saturation,not measured diffusivity or conductivity.
+
+The small alternative omega0.99 reconstruction was acquired for the same1-UNCAL condition. Its AM mask matches all252³ voxels exactly,permitting a registered reconstruction comparison. Its normalized transport is **17–21% lower** on the same96³ ROI,with a small simultaneous porosity change. Pore-like CBD instead of impermeable CBD increases the baseline response by approximately52–63% under that explicit conditional accessibility scenario. These sensitivities cannot be inferred by subtracting the unrelated binary crop from the three-phase crop. [NLR source and label definitio"
+results/ml/Checkpoint22/22B_Physics_Feasibility/Checkpoint22B_Physics_Feasibility.ipynb,2730f097cc43b6932464eb0671ef728a4dae44b9bf52fb2f3fdcc68b1729d0df,983340,"Historical scope, provenance and preparation context; no prior checkpoint main executed",notebook narrative; code cells not executed,16,7701,"[""# Checkpoint22B · Multiscale physics feasibility"", ""## 1 · Physical quantities and scale contracts"", ""## 2 · Verified geometry and the bounded pore calculation"", ""## 3 · Numerical convergence and representativity"", ""## 4 · Separate atomic mobility feasibility"", ""## 5 · Grain/particle and PFM interfaces"", ""## 6 · Verification,change record and22C handoff""]","# Checkpoint22B · Multiscale physics feasibility
+
+**Calculated:** finite-ROI normalized electrolyte-pore transport in one NMC532 electrode condition. **Not yet qualified:** representative electrode coefficients,real-material charge mobility,grain/particle transport or PFM evolution.
+
+This review notebook reads the completed calculations and verifies their consistency. Reproducible scripts rerun the actual geometry/transport study;opening this notebook does not silently launch69solves. All CP17–22A files and previous notebooks remain unchanged.
+
+[Executive report](Checkpoint22B_Executive_Report.md) · [Governing physics](Checkpoint22B_Physics_Framework.md) · [22C handoff](Checkpoint22B_Go_NoGo_Decision.md)
+## 1 · Physical quantities and scale contracts
+
+\[
+\mathbf D_\sigma=\lim_{t\to\infty}\frac{\langle(\sum_i\Delta\mathbf r_i)\otimes(\sum_i\Delta\mathbf r_i)\rangle}{2Nt},\quad
+\mu_{\rm iso}=\frac{|q|\operatorname{Tr}(\mathbf D_\sigma)}{3k_BT},\quad
+\sigma=n|q|\mu.
+\]
+
+N counts modeled ions,not vacancies. Tracer,jump,collective charge and chemical diffusion stay separate. LiTraj's original max−min profile range is not automatically a directional free-energy barrier. Rates require compatible states/saddles,prefactors,defects,T/SOC and detailed balance.
+
+\[
+\nabla\cdot(\hat D\nabla u)=0,\qquad f_\alpha=D_{{\rm eff},\alpha}/D_0,\qquad \tau_\alpha=\epsilon_{\rm accessible}/f_\alpha.
+"
+results/ml/Checkpoint22/22C_RVE_Qualification/Checkpoint22C_Executive_Report.md,6f80ef9e37ee75ed5b80eeb4f1c6ff76ebd31f111617c2c1e125de691f70601e,2650,"Historical scope, provenance and preparation context; no prior checkpoint main executed",historical report inspected,,,"[""# Checkpoint 22C — Executive report"", ""## Largest-block directional distribution""]","# Checkpoint 22C — Executive report
+
+**NO-GO — Representative-volume qualification not achieved.** The unchanged CP22B finite-volume solver was used with a pre-registered eight-octant design. The largest uniform ROI is 126³ native voxels(50.148 µm per side); the nested schedule is 96³, 112³, 126³. The largest blocks cover 100.0% of the acquired image, but their separate reservoir-driven solves do not equal a full 252³ solve.
+
+The study attempted 132 of 132 registered cases: 132 accepted, 0 rejected and 0 not attempted. Numerical validity, ROI-size convergence, spatial consistency, BC sensitivity and CBD sensitivity were evaluated separately. Computational acceptance does not by itself qualify a representative material coefficient.
+
+## Largest-block directional distribution
+
+These are descriptive responses of eight spatial blocks from **one** NMC532 1-UNCAL imaging source, omega = 0.01, impermeable AM/CBD and insulating transverse boundaries. All factors are dimensionless D_eff/D0. Mean values are not promoted coefficients.
+
+| Direction | Mean | Median | SD | CV | Minimum | Maximum | Relative range | Accepted |
+|---|---|---|---|---|---|---|---|---|
+| z | 0.270 | 0.270 | 0.019 | 6.9% | 0.244 | 0.293 | 16.9% | 8/8 |
+| y | 0.267 | 0.265 | 0.016 | 6.1% | 0.243 | 0.294 | 17.2% | 8/8 |
+| x | 0.255 | 0.251 | 0.017 | 6.7% | 0.229 | 0.274 | 16.4% | 8/8 |
+
+9 of 24 individual largest-size "
+results/ml/Checkpoint22/22C_RVE_Qualification/Checkpoint22C_RVE_Qualification.ipynb,e44eef44361a83937f3d4025fb4c341e7ccf436774e481ca183fd6d20f18373a,1669177,"Historical scope, provenance and preparation context; no prior checkpoint main executed",notebook narrative; code cells not executed,18,7308,"[""# Checkpoint 22C · Larger-volume RVE qualification"", ""## Physical quantity and solver"", ""## Frozen sampling design"", ""## Individual size convergence"", ""## Spatial heterogeneity"", ""## Paired CBD reconstruction"", ""## Boundary and segmentation sensitivity"", ""## Acceptance and decision"", ""## Resources, verification and changes made"", ""## Design implication and handoff"", ""## Reproduction and references""]","# Checkpoint 22C · Larger-volume RVE qualification
+**Senior design review · December 2, 2026 · UIUC colors**
+
+Can the existing NLR NMC532 1-UNCAL image support a representative normalized pore-transport value?
+This notebook reviews all saved calculations, independently checks the decision metrics and documents the changes made in 22C. It does not launch new solves or train models.
+
+**Result: NO-GO — representative-volume qualification not achieved.** Numerical acceptance succeeds, but individual size convergence, spatial consistency and CBD reconstruction robustness do not all pass. The image is also thinner than the nominal coating.
+## Physical quantity and solver
+For assigned pore voxels, solve steady diffusion, $\nabla\!\cdot(k\nabla c)=0$, with $k=1$ in pore and $k=0$ in impermeable AM/CBD. Opposing normal faces have a unit normalized concentration difference; primary transverse faces are insulating.
+
+$$f_\alpha=\frac{D_{\mathrm{eff},\alpha}}{D_0}
+  =\frac{Q_\alpha L_\alpha}{A_{\mathrm{total}}\Delta c},\qquad
+  \tau_\alpha=\frac{\epsilon_{\mathrm{accessible}}}{f_\alpha}.$$
+
+Here $Q$ is the integrated normalized flux and $A_{\mathrm{total}}$ includes all phases. No absolute $D_0$ is assigned. This is neither measured ionic conductivity nor solid-state Li mobility.
+
+The original 22B conservative finite-volume solver, harmonic face conductances, half-cell reservoirs and CG/Jac"
+results/ml/Checkpoint22/22D_Model_Generalization/Checkpoint22D_Executive_Report.md,e23a7eae1bba5ed594b26b93ccd5107e4217fb62263b30915be50898c3b5d160,4881,"Historical scope, provenance and preparation context; no prior checkpoint main executed",historical report inspected,,,"[""# Checkpoint 22D — Executive report"", ""## Controlled comparison"", ""## What changed and why"", ""## Practical decision""]","# Checkpoint 22D — Executive report
+
+**The framework now evaluates unseen-structure prediction with nested group validation, paired fidelity correction, three-seed sensitivity and explicit prediction-stage checks.** No candidate satisfies all pre-registered superiority criteria against the strongest applicable classical comparators. No result qualifies a material for cathode design or conductivity prediction.
+
+## Controlled comparison
+
+Task B uses independent parent/edge inputs; Task C additionally uses the exact corresponding BVSE preconditioner. Both retain all 1,681 original DFT profile-range targets and 826 coordinate blocking groups. Every candidate uses identical frozen five-fold outer assignments and three-fold inner selection. Existing 61-path Li/Na cathode results are reused under their four conservative dependency components, without new tuning.
+
+| task | model_id | Group MAE (eV) | Pooled MAE (eV) | RMSE (eV) | R² |
+|---|---|---|---|---|---|
+| B | AIGINN_selected | 0.3047 | 0.3162 | 0.5121 | 0.5796 |
+| B | GP | 0.2434 | 0.2354 | 0.3767 | 0.7725 |
+| B | Inner_selected_ensemble | 0.2636 | 0.2689 | 0.4329 | 0.6995 |
+| B | Median | 0.4863 | 0.4981 | 0.8347 | -0.1170 |
+| B | RF | 0.2558 | 0.2524 | 0.3968 | 0.7476 |
+| B | XGB_original_recipe | 0.2681 | 0.2760 | 0.4486 | 0.6774 |
+| B | XGB_selected | 0.2653 | 0.2705 | 0.4343 | 0.6976 |
+| C | AIGINN_selected | 0.2493 | 0.253"
+results/ml/Checkpoint22/22D_Model_Generalization/Checkpoint22D_Model_Generalization.ipynb,9a22afd4f5c46f16283b40a907920b20b81662d4df492f946bde679aa2c4c9d5,2181500,"Historical scope, provenance and preparation context; no prior checkpoint main executed",notebook narrative; code cells not executed,21,10046,"[""# Checkpoint 22D · Generalization of atomic migration predictions"", ""## Baseline integrity and separate tasks"", ""## Frozen validation and underlying math"", ""## XGBoost refinement and comparators"", ""## BVSE–DFT residual learning"", ""## Existing neural foundation and bounded path conditioning"", ""## Held-out prediction and difficult groups"", ""## Family holdout and high-barrier extrapolation"", ""## Cooperation and calibrated uncertainty"", ""## Verification, resource recovery and complete change record"", ""## Senior-design decision and future multiscale linkage""]","# Checkpoint 22D · Generalization of atomic migration predictions
+**Senior design review · UIUC navy/orange · December 2, 2026**
+
+Can the existing physics-informed XGBoost and frozen-ALIGNN readouts predict previously unseen structures more reliably? This review compares matched held-out predictions, fidelity correction, bounded neural refinement and cooperation. It executes no training or physical simulation.
+
+**Main finding:** path conditioning improves the matched regularized neural readout, while GP remains strongest on the primary tasks (equal-group MAE ≈0.243/0.226 eV for B/C). Residual XGBoost correction does not help, and no selected XGBoost/neural/cooperative procedure earns superiority promotion over all strong comparators.
+
+**Target:** original DFT profile-energy range, in eV. This is not automatically a directional activation barrier, ionic mobility, experimental conductivity or cathode performance.
+## Baseline integrity and separate tasks
+Saved XGBoost, neural and cooperative predictions were checked against their original targets and metrics with zero baseline refits. The original published ALIGNN weight checksum and saved embedding/feature registries remain unchanged.
+
+Task A retains 61 literature paths, 28 Li/33 Na, 23 verified frameworks, 12 papers and only **four conservative dependency components**. Its original reported Em convention is preserved; no new cat"
+results/ml/Checkpoint22/22E_External_DFT_Validation/Checkpoint22E_Executive_Report.md,2de557f50147865dd131d0a1ebec06ead26ce1d63e7d9a9947de428547374d7a,2494,"Historical scope, provenance and preparation context; no prior checkpoint main executed",historical report inspected,,,"[""# Checkpoint 22E — Independent DFT reference audit""]","# Checkpoint 22E — Independent DFT reference audit
+
+**External model validation remains NO-GO under the recorded strict admission policy.** The archive is numerically complete and useful for reference recovery, but source-wide methods do not supply record-linked convergence histories or complete original edge-choice provenance. No new external accuracy score is claimed.
+
+| Audit quantity | Result |
+| --- | --- |
+| Source DFT paths / images | 154 / 1,078 |
+| Li / Na paths | 109 / 45 |
+| ICSD identifiers / tight coordinate groups | 109 / 109 |
+| Conservative blocking groups | 106 |
+| Li paths with complete source scalar features | 104 |
+| Li metadata-recovery shortlist | 93 |
+| Strict external validation / exact BVSE pairs | 0 / 0 |
+| Verified source-matched cathode phases | 0 |
+
+All 154 original labels and 1078 images are preserved. Reconstructed targets match the older derived forward/reverse columns; 6 internal-minimum profiles remain. There are 146 conditional records and 8 quarantined input/orientation cases. Of 104 Li scalar-input records, 93 pass the limited source-orientation/possible-overlap screen and are prioritized for metadata recovery; they are not an admitted external test set.
+
+The 109 identifiers form 106 conservative blocking groups only after approximate, species-aware coordinate matching. Every alias/path is retained. Eleven FP paths have possible LiTraj paren"
+results/ml/Checkpoint22/22E_External_DFT_Validation/Checkpoint22E_Review.ipynb,2d979d29f1dab4e7fe35c69c72673f8ed44e67fd7d89f8db073caf13c1002750,707773,"Historical scope, provenance and preparation context; no prior checkpoint main executed",notebook narrative; code cells not executed,16,5729,"[""# Checkpoint22E: independent DFT reference and mobility readiness"", ""## Source verification and protocol"", ""## Target reconstruction"", ""## Coordinate overlap and features"", ""## External model evaluation"", ""## Cathode roles and synthesis evidence"", ""## Physical mobility and separate acquisition queues"", ""## Multiscale boundary and complete change record""]","# Checkpoint22E: independent DFT reference and mobility readiness
+
+**Strict external validation: NO-GO.** This review documents the new source checks, conditional inputs, unresolved phase roles and next calculation requirements. All CP17–22D outputs remain unchanged. No new fits or physical simulations.
+
+The FP-DeErr energies come from the existing [DFT archive](https://doi.org/10.6084/m9.figshare.33332610).
+## Source verification and protocol
+
+Compressed/uncompressed hashes and all 1078 images were verified. The primary paper resolves the DFT/FP protocol ambiguity; the precise values and evidence levels are in the [source qualification report](Checkpoint22E_FPDeErr_Source_Qualification.md) and protocol registry. Source-wide methodology does not supply each run's convergence history.
+
+Changes: added an integrity audit and new reconstruction columns; preserved both older derived CSVs and all original source bytes.
+## Target reconstruction
+
+\[
+E_{\mathrm{range}}=\max_iE_i-\min_iE_i,\qquad
+E_{0\to 6}^{\ddagger}=\max_iE_i-E_0,\qquad
+E_{6\to 0}^{\ddagger}=\max_iE_i-E_6,
+\]
+\[
+\Delta E=E_6-E_0=E_{0\to 6}^{\ddagger}-E_{6\to 0}^{\ddagger}.
+\]
+
+All original floating precision is retained. Range, directional barriers and endpoint difference are separate labels. Source energy-ranked forward/backward names also remain separate. Six internal minima are retained. No static profile is called "
+results/ml/Checkpoint22/22F_Provenance_and_Cathode_Qualification/Checkpoint22F_Executive_Report.md,e92eba25546356ca0170d7fac4867054e5aaea0cc4801f51f4d4c269996b159b,4497,"Historical scope, provenance and preparation context; no prior checkpoint main executed",historical report inspected,,,"[""# Checkpoint 22F — Provenance recovery and pilot qualification""]","# Checkpoint 22F — Provenance recovery and pilot qualification
+
+**Evidence improved, but external evaluation and the first physical NEB remain NO-GO.** The main recovery is authoritative source-wide metadata and its scope, not original per-run calculation logs. No model was trained, refit or queried; no physical simulation, author contact, commit or push occurred.
+
+| Question                                                               | Result      |
+|:-----------------------------------------------------------------------|:------------|
+| Recovery candidates / fully / partially recovered                      | 93 / 0 / 93 |
+| Original per-run protocol/convergence bundles recovered                | 0           |
+| Flagged overlaps: approximate / unresolved / identity-cleared          | 10 / 1 / 0  |
+| Strict external Li / current conditional admissions / exact BVSE pairs | 0 / 0 / 0   |
+| Source-matched verified cathode phases / paths                         | 0 / 0       |
+| Archived pilot references verified / accepted physical rates           | 2 / 0       |
+
+The [current official repository](https://github.com/mogroupumd/FP-DeErr/tree/727fcac9ab621e475f9da7b23738608b12770447/Ion_migration_NEB) still contains the exact cached reference blob. Its documentation distinguishes the original DFT references from the separate static-on-FP generator. The [Figshare deposit](https://"
+results/ml/Checkpoint22/22F_Provenance_and_Cathode_Qualification/Checkpoint22F_Review.ipynb,6be757b8d696de3b7a60b31d393e487e94bd2ca9af0832781c4fca993589c819,462837,"Historical scope, provenance and preparation context; no prior checkpoint main executed",notebook narrative; code cells not executed,14,5276,"[""# Checkpoint 22F — DFT provenance and cathode qualification"", ""## A — What was actually recovered"", ""## B — Parent/path overlap"", ""## C — Exact cathode-phase qualification"", ""## D — Two future test routes"", ""## E — First Li2MnSiO4 reference and underlying physics"", ""## Microstructure, limits and recorded changes""]","# Checkpoint 22F — DFT provenance and cathode qualification
+**UIUC senior design review · preparation only.** No training, inference, DFT/NEB/phonon, MD/KMC, contact, commit or push.
+
+This notebook documents every CP22F workstream and points to preserved inputs and reproducible scripts. Earlier checkpoints and notebooks remain unchanged. Review the [executive report](Checkpoint22F_Executive_Report.md) and [ten final decisions](Checkpoint22F_Go_NoGo_Decision.md).
+## A — What was actually recovered
+`retrieve_sources.py` records bounded public requests and failures;`recover_deposit_header.py` reads at most16 KiB of a compressed metadata prefix. It does not download another reference archive. `reconcile_source_scope.py` reproduces 106 material groups and 9 nominal-species-absence paths/five ICSDs from the preserved local archive. These are different from CP22E's 17 normalized-fraction discrepancies.
+
+Global manuscript-derived settings remain separate from per-record evidence. Neither seven final images nor Cartesian force norms establish original NEB convergence. The separate public static-on-FP generator is not the original DFT-NEB protocol. See [93-path report](Checkpoint22F_93_Path_Provenance_Recovery.md).
+## B — Parent/path overlap
+`adjudicate_overlap.py` uses the actual moving atom, full species, explicit cell/site mappings, certified periodic distances and separate strain/sit"
+results/ml/Checkpoint22/22G_Li2MnSiO4_Electronic_Qualification/Checkpoint22G_Executive_Report.md,5d478307456a14b007b7c6c08bc3f24543713e32a5df830a33b3475527b4a20c,3573,"Historical scope, provenance and preparation context; no prior checkpoint main executed",historical report inspected,,,"[""# Checkpoint 22G — Electronic-state preparation and QE feasibility""]","# Checkpoint 22G — Electronic-state preparation and QE feasibility
+
+**NO-GO for physical execution and NEB. The authorized preparation and feasibility work is complete; the electronic benchmark and endpoint relaxations are not executed.** The user explicitly confirmed that no authorized VASP/POTCAR/HPC allocation is available and prohibited physical calculations until an alternative protocol and all pseudopotentials are qualified and approved. No software was installed or full pseudopotential files stored. No physical jobs, model calculations, commits or pushes were run.
+
+The actual starting HEAD is `e5ddad57a4ae8938768230bec01309da7751da81`, with a clean worktree. Changes are confined to CP22G. CP17–22F are preserved by a new byte baseline and final [preservation verification](preservation_verification.json).
+
+**Structural progress:** the 32-atom MP parent, 16-atom experimental basis correspondence, 128-atom supercell and two 127-atom candidates were reconstructed. The experimental/MP volume-per-atom difference is 4.05115%; these are prototype correspondences, not identical coordinates. Native Li indices 0–7 and Mn indices 8–11 are retained. Li 3→5 maps to supercell indices 12→20, with moving endpoint atom 12, image (0,0,0) and geometric length 3.12295973 Å. Both structures share 31 Li identities and atom order. A single centering translation and permutation matches both archi"
+results/ml/Checkpoint22/22G_Li2MnSiO4_Electronic_Qualification/Checkpoint22G_Review.ipynb,0db8af4d98dc3dd76bb8780a1bd4cc4600173eefd94174c6206ecbd4322c388e,432350,"Historical scope, provenance and preparation context; no prior checkpoint main executed",notebook narrative; code cells not executed,12,5399,"[""# Checkpoint 22G — Li₂MnSiO₄ electronic qualification preparation"", ""## Exact structural preparation"", ""## Literature, magnetic seeds and hole localization"", ""## QE feasibility and consistent electron accounting"", ""## Frozen acceptance and bounded future sequence"", ""## Final decision and recorded changes""]","# Checkpoint 22G — Li₂MnSiO₄ electronic qualification preparation
+**NO-GO for physical execution.** The user confirmed no authorized VASP/POTCAR/HPC setup and requested a separate QE feasibility audit. QE 7.6/RTX 5080 under WSL2 is user-reported and is not connected to this macOS session. No physical calculations are authorized until protocol and pseudopotentials are qualified and explicitly approved.
+
+This executed notebook documents all new work: environment audit, parent/basis reconstruction, vacancy and atom maps, archive-centering verification, literature and U constraints, magnetic/QE aliases, bounded public PP-header metadata, frozen acceptance/sequence, figures and final decisions. CP17–22F remain unchanged. Read the [executive report](Checkpoint22G_Executive_Report.md) and [nine reports](README.md).
+## Exact structural preparation
+Use the 32-atom MP parent, with native Li 0–7 and Mn 8–11. The 16-atom Sato reconstruction has a different basis; the MP volume per atom is approximately 4.05% greater than the experimental value. The integer crosswalk and independently reproduced species permutation retain a prototype correspondence, not identical coordinates.
+
+The 128-atom 2×2×1 supercell supplies both 127-atom Li₃₁Mn₁₆Si₁₆O₆₄ candidates. IS has vacancy 5; FS has vacancy 3. The same Li identity moves 3→5 with image (0,0,0), while all other atom identities and the common cel"
+results/ml/Checkpoint22/22H_QE_Qualification/Checkpoint22H_Executive_Report.md,3c8d513d60ee5efe941f96d65642314cce07d12de67cfddb5429c0254ade4cb5,4832,"Historical scope, provenance and preparation context; no prior checkpoint main executed",historical report inspected,,,"[""# Checkpoint 22H — Full pseudopotential qualification and pending WSL verification""]","# Checkpoint 22H — Full pseudopotential qualification and pending WSL verification
+
+**CONDITIONAL — source/PP and QE protocol preparation is completed; actual WSL2 environment verification is pending. No physical calculation is authorized.** The user postponed the diagnostic until tomorrow and requested that independent qualification continue. The [collector](collect_wsl_diagnostics.py), [return instructions](WSL_DIAGNOSTIC_INSTRUCTIONS.md) and [JSON importer](integrate_wsl_diagnostics.py) are ready. No remote connection, credential inspection, installation, SCF, atomic test, relaxation, NEB, phonon, MD/KMC, ML fit, commit or push was performed.
+
+The actual starting HEAD is `c8c66c221e7d1bf73083330ddaf0e2f746a0745d`, with a clean worktree. CP17–22G remain unchanged. All new files are confined to CP22H; full UPFs are in its **ignored local cache**, with exact paths and full SHA256s in the [identity registry](full_PP_identity_registry.csv). No payload is staged or tracked.
+
+**New source findings:** all four CP22G candidates now have complete identities and static radial/orbital/beta/augmentation audits. Fourteen complete file instances cover five full-set policies. Two same-name Si/O files from today's official QE server fail the published SSSP checksums. The exact canonical copies were recovered from a streamed SSSP 1.3.0 archive; its complete checksum and the retained individua"
+results/ml/Checkpoint22/22H_QE_Qualification/Checkpoint22H_Review.ipynb,73f79dfe7e845a80d84887d2106dc61a9274d665d7ff993e5e57e69829c6502a,387914,"Historical scope, provenance and preparation context; no prior checkpoint main executed",notebook narrative; code cells not executed,12,4044,"[""# Checkpoint 22H — QE and pseudopotential qualification"", ""## Full files, licenses and static contents"", ""## Exact SSSP identity matters"", ""## Mn projectors and physical conventions"", ""## Resource estimates are not measured feasibility"", ""## Tomorrow's integration and remaining approval gates""]","# Checkpoint 22H — QE and pseudopotential qualification
+**CONDITIONAL.** Full PP/source investigation is complete; actual WSL2/QE/GPU verification is pending until the user returns the diagnostic. No physical calculations, atomic tests, installation, remote access, models, commit or push.
+
+This notebook documents all 22H changes: preservation, public licenses, complete ignored UPFs, legacy/XML integrity, exact-source mismatches and canonical recovery, five coherent policies, Mn projector prerequisites, resource algebra, frozen proposal, WSL collector/importer, eight reports, figures and manifests. CP17–22G remain unchanged.
+## Full files, licenses and static contents
+All payloads remain in the ignored local cache. Full SHA256/MD5 identities replace CP22G prefix-only identity gaps. PSLibrary is GPL2-or-later and GBRV GPL3; SSSP metadata licensing does not replace PP-family terms. LegacyUPF1 and XMLUPF2 are parsed completely, with atomic wavefunctions, beta projectors, augmentation and radial integrity checked. These are static checks, not ghost-state or chemical-accuracy calculations.
+## Exact SSSP identity matters
+Today's official same-name Si/O files differ from the pinnedSSSP MD5s. Two canonical files were recovered by streaming the public archive and retaining only requested members; the full archive checksum and individual identities pass. Same filename does not establish t"
+results/ml/Checkpoint22/22I_Li2MnSiO4_Prospective_Screening/Checkpoint22I_Executive_Report.md,39851ecb1aef63f8bc9a848ee3ec3d1570225d80b9c20d1ec710f1d5bb666267,3391,"Historical scope, provenance and preparation context; no prior checkpoint main executed",historical report inspected,,,"[""# Checkpoint 22I — Four source-only paths screened with parent-held-out models""]","# Checkpoint 22I — Four source-only paths screened with parent-held-out models
+
+**CONDITIONAL — all four paths can be represented and numerically screened; none is qualified as a physical activation barrier or mobility prediction.** The original fold-2 XGBoost and AIGINN models were reused without training. All 27 required physical inputs are complete, and all registered nearest-neighbor domain comparisons fall inside their training-only q95 envelopes. The endpoints remain unrelaxed MP-derived vacancy proposals, which is a material provenance difference from the source DFT-workflow endpoints.
+
+| candidate_id   | family   |   mean_prediction_eV |   seed_SD_eV |   minimum_eV |   maximum_eV |
+|:---------------|:---------|---------------------:|-------------:|-------------:|-------------:|
+| CP22I_P08      | AIGINN   |               0.5345 |       0.0164 |       0.5233 |       0.5533 |
+| CP22I_P08      | XGBoost  |               0.5195 |       0.0141 |       0.5064 |       0.5344 |
+| CP22I_P16      | AIGINN   |               0.9794 |       0.0364 |       0.9469 |       1.0188 |
+| CP22I_P16      | XGBoost  |               1.2148 |       0.0631 |       1.1588 |       1.2831 |
+| CP22I_P18      | AIGINN   |               0.9729 |       0.0367 |       0.9409 |       1.0130 |
+| CP22I_P18      | XGBoost  |               1.2092 |       0.0561 |       1.1678 |       1.2731 |
+| CP22I_P25    "
+results/ml/Checkpoint22/22I_Li2MnSiO4_Prospective_Screening/Checkpoint22I_Review.ipynb,193df75108bad964418ef700626b82cf41a580f66f9f0f6b22259d4543ed8ea2,1897364,"Historical scope, provenance and preparation context; no prior checkpoint main executed",notebook narrative; code cells not executed,14,4264,"[""# Checkpoint 22I — Li₂MnSiO₄ prospective migration-path screening"", ""## Existing two-path assessment, not calibration"", ""## Exact source-only geometry"", ""## Input and AIGINN representation applicability"", ""## Direct Task B predictions"", ""## Acquisition is not low-energy selection"", ""## Physical hierarchy and remaining evidence""]","# Checkpoint 22I — Li₂MnSiO₄ prospective migration-path screening
+**CONDITIONAL.** Reuse the three existing outer-fold-2 models, hold out the complete mp-559240 migration-target parent group, and screen four source-only unrelaxed vacancy paths. No training or physical simulation.
+
+This notebook documents all changes: preservation and model lineage; two-path OOF reconstruction; the explicitly clarified periodic-image convention; four ordered endpoint pairs; exact/reverse/symmetry overlap checks; original physical features and frozen ALIGNN encoding; training-only physical/latent envelopes; predictions and replay; seed/model disagreement; assumption-sensitive DFT priorities; provenance, runtime and scientific limits. CP17–22H remain unchanged.
+## Existing two-path assessment, not calibration
+Only two paths in one parent are available. Saved OOF predictions are read directly; candidate labels do not exist. The known high-range path is underestimated even when seed spreads are small. Bulk ALIGNN pretraining may have encountered the parent crystal; migration-target fitting excludes its entire original parent group.
+## Exact source-only geometry
+The user confirmed that parent-cell 0→4 image (1,0,0) means supercell 0→18 image (0,0,0), length 4.463 Å. Adding another supercell image gives 13.147 Å and is excluded. CP18 first/last endpoints are reversed to express vacancy 0→target, while"

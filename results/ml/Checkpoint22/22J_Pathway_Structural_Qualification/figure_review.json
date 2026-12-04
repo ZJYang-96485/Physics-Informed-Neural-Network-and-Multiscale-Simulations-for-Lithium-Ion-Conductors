@@ -1,0 +1,36 @@
+{
+  "reviewed_UTC": "2026-12-04T02:53:28.260494+00:00",
+  "figures": [
+    {
+      "path": "figures/CP22J_01_verified_vectors_and_endpoint_shells.png",
+      "sha256": "494f5854c118c747c62ca3a877331460ba7cca11e8eb69db5b356c230571d695",
+      "pixels": [
+        3390,
+        1620
+      ],
+      "visually_reviewed": true,
+      "assessment": "Legible labels and keys; full data range shown without clipping; no overlapping panels; UIUC navy/orange; captions distinguish geometry from physical evidence"
+    },
+    {
+      "path": "figures/CP22J_02_existing_initializer_contacts.png",
+      "sha256": "3a07e7f53a117d201d4f4fcd57d46fae05b3718676fe65494b2e17aa339ab0bf",
+      "pixels": [
+        3180,
+        2100
+      ],
+      "visually_reviewed": true,
+      "assessment": "Legible labels and keys; full data range shown without clipping; no overlapping panels; UIUC navy/orange; captions distinguish geometry from physical evidence"
+    },
+    {
+      "path": "figures/CP22J_03_symmetry_and_coverage_sensitivity.png",
+      "sha256": "c0d991069ab975a1bbcab40752a39d00158d5ea1ecedec3fb105fbec08e17274",
+      "pixels": [
+        3210,
+        1320
+      ],
+      "visually_reviewed": true,
+      "assessment": "Legible labels and keys; full data range shown without clipping; no overlapping panels; UIUC navy/orange; captions distinguish geometry from physical evidence"
+    }
+  ],
+  "note": "Figure 2 shared y limit expanded from initial fixed limit to include all stored contact maxima. Only presentation changed."
+}

@@ -1,0 +1,149 @@
+{
+  "finished_UTC": "2026-12-04T02:37:59.890557+00:00",
+  "seconds": 0.39792983303777874,
+  "enumerated_directed_events": 320,
+  "archived_exact_directed_events": 4,
+  "archived_geometric_orbit_events": 96,
+  "six_orbits": 6,
+  "complete_geometry_topology": {
+    "quotient_component_count": 1,
+    "max_component_dimension": 3,
+    "directed_events": 320,
+    "components": [
+      {
+        "sites": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "winding_rank": 3,
+        "cycle_vectors": [
+          [
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            0,
+            -1
+          ],
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -1,
+            1,
+            0
+          ],
+          [
+            -1,
+            1,
+            1
+          ],
+          [
+            0,
+            -1,
+            -1
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  "four_primary_candidates_pairwise_distinct": true,
+  "CP22F_six_orbits_reproduced": true,
+  "CP22I_network_priorities_reproduced": true,
+  "kinetic_equivalence_accepted": false,
+  "physical_calculations": 0
+}

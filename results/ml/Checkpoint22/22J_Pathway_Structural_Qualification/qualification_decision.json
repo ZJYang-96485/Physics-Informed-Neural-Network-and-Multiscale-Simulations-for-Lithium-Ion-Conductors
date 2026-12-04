@@ -1,0 +1,29 @@
+{
+  "status": "Qualified with limitations",
+  "qualification_scope": "Structural identity and further input preparation only",
+  "candidate_count": 4,
+  "status_counts": {
+    "Structurally qualified": 0,
+    "Qualified with limitations": 4,
+    "Not qualified": 0,
+    "Insufficient information": 0
+  },
+  "accepted_CP22I_labels_and_vectors_preserved": true,
+  "new_identity_corrections_needed": false,
+  "periodic_distances_agree_with_previous_endpoints": true,
+  "four_paths_geometrically_distinct": true,
+  "endpoint_equilibrium_claimed": false,
+  "existing_intermediates": "Four seven-image linear initializers plus four seven-image IDPP-only initializers; not physical NEB results",
+  "physical_transition_states_available": 0,
+  "directional_barriers_available": 0,
+  "CP22I_primary_priority_pair": [
+    "CP22I_P16",
+    "CP22I_P18"
+  ],
+  "CP22I_geometric_network_closure_priority": "CP22I_P25",
+  "registered_priority_tiers_changed": false,
+  "new_priority_caveat": "The 0.01 \u00c5 ideal-source-cell orbit convention is reproduced, but orbit sizes and winding closure are tolerance-dependent; no physical rate equivalence is validated.",
+  "physical_calculation_authorized": false,
+  "model_training_or_inference": 0,
+  "next": "Review structural findings; independently qualify parent/electronic conditions and stable defect basins before any separate directional-NEB proposal"
+}

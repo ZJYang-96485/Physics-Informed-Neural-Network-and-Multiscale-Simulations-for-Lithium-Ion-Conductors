@@ -1,0 +1,237 @@
+{
+  "checkpoint": "22J",
+  "started_UTC": "2026-12-04T02:32:46.151559+00:00",
+  "finished_UTC": "2026-12-04T02:54:21.112215+00:00",
+  "user_timezone": "America/Chicago",
+  "started_local": "2026-12-03T20:32:46.151559-06:00",
+  "finished_local": "2026-12-03T20:54:21.112215-06:00",
+  "actual_elapsed_wall_seconds": 1294.960656,
+  "actual_elapsed_wall_minutes": 21.5826776,
+  "time_definition": "Elapsed wall time from the fresh CP22J preservation baseline through the latest finalization; includes analysis, writing, figure review and tests, not CPU time or person-hours.",
+  "latest_geometry_audit_seconds": 1.449615707853809,
+  "latest_geometry_peak_RSS_bytes": 184827904,
+  "candidates": 4,
+  "endpoint_structure_copies": 8,
+  "existing_trajectory_images_inspected": 56,
+  "complete_pair_matrices_cross_validated": 64,
+  "unique_input_count_note": "Eight exact screened endpoints plus 56 stored trajectory frames, including repeated endpoint geometry; not 64 independent material samples.",
+  "maximum_periodic_distance_difference_A": 4.440892098500626e-15,
+  "sources_registered": 62,
+  "historical_context_files_inspected": 28,
+  "model_fits": 0,
+  "model_inference": 0,
+  "physical_calculations": 0,
+  "new_intermediate_generation": 0,
+  "optimizer_calls": 0,
+  "additional_dataset_downloads": 0,
+  "software_installations": 0,
+  "WSL_configuration_or_remote_access": false,
+  "Git_commits": 0,
+  "Git_pushes": 0,
+  "prior_checkpoint_main_execution": false,
+  "notebook": {
+    "started_UTC": "2026-12-04T02:53:13.863266+00:00",
+    "finished_UTC": "2026-12-04T02:53:14.841633+00:00",
+    "executed": true,
+    "code_cells": 7,
+    "errors": 0,
+    "transport": "IPC",
+    "model_fits": 0,
+    "physical_calculations": 0
+  },
+  "tests": {
+    "verified_UTC": "2026-12-04T02:54:05.897510+00:00",
+    "test_count": 33,
+    "passed": 33,
+    "failed": 0,
+    "existing_tests": 6,
+    "model_fits": 0,
+    "model_inference": 0,
+    "physical_calculations": 0,
+    "tests": [
+      {
+        "test": "four accepted identities traced",
+        "passed": true,
+        "detail": "Original source IDs, proposal/orbit labels and accepted coordinates retained"
+      },
+      {
+        "test": "original 0\u219218 discrepancy explicitly resolved",
+        "passed": true,
+        "detail": "Prior user-approved basis correction preserved; no silently changed image"
+      },
+      {
+        "test": "parent/supercell and Li/vacancy vectors close",
+        "passed": true,
+        "detail": "Fractional/image lifts reconstruct Cartesian vectors with opposite Li and vacancy sense"
+      },
+      {
+        "test": "copied endpoint structures preserve exact input contract",
+        "passed": true,
+        "detail": "Same ordered 127 atoms, 31 Li, common cell and one mover; no coordinate wrap/relaxation"
+      },
+      {
+        "test": "all atom identities bijective",
+        "passed": true,
+        "detail": "Four paths \u00d7 two endpoints \u00d7 127 immutable atom identities"
+      },
+      {
+        "test": "triclinic distances match independent exhaustive enumeration",
+        "passed": true,
+        "detail": "Unwrapped gauges and skew cell tested against 4913 images per displacement"
+      },
+      {
+        "test": "fractional-rounding counterexample detected",
+        "passed": true,
+        "detail": "Test demonstrates a real nearest-image difference; no claim that source-cell results were wrong"
+      },
+      {
+        "test": "boundary ties and integer gauge handled",
+        "passed": true,
+        "detail": "Half-cell ties retained without invalidating distances"
+      },
+      {
+        "test": "64 full structural image distance matrices validated",
+        "passed": true,
+        "detail": "Eight screened endpoints plus 56 existing initializer images; independent pymatgen distance check"
+      },
+      {
+        "test": "no endpoint coincidences or hidden relaxation",
+        "passed": true,
+        "detail": "Collision check does not become equilibrium or stable-basin acceptance"
+      },
+      {
+        "test": "coordination independently checked by periodic spheres",
+        "passed": true,
+        "detail": "All eight endpoints, all three explicit cutoffs; no nearest-image duplicate-neighbor assumption"
+      },
+      {
+        "test": "radial/angle geometry finite and descriptive",
+        "passed": true,
+        "detail": "Geometric four-nearest-O metrics; no inferred oxidation state"
+      },
+      {
+        "test": "CP22I endpoint descriptors numerically retained",
+        "passed": true,
+        "detail": "No corrected historical descriptor file required"
+      },
+      {
+        "test": "raw sources keep original complete hashes",
+        "passed": true,
+        "detail": "Existing endpoint request, linear and IDPP files only; no source overwritten"
+      },
+      {
+        "test": "only existing intermediate geometry inspected",
+        "passed": true,
+        "detail": "Four linear/IDPP source pairs, each seven stored images; no electronic evaluation"
+      },
+      {
+        "test": "trajectory image order and closure verified",
+        "passed": true,
+        "detail": "Source order reversed to retain CP22I vacancy direction; unwrapped moving-ion winding closes"
+      },
+      {
+        "test": "IDPP contact gain distinguished from framework distortion",
+        "passed": true,
+        "detail": "Observed geometric changes only, not surrogate-force or DFT convergence acceptance"
+      },
+      {
+        "test": "four path representatives distinct at every tolerance",
+        "passed": true,
+        "detail": "Same/symmetry/reverse distinctions checked without relying on hop length"
+      },
+      {
+        "test": "six registered source-cell orbits reproduced",
+        "passed": true,
+        "detail": "Full 128-species geometry, explicit periodic image lifts, 0.01 \u00c5 convention"
+      },
+      {
+        "test": "full-species permutations and integer lifts independently close",
+        "passed": true,
+        "detail": "Every stored operation checked directly from coordinate algebra"
+      },
+      {
+        "test": "symmetry tolerance sensitivity retained",
+        "passed": true,
+        "detail": "Ideal endpoint site symmetry at 0.01 \u00c5 is not a relaxed-state or rate-equivalence claim"
+      },
+      {
+        "test": "integer winding rank handles dependent cycles",
+        "passed": true,
+        "detail": "Exact cross-product/dot-product rank; no floating-rank threshold"
+      },
+      {
+        "test": "disconnected winding components kept separate",
+        "passed": true,
+        "detail": "Graph geometry diagnostic only; no KMC or assigned rates"
+      },
+      {
+        "test": "both CP22I network assumptions reproduced",
+        "passed": true,
+        "detail": "Exact reference coverage and ideal orbit expansion remain distinct hypotheses"
+      },
+      {
+        "test": "priority interpretation includes tolerance limitation",
+        "passed": true,
+        "detail": "Third-direction inference is conditional on the retained approximate-symmetry convention"
+      },
+      {
+        "test": "all statuses explicit and no physical readiness promoted",
+        "passed": true,
+        "detail": "No missing energetics replaced by source initializers or a geometric midpoint"
+      },
+      {
+        "test": "registered priority pair and third-direction link retained",
+        "passed": true,
+        "detail": "No structural evidence breaks the paired long-path tier; no ML or energy reranking"
+      },
+      {
+        "test": "six existing geometric regression tests pass",
+        "passed": true,
+        "detail": "Prior relevant periodic/identifier tests only; no old checkpoint main or simulation"
+      },
+      {
+        "test": "no model/energy/force execution hooks introduced",
+        "passed": true,
+        "detail": "Static geometry, source parsing and review code only"
+      },
+      {
+        "test": "review notebook executed successfully",
+        "passed": true,
+        "detail": "7 table/figure review cells; no source audit or physical calculation inside notebook"
+      },
+      {
+        "test": "reproducible figures include vectors and captions",
+        "passed": true,
+        "detail": "UIUC colors; geometric contact and symmetry figures do not imply energies or rates"
+      },
+      {
+        "test": "review report links resolve",
+        "passed": true,
+        "detail": "No duplicate historical report or placeholder evidence"
+      },
+      {
+        "test": "all previous checkpoints and HEAD unchanged",
+        "passed": true,
+        "detail": "43485 complete file hashes preserved"
+      }
+    ]
+  },
+  "status_counts": {
+    "Structurally qualified": 0,
+    "Qualified with limitations": 4,
+    "Not qualified": 0,
+    "Insufficient information": 0
+  },
+  "protected_prior_files": 43485,
+  "prior_file_changes": 0,
+  "HEAD_unchanged": true,
+  "physical_calculation_authorized": false,
+  "pending": [
+    "Accepted defect endpoint minima and energies/forces",
+    "Consistent electronic/magnetic/polaron branch",
+    "Accepted transition states and converged paths",
+    "Justified relaxed-structure symmetry/image maps",
+    "Separate CP22H environment/protocol qualification and user authorization"
+  ],
+  "completion": "Review-ready structural qualification; stop for review; no physical calculations authorized"
+}
