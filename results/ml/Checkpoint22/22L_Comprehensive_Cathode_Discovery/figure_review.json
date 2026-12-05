@@ -1,0 +1,92 @@
+{
+  "reviewed_UTC": "2026-12-04T17:25:10.401654+00:00",
+  "method": "Rendered PNG contact sheets inspected; legends moved outside data, evidence-count annotation separated, final panels reviewed.",
+  "figures": [
+    {
+      "file": "figures/CP22L_01_material_universe.png",
+      "sha256": "6a2695c06797e14bddcf4414b891a6b38b73d88e8b9fdcb797609b227b00de0f",
+      "dimensions_pixels": [
+        2667,
+        1251
+      ],
+      "visually_reviewed": true
+    },
+    {
+      "file": "figures/CP22L_02_computational_coverage.png",
+      "sha256": "8d9f7bd51a4c000a6aaf2f930ba177bfbe14937f5a0498750ab95f65be7c3aac",
+      "dimensions_pixels": [
+        2739,
+        2019
+      ],
+      "visually_reviewed": true
+    },
+    {
+      "file": "figures/CP22L_03_missing_inputs.png",
+      "sha256": "d85de8656c13875d7e722324a46c5e0b75d13e92e699cec2374f0e68531b9229",
+      "dimensions_pixels": [
+        2427,
+        1971
+      ],
+      "visually_reviewed": true
+    },
+    {
+      "file": "figures/CP22L_04_priority_sensitivity.png",
+      "sha256": "cbb9abce9d6aed9c7bdac9a8aa4252b7722933d087f55978a8ae588df1e06dd9",
+      "dimensions_pixels": [
+        2067,
+        1947
+      ],
+      "visually_reviewed": true
+    },
+    {
+      "file": "figures/CP22L_05_frozen_BC_predictions.png",
+      "sha256": "5c4592a6d4c21fb04ac45ec44ef96fbb1e9331a3a87bb01325b4c074222e64a3",
+      "dimensions_pixels": [
+        3291,
+        1659
+      ],
+      "visually_reviewed": true
+    },
+    {
+      "file": "figures/CP22L_06_legacy_A_diagnostics.png",
+      "sha256": "ed8f770e8525bc00a0e711184d4c069c86f69e4f43b9ced86ca12ee55a9b306c",
+      "dimensions_pixels": [
+        2307,
+        1658
+      ],
+      "visually_reviewed": true
+    },
+    {
+      "file": "figures/CP22L_07_applicability.png",
+      "sha256": "4b09c2789c5044f7059507fb7129ed08597969b4c6cf0013484e2700c9606979",
+      "dimensions_pixels": [
+        2667,
+        1204
+      ],
+      "visually_reviewed": true
+    },
+    {
+      "file": "figures/CP22L_08_replay_and_literature.png",
+      "sha256": "f811d33b5ba3f0c819e81bc0effaeb806f21803ee9e9ca42564064090e1951ad",
+      "dimensions_pixels": [
+        2835,
+        1206
+      ],
+      "visually_reviewed": true
+    },
+    {
+      "file": "figures/CP22L_09_framework_and_literature_coverage.png",
+      "sha256": "2d32827ac97b21943ca3003611d6d6461ec23ffbdf5ff5bcdac0826933cc9583",
+      "dimensions_pixels": [
+        2907,
+        1946
+      ],
+      "visually_reviewed": true
+    }
+  ],
+  "UIUC_colors": [
+    "#13294B",
+    "#E84A27"
+  ],
+  "source_hashes": "figure_source_manifest.csv"
+}

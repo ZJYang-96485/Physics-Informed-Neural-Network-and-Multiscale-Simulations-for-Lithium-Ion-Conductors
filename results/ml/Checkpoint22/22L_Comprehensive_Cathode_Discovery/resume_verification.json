@@ -1,0 +1,82 @@
+{
+  "started_UTC": "2026-12-04T17:27:00.182919+00:00",
+  "finished_UTC": "2026-12-04T17:27:00.565238+00:00",
+  "actual_seconds": 0.382116291904822,
+  "verify_only": true,
+  "all_verified": true,
+  "stages": [
+    {
+      "stage": "01_raw_dataset_reconstruction",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "02_broad_candidate_discovery",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "04_frozen_model_audit",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "05a_prepare_target_free_inputs",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "05b_frozen_endpoint_encoding",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "05c_frozen_candidate_predictions",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_primary_literature_enrichment",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "06_quantity_safe_prediction_comparison",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "06b_typed_data_harmonization",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "08a_transparent_portfolio_prioritization",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "07_validation_microstructure_assessment",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "08b_review_figures",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "08c_integrated_reports",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "09_executed_review",
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "network_requests": 0,
+  "new_fits": 0,
+  "new_physical_calculations": 0
+}

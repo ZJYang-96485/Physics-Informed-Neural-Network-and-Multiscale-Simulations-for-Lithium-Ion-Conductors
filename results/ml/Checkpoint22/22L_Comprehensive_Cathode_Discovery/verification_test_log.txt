@@ -1,0 +1,49 @@
+test_01_populations_remain_source_typed (__main__.Integrity.test_01_populations_remain_source_typed) ... ok
+test_02_raw_profiles_and_energy_conventions (__main__.Integrity.test_02_raw_profiles_and_energy_conventions) ... ok
+test_03_profile_labels_equal_frozen_manifest (__main__.Integrity.test_03_profile_labels_equal_frozen_manifest) ... ok
+test_04_BVSE_counting_units_are_not_pooled (__main__.Integrity.test_04_BVSE_counting_units_are_not_pooled) ... ok
+test_05_discovery_is_broad_and_not_cathode_certification (__main__.Integrity.test_05_discovery_is_broad_and_not_cathode_certification) ... ok
+test_06_composition_normalization_does_not_certify_phase (__main__.Integrity.test_06_composition_normalization_does_not_certify_phase) ... ok
+test_07_portfolio_and_sensitivity (__main__.Integrity.test_07_portfolio_and_sensitivity) ... ok
+test_08_NAMP_quarantine_is_raw_and_unmodified (__main__.Integrity.test_08_NAMP_quarantine_is_raw_and_unmodified) ... ok
+test_09_independent_periodic_search_for_NAMP_pairs (__main__.Integrity.test_09_independent_periodic_search_for_NAMP_pairs) ... ok
+test_10_source_requests_preserve_atoms_and_exclude_targets (__main__.Integrity.test_10_source_requests_preserve_atoms_and_exclude_targets) ... ok
+test_11_prospective_edges_preserve_22I_and_22J (__main__.Integrity.test_11_prospective_edges_preserve_22I_and_22J) ... ok
+test_12_encoder_execution_and_convention (__main__.Integrity.test_12_encoder_execution_and_convention) ... ok
+test_13_DOI_registry_and_metadata (__main__.Integrity.test_13_DOI_registry_and_metadata) ... ok
+test_14_numeric_literature_is_typed_and_not_training (__main__.Integrity.test_14_numeric_literature_is_typed_and_not_training) ... ok
+test_15_conditions_are_not_invented (__main__.Integrity.test_15_conditions_are_not_invented) ... ok
+test_16_access_failure_does_not_admit_atomic_files (__main__.Integrity.test_16_access_failure_does_not_admit_atomic_files) ... ok
+test_17_model_bundles_and_native_weights (__main__.Integrity.test_17_model_bundles_and_native_weights) ... ok
+test_18_GP_is_archived_only (__main__.Integrity.test_18_GP_is_archived_only) ... ok
+test_19_actual_inference_counts_and_scope (__main__.Integrity.test_19_actual_inference_counts_and_scope) ... ok
+test_20_prediction_lineage (__main__.Integrity.test_20_prediction_lineage) ... ok
+test_21_finite_features_and_output_contract (__main__.Integrity.test_21_finite_features_and_output_contract) ... ok
+test_22_readout_framework_holdout_and_seen_baseline (__main__.Integrity.test_22_readout_framework_holdout_and_seen_baseline) ... ok
+test_23_encoder_overlap_and_Na_limits (__main__.Integrity.test_23_encoder_overlap_and_Na_limits) ... ok
+test_24_replay_matches_frozen_predictions (__main__.Integrity.test_24_replay_matches_frozen_predictions) ... ok
+test_25_domain_and_uncertainty_not_calibration (__main__.Integrity.test_25_domain_and_uncertainty_not_calibration) ... ok
+test_26_source_comparison_uses_only_exact_quantity (__main__.Integrity.test_26_source_comparison_uses_only_exact_quantity) ... ok
+test_27_external_context_has_no_fabricated_errors (__main__.Integrity.test_27_external_context_has_no_fabricated_errors) ... ok
+test_28_harmonized_data_stays_quantity_typed (__main__.Integrity.test_28_harmonized_data_stays_quantity_typed) ... ok
+test_29_RVE_and_CBD_findings_preserved (__main__.Integrity.test_29_RVE_and_CBD_findings_preserved) ... ok
+test_30_imaging_is_catalogue_only (__main__.Integrity.test_30_imaging_is_catalogue_only) ... ok
+test_31_figures_have_review_and_traceable_sources (__main__.Integrity.test_31_figures_have_review_and_traceable_sources) ... ok
+test_32_notebook_was_executed_without_errors (__main__.Integrity.test_32_notebook_was_executed_without_errors) ... ok
+test_33_reports_are_linked_and_readable (__main__.Integrity.test_33_reports_are_linked_and_readable) ... ok
+test_34_all_stage_inputs_outputs_verify (__main__.Integrity.test_34_all_stage_inputs_outputs_verify) ... ok
+test_35_no_new_fit_or_optimizer_call_in_code (__main__.Integrity.test_35_no_new_fit_or_optimizer_call_in_code) ... ok
+test_36_source_and_artifact_hash_manifests (__main__.Integrity.test_36_source_and_artifact_hash_manifests) ... ok
+test_37_historical_preservation_and_git_boundary (__main__.Integrity.test_37_historical_preservation_and_git_boundary) ... ok
+test_38_ignore_rules_keep_reviewable_supplementary_files (__main__.Integrity.test_38_ignore_rules_keep_reviewable_supplementary_files) ... ok
+test_invalid_geometry_and_search_bounds_rejected (test_checkpoint18_batch_periodic.BatchPeriodic.test_invalid_geometry_and_search_bounds_rejected) ... ok
+test_orthogonal_and_zero_displacement (test_checkpoint18_batch_periodic.BatchPeriodic.test_orthogonal_and_zero_displacement) ... ok
+test_skew_cell_batch_matches_scalar_certificate_and_reduced_lattice (test_checkpoint18_batch_periodic.BatchPeriodic.test_skew_cell_batch_matches_scalar_certificate_and_reduced_lattice) ... ok
+test_ambiguous_suffix_and_non_MP_identifiers_rejected (test_checkpoint18_identifiers.MPIdentifiers.test_ambiguous_suffix_and_non_MP_identifiers_rejected) ... ok
+test_every_source_parent_round_trips_through_official_alpha_encoding (test_checkpoint18_identifiers.MPIdentifiers.test_every_source_parent_round_trips_through_official_alpha_encoding) ... ok
+test_known_cache_representation_is_exact (test_checkpoint18_identifiers.MPIdentifiers.test_known_cache_representation_is_exact) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 8.879s
+
+OK

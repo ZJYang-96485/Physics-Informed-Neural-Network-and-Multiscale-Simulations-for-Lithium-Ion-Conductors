@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "started_UTC": "2026-12-04T17:27:08.296546+00:00",
+  "finished_UTC": "2026-12-04T17:27:17.254525+00:00",
+  "actual_seconds": 8.957942957989872,
+  "tests": 44,
+  "checkpoint_tests": 38,
+  "inherited_focused_tests": 6,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "model_fits": 0,
+  "physical_calculations": 0,
+  "attempt_history": [
+    {
+      "started_UTC": "2026-12-04T17:25:38.144775+00:00",
+      "finished_UTC": "2026-12-04T17:25:46.972703+00:00",
+      "actual_seconds": 8.82789033302106,
+      "status": "failed",
+      "tests": 44,
+      "failures": 2,
+      "errors": 0
+    },
+    {
+      "started_UTC": "2026-12-04T17:26:23.280034+00:00",
+      "finished_UTC": "2026-12-04T17:26:32.232281+00:00",
+      "actual_seconds": 8.952206791844219,
+      "status": "passed",
+      "tests": 44,
+      "failures": 0,
+      "errors": 0
+    }
+  ],
+  "initial_test_corrections": "Allow explicitly one-sided published bounds to retain unknown upper values; verify enhanced-sampling semantics across method, quantity and conditions rather than one wording. Research data unchanged."
+}

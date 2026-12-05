@@ -1,0 +1,42 @@
+{
+  "stage_failed_attempts": [
+    {
+      "stage": "02_broad_candidate_discovery",
+      "started_UTC": "2026-12-04T16:33:36.614168+00:00",
+      "finished_UTC": "2026-12-04T16:33:37.034415+00:00",
+      "actual_seconds": 0.42022420815192163,
+      "status": "incomplete",
+      "error": "TypeError: sequence item 0: expected str instance, float found"
+    },
+    {
+      "stage": "02_broad_candidate_discovery",
+      "started_UTC": "2026-12-04T16:33:55.304942+00:00",
+      "finished_UTC": "2026-12-04T16:33:56.634961+00:00",
+      "actual_seconds": 1.330018833046779,
+      "status": "incomplete",
+      "error": "AttributeError: 'DataFrame' object has no attribute 'formula_pretty'"
+    },
+    {
+      "stage": "02_broad_candidate_discovery",
+      "started_UTC": "2026-12-04T16:35:21.445421+00:00",
+      "finished_UTC": "2026-12-04T16:35:23.011387+00:00",
+      "actual_seconds": 1.5659699579700828,
+      "status": "incomplete",
+      "error": "ArrowInvalid: Invalid regular expression: no argument for repetition operator: ?"
+    }
+  ],
+  "recovery": "Explicit missing-value handling, actual MP column names and compiled Python regex replace invalid assumptions; successful outputs are separately hashed.",
+  "Crossref_initial_batch": {
+    "verified": 14,
+    "HTTP429": 52,
+    "recovery": "Cached sequential requests with pacing and Retry-After; final 66/66 verified."
+  },
+  "publisher_access": {
+    "attempts": 5,
+    "HTTP403": 5,
+    "bypassed": false,
+    "original_new_atomic_files_recovered": 0
+  },
+  "artifact_layout": "B outer fold zero uses B_outer0/models_seed*. All sixty frozen outer bundles verified, no model substituted.",
+  "inference_failed_calls": 0
+}

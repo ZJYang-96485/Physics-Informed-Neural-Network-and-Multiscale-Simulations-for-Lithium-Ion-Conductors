@@ -1,0 +1,18 @@
+field_or_quantity,units,definition,qualification_limit
+material_unit_id,identifier,source::coordinate-block/literal crystal ID,Source-qualified observation unit; not global experimentally unique material
+candidate_id,identifier,curated nominal material system,Composition/phase scope in expanded_candidate_discovery.csv; does not assert exact crystal identity
+coordinate_framework_group,identifier,source-specific geometric blocking group,Do not count supercells/repeated paths as new independent materials
+source_record_id,identifier,original source path ID,Preserve source/edge image and reverse-path aliases; never predictive input
+doi,identifier,registered DOI,Metadata verified through public Crossref; scientific claims require primary text
+reported_Em_eV,eV,original literature-reported migration scalar,"Directionality unverified; not profile range, D, or conductivity"
+DFT_sampled_profile_range_eV,eV,max(stored DFT image energies)-min(stored DFT image energies),Internal minima and uneven sampling do not supply directional rates or converged saddle
+optimized_BVSE_range_eV,eV,separate optimized lower-fidelity individual-path range,Never replace a DFT label or the original exact paired preconditioner
+original_BVSE_preconditioner_range_eV,eV,independent original path preconditioner paired to DFT,Requires exact parent/defect/edge match; not extra DFT samples
+E_1D_eV/E_2D_eV/E_3D_eV,eV,crystal-level BVEL connectivity threshold,Not an individual hop or ionic conductivity
+MD diffusion,original source units,finite-temperature MSD/other published estimator,"Potential, T, defects, sampling and time scale explicit; enhanced sampling and extrapolations separate"
+experimental diffusion,original source units,tracer/jump-model/chemical/apparent diffusivity,"Measurement convention, T/SOC/specimen/contacts retained; do not equate conventions"
+ionic conductivity,S/cm,published ion-specific electrical transport,No Nernst-Einstein conversion without carriers/correlation/thermodynamics
+capacity/retention/rate,mAh/g; %; C,cell- and protocol-dependent electrochemical performance,Not intrinsic solid transport; loading/recipe/T/voltage/cycling needed
+microstructure,nm; degree C; source units,morphology/crystallite size/processing,Crystallite size is not particle diameter; 2D morphology is not a representative 3D RVE
+missing value,empty/null,not recovered or unsupported,"Never replaced by zero, guessed units, or nominal conditions"
+new_training_eligible,boolean,false for all new literature observations,Source/path/protocol and validation qualification must precede any future training

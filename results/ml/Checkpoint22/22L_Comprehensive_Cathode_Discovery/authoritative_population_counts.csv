@@ -1,0 +1,10 @@
+population,observation_unit,rows,Li,Na,coordinate_blocking_groups,unique_source_material_ids,frozen_cathode_paths,stored_peak_images,verified_saddles,sum_across_populations_valid
+Devi2025_literature,source-qualified DFT path record,284,175.0,109.0,161.0,0.0,61.0,0.0,0,False
+FPDeErr_quarantined,source-qualified DFT path record,154,109.0,45.0,106.0,109.0,0.0,154.0,0,False
+LiTraj_DFT,source-qualified DFT path record,1681,1681.0,0.0,826.0,867.0,0.0,1681.0,0,False
+BVSE optimized paths,low-fidelity individual path range,122421,,,,11290.0,,,0,False
+BVSE original paired preconditioners,low-fidelity original path input paired to DFT,1681,1681.0,0.0,,867.0,,,0,False
+BVEL crystals,"crystal-level network thresholds, not hop barriers",12807,12807.0,0.0,,12807.0,,,0,False
+MP insertion electrode documents,"computed electrochemical document, not transport label",3190,2774.0,416.0,,,,,0,False
+Experimental conductivity controls,published conductor record; no verified cathode transport linkage,906,,,,,,,0,False
+BVSE known-parent source inputs,checked source input frame; not a complete optimized path or DFT label,14525,14525.0,0.0,826.0,867.0,,,0,False

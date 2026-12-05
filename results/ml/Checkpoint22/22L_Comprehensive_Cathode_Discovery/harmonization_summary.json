@@ -1,0 +1,22 @@
+{
+  "separate_quantities_preserved": true,
+  "unified_conductivity_training_column_created": false,
+  "new_labels_admitted": 0,
+  "original_data_modified": false,
+  "physical_unit_conversions_used_for_label_creation": false,
+  "harmonized_files": [
+    "BVEL_network_thresholds.csv.gz",
+    "BVSE_optimized_ranges.csv.gz",
+    "BVSE_original_preconditioners.csv.gz",
+    "DFT_PBE_profile_ranges.csv.gz",
+    "DFT_reported_Em.csv.gz",
+    "MD_diffusion_evidence.csv",
+    "electrochemical_performance.csv",
+    "experimental_activation_energies.csv",
+    "experimental_diffusion_evidence.csv",
+    "experimental_ionic_conductivity.csv",
+    "external_DFT_quarantined_ranges.csv.gz",
+    "microstructure_and_processing.csv",
+    "published_computational_context_not_training.csv"
+  ]
+}

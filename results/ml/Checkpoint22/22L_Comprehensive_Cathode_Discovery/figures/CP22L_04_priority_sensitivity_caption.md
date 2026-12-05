@@ -1,0 +1,1 @@
+Explicit scenario changes test the research allocation. Scientific diversity is the fixed controlled-comparison plan; other scenarios use documented lexicographic evidence priorities. LMSO remains included. No prediction magnitude or barrier value enters the ranking. These are not predicted performance or synthesis-readiness ranks. Source: prioritization_sensitivity.csv.

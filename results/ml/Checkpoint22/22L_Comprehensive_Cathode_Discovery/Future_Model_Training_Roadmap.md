@@ -1,0 +1,12 @@
+# Proposed next scientific work
+
+This is a review plan, not authorization for new fitting, acquisition or physical jobs.
+
+1. Adjudicate NAMP and recover LCO/LFSF atomic correspondence from original source/run files. Preserve every historical label/result and publish any future corrected population as a separately versioned change set. Resolve the 619/621 and 867/876 snapshot discrepancies without inventing missing records.
+2. Establish one path-specific target and phase/defect/electronic protocol. Recover independent endpoints, periodic edges and original images for useful references such as LFP/LMP and Li2FePO4F. Use Li/Na olivine and pyrophosphate contrasts to test mechanisms, with synthesis and phase differences explicit. Obtain actual Na paths for NVP/NTMO/NFPP.
+3. Reserve independent framework/material/family/paper evidence before future tuning. Add genuinely new source/framework coverage rather than many hops in one family. Preserve a complete frozen GP posterior during a later approved model export. Keep preprocessing, uncertainty and any low-fidelity pretraining within training partitions.
+4. Use the present model disagreements to choose evidence-recovery priorities, not claim an optimized material. Compare frozen structural and paired-BVSE neural predictions only on their compatible range target. Improve missing physical representation—carrier/defect populations, polaron/electronic state, directional connectivity and source preparation—before increasing architecture complexity.
+5. Anchor engineering in a specimen-linked study. NMC811 offers the strongest existing image catalogue and crack/orientation literature; LFP/LCO offer clearer particle-transport references. NTMO/NVP provide complementary Na morphology questions. Recover matching SOC/temperature, orientation, interfaces and transport measurement before coupling scales.
+6. Preserve the RVE NO-GO. New segmentation, boundary conditions and specimen/volume evidence must satisfy size, spatial, CBD and whole-coating gates before effective coefficients are reported. Qualify rate networks, particle free energy/mobility, electronic/pore phases and reactions separately.
+
+No current candidate is a validated fast-charging or synthesis-ready optimum. The immediate priority is matched structural/transport/specimen evidence and a source-quality decision, followed by a separately approved modeling plan. Stop for review before retraining or physical calculations.

@@ -1,0 +1,16 @@
+{
+  "method": "Coordinate-host equivalence within the original literature source only",
+  "parameters": {
+    "ltol": 0.05,
+    "stol": 0.05,
+    "angle_tol": 2,
+    "primitive_cell": true,
+    "scale": false,
+    "attempt_supercell": true
+  },
+  "mobile_species_removed": true,
+  "Li_Na_never_merged": true,
+  "source_paths": 284,
+  "diagnostic_groups": 161,
+  "caveat": "Groups can combine mobile occupancy states sharing a host. They are neither experimentally certified polymorph counts nor new validation assignments. Cross-source equivalence is not inferred."
+}

@@ -1,0 +1,13 @@
+# Primary literature and extracted evidence
+
+66 DOI records were independently checked against public Crossref registration metadata; 65 are primary research and one is a labeled secondary provenance reference. Registration verifies bibliographic identity, not full-text access or physical comparability. 32 primary sources extend CP22K. No full article is copied into the deliverables.
+
+The [evidence database](literature_evidence_database.csv), [typed observations](literature_extracted_observations.csv), [computational protocols](literature_computational_protocols.csv), [published barrier context](literature_published_computational_context.csv) and [category gaps](literature_extraction_gaps.csv) preserve title, full author metadata, journal/year, DOI/URL, composition/phase, method, units, conditions, uncertainty and figure/table locator.
+
+New quantitative evidence includes LiMnPO4 muon jump-model diffusivity at 300K; separate-carrier LNMO conductivity/diffusivity and activation energies; enhanced-sampling LFP/LMP MD; tunnel-oxide MD extrapolations, crystallite sizes and cycling evidence; and silicate preparation/phase conditions. These are typed observations, not newly admitted training labels. Coherent crystallite size is not particle diameter; preparation temperature is not measurement temperature.
+
+Published protocols reveal missing physics. LNMO uses spin-polarized PBEsol+U with Mn 3d 3.9 eV / Ni 3d 6 eV, specified PAWs and a 448-atom defect supercell; it is not the same protocol as nonspin-PBE LiTraj ranges. Enhanced-sampling olivine MD uses a 1120-atom shell model with momentum redistribution and cannot be treated as unbiased experimental diffusion. Tunnel-oxide MD explicitly changes Na-site occupancy and compensation, and its electrochemical trends include morphology/phase effects. Better rate performance need not mean higher intrinsic lattice diffusivity.
+
+Some RSC/Elsevier direct opens/GETs return403, and old author-PDF links redirect. Available primary indexed text, abstracts and one accessible author manuscript supply the stated evidence scope. The [access audit](primary_fulltext_access_audit.csv) records unsuccessful original-page/SI recovery for NVP, NAMP and other targets. No original new atomic path file is admitted. Inaccessible cutoff/U/temperature/trajectory fields remain missing; older DFT values quoted in a new paper are not relabeled as new independent calculations.
+
+The DOI batch initially encountered429 responses. A paced cached retry verified all 66 records. Public bibliographic metadata are retained in `literature/metadata/`; these are not article or dataset payloads. Search/export and measured execution times are distinguished in the execution record.

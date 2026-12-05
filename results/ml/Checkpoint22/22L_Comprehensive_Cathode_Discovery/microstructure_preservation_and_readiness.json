@@ -1,0 +1,29 @@
+{
+  "past_pore_cases": 69,
+  "past_accepted_cases": 66,
+  "inherited_CBD_relative_change_min": -0.2092027085516441,
+  "inherited_CBD_relative_change_max": -0.1692043785159009,
+  "RVE_decision": "NO-GO \u2014 Representative-volume qualification not achieved",
+  "RVE_failed_gates": [
+    "B_size_each_block_direction",
+    "C_spatial_each_direction",
+    "E_CBD_robustness",
+    "F_whole_coating_physical_coverage"
+  ],
+  "source_NMC532_not_NMC811": true,
+  "new_solver_jobs": 0,
+  "new_FVM_MD_PFM_jobs": 0,
+  "new_volume_downloads": 0,
+  "exact_new_atomic_particle_electrode_tuples": 0,
+  "numerical_orientation_status": "quantitative_indexing_blocked_on_current_verified_inputs",
+  "strongest_engineering_anchor": "NMC811:31 catalogue scans plus primary single/polycrystal crack/transport studies; still no exact local atomic path",
+  "strong_particle_references": [
+    "LFP",
+    "LCO"
+  ],
+  "strong_Na_morphology_contrast": [
+    "NTMO",
+    "NVP"
+  ],
+  "no_barrier_to_effective_sigma_conversion": true
+}

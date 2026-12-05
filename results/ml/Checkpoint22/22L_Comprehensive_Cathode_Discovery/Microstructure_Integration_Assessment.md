@@ -1,0 +1,29 @@
+# Microstructure integration and engineering implications
+
+NMC811 is the strongest added engineering anchor: 31 existing catalogue scans plus primary particle/cracking/transport studies. LFP remains the strongest phase-separating/anisotropic particle reference and LCO the strongest orientation/tracer reference. NTMO adds tunnel-axis morphology and site occupancy; NVP adds porous-carbon and process comparisons. Catalogue rows are not downloaded/segmented volumes, and none is linked to an exact atomistic transport specimen.
+
+| candidate_id   |   catalogue_scans |   catalogue_sample_IDs | morphology_opportunity                                                | limitation                                                         |
+|:---------------|------------------:|-----------------------:|:----------------------------------------------------------------------|:-------------------------------------------------------------------|
+| LMSO           |                 0 |                      0 | polymorph/particle/coating contrast                                   | No matched 3D electrode or orientation field                       |
+| LFP            |                 6 |                      2 | channel thickness, surface mobility and phase separation              | Strong particle/PFM literature; local TEM/cell-CT are not an RVE   |
+| LCO            |                 5 |                      4 | single/polycrystal and orientation contrast                           | LCO/LCBO imaging lead is a solid-state specimen                    |
+| LMO            |                 0 |                      0 | porous/spinel mechanical comparison                                   | No matched local 3D specimen                                       |
+| LNMO           |                 0 |                      0 | order/disorder, particle size and separate-carrier transport          | Bulk pellets/films differ from composite electrodes                |
+| LMP            |                 0 |                      0 | channel-scale nanocrystal thickness and etching                       | Enhanced-sampling MD is not an unbiased macroscopic diffusivity    |
+| LFSO           |                 0 |                      0 | cycling-induced phase/cation rearrangement                            | Different polymorphs cannot share one scalar transport law         |
+| LFPP           |                 0 |                      0 | two-dimensional network versus olivines                               | No matched local DFT endpoint/experimental specimen                |
+| LFSF           |                 0 |                      0 | moisture/morphology-dependent polymorph nucleation                    | Recover endpoint correspondence before predictive use              |
+| LFPOF          |                 0 |                      0 | local path inference plus polyanion/anion-chemistry contrast          | No matched particle/electrode microstructure                       |
+| NMC811         |                31 |                     19 | strongest local catalogue and primary crack/grain/particle comparison | NMC532 pore factors cannot be relabeled NMC811                     |
+| NFP_O          |                 0 |                      0 | controlled Li/Na olivine and processing comparison                    | One local source path; no matched 3D map                           |
+| NVP            |                 0 |                      0 | Na porous-carbon/process contrast                                     | No local DFT/BVSE migration pair recovered                         |
+| NFPP           |                 0 |                      0 | Na/Li pyrophosphate network comparison                                | Literature-only local path support; full-cell capacity is separate |
+| NTMO           |                 0 |                      0 | tunnel-axis particle morphology and Na-site occupation                | No recovered local atomic endpoint pair                            |
+
+All prior numerical results remain unchanged: 66 of 69 bounded pore cases passed; registered CBD reconstruction reduced normalized directional transport by 16.9–20.9%. The later size/spatial/CBD/whole-coating qualification remains **NO-GO**. Numerical convergence of a finite ROI is different from representative whole-electrode transport. NMC532 source geometry is not NMC811. No source coefficient is transferred to another chemistry, and no solver is run.
+
+Physical quantities require separate inputs. An elementary rate has \(k_{i\to j}=\nu_{ij}\exp[-\Delta G^\ddagger_{ij}/(k_BT)]\), consistent with endpoint thermodynamics and reverse events. The current profile-range predictions do not supply that complete rate network. Carrier concentrations depend on defect formation/occupancy, not just nominal mobile-ion atom density. Under a specified carrier convention, \(\boldsymbol\sigma=nq^2\mathbf D_\sigma/(k_BT)\); collective charge diffusion is not automatically tracer or chemical diffusion.
+
+A future particle model needs chemical potential, \(\mathbf J=-\mathbf L\nabla\mu\), thermodynamic/electronic coupling, phase free energy, elastic/interface terms and surface reactions. Rotate an accepted crystal tensor by \(\mathbf D_{lab}=\mathbf R\mathbf D_{crystal}\mathbf R^T\). Grain boundaries, cracks and CBD/electrolyte phases require their own constitutive and geometric evidence. A pore factor multiplied by an unrelated hop barrier cannot yield effective conductivity.
+
+Practical design variables include channel-direction particle thickness, defect/site populations, cation order, coating connectivity, surface chemistry, grain orientation and crack evolution. Trade-offs must remain explicit: shorter paths can increase reactive area; conductivity gains can be electronic/contact effects; doping can change phase stability and site occupancy as well as geometry. No optimum is claimed from the current model outputs.

@@ -1,0 +1,19 @@
+{
+  "finished_UTC": "2026-12-04T17:05:26.344376+00:00",
+  "actual_scalar_predictions": 143,
+  "unique_paths": 25,
+  "candidate_systems": 8,
+  "model_fits": 0,
+  "optimizer_steps": 0,
+  "backbone_updates": 0,
+  "physical_simulations": 0,
+  "GP_new_inference": 0,
+  "archived_GP_reference_rows": 42,
+  "replayed_predictions_verified": 108,
+  "failed_calls": 0,
+  "negative_predictions": 0,
+  "no_incompatible_targets_averaged": true,
+  "no_new_ensemble_weights": true,
+  "NAMP_queries": 0,
+  "legacy_A_quality_caveat": "Historical model training included NAMP anomalies; outputs diagnostic only. Quarantined structures are never new inputs."
+}

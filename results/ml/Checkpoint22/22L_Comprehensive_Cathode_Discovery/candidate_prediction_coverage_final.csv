@@ -1,0 +1,16 @@
+candidate_id,available_paths,unavailable_source_paths,prediction_input_status,explanation,formula_only_prediction_generated,actual_prediction_rows,actual_predicted_paths,actual_inference_executed,reliable_effective_transport_prediction_available
+LMSO,14,0,AVAILABLE,verified existing path inputs; domain/model quality still separate,False,88.0,14.0,True,False
+LFP,2,0,AVAILABLE,verified existing path inputs; domain/model quality still separate,False,4.0,2.0,True,False
+LCO,0,2,UNSUPPORTED,No verified local path pair with a unique mover; a crystal/formula/BVEL threshold alone is insufficient,False,0.0,0.0,False,False
+LMO,1,1,AVAILABLE,verified existing path inputs; domain/model quality still separate,False,2.0,1.0,True,False
+LNMO,0,0,UNSUPPORTED,No verified local path pair with a unique mover; a crystal/formula/BVEL threshold alone is insufficient,False,0.0,0.0,False,False
+LMP,2,0,AVAILABLE,verified existing path inputs; domain/model quality still separate,False,4.0,2.0,True,False
+LFSO,2,0,AVAILABLE,verified existing path inputs; domain/model quality still separate,False,4.0,2.0,True,False
+LFPP,0,0,UNSUPPORTED,No verified local path pair with a unique mover; a crystal/formula/BVEL threshold alone is insufficient,False,0.0,0.0,False,False
+LFSF,0,3,UNSUPPORTED,No verified local path pair with a unique mover; a crystal/formula/BVEL threshold alone is insufficient,False,0.0,0.0,False,False
+LFPOF,1,0,AVAILABLE,verified existing path inputs; domain/model quality still separate,False,13.0,1.0,True,False
+NMC811,0,0,UNSUPPORTED,No verified local path pair with a unique mover; a crystal/formula/BVEL threshold alone is insufficient,False,0.0,0.0,False,False
+NFP_O,1,0,AVAILABLE,verified existing path inputs; domain/model quality still separate,False,2.0,1.0,True,False
+NVP,0,0,UNSUPPORTED,No verified local path pair with a unique mover; a crystal/formula/BVEL threshold alone is insufficient,False,0.0,0.0,False,False
+NFPP,0,0,UNSUPPORTED,No verified local path pair with a unique mover; a crystal/formula/BVEL threshold alone is insufficient,False,0.0,0.0,False,False
+NTMO,0,0,UNSUPPORTED,No verified local path pair with a unique mover; a crystal/formula/BVEL threshold alone is insufficient,False,0.0,0.0,False,False

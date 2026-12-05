@@ -1,0 +1,5 @@
+task,family,paths,candidate_systems,MAE_eV,RMSE_eV,bias_eV,evaluation_scope,independent_external_test,not_a_new_cross_chemistry_leaderboard
+B,AIGINN,7,3,0.22678644954539456,0.27335478280864484,-0.21777657079054452,archived same-source development paths replayed through frozen outer-fold models,False,True
+B,XGBoost,7,3,0.20258382259788463,0.28658279161207856,-0.044538692848277606,archived same-source development paths replayed through frozen outer-fold models,False,True
+C,AIGINN,7,3,0.26473433268096785,0.32195303303454165,-0.007255953481473787,archived same-source development paths replayed through frozen outer-fold models,False,True
+C,XGBoost,7,3,0.28513206909508426,0.3544512412152591,0.02295715560306432,archived same-source development paths replayed through frozen outer-fold models,False,True

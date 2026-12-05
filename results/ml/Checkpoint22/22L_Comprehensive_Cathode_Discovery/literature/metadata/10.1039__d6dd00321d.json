@@ -1,0 +1,896 @@
+{
+  "doi_requested": "10.1039/d6dd00321d",
+  "metadata_source_url": "https://api.crossref.org/works/10.1039%2Fd6dd00321d",
+  "retrieved_UTC": "2026-12-04T16:44:52.891187+00:00",
+  "status": "verified",
+  "doi_registered": "10.1039/d6dd00321d",
+  "title": [
+    "Battery imaging library: multi-length scale and multi-modal synchrotron and laboratory battery imaging data for all"
+  ],
+  "authors": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-7332-0924",
+      "authenticated-orcid": false,
+      "given": "R.",
+      "family": "Docherty",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Dyson School of Design Engineering, Imperial College London, London, SW7 2DB, UK"
+        },
+        {
+          "name": "Department of Materials, Imperial College London, London, SW7 2DB, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "S.",
+      "family": "Riley",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Dyson School of Design Engineering, Imperial College London, London, SW7 2DB, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0005-4739-1058",
+      "authenticated-orcid": false,
+      "given": "J. D.",
+      "family": "Morley",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Dyson School of Design Engineering, Imperial College London, London, SW7 2DB, UK"
+        },
+        {
+          "name": "Department of Earth Science and Engineering, Imperial College London, London, SW7 2AZ, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "E.",
+      "family": "Papoutsellis",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Finden Ltd, Building R71, Rutherford Appleton Laboratory, Harwell Science and Innovation Campus, OX11 0QX, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "A. D.",
+      "family": "Bobitan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Finden Ltd, Building R71, Rutherford Appleton Laboratory, Harwell Science and Innovation Campus, OX11 0QX, UK"
+        },
+        {
+          "name": "Department of Chemistry, University College London, 20 Gordon Street, WC1H 0AJ, UK"
+        },
+        {
+          "name": "Research Complex at Harwell, Rutherford Appleton Laboratory, Harwell Science and Innovation Campus, OX11 0FA, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "J.",
+      "family": "Donoghue",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Materials, The University of Manchester, M13 9PL, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-8458-1038",
+      "authenticated-orcid": false,
+      "given": "K.",
+      "family": "Rankin",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Southampton, Faculty of Engineering and Physical Sciences, University Road, Southampton, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "F.",
+      "family": "Alvarez Borges",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Southampton, Faculty of Engineering and Physical Sciences, University Road, Southampton, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "L. E.",
+      "family": "Salinas Farran",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Earth Science and Engineering, Imperial College London, London, SW7 2AZ, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9459-322X",
+      "authenticated-orcid": false,
+      "given": "S.",
+      "family": "Michalik",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Diamond Light Source, Harwell Science and Innovation Campus, Chilton, Didcot, OX11 0DE, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1597-4193",
+      "authenticated-orcid": false,
+      "given": "A.",
+      "family": "Liptak",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Diamond Light Source, Harwell Science and Innovation Campus, Chilton, Didcot, OX11 0DE, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6867-9628",
+      "authenticated-orcid": false,
+      "given": "G.",
+      "family": "Burca",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Diamond Light Source, Harwell Science and Innovation Campus, Chilton, Didcot, OX11 0DE, UK"
+        },
+        {
+          "name": "ISIS Neutron and Muon Source, Rutherford Appleton Laboratory, Harwell, OX11 0QX, UK"
+        },
+        {
+          "name": "Faculty of Science and Engineering, The University of Manchester, Oxford Road, Manchester M13 9PL, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "P.-O.",
+      "family": "Autran",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "ESRF, The European Synchrotron, 71 Avenue des Martyrs, CS40220, 38043 Grenoble Cedex 9, France"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-8217-0884",
+      "authenticated-orcid": false,
+      "given": "J.",
+      "family": "Wright",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "ESRF, The European Synchrotron, 71 Avenue des Martyrs, CS40220, 38043 Grenoble Cedex 9, France"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "W.",
+      "family": "Kockelmann",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "ISIS Neutron and Muon Source, Rutherford Appleton Laboratory, Harwell, OX11 0QX, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "O.",
+      "family": "Gutowski",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Deutsches Elektronen-Synchrotron DESY, Notkestra\u00dfe 85, 22607, Hamburg, Germany"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1735-9215",
+      "authenticated-orcid": false,
+      "given": "A. C.",
+      "family": "Dippel",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Deutsches Elektronen-Synchrotron DESY, Notkestra\u00dfe 85, 22607, Hamburg, Germany"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "M.",
+      "family": "von Zimmerman",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Deutsches Elektronen-Synchrotron DESY, Notkestra\u00dfe 85, 22607, Hamburg, Germany"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6102-6405",
+      "authenticated-orcid": false,
+      "given": "D.",
+      "family": "Matras",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "UK Battery Industrialisation Centre, Rowley Rd, Baginton, Coventry CV8 3AL, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "B.",
+      "family": "Winiarski",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Thermo Fisher Scientific, 62700 Brno, Czechia"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-5926-7565",
+      "authenticated-orcid": false,
+      "given": "J.",
+      "family": "Mangum",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "National Laboratory of the Rockies, Golden, Colorado 80401, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "M.",
+      "family": "Popeil",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Mines/NLR Advanced Energy Systems Graduate Program, Colorado School of Mines, Golden, Colorado, 80401, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "D. P.",
+      "family": "Finegan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "National Laboratory of the Rockies, Golden, Colorado 80401, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "J.",
+      "family": "Gott",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "WMG, Battery Materials and Cells Group, Energy Innovation Centre, University of Warwick, Coventry CV4 7AL, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "D.",
+      "family": "Proprentner",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "WMG, Battery Materials and Cells Group, Energy Innovation Centre, University of Warwick, Coventry CV4 7AL, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "G.",
+      "family": "West",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "WMG, Battery Materials and Cells Group, Energy Innovation Centre, University of Warwick, Coventry CV4 7AL, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3421-3210",
+      "authenticated-orcid": false,
+      "given": "L. F. J.",
+      "family": "Piper",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "WMG, Battery Materials and Cells Group, Energy Innovation Centre, University of Warwick, Coventry CV4 7AL, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-8126-7705",
+      "authenticated-orcid": false,
+      "given": "H.",
+      "family": "Dong",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Earth Science and Engineering, Imperial College London, London, SW7 2AZ, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6628-1464",
+      "authenticated-orcid": false,
+      "given": "M. P.",
+      "family": "Jones",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Electrochemical Innovation Lab, Department of Chemical Engineering, University College London, WC1E 6BT, UK"
+        },
+        {
+          "name": "Advanced Propulsion Lab, Marshgate Building, Stratford, London, E20 2AE, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3564-2380",
+      "authenticated-orcid": false,
+      "given": "F.",
+      "family": "Iacoviello",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Electrochemical Innovation Lab, Department of Chemical Engineering, University College London, WC1E 6BT, UK"
+        },
+        {
+          "name": "Advanced Propulsion Lab, Marshgate Building, Stratford, London, E20 2AE, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "A. V.",
+      "family": "Llewellyn",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Electrochemical Innovation Lab, Department of Chemical Engineering, University College London, WC1E 6BT, UK"
+        },
+        {
+          "name": "Advanced Propulsion Lab, Marshgate Building, Stratford, London, E20 2AE, UK"
+        },
+        {
+          "name": "The Faraday Institution, Quad One, Becquerel Avenue, Harwell Campus, Didcot, OX11 0RA, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2784-7802",
+      "authenticated-orcid": false,
+      "given": "R.",
+      "family": "Jervis",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Electrochemical Innovation Lab, Department of Chemical Engineering, University College London, WC1E 6BT, UK"
+        },
+        {
+          "name": "Advanced Propulsion Lab, Marshgate Building, Stratford, London, E20 2AE, UK"
+        },
+        {
+          "name": "The Faraday Institution, Quad One, Becquerel Avenue, Harwell Campus, Didcot, OX11 0RA, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3525-1366",
+      "authenticated-orcid": false,
+      "given": "Y.",
+      "family": "Kimura",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Tohoku University, 2 Chome-1-1 Katahira, Aoba Ward, Sendai, Miyagi 980-8577, Japan"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "K.",
+      "family": "Amezawa",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Tohoku University, 2 Chome-1-1 Katahira, Aoba Ward, Sendai, Miyagi 980-8577, Japan"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "O.",
+      "family": "Sekizawa",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "SPring-8, Japan Synchrotron Radiation Research Institute, 1-1-1, Kouto, Sayo-cho, Sayo-gun 679-5198, Japan"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "M. G.",
+      "family": "Ardakani",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Materials, Imperial College London, London, SW7 2DB, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1886-6593",
+      "authenticated-orcid": false,
+      "given": "A.",
+      "family": "Omirkhan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Materials, Imperial College London, London, SW7 2DB, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "M. P.",
+      "family": "Ryan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Materials, Imperial College London, London, SW7 2DB, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-5998-4548",
+      "authenticated-orcid": false,
+      "given": "J. O.",
+      "family": "Douglas",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Materials, Imperial College London, London, SW7 2DB, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-2753-1464",
+      "authenticated-orcid": false,
+      "given": "S.",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Materials, Imperial College London, London, SW7 2DB, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "F.",
+      "family": "Giuliani",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Materials, Imperial College London, London, SW7 2DB, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "N.",
+      "family": "Mulcahy",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Materials, Imperial College London, London, SW7 2DB, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "S.",
+      "family": "Conroy",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Materials, Imperial College London, London, SW7 2DB, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "C.",
+      "family": "George",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Dyson School of Design Engineering, Imperial College London, London, SW7 2DB, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-0923-1433",
+      "authenticated-orcid": false,
+      "given": "A. M.",
+      "family": "Beale",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Finden Ltd, Building R71, Rutherford Appleton Laboratory, Harwell Science and Innovation Campus, OX11 0QX, UK"
+        },
+        {
+          "name": "Department of Chemistry, University College London, 20 Gordon Street, WC1H 0AJ, UK"
+        },
+        {
+          "name": "Research Complex at Harwell, Rutherford Appleton Laboratory, Harwell Science and Innovation Campus, OX11 0FA, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "S. D. M.",
+      "family": "Jacques",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Finden Ltd, Building R71, Rutherford Appleton Laboratory, Harwell Science and Innovation Campus, OX11 0QX, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-4055-6903",
+      "authenticated-orcid": false,
+      "given": "S. J.",
+      "family": "Cooper",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Dyson School of Design Engineering, Imperial College London, London, SW7 2DB, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4745-0602",
+      "authenticated-orcid": false,
+      "given": "A.",
+      "family": "Vamvakeros",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Dyson School of Design Engineering, Imperial College London, London, SW7 2DB, UK"
+        },
+        {
+          "name": "Finden Ltd, Building R71, Rutherford Appleton Laboratory, Harwell Science and Innovation Campus, OX11 0QX, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "journal": [
+    "Digital Discovery"
+  ],
+  "publisher": "Royal Society of Chemistry (RSC)",
+  "issued": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "published_online": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "published_print": null,
+  "volume": "5",
+  "issue": "11",
+  "page": "4798-4808",
+  "article_number": null,
+  "type": "journal-article",
+  "registered_url": "https://doi.org/10.1039/d6dd00321d",
+  "metadata_verification_is_full_text_access": false,
+  "abstract_or_article_text_saved": false
+}

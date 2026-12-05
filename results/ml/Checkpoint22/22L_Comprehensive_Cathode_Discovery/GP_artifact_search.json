@@ -1,0 +1,14 @@
+{
+  "search_roots": [
+    "results/ml/Checkpoint22/22D_Model_Generalization",
+    "results/ml/Checkpoint21/XGBoost",
+    "results/ml/Checkpoint21/IonPath_ALIGNN",
+    "results/ml/Checkpoint20B"
+  ],
+  "posterior_or_serialized_candidate_files": [],
+  "posterior_found": false,
+  "evidence": "Worker writes GP prediction/interval CSVs; permanent exports contain XGBoost and neural readouts only. No X_train/alpha/Cholesky posterior or serialized GP was found.",
+  "new_GP_inference": "UNSUPPORTED: no retained frozen posterior; reconstructing it would require prohibited fitting",
+  "archived_predictions_are_new_inference": false,
+  "new_GP_fit_performed": false
+}

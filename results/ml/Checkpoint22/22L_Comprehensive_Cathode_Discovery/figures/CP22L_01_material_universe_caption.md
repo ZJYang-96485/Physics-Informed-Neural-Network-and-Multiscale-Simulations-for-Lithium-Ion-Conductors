@@ -1,0 +1,1 @@
+Discovery contains 36 annotated nominal systems (30 locally represented computational leads and six literature extensions). The final portfolio has 11 Li and 4 Na systems across 9 nominal families. Formula/phase families are research categories, not counts of globally independent experimental crystals. Source: expanded_candidate_discovery.csv and fifteen_material_shortlist.csv.

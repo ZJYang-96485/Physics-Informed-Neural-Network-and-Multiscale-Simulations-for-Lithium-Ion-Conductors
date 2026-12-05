@@ -1,0 +1,1 @@
+Presence is checked by source/path contract, not inferred from formula. Valid input/inference includes conditional legacy diagnostics and LMSO proposals; it does not establish effective transport prediction. Catalogue metadata are not acquired/segmented volumes. No independently matched external validation path is available. Sources: shortlist and final prediction coverage.
