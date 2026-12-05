@@ -1,0 +1,26 @@
+{
+  "checked_UTC": "2026-12-05T03:38:56.686651+00:00",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "CPU_count": 8,
+  "RAM_total_bytes": 17179869184,
+  "RAM_available_bytes": 3142221824,
+  "free_disk_bytes": 17915904000,
+  "torch_version": "2.15.0",
+  "MPS_built": true,
+  "MPS_available_in_sandbox": false,
+  "training_device": "cpu",
+  "threads_per_worker": 1,
+  "packages": {
+    "numpy": "2.5.1",
+    "pandas": "3.0.3",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "xgboost": "3.4.1",
+    "torch": "2.15.0",
+    "matplotlib": "3.11.0",
+    "pymatgen": "2026.5.4",
+    "nbclient": "0.11.0"
+  },
+  "software_installed": false,
+  "WSL_probed": false
+}

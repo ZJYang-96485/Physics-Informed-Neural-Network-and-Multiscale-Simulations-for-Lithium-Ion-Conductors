@@ -1,0 +1,96 @@
+{
+  "stage_failed_attempts": [
+    {
+      "stage": "03_training_framework_0_P_structural",
+      "started_UTC": "2026-12-05T03:45:04.032271+00:00",
+      "finished_UTC": "2026-12-05T03:45:10.528314+00:00",
+      "actual_seconds": 6.495944249909371,
+      "status": "incomplete",
+      "error": "KeyError: \"['MIC_length_A'] not in index\""
+    },
+    {
+      "stage": "06_new_model_candidate_inference",
+      "started_UTC": "2026-12-05T03:53:37.607818+00:00",
+      "finished_UTC": "2026-12-05T03:53:37.631966+00:00",
+      "actual_seconds": 0.024136208929121494,
+      "status": "incomplete",
+      "error": "KeyError: 'combined is not a file in the archive'"
+    },
+    {
+      "stage": "06_new_model_candidate_inference",
+      "started_UTC": "2026-12-05T03:54:03.713935+00:00",
+      "finished_UTC": "2026-12-05T03:54:05.577267+00:00",
+      "actual_seconds": 1.863299167016521,
+      "status": "incomplete",
+      "error": "KeyError: 'CP22I_P08'"
+    },
+    {
+      "stage": "09_scientific_figure_library",
+      "started_UTC": "2026-12-05T04:00:26.046554+00:00",
+      "finished_UTC": "2026-12-05T04:00:34.623774+00:00",
+      "actual_seconds": 8.577206166926771,
+      "status": "incomplete",
+      "error": "ValueError: \n\\mathbf D_{lab}=\\mathbf R\\mathbf D_{crystal}\\mathbf R^T\n^\nParseFatalException: Unknown symbol: \\mathbf, found '\\'  (at char 0), (line:1, col:1)"
+    }
+  ],
+  "first_training_pilot": {
+    "completed_fit_calls": 24,
+    "final_results_used": false,
+    "error": "Geometry ablation requested a MIC alias not included in the exported predictor table.",
+    "resolution": "Use the verified robust_hop_length_A source descriptor; relock protocol and rerun the pilot before the final 21 jobs."
+  },
+  "candidate_adapter": "Two failed adapter attempts: cached proposal keys use candidate::combined. Corrected to the exact stored key; only the successful 136-output table is reported.",
+  "baseline_reporting": "Residual intercept+BVSE baselines kept separately; identical DFT median/mean reused for all task comparisons.",
+  "export_QA": "Mathtext vector notation and heatmap raster embedding corrected; final 15 PDFs contain vector graphics/text only and were rendered.",
+  "reading_copy_access": {
+    "retrieved_UTC": "2026-12-05T03:48:36.909599+00:00",
+    "purpose": "private figure/caption/method inspection; no figure copied or traced",
+    "sources": [
+      {
+        "reference_id": "Flack2022",
+        "url": "https://orca.cardiff.ac.uk/id/eprint/151729/1/acs.jpcc.2c02013.pdf",
+        "status": "HTTPError: HTTP Error 403: Forbidden",
+        "seconds": 0.17570358398370445,
+        "redistributed": false
+      },
+      {
+        "reference_id": "LNMODefects2023",
+        "url": "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/211633684/d3ta00532a.pdf",
+        "status": "public reading copy retrieved",
+        "local_file": "runtime/reading/LNMODefects2023.pdf",
+        "sha256": "831ecad5450a2918d521f2852b5f7b492b5a42821888a01c7d4dff7bc23add83",
+        "seconds": 1.4269693328533322,
+        "redistributed": false
+      },
+      {
+        "reference_id": "Quinzeni2022",
+        "url": "https://pdfs.semanticscholar.org/b3d4/33ab0866bfd51e6801f2811234ffe4d48f91.pdf",
+        "status": "public reading copy retrieved",
+        "local_file": "runtime/reading/Quinzeni2022.pdf",
+        "sha256": "52ec955c1ed150fdb3896427d75afbd235118df02d21470bbb802eb6bdc7f001",
+        "seconds": 4.72644216613844,
+        "redistributed": false
+      },
+      {
+        "reference_id": "NMCCracks2020",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10114068/1/Heenan_aenm.202002655%28ed%29.pdf",
+        "status": "public reading copy retrieved",
+        "local_file": "runtime/reading/NMCCracks2020.pdf",
+        "sha256": "3b2c933326fc4ded850fa810a82dfa9ca1247f45727bfdfb205020b019e2eb9c",
+        "seconds": 5.1615367089398205,
+        "redistributed": false
+      },
+      {
+        "reference_id": "NMCParticle2021",
+        "url": "https://d-nb.info/1372186662/34",
+        "status": "public reading copy retrieved",
+        "local_file": "runtime/reading/NMCParticle2021.pdf",
+        "sha256": "61275f406d139290182081c0860241f2db5b2ef385f1d129ffb2c8cf6bc99da9",
+        "seconds": 8.257923332974315,
+        "redistributed": false
+      }
+    ]
+  },
+  "software_installed": false,
+  "physical_calculations": 0
+}

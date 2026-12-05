@@ -1,0 +1,9 @@
+model,seed,max_prediction_change_eV,max_SD_change_eV,passed,model_path
+Median,22101,0.0,,True,jobs/host_chemistry_0_P_BVSE_aux/models/Median_seed22101
+Mean,22101,0.0,,True,jobs/host_chemistry_0_P_BVSE_aux/models/Mean_seed22101
+Ridge,22101,0.0,,True,jobs/host_chemistry_0_P_BVSE_aux/models/Ridge_seed22101
+XGBoost,22101,0.0,,True,jobs/host_chemistry_0_P_BVSE_aux/models/XGBoost_seed22101
+GP,22101,1.0025313912365164e-13,8.93729534823251e-15,True,jobs/host_chemistry_0_P_BVSE_aux/models/GP_seed22101
+AIGINN,22101,7.152557373046875e-07,,True,jobs/host_chemistry_0_P_BVSE_aux/models/AIGINN_seed22101
+AIGINN,22102,7.152557373046875e-07,,True,jobs/host_chemistry_0_P_BVSE_aux/models/AIGINN_seed22102
+AIGINN,22103,7.152557373046875e-07,,True,jobs/host_chemistry_0_P_BVSE_aux/models/AIGINN_seed22103

@@ -1,0 +1,101 @@
+{
+  "version": "CP22M_v1",
+  "locked_UTC": "2026-12-05T03:45:56.249766+00:00",
+  "seeds": [
+    22101,
+    22102,
+    22103
+  ],
+  "outer_folds": 3,
+  "inner_folds": 2,
+  "tasks": [
+    "P_structural",
+    "P_BVSE_aux",
+    "P_delta"
+  ],
+  "primary_scheme": "framework",
+  "secondary_scheme": "host_chemistry",
+  "target": "nonspin-PBE sampled-profile max-minus-min range, eV; not directional barrier or conductivity",
+  "dataset_sha256": "469483d222fe07b9a9343cc9e0c7aa6aafb39524e6dd36f0c563e90261340c28",
+  "external_lock_sha256": "085aec0285ac85aecec844cda3c13dcbf0df57ae30daf11bd78b276c2e4a3a36",
+  "outer_sha256": "fa28c61bed82bbc1cf973518a90140e26345cf5f94543aea4673f6ae7429d9d0",
+  "inner_sha256": "538d1e1f8c2da7a96060ed00370460d11b7d1c01578bfa926695e7372a75625a",
+  "selection_metric": "equal-validation-group MAE; mean across inner folds; deterministic first-minimum tie break",
+  "preprocessing": "training-partition-only scaler and randomized 16-PC frozen-encoder transform; no imputation",
+  "simple": {
+    "Ridge": [
+      1.0,
+      10.0
+    ]
+  },
+  "XGBoost": [
+    {
+      "max_depth": 2,
+      "n_estimators": 160,
+      "learning_rate": 0.04,
+      "min_child_weight": 5,
+      "reg_lambda": 20.0,
+      "subsample": 0.85,
+      "colsample_bytree": 0.85
+    },
+    {
+      "max_depth": 3,
+      "n_estimators": 240,
+      "learning_rate": 0.035,
+      "min_child_weight": 5,
+      "reg_lambda": 10.0,
+      "subsample": 0.85,
+      "colsample_bytree": 0.85
+    }
+  ],
+  "GP": [
+    {
+      "kernel": "Matern32",
+      "max_optimizer_iterations": 25
+    },
+    {
+      "kernel": "RBF",
+      "max_optimizer_iterations": 25
+    }
+  ],
+  "GP_kernel": "constant * isotropic stationary kernel + learned WhiteKernel; alpha=1e-6; normalize_y=True; no optimizer restarts",
+  "AIGINN": [
+    {
+      "width": 32,
+      "dropout": 0.1,
+      "weight_decay": 0.001
+    },
+    {
+      "width": 32,
+      "dropout": 0.25,
+      "weight_decay": 0.01
+    }
+  ],
+  "AIGINN_details": {
+    "backbone": "published frozen bulk ALIGNN; no backbone fine-tuning",
+    "head": "16 graph PCs + 27 symmetric physics scalars; auxiliary BVSE when required",
+    "max_epochs": 120,
+    "patience": 15,
+    "learning_rate": 0.002,
+    "batch_size": 128,
+    "early_stop": "15% internal training groups only; then refit complete fit partition for selected epoch count",
+    "direct_nonnegative": "Softplus head for direct energy range; unconstrained residual head for delta task",
+    "seed_selection": "First seed in inner configuration search; all three seeds in outer and deployment refits"
+  },
+  "ablations": [
+    "XGBoost_geometry_only",
+    "AIGINN_graph_only"
+  ],
+  "multi_fidelity": "Auxiliary observed BVSE and paired delta task; separate cross-fitted low-fidelity XGBoost plus high-fidelity residual model using only structure at query",
+  "bootstrap": {
+    "unit": "outer validation group",
+    "replicates": 1000,
+    "seed": 22190
+  },
+  "calibration": "Report nominal GP Gaussian interval coverage/sharpness and uncertainty/error association; no external calibration claim",
+  "learning_curves": "Fixed-recipe train-only group subsets 25/50/100%; outer test never used to choose size/parameters",
+  "family_validation": "NO-GO unless phase-family annotations and multiple independent systems exist; no formula-only topology labels",
+  "cross_ion": "NO-GO for primary benchmark: zero Na; historical mixed-ion labels remain incompatible",
+  "publication_holdout": "NO-GO: only one compatible computational source publication",
+  "hardware": "existing Mac CPU, one thread; no installs, physical calculations, commits or pushes"
+}

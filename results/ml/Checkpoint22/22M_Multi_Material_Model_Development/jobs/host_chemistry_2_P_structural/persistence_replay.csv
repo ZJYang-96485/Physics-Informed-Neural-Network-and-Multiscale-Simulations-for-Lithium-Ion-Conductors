@@ -1,0 +1,11 @@
+model,seed,max_prediction_change_eV,max_SD_change_eV,passed,model_path
+Median,22101,0.0,,True,jobs/host_chemistry_2_P_structural/models/Median_seed22101
+Mean,22101,0.0,,True,jobs/host_chemistry_2_P_structural/models/Mean_seed22101
+Ridge,22101,0.0,,True,jobs/host_chemistry_2_P_structural/models/Ridge_seed22101
+XGBoost,22101,0.0,,True,jobs/host_chemistry_2_P_structural/models/XGBoost_seed22101
+GP,22101,5.639932965095795e-14,5.051514762044462e-15,True,jobs/host_chemistry_2_P_structural/models/GP_seed22101
+AIGINN,22101,4.76837158203125e-07,,True,jobs/host_chemistry_2_P_structural/models/AIGINN_seed22101
+AIGINN,22102,9.5367431640625e-07,,True,jobs/host_chemistry_2_P_structural/models/AIGINN_seed22102
+AIGINN,22103,8.344650268554688e-07,,True,jobs/host_chemistry_2_P_structural/models/AIGINN_seed22103
+XGBoost_geometry_only,22101,0.0,,True,jobs/host_chemistry_2_P_structural/models/XGBoost_geometry_only_seed22101
+AIGINN_graph_only,22101,1.5497207641601562e-06,,True,jobs/host_chemistry_2_P_structural/models/AIGINN_graph_only_seed22101

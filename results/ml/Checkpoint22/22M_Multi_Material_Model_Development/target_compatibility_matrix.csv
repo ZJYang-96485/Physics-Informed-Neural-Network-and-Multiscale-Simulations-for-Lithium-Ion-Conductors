@@ -1,0 +1,11 @@
+source,physical_target,units,records,compatibility,permitted_use,limitation
+Literature619 Li/Na subset,heterogeneous source Em,eV,284,INSUFFICIENT_METADATA,No primary pooling; separate preserved source evidence,Electronic/path convention and original TS convergence unresolved
+LiTraj original DFT,sampled-profile max-minus-min energy range,eV,1681,CONDITIONALLY_COMPARABLE,Separate same-source profile benchmark P; never call strict directional NEB,"Same nonspin PBE release; five/seven images, internal minima, rigorously converged TS not verified"
+External FP,external profile ranges,eV,154,INSUFFICIENT_METADATA,"Quarantine, no new training",Protocol/source provenance and path linkage unresolved
+Original exact paired BVSE,independent preconditioner profile range,eV,1681,CONDITIONALLY_COMPARABLE,Auxiliary input; separate BVSE target; paired delta/two-stage experiments,Original exact geometric pair; BVSE range and DFT range are different fidelity targets
+Optimized BVSE,BVSE optimized profile range,eV,122421,INCOMPATIBLE_TARGET,Separate low-fidelity inventory; no pooled DFT labels,Formula lead or scalar similarity alone does not prove DFT path identity
+BVEL crystal,network percolation threshold,eV,12807,INCOMPATIBLE_TARGET,Separate crystal/network task inventory,Not an individual hop or paired DFT barrier
+Known-parent source inputs,atomic source-input frames,angstrom,14525,INCOMPATIBLE_TARGET,Unlabeled geometry only; no invented paths or labels,Not 14525 complete optimized paths
+MD literature,self/chemical diffusion or activation energy,original units,6,INCOMPATIBLE_TARGET,Separate typed transport evidence,"Temperature, sampling, carrier/correlation conventions required"
+Experiment,diffusion/conductivity/electrochemical/processing,original units,28,INCOMPATIBLE_TARGET,Separate task registries and locked external context,No barrier-to-conductivity conversion or target imputation
+CP22L frozen outputs,model predictions,eV,143,INCOMPATIBLE_TARGET,"Screening/reference only, never supervised labels",Model-generated values are not ground truth

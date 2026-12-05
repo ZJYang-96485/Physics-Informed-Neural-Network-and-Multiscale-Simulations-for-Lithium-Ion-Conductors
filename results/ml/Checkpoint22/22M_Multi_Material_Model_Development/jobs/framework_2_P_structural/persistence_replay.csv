@@ -1,0 +1,11 @@
+model,seed,max_prediction_change_eV,max_SD_change_eV,passed,model_path
+Median,22101,0.0,,True,jobs/framework_2_P_structural/models/Median_seed22101
+Mean,22101,0.0,,True,jobs/framework_2_P_structural/models/Mean_seed22101
+Ridge,22101,0.0,,True,jobs/framework_2_P_structural/models/Ridge_seed22101
+XGBoost,22101,0.0,,True,jobs/framework_2_P_structural/models/XGBoost_seed22101
+GP,22101,1.0480505352461478e-13,9.825473767932635e-15,True,jobs/framework_2_P_structural/models/GP_seed22101
+AIGINN,22101,1.430511474609375e-06,,True,jobs/framework_2_P_structural/models/AIGINN_seed22101
+AIGINN,22102,1.430511474609375e-06,,True,jobs/framework_2_P_structural/models/AIGINN_seed22102
+AIGINN,22103,1.6689300537109375e-06,,True,jobs/framework_2_P_structural/models/AIGINN_seed22103
+XGBoost_geometry_only,22101,0.0,,True,jobs/framework_2_P_structural/models/XGBoost_geometry_only_seed22101
+AIGINN_graph_only,22101,1.0728836059570312e-06,,True,jobs/framework_2_P_structural/models/AIGINN_graph_only_seed22101

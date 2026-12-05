@@ -1,0 +1,109 @@
+{
+  "reviewed_UTC": "2026-12-05T04:21:20.609786+00:00",
+  "all_final_figures_visually_reviewed": true,
+  "major_figures": 15,
+  "method": "Reviewed all fifteen raster plots and all fifteen freshly rendered vector PDF pages in three contact sheets. Also visually inspected four original primary-paper figure/table pages. Figures use original layouts.",
+  "final_changes": "Moved legends outside data; restricted parity limits to models actually plotted without omitting data; used vector heatmap cells; corrected tensor math; P18 uses its own actual local environment and migrating-ion arrow.",
+  "export_check_sha256": "aa3cd037bab47a419939ac59cf4d3b6860e594d4a2baecb179326c5de8aaec02",
+  "PDF_vector_images": 0,
+  "units_and_sample_sizes_checked": true,
+  "packet_pages": 7,
+  "source_graphics_copied": false,
+  "colors": [
+    "#13294B",
+    "#E84A27"
+  ],
+  "figure_hashes": [
+    {
+      "figure_id": 1,
+      "PNG_sha256": "c98fbf18737a77a1d19d2d02a9723d5ec32487cca3c807b06e79b3f56387cd4e",
+      "PDF_sha256": "034b39fa59b10e2f086989b202430eb75944c4c7ace772961f676734f23fc036",
+      "SVG_sha256": "224b31a522c124ca97f619f516a191b7f5db7c1bc4d869cd64807e8320160100"
+    },
+    {
+      "figure_id": 2,
+      "PNG_sha256": "1cf27aa98b01f92e674b027b5fad84f1b4cab9e1de57ad5073e530554e42e4e7",
+      "PDF_sha256": "c0dc1a01f681a50dbf2ad62c116a567db8aa035b5aaf683b03bbffa3f707b496",
+      "SVG_sha256": "3e8be73a19cfa01d13409e3832f47f3b2edb2f0eb8ccc33e3223366e78dfdf24"
+    },
+    {
+      "figure_id": 3,
+      "PNG_sha256": "cece810e3dc16976d422faa6cd56573167c46de86a6178d2245472ca2b65687d",
+      "PDF_sha256": "7916fb3699e47235c82e4262064930a49a2f206ee312a1bafca59cf29020d552",
+      "SVG_sha256": "0a3cac63a3fbc24074c61d3b316eead4fa4468364a307cc45a41d58f2e12d542"
+    },
+    {
+      "figure_id": 4,
+      "PNG_sha256": "f7efa99f5262f8beba9328cbf87209a70e01e87450cb0c9b761ca2cf6e7d42b6",
+      "PDF_sha256": "b479c68427b07eec76662e14f021ea55dbfef266de8e8e71c4d455898d884086",
+      "SVG_sha256": "c46dff4af062fbd186bc3c6f87e782bf12d9dc86f168d6e393e15253048a153f"
+    },
+    {
+      "figure_id": 5,
+      "PNG_sha256": "d62c16a98b11b2d7791b5a5e5423fae6e0abf7b6a9cbb06a3620be962a00c038",
+      "PDF_sha256": "d08f2f5cf1c285bf03bcdb23f6dd4a805073feab3b995a71bd8f2de28b175482",
+      "SVG_sha256": "ebb066a62f053ae71dc5446940d1a07941918afef4e562e9f82aea71a333077b"
+    },
+    {
+      "figure_id": 6,
+      "PNG_sha256": "02ade7a819a06652f6174af8dcf31662b000f8c751ac66bd0e366a890993e5bd",
+      "PDF_sha256": "05b0a1af0a581eb7361a773bb95aba6bd330d5637ada7c028733ba8fc54c8abe",
+      "SVG_sha256": "fb522f6a2a1073aa97273f5881b225d2e260b0e412e41b117bf2e4cc1696afe3"
+    },
+    {
+      "figure_id": 7,
+      "PNG_sha256": "04cfb5673c08740c2c8761598ee001c322a6a2b631b01fdd337ccbbaa5784d0a",
+      "PDF_sha256": "e2f529699c9e1bb175a0d5edf7a5e9ba2e1806e889e67e82e85ae03c8b4a53d2",
+      "SVG_sha256": "42a07198368af37d300344b5753a4475c19b15d013f58b0600f381c41fe006fa"
+    },
+    {
+      "figure_id": 8,
+      "PNG_sha256": "b2262701f8f0a750b3416562f172163479c71386695803cc247b3b9f0747e619",
+      "PDF_sha256": "40aee2bff3948af6a233ae630adbc5a3e2ec58110607379bee4889af69390bda",
+      "SVG_sha256": "331faa3863e47687a336f062ec25e01b64701c9aff7e76b8bee59c2e34694b89"
+    },
+    {
+      "figure_id": 9,
+      "PNG_sha256": "9ff2112382838868c46d35ef08938cd8d2c72226b8e3aa6d64fe157672a8a665",
+      "PDF_sha256": "4dd54ecbb100e7530008bb82c3118d49f23c40ea0c687f5580d2dc042c291abb",
+      "SVG_sha256": "bd240d696575524e1fd2cd29ef35f5c913dbc325116737241f366fb29086d520"
+    },
+    {
+      "figure_id": 10,
+      "PNG_sha256": "e1fda49b74766f07f619d9fc5f1563bac5355fbf3b64ee32c97a6b295b1459c3",
+      "PDF_sha256": "27850a02898b9f73c22c5ad3231a4ccf5fee4bbef7d3308474f9120e058a576f",
+      "SVG_sha256": "980ac4dc87ca9239025b863c5a3743807611c32ec5eaaf1f579e7552faa0e116"
+    },
+    {
+      "figure_id": 11,
+      "PNG_sha256": "9d816c6645135ab14ba3411400da1b7eb84f52c283edd6ba43327a99bbb61fbd",
+      "PDF_sha256": "183a1e6c7c24ebebbd9f93443fa18e527a213be1775fbbc01aa22b879718180c",
+      "SVG_sha256": "7a1b5a01cb91099f90d0b8319c304118e74c1ae2a777cf8b58b23ae7e8b0ff35"
+    },
+    {
+      "figure_id": 12,
+      "PNG_sha256": "a6d546c9110175aa823353200120f264cf120b5e38567ad93aca377dd907723b",
+      "PDF_sha256": "75f627a493a548787adccff038c8fd16a80a0ae6726b118c62fed4347588c88a",
+      "SVG_sha256": "592b6b22e7123ab27011683b8640f2c29951c2fb08ddcdb0f2f8cbebd3c00352"
+    },
+    {
+      "figure_id": 13,
+      "PNG_sha256": "015a92e773d5873ae29f145002424aea87ce619b31773cffd177d0a132b9bd6a",
+      "PDF_sha256": "a935776e784ac0cace3a2581bbf422f4f3d4bc11cf31f8b2b5cc970e0c890ef1",
+      "SVG_sha256": "9b70a04332365433dd830b22dcc309f1da50c893ce385b747cf14e326bd77752"
+    },
+    {
+      "figure_id": 14,
+      "PNG_sha256": "fcf68e2c5dcbe92ccd06e032fa09fa1859b89835fea4fc56bc20158f27b3c942",
+      "PDF_sha256": "71aa03482023c97e142e105f96e3e5383f74528b35b6a699c3b3ebbe0f5775cb",
+      "SVG_sha256": "6ba8bd3995c759a344f5174671baf96478fe95b6f9d4e7c8dcb56e8e4998353e"
+    },
+    {
+      "figure_id": 15,
+      "PNG_sha256": "906d1d902eba6fc1d92a09f734dabc48cd6a17d05b7574b8fe2fbcaf5f2db03a",
+      "PDF_sha256": "ce4afd76f94da043ca76daf0d8a3aab531eab7cf1e3509d841d98775cdf000b2",
+      "SVG_sha256": "8b4554e7b80c0f76f2f37157a9837cf9a565ce868b547e361b19c6907f3bb798"
+    }
+  ],
+  "final_caption_addendum": "Learning-curve captions specify full-outer-training-selected configurations and distinguish subset sensitivity from separately nested sample-budget evaluation."
+}

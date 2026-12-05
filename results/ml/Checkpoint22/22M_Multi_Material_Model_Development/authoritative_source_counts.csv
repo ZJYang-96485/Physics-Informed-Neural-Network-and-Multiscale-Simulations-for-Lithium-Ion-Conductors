@@ -1,0 +1,13 @@
+population,records,counting_unit
+Original multi-ion source,619,"source records, including non-Li/Na controls"
+Source Li,175,Li Em source records
+Source Na,109,Na Em source records
+DFT archive index,1681,original PBE profile paths
+DFT initial members,1681,original preconditioner trajectories
+DFT final members,1681,stored DFT image sequences
+BVEL index,12807,crystal threshold records
+Optimized BVSE index,122421,optimized low-fidelity path records
+Known-parent BVSE audit,14525,"verified source-input frames, not complete optimized paths"
+Quarantined external registry,154,external unresolved DFT path assertions
+MP electrochemical context,3190,"insertion electrode documents, not ionic transport labels"
+Experimental audit,906,"mixed conductor controls, not cathode-specific labels"

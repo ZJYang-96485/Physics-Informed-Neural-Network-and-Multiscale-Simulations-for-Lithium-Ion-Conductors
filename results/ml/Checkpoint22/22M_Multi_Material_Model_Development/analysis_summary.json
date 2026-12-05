@@ -1,0 +1,23 @@
+{
+  "records": 1681,
+  "framework_groups": 826,
+  "host_components": 594,
+  "schemes": [
+    "framework",
+    "host_chemistry"
+  ],
+  "tasks": 3,
+  "nested_jobs": 18,
+  "deployment_jobs": 3,
+  "completed_fit_calls": 576,
+  "failed_pilot_completed_fits_not_in_final_population": 24,
+  "GP_optimized_fits": 111,
+  "GP_optimizer_converged": 111,
+  "uncertainty_external_calibration": false,
+  "independent_external_validation_paths": 0,
+  "strict_directional_barrier_model_trained": false,
+  "profile_models_trained": true,
+  "Na_transfer": "NO-GO",
+  "family_holdout": "NO-GO: no complete qualified topology labels",
+  "publication_holdout": "NO-GO: one compatible source"
+}

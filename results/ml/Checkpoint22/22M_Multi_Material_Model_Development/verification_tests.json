@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "started_UTC": "2026-12-05T04:22:08.263012+00:00",
+  "finished_UTC": "2026-12-05T04:22:22.202504+00:00",
+  "actual_seconds": 13.939479500055313,
+  "tests": 54,
+  "checkpoint_checks": 48,
+  "inherited_focused_checks": 6,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "new_model_fit_calls": 0,
+  "new_physical_calculations": 0,
+  "attempt_history": [
+    {
+      "started_UTC": "2026-12-05T04:19:09.159600+00:00",
+      "status": "failed",
+      "actual_seconds": 13.88162570912391,
+      "tests": 54,
+      "failures": 1,
+      "errors": 0
+    }
+  ]
+}

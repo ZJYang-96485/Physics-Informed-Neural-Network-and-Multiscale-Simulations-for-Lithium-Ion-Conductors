@@ -1,0 +1,5 @@
+family,selected_configuration,inner_group_MAE_eV,config,outer_test_used
+Ridge,1,0.276557709768508,"{""alpha"": 10.0}",False
+XGBoost,1,0.2744493291181443,"{""max_depth"": 3, ""n_estimators"": 240, ""learning_rate"": 0.035, ""min_child_weight"": 5, ""reg_lambda"": 10.0, ""subsample"": 0.85, ""colsample_bytree"": 0.85}",False
+GP,0,0.2591077890399191,"{""kernel"": ""Matern32"", ""max_optimizer_iterations"": 25}",False
+AIGINN,1,0.2637763869113862,"{""width"": 32, ""dropout"": 0.25, ""weight_decay"": 0.01}",False

@@ -1,0 +1,17 @@
+scheme,task_A,model_A,task_B,model_B,groups,mean_MAE_A_minus_B_eV,bootstrap_low_eV,bootstrap_high_eV,interpretation,independent_external_confirmation
+framework,P_BVSE_aux,XGBoost,P_structural,XGBoost,826,-0.022306327651252948,-0.031036479781514508,-0.01321349910913846,A lower error within same-source group bootstrap,False
+framework,P_BVSE_aux,GP,P_structural,GP,826,-0.016036018805922765,-0.023932790324037397,-0.008093138633325557,A lower error within same-source group bootstrap,False
+framework,P_BVSE_aux,AIGINN,P_structural,AIGINN,826,-0.02294757057823308,-0.031946036401850106,-0.013850020506253079,A lower error within same-source group bootstrap,False
+framework,P_delta,XGBoost,P_BVSE_aux,XGBoost,826,0.018743536849516976,0.008646824861244564,0.03070652913034838,A higher error within same-source group bootstrap,False
+framework,P_delta,GP,P_BVSE_aux,GP,826,0.005211510613826851,0.0022957787978288052,0.008150000955268235,A higher error within same-source group bootstrap,False
+framework,P_delta,AIGINN,P_BVSE_aux,AIGINN,826,0.021184717287818858,0.011276815633117167,0.030195430081527204,A higher error within same-source group bootstrap,False
+framework,P_structural,Paired_two_stage_XGBoost,P_structural,XGBoost,826,0.03578282941913861,0.02203064765343502,0.05014810433157591,A higher error within same-source group bootstrap,False
+framework,P_BVSE_aux,AIGINN,P_BVSE_aux,GP,826,-0.002836416291330093,-0.014195818094563628,0.007942726963172527,difference unresolved by same-source group bootstrap,False
+host_chemistry,P_BVSE_aux,XGBoost,P_structural,XGBoost,594,-0.022452249785125552,-0.03243481630982765,-0.011783879230488677,A lower error within same-source group bootstrap,False
+host_chemistry,P_BVSE_aux,GP,P_structural,GP,594,-0.01706647380190217,-0.025789183170382823,-0.008478839191519648,A lower error within same-source group bootstrap,False
+host_chemistry,P_BVSE_aux,AIGINN,P_structural,AIGINN,594,-0.02502085763993662,-0.034204752125746904,-0.015376770885218988,A lower error within same-source group bootstrap,False
+host_chemistry,P_delta,XGBoost,P_BVSE_aux,XGBoost,594,0.002304228938231174,-0.009605219150974358,0.015646880682636317,difference unresolved by same-source group bootstrap,False
+host_chemistry,P_delta,GP,P_BVSE_aux,GP,594,0.005128841753206038,0.0017159356649914792,0.009117223483303653,A higher error within same-source group bootstrap,False
+host_chemistry,P_delta,AIGINN,P_BVSE_aux,AIGINN,594,0.010244898992373805,0.0009065525017985571,0.020278174518355736,A higher error within same-source group bootstrap,False
+host_chemistry,P_structural,Paired_two_stage_XGBoost,P_structural,XGBoost,594,0.052537493332244375,0.034014080013911326,0.0735955084298408,A higher error within same-source group bootstrap,False
+host_chemistry,P_BVSE_aux,AIGINN,P_BVSE_aux,GP,594,-0.006565296731967394,-0.017133366588615515,0.004804702579860669,difference unresolved by same-source group bootstrap,False

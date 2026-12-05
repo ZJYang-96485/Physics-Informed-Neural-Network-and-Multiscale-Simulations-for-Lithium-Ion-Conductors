@@ -1,0 +1,5 @@
+scale,required_inputs,physical_relation,limitation
+Atomic path,directional free-energy barrier and prefactor; endpoint free energies,k_ij=nu_ij exp(-DeltaG_dagger/kBT),Profile range alone is insufficient
+Connected crystal,"site populations, reverse rates, correlations and percolation",D tensor from kinetic network / accepted dynamics,"No rates, MD or KMC generated here"
+Particle,"oriented mobility, phase free energy, elasticity and surface reaction",J=-L grad(mu); D_lab=R D_crystal R^T,No validated tensor or phase-field parameter set
+Electrode,"pore/electronic/CBD phases, interfaces, contact and boundary conditions",charge transport with explicit carrier convention,RVE remains NO-GO; effective coefficients unqualified

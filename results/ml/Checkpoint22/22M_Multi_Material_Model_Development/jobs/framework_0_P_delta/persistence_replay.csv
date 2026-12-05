@@ -1,0 +1,9 @@
+model,seed,max_prediction_change_eV,max_SD_change_eV,passed,model_path
+Median,22101,0.0,,True,jobs/framework_0_P_delta/models/Median_seed22101
+Mean,22101,0.0,,True,jobs/framework_0_P_delta/models/Mean_seed22101
+Ridge,22101,0.0,,True,jobs/framework_0_P_delta/models/Ridge_seed22101
+XGBoost,22101,2.368823110998619e-07,,True,jobs/framework_0_P_delta/models/XGBoost_seed22101
+GP,22101,6.448175327022909e-13,6.369904603786836e-14,True,jobs/framework_0_P_delta/models/GP_seed22101
+AIGINN,22101,1.6689300537109375e-06,,True,jobs/framework_0_P_delta/models/AIGINN_seed22101
+AIGINN,22102,1.6689300537109375e-06,,True,jobs/framework_0_P_delta/models/AIGINN_seed22102
+AIGINN,22103,9.5367431640625e-07,,True,jobs/framework_0_P_delta/models/AIGINN_seed22103

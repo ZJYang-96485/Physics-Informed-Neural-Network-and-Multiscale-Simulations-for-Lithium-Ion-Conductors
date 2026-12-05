@@ -1,0 +1,175 @@
+{
+  "verified_UTC": "2026-12-05T04:21:59.768616+00:00",
+  "actual_seconds": 0.693886041874066,
+  "verify_only": true,
+  "all_verified": true,
+  "stages": [
+    {
+      "stage": "01_data_compatibility_and_harmonization",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "02_locked_validation_and_protocol",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_framework_0_P_structural",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_framework_0_P_BVSE_aux",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_framework_0_P_delta",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_framework_1_P_structural",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_framework_1_P_BVSE_aux",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_framework_1_P_delta",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_framework_2_P_structural",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_framework_2_P_BVSE_aux",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_framework_2_P_delta",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_host_chemistry_0_P_structural",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_host_chemistry_0_P_BVSE_aux",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_host_chemistry_0_P_delta",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_host_chemistry_1_P_structural",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_host_chemistry_1_P_BVSE_aux",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_host_chemistry_1_P_delta",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_host_chemistry_2_P_structural",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_host_chemistry_2_P_BVSE_aux",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_host_chemistry_2_P_delta",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_deployment_-1_P_structural",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_deployment_-1_P_BVSE_aux",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "03_training_deployment_-1_P_delta",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "04_controlled_additional_experiments",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "05_model_evaluation_and_uncertainty",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "06_new_model_candidate_inference",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "07_primary_literature_and_figure_research",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "08_physical_representation_interpretation",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "09_scientific_figure_library",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "10_integrated_reports_and_model_cards",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "11_presentation_packet",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "12_executed_review_notebook",
+      "verified": true,
+      "errors": []
+    },
+    {
+      "stage": "00_authoritative_source_recount",
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "network_requests": 0,
+  "physical_calculations": 0
+}

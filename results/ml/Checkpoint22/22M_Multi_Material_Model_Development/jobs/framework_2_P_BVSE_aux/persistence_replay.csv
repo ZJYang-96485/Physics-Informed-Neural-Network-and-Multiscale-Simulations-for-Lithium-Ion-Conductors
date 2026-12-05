@@ -1,0 +1,9 @@
+model,seed,max_prediction_change_eV,max_SD_change_eV,passed,model_path
+Median,22101,0.0,,True,jobs/framework_2_P_BVSE_aux/models/Median_seed22101
+Mean,22101,0.0,,True,jobs/framework_2_P_BVSE_aux/models/Mean_seed22101
+Ridge,22101,0.0,,True,jobs/framework_2_P_BVSE_aux/models/Ridge_seed22101
+XGBoost,22101,0.0,,True,jobs/framework_2_P_BVSE_aux/models/XGBoost_seed22101
+GP,22101,1.3422596367718143e-13,9.769962616701378e-15,True,jobs/framework_2_P_BVSE_aux/models/GP_seed22101
+AIGINN,22101,9.5367431640625e-07,,True,jobs/framework_2_P_BVSE_aux/models/AIGINN_seed22101
+AIGINN,22102,8.344650268554688e-07,,True,jobs/framework_2_P_BVSE_aux/models/AIGINN_seed22102
+AIGINN,22103,9.5367431640625e-07,,True,jobs/framework_2_P_BVSE_aux/models/AIGINN_seed22103

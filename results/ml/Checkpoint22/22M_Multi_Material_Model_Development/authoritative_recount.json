@@ -1,0 +1,22 @@
+{
+  "checked_UTC": "2026-12-05T04:14:04.219344+00:00",
+  "all_284_reported_labels_equal_raw_source": true,
+  "DFT_archive_index_and_member_counts_agree": true,
+  "original_archives_identical_to_22L_raw_image_audit": true,
+  "full_image_energy_reparse_in_this_checkpoint": false,
+  "verification_scope": "Fresh source JSON, source audit, original ZIP indexes/member counts and authoritative registries; unchanged ZIP hashes link to the complete independent CP22L image/energy audit.",
+  "source_sha256": {
+    "results/ml/Checkpoint20A/XGBoost/sources/devi2025_original_619.json": "fe8347abbbdb6d941805f645b7d5651eb919ecd3649c12f44535b948a737d8cd",
+    "results/ml/Checkpoint20B/Data/02_Original619_Record_Audit.csv": "df7b6a6eacbf2ee04743bcb1c1da3b33c86d56ea4d82b9638c9ecd4dc8379460",
+    "results/ml/Checkpoint22/22L_Comprehensive_Cathode_Discovery/DFT_LiNa_path_inventory.csv": "3a7c3f2b2e0c36536bdd554298f0ef4c589a18b2c3fc38ea7f26e4d9db31185e",
+    "results/ml/Checkpoint22/22L_Comprehensive_Cathode_Discovery/stage_state.json": "f21f01cd4e7a769a571eeaa4b500b093219bbc188016738cdb7d742a46ee19e1",
+    "data/raw/litraj_BVEL13k.zip": "3d89f921c47101bd3c9050e92829813e57f05b8178ef5bc3ce16dfb58b845c22",
+    "results/ml/Checkpoint21/Data/sources/nebDFT2k.zip": "b7a99d89337902e9e1da319f57547170fdb132bf15bf6ffef03a0140e2207d7f",
+    "results/ml/Checkpoint21/Data/LiTraj_BVSE122k_Index_v1.csv": "29c4d84fd3b42cfddc02d881cb76a332f69e4fa9c31d24a0520f475b0232ac4c",
+    "results/ml/Checkpoint21/Data/BVSE_Known_Parent_Supercell_Audit_v1.csv": "e612dddcd124d4b470a1a316807895d08a4bf57c151c62cb94ac6285c43c4f26",
+    "results/ml/Checkpoint22/22E_External_DFT_Validation/pathway_admission_registry.csv": "2c16e262b508f0057a8f1af2feae65e7d15f6cadd9804e7c27478d644c4b9a6d",
+    "data/processed/mp_li_na_insertion_electrode_summary.csv": "f9d6c07ceb09dd1a89f7fddbdfc0548f0302f445640ac6a9c4d263efa1af0637",
+    "data/processed/experimental_conductivity_quality_audit.csv": "8c47f19b3fbcbeec61b0b4161ca932e835ba347c3ed0b2f7e2dfb65150b9f6cb"
+  },
+  "labels_invented_or_changed": 0
+}
