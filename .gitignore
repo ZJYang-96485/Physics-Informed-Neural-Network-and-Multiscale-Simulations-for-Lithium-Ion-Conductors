@@ -1,20 +1,40 @@
-.venv/
+# Local credentials and machine-specific files.
 .env
+.env.*
+!.env.example
+.DS_Store
+
+# Python environments, bytecode and disposable notebook/test caches.
+.venv/
+.venv-*/
+venv/
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
 .ipynb_checkpoints/
-data/raw/*.json
-data/processed/*.csv
-figures/*
-!figures/.gitkeep
 
-# Keep lightweight supplemental evidence used to review the transport audit.
-!data/processed/cathode_migration_barrier_leads.csv
-!data/raw/computational_transport/figshare_32221506_metadata.json
-!data/raw/computational_transport/umaneb_selected_paths/
-!data/raw/computational_transport/umaneb_selected_paths/**
-!results/**/*.md
-!results/**/*.csv
-!results/**/*.py
+# Local runtime state; these directories are not scientific deliverables.
+results/**/runtime/
+results/**/.cache/
+results/**/.mpl_cache/
+results/**/.dgl_cache/
+*.tmp
 
-# Full source bundles remain local; commit only selected reviewable extracts.
+# Complete downloaded source archives remain local unless explicitly selected.
+# Existing tracked archives are retained; review CSV/JSON/figures stay visible.
 data/raw/**/*.zip
+
+# Existing local MP caches and draft intake files from the retired prototype.
+# Keep these available locally without adding them to the current review bundle.
+data/raw/download_metadata.json
+data/raw/mp_li_insertion_electrodes.json
+data/raw/mp_obelix_match_structures.json
+data/raw/mp_obelix_wide_structures.json
+data/processed/li_insertion_electrodes_features.csv
+data/processed/na_cathode_transport_literature_review_queue.csv
+data/processed/transport_dataset_registry.csv
+
+# Do not blanket-ignore datasets, figures, reports or model manifests:
+# they can be required supplemental evidence.

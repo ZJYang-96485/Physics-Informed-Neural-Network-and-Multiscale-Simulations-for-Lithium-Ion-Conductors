@@ -1,0 +1,176 @@
+{
+  "completed_UTC": "2026-12-06T03:54:13.221486+00:00",
+  "baseline_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3",
+  "changes": [
+    {
+      "path": "Checkpoint18_Complete_Network_Preparation.ipynb",
+      "action": "removed_obsolete_entry_point",
+      "sha256": "c2e942a4535506fd038a9f8ca004c0dd0c035d0dd410e10b2e60d99e58d56aad",
+      "bytes": 1403164,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "Checkpoint20A_XGBoost_Investigation.ipynb",
+      "action": "removed_obsolete_entry_point",
+      "sha256": "2a8426587dfafd982ab4decaf63a87305b72920e32ad0bd71a14f5240f2d8724",
+      "bytes": 31107,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "Ionic_Mobility_XGBoost.ipynb",
+      "action": "removed_obsolete_entry_point",
+      "sha256": "60d2ca47d36a05c556742372fd066b69feb6637ba86a5dcb894dd1790ff955d4",
+      "bytes": 663034,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "XGBoost_Appendix.ipynb",
+      "action": "removed_obsolete_entry_point",
+      "sha256": "1442c9e229224b23a1e581e6227654b83030e9f686eb15e9b62b159d0a192f9c",
+      "bytes": 45582,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "XGBoost_Highlights.ipynb",
+      "action": "removed_obsolete_entry_point",
+      "sha256": "618fe8e55cf199aa07f3bd78af74b95a402de4ebeb3b61a337739a70e356a5bf",
+      "bytes": 1470140,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "XGBoost_Migration_Barrier_Analysis.ipynb",
+      "action": "removed_obsolete_entry_point",
+      "sha256": "5e920146fd272a4f823ff922cd2de6652eefcb796da9ff10a3b5d3d9df123269",
+      "bytes": 556162,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "figures/figure_01_physics_informed_conductivity_model.png",
+      "action": "removed_old_prototype_figure",
+      "sha256": "ac4bef4ab08c89ab08684edeb5090b3bfb1344f42ef326026c82cbadb4d24db5",
+      "bytes": 214312,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "figures/figure_02_obelix_data_audit.png",
+      "action": "removed_old_prototype_figure",
+      "sha256": "85ccfa299a17093471dba072e1ff00a3675d07e3a5cbba3180ee3d9458661611",
+      "bytes": 267278,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "figures/figure_03_mlp_and_mp_screening_gate.png",
+      "action": "removed_old_prototype_figure",
+      "sha256": "12a1c4e0e66f6f26fd252e8398f141cf8cf8c6fa319a724fef25af6a830afd8b",
+      "bytes": 415931,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "figures/figure_04_obelix_structure_manifest.png",
+      "action": "removed_old_prototype_figure",
+      "sha256": "fbe334552e3bb6de1a655a404890375dd62d57cf33df7c7c86660398773b270a",
+      "bytes": 271254,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "figures/figure_05_obelix_mp_structure_matching.png",
+      "action": "removed_old_prototype_figure",
+      "sha256": "3dcc1d332b42b5e7448aaba2906d99ff8df41c9f3643a2d6324495b70fa886af",
+      "bytes": 111588,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "figures/figure_06_mp_wide_and_occupancy.png",
+      "action": "removed_old_prototype_figure",
+      "sha256": "1035203ce4149c5e1af641e36ad43add8ad1a124ff3af4b4b86203569733e0ab",
+      "bytes": 137320,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "figures/figure_07_frozen_chgnet_pilot.png",
+      "action": "removed_old_prototype_figure",
+      "sha256": "99f73a77858835496437086afed84fbdece796246f9c12f6a70ba49e29e7cb2e",
+      "bytes": 162436,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "figures/figure_08_occupancy_structural_pilot.png",
+      "action": "removed_old_prototype_figure",
+      "sha256": "e55e5faa076cb8f69b986764b6949d1c5cb1d5d5427460391769375a0d4da41c",
+      "bytes": 102781,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "figures/figure_09_training_structural_eda.png",
+      "action": "removed_old_prototype_figure",
+      "sha256": "41fd6cef980d8b672286be2860a8c5729590cc4036eaf10c67e50db7cdfcb005",
+      "bytes": 263781,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "figures/figure_10_two_branch_train_validation.png",
+      "action": "removed_old_prototype_figure",
+      "sha256": "bd3c95f72fc486ef2cb50efc909e2114c1f535f18292a33fe7afcbb19cdcf116",
+      "bytes": 92382,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "figures/figure_11_neural_refinement_ablation.png",
+      "action": "removed_old_prototype_figure",
+      "sha256": "5d55058da0019b34f7acdeeaa20f75c1e98213e726f9ab4ad93060066763bea7",
+      "bytes": 145082,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "figures/figure_12_mp_review_structure_coverage.png",
+      "action": "removed_old_prototype_figure",
+      "sha256": "5c607f311d1d2e53aae3fc0c78468e4892499dbb18fc7e4cfbc10f638403134e",
+      "bytes": 133482,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "figures/figure_13_effective_label_scale.png",
+      "action": "removed_old_prototype_figure",
+      "sha256": "a239462b13d4294996dda55669e5a11fa55527af9beb76196bca368fcb0a7944",
+      "bytes": 123336,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "figures/figure_14_experimental_data_expansion.png",
+      "action": "removed_old_prototype_figure",
+      "sha256": "1fae20b2b1053dc2e4549e72b2186042267f0339f84ccb63aebe43420f02d3b4",
+      "bytes": 133273,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "figures/figure_15_conductivity_data_quality.png",
+      "action": "removed_old_prototype_figure",
+      "sha256": "3f6ec686074f3b9bd443fd1e64488c67e0306749cc998f870d168fae2d13e6ae",
+      "bytes": 156160,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": ".DS_Store",
+      "action": "removed_OS_metadata",
+      "sha256": "5ab6f56ea6d57fe5b002dd94aff67c7ee1f8710298f032be0d10bc5961344643",
+      "bytes": 6148,
+      "recover_from_commit": "1bc98721aadaebc6130195f834d637a1a38d40e3"
+    },
+    {
+      "path": "battery_features.py",
+      "action": "moved",
+      "destination": "src/data/materials_project_features.py",
+      "sha256": "1b414adf97d4ac7568c8ea37f6f001b69664f2d677212f3586b1c69506e23cec",
+      "bytes": 6895
+    }
+  ],
+  "cache_directories": 3768,
+  "cache_files": 28906,
+  "cache_bytes": 567109099,
+  "source_datasets_deleted": 0,
+  "fitted_models_deleted": 0,
+  "checkpoint_outputs_deleted": 0,
+  "Git_history_rewritten": false,
+  "commit_or_push": false,
+  "recovery": "git show <baseline_commit>:<path> > <path> (create parent directory first)"
+}
