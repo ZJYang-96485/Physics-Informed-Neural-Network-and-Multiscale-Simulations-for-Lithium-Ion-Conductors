@@ -1,0 +1,156 @@
+{
+  "locked_UTC": "2026-12-06T01:24:02.165134+00:00",
+  "configurations": {
+    "Median": [
+      {}
+    ],
+    "Mean": [
+      {}
+    ],
+    "Ridge": [
+      {
+        "alpha": 1.0
+      },
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 100.0
+      }
+    ],
+    "ElasticNet": [
+      {
+        "alpha": 0.01,
+        "l1_ratio": 0.2
+      },
+      {
+        "alpha": 0.05,
+        "l1_ratio": 0.7
+      }
+    ],
+    "RandomForest": [
+      {
+        "n_estimators": 160,
+        "max_depth": 8,
+        "min_samples_leaf": 5,
+        "max_features": 0.8
+      },
+      {
+        "n_estimators": 160,
+        "max_depth": null,
+        "min_samples_leaf": 3,
+        "max_features": 0.7
+      }
+    ],
+    "KernelRidge": [
+      {
+        "alpha": 0.1,
+        "gamma": 0.03
+      },
+      {
+        "alpha": 1.0,
+        "gamma": 0.1
+      }
+    ],
+    "XGBoost": [
+      {
+        "max_depth": 1,
+        "n_estimators": 500,
+        "learning_rate": 0.04,
+        "min_child_weight": 8,
+        "reg_lambda": 30,
+        "reg_alpha": 0.05,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85
+      },
+      {
+        "max_depth": 2,
+        "n_estimators": 500,
+        "learning_rate": 0.035,
+        "min_child_weight": 5,
+        "reg_lambda": 20,
+        "reg_alpha": 0.05,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85
+      },
+      {
+        "max_depth": 3,
+        "n_estimators": 500,
+        "learning_rate": 0.03,
+        "min_child_weight": 8,
+        "reg_lambda": 15,
+        "reg_alpha": 0.05,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85
+      },
+      {
+        "max_depth": 4,
+        "n_estimators": 500,
+        "learning_rate": 0.025,
+        "min_child_weight": 10,
+        "reg_lambda": 30,
+        "reg_alpha": 0.05,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85
+      }
+    ],
+    "GP": [
+      {
+        "kernel": "Matern32",
+        "ard": false,
+        "noise": 0.1
+      },
+      {
+        "kernel": "RBF",
+        "ard": false,
+        "noise": 0.1
+      },
+      {
+        "kernel": "Matern32",
+        "ard": true,
+        "noise": 0.15
+      },
+      {
+        "kernel": "Additive_RBF_Matern",
+        "ard": false,
+        "noise": 0.2
+      }
+    ],
+    "AIGINN": [
+      {
+        "width": 32,
+        "depth": 2,
+        "dropout": 0.1,
+        "weight_decay": 0.001
+      },
+      {
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "weight_decay": 0.01
+      },
+      {
+        "width": 32,
+        "depth": 3,
+        "dropout": 0.2,
+        "weight_decay": 0.01
+      }
+    ],
+    "PhysicalMLP": [
+      {
+        "width": 32,
+        "depth": 2,
+        "dropout": 0.1,
+        "weight_decay": 0.001
+      },
+      {
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "weight_decay": 0.01
+      }
+    ]
+  },
+  "protocol_sha256": "6279d8c68028ab3dfe076b1ce40008aad81544c895df2ed29611f2ee56d9c9a4",
+  "model_code_sha256": "252483e9cbb6af06a3cf0f306c8e06c02210473d9f678f2f1b743e55b8d405a4"
+}

@@ -1,0 +1,4 @@
+family,config_index,config,inner_group_MAE_eV
+XGBoost,3,"{""max_depth"": 4, ""n_estimators"": 500, ""learning_rate"": 0.025, ""min_child_weight"": 10, ""reg_lambda"": 30, ""reg_alpha"": 0.05, ""subsample"": 0.85, ""colsample_bytree"": 0.85}",0.27830727507934555
+GP,3,"{""kernel"": ""Additive_RBF_Matern"", ""ard"": false, ""noise"": 0.2}",0.2612881587285352
+AIGINN,0,"{""width"": 32, ""depth"": 2, ""dropout"": 0.1, ""weight_decay"": 0.001}",0.26867860074878275

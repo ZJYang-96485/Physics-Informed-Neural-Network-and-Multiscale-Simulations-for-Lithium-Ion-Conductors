@@ -1,0 +1,69 @@
+{
+  "checkpoint": "22N",
+  "status": "completed; stop for review",
+  "started_UTC": "2026-12-06T01:16:15.481283+00:00",
+  "completed_UTC": "2026-12-06T01:50:36.791536+00:00",
+  "completed_local": "2026-12-05T19:50:36.791536-06:00",
+  "actual_elapsed_wall_seconds": 2061.310253,
+  "persisted_standard_fit_bundles": 3216,
+  "persisted_backbone_pilot_fits": 8,
+  "standard_fit_families": {
+    "AIGINN": 1407,
+    "ElasticNet": 60,
+    "GP": 651,
+    "KernelRidge": 60,
+    "Mean": 12,
+    "Median": 15,
+    "PhysicalMLP": 84,
+    "RandomForest": 60,
+    "Ridge": 84,
+    "XGBoost": 783
+  },
+  "GP_posteriors": 651,
+  "model_stage_seconds_sum": 996.6451959642582,
+  "timing_scope": "elapsed includes investigation, authoring, training, verification and review; concurrent stage/model durations are not additive productive time",
+  "training_operation_definition": "One persisted bundle per Fitted.fit; neural and XGB fits each include internal stopping and fresh refit. Constants counted separately; no historical model retrained.",
+  "hardware": {
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "CPU": "Apple M1 Pro",
+    "physical_RAM_bytes": 17179869184,
+    "logical_CPUs": 8,
+    "device": "CPU",
+    "threads_per_process": 1,
+    "training_peak_RSS": "not captured; no measured peak claimed",
+    "method": "sysctl -n hw.memsize hw.ncpu machdep.cpu.brand_string; independently read during CP22N"
+  },
+  "training_seeds": [
+    22301,
+    22302,
+    22303
+  ],
+  "physical_simulations": 0,
+  "new_installs": 0,
+  "commits": 0,
+  "pushes": 0,
+  "figures": 15,
+  "presentation_pages": 7,
+  "external_profile_validation": false,
+  "strict_directional_training": false,
+  "earlier_preserved_files": 44718,
+  "artifact_count": 8359,
+  "artifact_manifest_sha256": "9b381cb08da620c7491d48b6ec081daefa844bb25e33a358530b7a02a15e0edf",
+  "verification": {
+    "completed_UTC": "2026-12-06T01:46:39.124316+00:00",
+    "tests": 21,
+    "failures": [],
+    "errors": [],
+    "passed": true,
+    "seconds": 60.381723375059664
+  },
+  "notebook": {
+    "completed_UTC": "2026-12-06T01:50:17.399924+00:00",
+    "seconds": 1.1842192090116441,
+    "code_cells": 11,
+    "errors": 0,
+    "training_repeated": false,
+    "transport": "local IPC"
+  }
+}

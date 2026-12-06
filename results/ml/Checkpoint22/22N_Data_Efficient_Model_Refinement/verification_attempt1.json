@@ -1,0 +1,10 @@
+{
+  "completed_UTC": "2026-12-06T01:43:46.449779+00:00",
+  "tests": 21,
+  "failures": [
+    "test_figure_outputs (__main__.Checks.test_figure_outputs): Traceback (most recent call last):\n  File \"/Users/zhy/Downloads/battery_ml_starter/results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/verify.py\", line 79, in test_figure_outputs\n    with pdfplumber.open(OUT/f'figures/{v.stem}.pdf') as pdf:self.assertEqual(len(pdf.pages),1);self.assertEqual(len(pdf.pages[0].images),0)\n                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 1 != 0\n"
+  ],
+  "errors": [],
+  "passed": false,
+  "seconds": 59.52475791587494
+}

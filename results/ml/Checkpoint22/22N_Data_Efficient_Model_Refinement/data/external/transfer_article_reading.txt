@@ -1,0 +1,979 @@
+npj | computational materials
+Article
+PublishedinpartnershipwiththeShanghaiInstituteofCeramicsoftheChineseAcademyofSciences
+https://doi.org/10.1038/s41524-026-01972-8
+Leveraging transfer learning for accurate
+estimation of ionic migration barriers
+in solids
+Checkforupdates
+ReshmaDevi1,KeithT.Butler2 &GopalakrishnanSaiGautam1
+Rateperformanceofseveralapplications,suchasbatteries,fuelcells,andelectrochemicalsensors,is
+exponentiallydependentontheionicmigrationbarrier(E )withinsolids,adifficult-to-estimate
+m
+quantity.PreviousapproachestoidentifymaterialswithlowE haveoftenreliedonimprecise
+m
+descriptorsorrules-of-thumb.Here,wepresentagraph-neural-network-basedarchitecturethat
+leveragesprinciplesoftransferlearningtoefficientlyandaccuratelypredictE acrossavarietyof
+m
+materials.Weuseamodel(labeledMPT)thathasbeensimultaneouslypre-trainedonsevenbulk
+properties,introducearchitecturalmodificationstobuildinductivebiasondifferentmigration
+pathwaysinastructure,andsubsequentlyfine-tune(FT)onamanually-curated,literature-derived,
+first-principlescomputationaldatasetof619E values.Importantly,ourbest-performingFTmodel
+m
+(labeledMODEL-3,basedontestsetscores)demonstratessubstantiallybetteraccuracycomparedto
+classicalmachinelearningmethods,graphmodelstrainedfromscratch,andauniversalmachine
+learnedinteratomicpotential,withaR2scoreandameanabsoluteerrorof0.703±0.109and0.261±
+0.034eV,respectively,onthetestsetandisabletoclassify‘good’ionicconductorswithan80%
+accuracy.Thus,ourworkdemonstratestheeffectiveuseofFTstrategiesandMPTarchitectural
+modificationstopredictE ,andcanbeextendedtomakepredictionsonotherdata-scarcematerial
+m
+properties.
+Ionicconductivity(σ)ordiffusivity(D)ormobility(μ)inacrystallinesolidis k ,andTarethechargeandconcentrationoftheintercalant,theBoltzmann
+B
+animportantmaterialpropertythatgovernstherateperformanceofseveral constant,andtemperature,respectively.D(x)relatesthediffusivefluxtothe
+applications,suchasrechargeablebatteries,fuelcells,andelectrochemical concentrationgradientviaFick’sfirstlaw6,andcanbeexpressedasD(x)=
+sensors. In the case of secondary batteries, the core operating principle D(x)θ(x).D isthejumpdiffusioncoefficientthatcapturestherateofatomic
+J J
+involves the reversible movement of mobile ions (suchas Li+, Na+, K+, migrationsandthecorrelationsamongatomichops,andθisthethermo-
+Mg2+,orCa2+)betweenelectrodematerialsthataretypicallyintercalation dynamicfactorthataccountsforanynon-idealinteractionsbetweenthe
+compounds and across an electronically-insulating electrolyte, which intercalant and the diffusion carrier (typically vacancies). Thus, macro-
+facilitateselectronexchangeviatheexternalcircuit1.Thus,therateperfor- scopic diffusion of ions in a solid (D) is directly related to microscopic
+manceofagivenrechargeablebatteryisoftenlimitedbytheionicmobilityof atomichops(D)thathappenwithinthecrystalstructure.Inthecaseofideal
+J
+theelectroactiveionintheintercalationelectrodeand/orinthesolidelec- interactionsbetweentheintercalantandvacancies,whereeachatomichop
+trolyte(incaseofall-solid-statebatteries)2,3.Thus,significantimprovements exhibitsanidenticalfrequency(orprobability)ofoccurrence,Dsimplifiesto
+inrateperformanceofbatteries(andotherelectrochemicalapplications) Eq.(1)7.
+can be effected by the use of novel materials4 that exhibit high μ of the (cid:1) (cid:3)
+electroactiveion,indicatingthatcomputationalorexperimentalscreening E
+strategies5needtopredictμ/σ/Dswiftlyandaccuratelyfortheidentification
+D¼f:g:a2:ν:exp (cid:2)
+k
+m
+T
+ð1Þ
+B
+ofcandidatematerials.
+Mathematically,μandσaredirectlyproportionaltooneanother,with fisthecorrelationfactor,gisthegeometricfactorthatdescribesthediffusion
+σusuallydescribedbytheNernst-Einsteinequationðσ ¼q2xDðxÞÞ,whereq,x, channelconnectivity,aisthehopdistance,νisthepre-factorthatdepends
+kBT
+1DepartmentofMaterialsEngineering,IndianInstituteofScience,Bengaluru,Karnataka,India.2DepartmentofChemistry,UniversityCollegeLondon,London,UK.
+e-mail:k.t.butler@ucl.ac.uk;saigautamg@iisc.ac.in
+npjComputationalMaterials| (2026) 12:88 1
+;,:)(0987654321 ;,:)(0987654321
+
+https://doi.org/10.1038/s41524-026-01972-8 Article
+on vibrational frequencies of atoms, and E is the activation barrier forspecificchemistriesforaccurateDorE estimation,thusresultingin
+m m
+associatedwiththeatomicmigration.NotethatthexdependenceofDcan highercomputationalcosts.
+arisefromxdependenceoff,g,a,ν,and/orE .Importantly,E isthemost DFT-NEB calculations offer accurate and direct E estimation by
+m m m
+dominantfactorthatdeterminesD(andbyextensionσ/μ),giventhatithas modelingtheminimumenergypath(MEP)ofatomicmigrationusingan
+anexponentialinfluenceonD,andhencebecomesthemostcrucialquantity elasticbandofintermediateimagesconnectedbyspringforces,whichis
+tocalculate/measureforrateperformanceestimationinanyapplication. subsequently relaxed using DFT. While the accuracy of DFT-NEB can
+Also,theexponentialrelationshipinEq.(1)isanempiricalobservationand dependontheselectedexchange-correlation(XC)functional,thecompu-
+isnotaprioriguaranteedtoholdforagivensystem,particularlyoverabroad tationalcostscaleswithsystemsize,andconvergencetotheMEPcanbe
+temperaturerange8. problematic45.EffortstoaccelerateNEBcalculationsincludeimprovedpath
+Consideringreasonablebatteryperformancemetrics,suchascharge/ initialization46andquickerenergyestimationusingalgorithmslike‘Path-
+discharge at a rate of C/2 and an operating temperature of 300K, the finder’and‘ApproxNeb’16,47,withpossiblereductionsinaccuracy.Never-
+tolerablelimitforE inelectrodesliesbetween525meVformicron-sized theless, computationally demanding DFT-NEB calculations remain the
+m
+particlesand650meVfornano-sizedparticles9.MinimizingE isessential state-of-the-artforaccurateE estimationsinsolids,makingthecasefor
+m m
+forhighμ,promptingeffortstoidentifyfactorsthatlowerE .Previously modelsthatcanaccuratelyandswiftlypredictE .
+m m
+proposed design principles for selecting structures with high μ include Machinelearning(ML)modelshavebeenusedintherecentpastto
+avoiding preferredcoordinationenvironments, minimizing coordination understand trends in E in specific systems. For example, Jalem et al.48
+m
+numberchangesduringmigration,andmaximizingvolumeperanionwith developedaneuralnetworkmodelwithfeaturesfrombothDFTrelaxed
+non-close-packed structures9,10. However, these principles are not uni- structures and literature to predict DFT-NEB calculated E across 72
+m
+versallyapplicable,especiallyforlargeintercalants,promptingLuetal.11to olivine-basedstructures.Apartfromidentifyingstructuraldescriptorsthat
+refinethestrategiesforCa2+thatemphasizedoptimaltransitionstategeo- primarilycorrelatedwithE ,Jalemetal.’smodelexhibitedavalidationR2
+m
+metrynotcontainingface-sharingpolyhedraandhavinghigherdegreesof score and root mean squared error (RMSE) of 0.978 and 0.0619eV,
+freedom.Moreover,close-packedstructures(i.e.,structureswithoutahigh respectively.Asafollow-upwork,Jalemetal.49usedBayesianoptimization
+volumeperanion)havealsodemonstratedhighσ,aswiththecaseofMg2+ toidentifycompositionswithlowE (<0.3eV)withinthetavoriteframe-
+m
+in spinel chalcogenides12–15. Other structural descriptors that have been workbytrainingon317DFT-NEBcalculatedE ,withthemodelexhibiting
+m
+identifiedtocorrelatewithE insolids,suchasspinels,garnets,andolivines, a~90%successrateandsomeknowledgetransferfromLi-basedcompo-
+m
+includemigratingion-aniondistances16,andthe‘migrationnumber’17that sitionstoNa.Sendeketal.50usedlogisticregressiononexperimentalσdata
+encompasses electronegativities, oxidation states, and ionic radii. Never- availableon~40materialsthatweredown-selectedfromascreeningprocess
+theless,despiteadvancementsinunderstandingfactorsthatinfluenceμ(or beginningwith12,831Li-containingcompoundsfromthematerialsproject
+E )inspecificsystems,ageneralizedruleormodelthatisapplicableacrossa (MP51)andreportedaX-randomizationperformancemetricof0.59,indi-
+m
+widevarietyofsolidsystems18remainselusivesofar. catingstatisticalsignificanceinpredictinghighσ.Kimetal.52investigated
+FormodelspredictingE tobepracticallyuseful,themodelshaveto anti-perovskitesassolid-stateelectrolytesbyemployingvariousML-based
+m
+makepredictionsthatareasaccurateasandaresignificantlyfasterthan regressionmodelsthatweretrainedon~608DFT-NEBcalculatedE using
+m
+experimentalmeasurementsorcomputationaltechniques.Additionally,for 44physical,chemical,electrical,andgeometricdescriptors,withtheirbest
+constructinggeneralizablemodelsforE predictions,areliabledatasetof modelachievingaRMSEof0.71eV.
+m
+measuredorcalculatedE acrossawidevarietyofsystemsisnecessary.In Recently,Laskowskietal.53developedasemi-supervisedmodelusinga
+m
+terms of measuring E , direct experimental techniques such as electro- literature-curateddatabase of 1346compounds, subsequentlyemploying
+m
+chemical impedance spectroscopy (EIS19,20), galvanostatic intermittent BVSE and DFT-NEB calculations to downselect promising candidates.
+titrationtechnique21–24,andnuclearmagneticresonancebasedmethods25–27 Utilizinguniversalmachinelearnedinteratomicpotentials,Maevskiyetal.54
+aretypicallyused.However,thesetechniquescanberesource-intensiveand andChoietal.55useddifferentstrategiestotunethe‘M3GNet’43potentialto
+containchallenges,suchas(lackof)sensitivitytotheshorttimeandlength screen solid electrolytes based on MD-simulated E . Dembitsky et al.56
+m
+scalesofionicmigration,dependenceonsamplepreparationormeasure- benchmarkedMLmodelsformigrationbarrierpredictionusingtheirlarge-
+ment conditions, and specific equipment requirements (e.g., inert ion- scaleLiTrajdataset,comprisingover122,000BVSEand~2000high-fidelity
+blockingelectrodesinEIS).Thus,generatingE dataset(s)basedsolelyon DFT-NEBcalculations.WhileclassicalmodelsexcelledonthesmallerDFT
+m
+experimental measurements can be challenging and models that exhibit dataset(R2=0.80),thestudyalsodemonstratedthatfine-tuninguniversal
+swift and accurate E predictions can certainly be used for targeted interatomicpotentialslikemulti-atomicclusterexpansion(MACE57,58)and
+m
+experimentationonselectmaterials. SevenNet59achievedhighaccuracy(MAEof0.10–0.11eV)forchallenging
+Ontheotherhand,computationalstrategiestoestimateE include transitionmetalsystems.
+m
+bond valence (BV28,29) analysis, density functional theory (DFT30,31) A primary challenge for current ML models in materials science,
+based nudged elastic band (NEB32,33) calculations and molecular especially for E predictions, is their limited generalizability. This often
+m
+dynamics(MD34–36)simulations,witheachtechniqueexhibitingitsown stemsfromtheirdevelopmentontrainingdatasetsconstrainedtospecific
+advantagesandchallenges.Forexample,BVanalysisiscomputationally structuralfamiliesorchemicalspaces,leadingtoadegradationinpredictive
+efficientbutiserror-proneinestimatingE duetoitsempiricalnature accuracywhenextrapolatedtoout-of-domainmaterials.Whilesomelarge-
+m
+involvingstaticstructuresandionicbondmodels37,38.NotethattheE scalescreeningeffortshaveaimedtoaddressthis,theyhavetypicallyrelied
+m
+fromDFT-NEBcalculationsareat0Kwithfixedlatticeparametersand on empirical methods, such as the BVSE approximation or pre-trained
+representtheinternal-energybarrierthatneglects(p−V)contributions, MLIPs,ratherthanbeinggroundedexclusivelyinfirst-principlescalcula-
+whichareassumedtobesmallinsolids.39,40Experimentalmeasurements tions.Thus,ouraiminthisworkistoconstructmodelsthataregeneralizable
+typicallyyieldanenthalpicbarrierofmigration(h ),signifyingthatwe acrossawiderangeofmaterials,whoseE havebeenrigorouslycalculated
+m m
+approximatecalculatedE oftenasmeasuredh insolids.Abriefdis- usingDFT-NEB.
+m m
+cussiononthisassumptionisdescribedinSectionS1oftheSupporting AnimportantchallengeindevelopingMLmodelsformaterialsscience
+Information(SI).AbinitioMDsimulationsenabledirectestimationof isthescarcityofdataoncriticalmaterialproperties,suchasE .Forexample,
+m
+Dbutarecomputationallyintractableforsamplingdynamicsinlarge graph neural networks (GNNs) ideally require datasets with ~104 data
+systems and over nanosecond time scales, thereby limiting their pointstoperformoptimally60,whiletypicalmaterialsciencedatasetsoften
+accuracy41.Whilemachinelearnedinteratomicpotentials(MLIPs42–44) containonlyafewthousandorfewerdatapoints.Transferlearning(TL),
+canenableMDsimulationstosampleoverlargerlengthandlongertime whichinvolvespre-training(PT)amodelonalarger(materialproperty)
+scalesthanabinitioMD,thepotentialshavetobenominallyfine-tuned datasetandsubsequentlyfine-tuning(FT)onasmaller(targetproperty)
+npjComputationalMaterials| (2026) 12:88 2
+
+https://doi.org/10.1038/s41524-026-01972-8 Article
+dataset,offersapromisingsolutiontothisdatainsufficiency61.Indeed,we Thedatasetspans58distinctspacegroups,categorizedinto27struc-
+havedemonstratedinourpreviousworktheeffectivenessofvariousPT/FT turalgroups,withmigrationbarriersrangingfrom0.03to8.77eV.Pro-
+strategiesusingtheatomisticlinegraphneuralnetwork(ALIGNN62)asthe minentstructuralgroupsinourdatasetincludespinels,layered,olivines,
+basearchitecture,showingthatFTmodelsconsistentlyoutperformmodels tavorites,phosphates,weberites,andNaSICONs.Asmuchaspossible,we
+trainedfromscratch(i.e.,withoutanyPT)acrosssevendiversebulkmaterial used structural groups that are quite common in the battery literature.
+properties63. Furthermore, we developed a multi-property pre-trained Layered structures constitute the largest portion of the dataset, with 98
+(MPT)model,whichwastrainedsimultaneouslyonallsevenbulkmaterial entries,followedbyspinelchalcogenides,phosphates,andthegeneralclass
+propertiesandexhibitedbetterperformancethanpair-wisePT/FTmodels ofoxides.Otherstructuralgroups,suchasalluaudites,Prussianblueana-
+onacompletelyout-of-domainpropertyon2Dmaterials63.Thus,principles logs, and carbonates, are also represented, albeit with fewer data points.
+ofTLandourconstructedMPTmodelcanbeleveragedforE predictions. Lithium (Li)-based intercalants account for approximately 28.3% of the
+m
+Inthiswork,weuseTLandourMPTframeworktoconstructgen- dataset,followedbycalcium(Ca),sodium(Na),magnesium(Mg),potas-
+eralizable models for E predictions across a wide range of structural sium(K),zinc(Zn),strontium(Sr),aluminum(Al),andrubidium(Rb).
+m
+groups,compositions,chemistries,andmigrationpathways.Wedevelop Furtherdetailsregardingthecompletedatasetgeneration,distributionof
+fourdifferentarchitecturalmodificationsforFTtheMPTmodel,bycon- datapoints,andcomprehensivedescriptionsofeachdatapointcanbefound
+sidering either the initial and final positions of the migrating ion or an in ref. 64. The split of the dataset into train and test subsets for model
+interpolated band of images that represents the migration as inputs. trainingandevaluationandthedatadistributionineachsubsetisdescribed
+Additionally,weexploretheutilityofaddingattentionlayerstoincreasethe inthe“Methods”sectionandvisualizedinFig.4.
+model’ssensitivitytocriticalparametersthatgovernE .Fortrainingand
+m
+testing,weemployamanually-curatedDFT-NEBE dataobtainedfrom Architecturalmodifications
+m
+literature,developedasaparallelwork64.Ourdatasetcontains619distinct Specific architectural modifications were necessary to adapt and FT our
+migrationpathwaysthatspan58differentspacegroupsanddiverseche- previouslydevelopedMPTmodel63forthepredictionofE .Akeyobjective
+m
+mistriesandcompositions. ofourfinaltrainedmodelisthatitshouldbeabletodistinguishmultiple
+Notably,weobserveourbest-performingFTmodel,named‘MODEL- migrationpathwayswithinthesamecrystalstructure,sincethatisquite
+3’,toexhibitR2scoresandmeanabsoluteerrors(MAEs)of0.703±0.109 typical in ionic solids. A classic example of a structure with multiple
+and0.261±0.034eV,respectively,onthetestset.MODEL-3outperforms migrationpathwaysisthelayered-LiCoO,wheretheLimigrationalongLi
+x 2
+bothscratchGNNandclassicalensembleMLmodels,byatleast77.53%on layersissignificantlyfastercomparedtoaLimigrationacrosstheColayers.
+test R2 scoresand 17.92–44.13% on test MAEs. Importantly, MODEL-3 Thus,distinguishingmultiplemigrationpathwaysrequiresthatthemodel
+displays the ability to generalize across different migration pathways, beprovidedaninductivebiasonthedirectionofmotionofthemigrating
+migrating ion compositions, and varying anion or transition metal che- ion.Weprovidedthedirectionalinformationbyeitherconsideringboth
+mistries within a structural framework. We find MODEL-3 to be more initialandfinalconfigurationsalongthemigrationpathwayasinputstothe
+accurate(by280%ontestR2and23.24%ontestMAE)comparedtoE modifiedMPTmodelorintheformofasetofinterpolatedimages(i.e.,a
+m
+estimated by a universal MLIP, namely the MACE.Also, as a classifier, band)betweentheinitialandfinalimagesasaninput.Whileincludingthe
+MODEL-3achievesan80%accuracyandan82.8%precisioninidentifying initialandfinalconfigurationsonlyaccountsforthedirectionofmotion,the
+‘good’ conductors (i.e., structures with E < 0.65eV). The FT model band input also includes partial information on the transition state
+m
+architecturesdevelopedinthisworkillustratetheadaptabilityoftheMPT geometry.
+modeltopredictotherdata-scarcematerialproperties.Finally,ourbest- Additionally,wevariedthenumberofconvolutionsperformedduring
+performingmodelshouldbehighlyusefulinrapidlyidentifyingmaterials FT, and also added attention-based pooling mechanisms to refine the
+withgoodμ,whichcanbesubsequentlyvalidatedwithDFT-NEBcalcula- embedding of the local geometries around the migration path. These
+tions or experiments, and eventually be used for batteries and other modifications led to four different FT model architectures, namely
+applications. MODEL-1 (orange lines), MODEL-2 (green), MODEL-3 (blue), and
+MODEL-4(magenta),asillustratedinFig.1a.Eachmodeluseseitheroneor
+Results twocopiesoftheMPTmodelandthesolid(dashed)linesinFig.1aindicate
+Datadescription cases where four (one) convolutions are performed during FT. Briefly,
+Here,weuseacurateddatasetcomprising619distinctmigrationpathways MODEL-1 includes two MPT instances and takes the initial and final
+(see Fig. 4), across various ionic compounds that have been studied as configurationsasinputsandpoolstheoutputofbothinstances(viaaddi-
+electrodeorsolidelectrolytematerialsforbatteries,andthecorresponding tion, subtraction or concatenation) before E predictions. MODEL-2 is
+m
+E derivedfromDFT-NEBcalculations.Theoveralldatasetisavailableat similartoMODEL-1buttakesinadifferencevector("delta”)ofembeddings
+m
+ref.64,aspartofouradditionalwork.Thedatasetencompassesbothdis- betweentheinitialandfinalconfigurationsandconcatenatesthedeltatothe
+charged(71.4%)andchargedstates(23.6%)oftheelectrodes,withinter- initialconfigurationembeddings.MODEL-3isasingleMPTinstancethat
+mediatecompositions(5%)includedinselectinstances.Notethatwerefer takestheinterpolatedbandastheinput.MODEL-4buildsuponMODEL-3
+to electrode materials with high intercalant compositions (e.g., x ~ 1 in byaddingattentionblockstotwoMPTinstances,onethattakesthefull
+LiCoO) as the corresponding discharged states, while low intercalant structurewiththeinterpolatedbandandanotherthattakesasub-graphthat
+x 2
+compositions(x~0inLiCoO)constitutechargedstates. focussesonthelocalenvironmentoftheband.Detaileddescriptionsofall
+x 2
+Themajority(88.12%)ofthecollectedE valueswerecalculatedusing FT model architectures, including scratch models, are provided in the
+m
+thegeneralizedgradientapproximation(GGA)65astheXCfunctional,with “Methods”section.
+otherdatapointscalculatedwiththeHubbardU66correctedversionofGGA
+(orGGA+U),thestronglyconstrainedandappropriatelynormed67func- Performanceofclassicalandscratchmodels
+tional,andthelocalizeddensityapproximation68,69.E valueswereinitially Figure1billustratestheR2scores(1−R2isplottedforbetterclarity)and
+m
+gatheredfrompublishedliterature,andthecorrespondingcrystalstructures MAEs for both training (solid bars) and test (hashed bars) datasets for
+wereobtainedfromtheMPortheinorganiccrystalstructuredatabase70.In differentmodels,includingclassicalMLmodels,scratchmodels(SCR),FT
+caseswherestructureswereunavailable,groundstate(GS)structureswere models,andDFT-NEBcalculatedE usingauniversalMLIP(denotedas
+m
+generatedfromappropriateparentstructuresusingreferencelatticescaling71 MACE-RELAX).Blue(pink)barsandtheleft(right)y-axisvaluesrepresent
+tomodifythelatticeparametersand/orbyenumeratingpossibleordered theR2scores(MAEsineV).Formodelswithmultiplescenarios,thebest-
+configurations via the OrderDisorderedStructureTransformation class performingmodelscoresareselectedfortheplot.Forexample,MODEL-1
+withinthepymatgenpackage72,andsubsequentrelaxationswithDFT64. has three different scenarios depending on whether the final set of
+npjComputationalMaterials| (2026) 12:88 3
+
+a)
+ADD/ SUB/ CONCAT
+BOND GRAPH LINE GRAPH
+INITIAL STRUCTURE x 4
+Y1
+Y4
+Z1
+x 1 Y1 SUB
+x 3
+Y4 Y3
+Y3
+Z4 Z3
+CONCAT
+Y2 x 2 Z Y2
+FINAL STRUCTURE
+ATTENTION CONCAT
+BOND GRAPH LINE GRAPH
+LAYER 1
+COMPLETE STRUCTURE x 4
+Y1
+Y4
+Z1
+MIGRATION BARRIER
+WITHTHE IMAGES x 1 Y1 PREDITION
+x 3
+Y4 Y3
+Y3
+Z4 Z3
+Y2 x 2 Z Y2 ATTENTION
+LAYER 2
+IMAGES + ENDPOINTS +
+CORRESPONDING
+NEIGHBOURS MODEL-1 MODEL-2 MODEL-2 (1CN) MODEL-3 MODEL-4
+2.2 2.2
+2.0 2.0
+1.0 1.0
+0.8 0.8
+0.6 0.6
+0.4 0.4
+0.2 0.2
+0.0 0.0
+RFR GBR SCR-CC MODEL-1- MODEL-2 MODEL-3 MODEL-4 MACE-
+CC RELAX
+embeddingsfromthetwoMPTinstancesareadded,subtracted,orcon- PerformanceofTLmodels
+catenated(CC)andFig.1bdisplaysthescoresfortheMODEL-1-CC,which ComparingtheSCR-CCmodelwiththeFTMODEL-1architecture,wefind
+exhibits the best performance. The magnitude of the scores for all the thatTLdoeshelpinimprovingtheperformanceofthegraph-basedmodel
+modelsaretabulatedinTableS5oftheSI.Amodel’sperformanceiscon- comparedtoscratch,withMODEL-1-CCshowinga29.3%decreaseintest
+sidered good if it achieves both a high R2 score and a low MAE, which MAEcomparedtoSCR-CC.However,MODEL-1-CC’sperformanceisstill
+impliesthatlower(smaller)barsinFig.1bindicatebetterperformancein poorerincomparisontoclassicalMLmodels,witha19.2%highertestMAE
+termsofbothR2andMAE. than RFR (Fig. 1b). The likely reasons for the inferior performance of
+AmongtheclassicalMLapproaches,namelyrandomforestregression MODEL-1-CC is its poor training scores, which can be attributed to
+(RFR)andgradientboostedregression(GBR),weobserveRFRtooutper- MODEL-1-CC’sfailuretodistinguishmultiplepathwayswithinthesame
+formGBRonthetestdataeventhoughGBRhasbettertrainingscores, structureandeventuallypredictingidenticalE fordifferentpaths.Speci-
+m
+indicatingthattheGBRmodelwaslikelyoverfit.Importantly,ourscratch fically,MODEL-1-CCfailedtodistinguishthedistinctmigrationpathways
+models(SCR-CCinFig.1b)performinferiorincomparisontotheclassical in~81.1%ofsystemsthathadmultiplepathwaysinourtrainingdataset.
+modelsintermsofbothtrainingandtestscores.Amongthescratchmodels, Thus,MODEL-1-CCisunabletoutilizetheinitialandfinalconfiguration
+themodelwheretheembeddingsoftheinitialandfinalconfigurationswere inputstoinferdifferencesinthedirectionofmigration.Toverifythatthe
+subtractedfromeachother(SCRATCH-SUB)exhibitedtheworstperfor- poorlearningofmultiplepathwaysisthemainbottleneckintheperfor-
+mancewithhighlynegativeR2scores,whichismainlyduetothecompo- manceofMODEL-1-CC,wetrainedavariantofthemodel,MODEL-1-CC-
+nentsoftheembeddingvectortendingtozeroaftersubtraction,thusfailing SINGLE-PATH,usingonlyasinglemigrationpathwayperstructureinour
+tocapturethesmalldifferencesbetweentheinitialandfinalconfigurations. train/testdatasets.Asanticipated,removingmultiplepathwaysresultedin
+On the other hand, adding or concatenating the embedding vectors in significantlyimprovedtrainingscoresandenhancedtestperformance(test
+scratchmodelsofferedbetterperformancethanSCRATCH-SUB. R2:0.603,testMAE:0.249,seeTableS5).Thus,furthermodificationstothe
+2
+erocS
+R
+-1
+)Ve(
+EAM
+https://doi.org/10.1038/s41524-026-01972-8 Article
+b)
+Train R2score
+Test R2score
+Train MAE
+Test MAE
+Fig.1|ModifiedMPTarchitecturesusedforFTandtrain/testscoresofdifferent Theleft(bluebars)andright(pinkbars)y-axisvaluesrepresent1−R2scoresand
+models.aThefourdifferentmodifiedMPTarchitecturesexploredinthiswork, MAEs(ineV).Solidandhashedbarsdenotethetrainandtestscores,respectively.
+namelyMODEL-1(orangelines),MODEL-2(green),MODEL-3(blue),and ErrorbarsonthetestmetricsforthePTmodelsarederivedusingabootstrap
+MODEL-4(magenta).Solid(dashed)input/outputlinescorrespondtofour(one) analysis.
+convolutionsperformedontheMPTmodel.b1−R2scoresandMAEsforallmodels.
+npjComputationalMaterials| (2026) 12:88 4
+
+https://doi.org/10.1038/s41524-026-01972-8 Article
+graph network architecture, going beyond MODEL-1-CC, are needed if attention layers to MODEL-3 is not necessarily a helpful addition to
+modelsaretodistinguishmultiplepathwayswithinthesamestructure. improve performance, with MODEL-3 being the best FT model we
+Tobettercapturethedistinctionsamongmultiplemigrationpathways, havesofar.
+we modified the MODEL-1 architecture to generate MODEL-2, which Giventhatourdatasetisnew,webenchmarkourmodelsagainsta
+emphasizedthedifferencesbetweentheinitialandfinalconfigurationsvia universalMLIP(MACE-MP-057,58),whichwasusedastheenergyandforce
+thecalculationofthedeltavector.Indeed,theproportionofdatasetswith evaluatorinNEBcalculations(Fig.1b).Sincetheinitialandfinalconfig-
+multiplemigrationpathwaysthatarenotclassifiedasdistinctreducedto urations in our dataset were predominantly unrelaxed structures (with
+71.1%withinthetrainingdatasetwithMODEL-2comparedtoMODEL-1 DFT),weconsideredNEBcalculationswithMACE,bothincludinginitial/
+(81.1%).However,MODEL-2exhibitedonlyanimprovementof3.02%and finalconfigurationrelaxation(MACE-RELAXinFig.1b)andexcludingany
+19.18%intermsoftrainingandtestR2scores,withacorrespondingincrease relaxation.Unsurprisingly,theMACE-NEBcalculationswithinitial/final
+intestMAEof0.8%,comparedtoMODEL-1.Importantly,MODEL-2’s configurationrelaxationsignificantlyoutperformedthecalculationswith-
+performanceremainspoorerthanclassicalMLmodels,suggestingthateven outanyrelaxations,withR2scoresandMAEsof0.185and0.340eVonthe
+bettermodificationstothegraphnetworkarenecessary. testdataset,respectively.
+To improve the ability of the graph network to identify different DespiteatestMAEthatisonly30%higherthanMODEL-3,MACE-
+migrationdirections,wegeneratedMODEL-3,whichisastandardMPT RELAX had a notably lower R2 score, indicating its inability to capture
+modelarchitecturebutwiththeinputstructuresaugmentedwithpositional qualitativetrendsinE effectively.However,therelativelylowR2scoreis
+m
+data from three interpolated images alongside the initial and final sites. primarilyduetoasingleoutlierinMACE-RELAXpredictions,wherethe
+Includingtheinterpolatedimagescreatesabandrepresentation,oraguess predictedE ishigherthanthetargetvalueby3.64eV.Uponremovingthis
+m
+ofthepathwayalongwhichtheionislikelytomigrate,withsomeinfor- outlier,MACE-RELAX’sperformanceimproveswiththeresultantR2(0.65)
+mation of the transition state. Including the band representation sig- and MAE (0.28eV) values being closer to MODEL-3’s performance.
+nificantly improved the performance of the MPT model after FT, with Additionally,whileMACE-RELAXisabletodistinguishdifferentpathways
+MODEL-3postinga77.52%increaseintestR2score(0.703)anda17.92% inastructure,theabsoluteerrorsofMACE-RELAXpredictionsinsuch
+decrease in test MAE (0.261eV) compared to the RFR model (Fig. 1b). cases are significantly higher than MODEL-3. For example, in Na-
+Thus,incorporatinginformationonthebandprovidesaclearintuitivebias orthosilicates (NaFeSiO) and Ca-weberites (Ca NiF), the absolute
+2 4 1.5 2 7
+tothegraphmodelonthedirectionofmotion,andthemodelisableto errors in identifying multiple pathways varied between 1–2.5eV with
+distinguishdifferentpathwayswithinthesamestructure,resultinginaclear MACE-RELAXcomparedto0.003–0.17eVwithMODEL-3.Thus,wefind
+performance improvement on the test set. Notably, only 27.2% of the ourFTMODEL-3tobebetteratbothquantitativeandqualitativepredic-
+trainingdatapointscorrespondingtomultiplemigrationpathwayshadtheir tionsofE comparedtoMACE-RELAX.Thisanalysisalsounderscoresthe
+m
+absoluteerrorsgreaterthan0.1eVwithMODEL-3. importanceofusingbothR2andMAEmetricstocomprehensivelyassessa
+In an effort to enhance the emphasis on interpolated images, we model’sperformance.
+integrated attention layers, a fundamental component of transformer
+architectures widely utilized in large language models73,74 and created Predictionsvs.target
+MODEL-4. Attention blocks facilitate the creation of context-aware PanelsaandbofFig.2depictthecomparisonbetweenthepredictedandthe
+embeddings, significantly improving tasks such as text generation and targetE valuesforthetrainingandtestdatasets,respectively,forourbest-
+m
+translationinlanguagemodels.Weadaptedtheattentionarchitectureby performingmodel,MODEL-3.Thepredictionversustargetparityplotsfor
+employingatomembeddingsasinputstogeneratequery,key,andvalue othermodelsarecompiledinFigs.S3andS4oftheSI.Theaccompanying
+vectors,therebyenablinganunderstandingofatomicinteractionsorthe histogramsalongthex-andy-axisinFig.2marginsshowthedistributions
+“attention” between atoms within the structure. In principle, including oftargetandpredictedE values.BothtrainingandtestR2scoresandMAEs
+m
+attention should heightenthe model’s sensitivity to critical features that areindicatedwithinthepanels.Althoughthefrequencyofunder-andover-
+influenceE predictions,sinceMODEL-4leveragesembeddingsobtained predictionswithMODEL-3inthetrainingsetissimilar,under-predictions
+m
+directlyfromtheattentionlayers.Indeed,MODEL-4achievessuperiortest tendtohavelargerabsoluteerrorscomparedtoover-predictions.Specifi-
+R2scoresandMAEscomparedtoRFR(Fig.1b)andisabletodistinguish cally,12outof19datapointswithabsoluteerrorsgreaterthan0.5eVare
+multiplemigrationpathwayswithinthesamestructure,similartoMODEL- under-predicted by MODEL-3, averaging an error of approximately
+3.However,MODEL-4’stestR2scoresare~9.82%loweranditstrainMAEs 0.99eV.Thehighestunder-predictionerroroccursinoxide-CaCuO,with
+2 3
+are~101.18%higherthanthoseofMODEL-3.ThetestMAEvaluesfor apredictedE of1.82eVagainstatargetof4.14eV.Notably,11ofthese12
+m
+MODEL-3andMODEL-4arequitesimilar(6.13%deviation).Thestan- under-predicted datapoints have target E exceeding 1.5eV, except for
+m
+dardizedandnormalizedvalidationerrorforMODEL-3isalsolower,at LiFeBO (spacegroup:P21/c,path:4)withatargetE of1.16eV.Among
+3 m
+0.067eV,thanMODEL-4(at0.077eV),implyingthatthechoiceofthebest- the12under-predictions,fivecasesinvolveoxidesandborates.
+performingmodeldoesnotchangeeitherusingvalidationsetortestset TheinsethistograminFig.2billustratesthefrequencydistribution
+performancemetrics.Giventhatthetestsetperformancehasbeenusedto ofabsoluteerrorsinthetestdatasetbyMODEL-3.Importantly,~32%of
+select the best performing model in this work, due to data scarcity that thetestdatapointspredictedbyMODEL-3haveanabsoluteerrorbelow
+disables the use of a truly independent test set, our model performance 0.1eV, representing high accuracy in the predictions of MODEL-3.
+metricsmightbepotentiallybiasedbythemodelselectionprocess.Asmore Additionally, 38% fall within a moderate accuracy range (0.1–0.3eV
+E databecomesavailable,itshouldbepossibletotestthebestmodel(s)on absoluteerror),while30%exceedanabsoluteerrorof0.3eV,indicating
+m
+trulyindependenttestdata. low accuracy.The lowest absolute error(<0.1eV) in the testdataset is
+Toquantifytheuncertaintyinthemodelpredictions,weperformeda observed in the case of spinels and spinel chalcogenides, which con-
+bootstrapanalysisonthetestset.Specifically,wegenerated1000bootstrap tribute about 16% of the training dataset and contain fairly typical
+samples,eachofsize60,byrandomsamplingofthetestsetwithreplace- tetrahedral-octahedral-tetrahedral migration pathways75. Of the 18 test
+ment,andevaluatedallmodelsconsidered.Theresultingstandarderrorson datapoints with absolute errors greater than 0.3eV, the average MAE
+thecalculatedR2scoresandMAEsaredisplayedaserrorbarsinFig.1band across the 18 datapoints is ~0.60eV with 11 E values being under-
+m
+arecompiledinTableS5oftheSI.Forclarify,wedisplayerrorbarsonlyfor estimatedbymorethan0.5eVbyMODEL-3.Thehighestabsoluteerror
+thePTmodelsinFig.1b.Importantly,thebootstrapanalysisrevealssimilar inthisgroupisobservedforKNiF ,withatargetE of1.77eVandan
+3 m
+levelsofuncertaintyforthetwotop-performingmodelsinourwork,namely under-predictionerrorof1.19eV,whichmaybeduetothehighlevelsof
+MODEL-3andMODEL-4,whileMODEL-3exhibitsa12.8%lowerstan- distortionsthattheperovskiteNiF issubjectedtoasK+movesacrossthe
+3
+darderrorinitsMAEcomparedtoMODEL-4.Thus,wefindthatadding structureandnotcapturedinourmodel.
+npjComputationalMaterials| (2026) 12:88 5
+
+Thefrequencyofunder-andover-predictionsofE acrossthefourFT MODEL-4(orangesquares)areabletodistinguishdifferentpathwaysas
+m
+modelsissimilar(Fig.S3),exceptMODEL-2thatexhibitsabout20%more well,indicatingthatbandinputsareusefulastoolstoaddinductivebiaswith
+instances of over-prediction on average during training. Approximately respect to the direction of migration. While MODEL-3 and MODEL-4
+57% and 54.7% of training samples from MODEL-1 and MODEL-2, exhibitpredictedE valuesthatareclosertothetargetvalues,thedatapoints
+m
+respectively, achieve an absolute error below 0.1eV. In comparison, inFig.3aarewithinthetrainingsetandhencenotadirectreflectionofthe
+MODEL-3andMODEL-4achievesignificantlyhigheraccuracy,with81.6% generalizability of these models. Note that the test set does not contain
+and58.3%oftheirtrainingsamplesthathaveanabsoluteerrorbelow0.1eV. enoughstructureswithmultiplemigrationpathwaystoperformtheabove
+Additionally, samples with absolute errors equal to or exceeding 0.5eV analysis,restrictingourchoicetolookingattrainingsetpredictions.
+constitute around 12% for MODEL-1 and 10% for MODEL-2, 3% for
+MODEL-3,and6%forMODEL-4,whichexplainsthesuperiortraining Influenceofdatasetsize
+MAEobservedinMODEL-3(Fig.2a).Whilethesetrainingstatisticsmay To quantify the influence of dataset size during FT on the prediction
+suggest that MODEL-3 and MODEL-4 are overfitting to the training accuraciesforthebest-performingMODEL-3,weplotthetrainandtestR2
+dataset,thefactthatbothmodelsexhibitsuperiorperformanceonthetest scoresandMAEsforthreelowerFTdatasetsizes,namely100,200,and400
+set(Figs.2bandS3f)comparedtoMODEL-1andMODEL-2indicatethat inFig.3b.Notethat559isthemaximumtrainingsetsizeofourE dataset,
+m
+modelswithbandinputsdogeneralizebettertopredictE comparedto whilethetestdatasetremainedthesameforalltrainingdatasetsizes.The
+m
+modelsthattakeonlytheinitialandfinalconfigurationsasinput. notationsusedinthefigureareidenticaltoFig.1b.Asexpected,weobserve
+significantimprovementinthetestscores(bothR2andMAE)asthetraining
+Distinguishingmigrationpathways dataset size increases. Also, the model that uses 559 training datapoints
+Theabilityofdifferentmodelstodistinguishmultiplemigrationpathways offersthebesttrainaswellastestscores.Thesignificantdisparityinthetrain
+withinthesamestructureisillustratedinFig.3a,whichdisplayspredictions andtestscoresformodelstrainedwithlowerdatasetsizes(especiallyat100
+made among training datapoints. We selected representative systems and200datapointsinFig.3b)indicatesthetendencyofthemodelarchi-
+(LiOCl,CaMnO,MgMnSiO,andVOPO,topx-axisofFig.3a)fea- tecturetooverfitatverysmalltraindatasetsizes.
+3 2 2 5 4 4
+turing two or three distinct migration pathways (bottom x-axis) and
+involvingfourdifferentintercalants(Li,Ca,Mg,andNa)thataremajor Generalizationacrosspathway,composition,andchemistry
+contributionstothedatasetforthisanalysis.They-axisinFig.3arepresents To better understand the generalization abilities of MODEL-3 and its
+the E values in eV, with target values highlighted by horizontal black possible use as a screening tool for battery applications and beyond, we
+m
+dashedlineswithineachtrack.NotethattheVOPO structureconsidered analyzeitsperformanceoverthreedifferentscenariosthatareencountered
+4
+forthisanalysisisitschargedstatewithNaastheintercalant—hencethe inthetrain/testdatasets(seeFig.3c).ScenarioAinvolvesstructureswhere
+notation’VOPO_Na’.Thetracksarecolor-codedtodifferentiateamong onemigrationpathwayisinthetestset,whiletheremainingpathway(s)are
+4
+theintercalants,withtheFTmodelsindicatedbydifferentcoloredsymbols. inthetrainset,quantifyingthemodel’sabilitytogeneralizeacrossdifferent
+Data from Fig. 3a indicate that MODEL-1 (pink diamonds) con- migrationpathways.ScenarioBconsistsofsystemswherethecharged(or
+sistentlypredictsidenticalE acrossdifferentpathwayswithinthesame discharged)compositionappearsinthetrainset,whilethecorresponding
+m
+structure, for all systems, indicating MODEL-1’s inability to distinguish discharged (charged) stateappears in the test set, signifying the model’s
+differentpaths.Incontrast,MODEL-2(bluetriangles)showsvariationsin ability to generalize across compositions of an intercalant within a host
+predictedE acrossdifferentpathways,albeitwithsubstantialerrorsinits framework.ScenarioCdeterminesthemodel’sgeneralizabilityacrossdif-
+m
+predicted E versus the target. Thus, the inductive bias introduced in ferentchemistriessinceitencompassesinstanceswhereeithertheinter-
+m
+MODEL-2isabletodistinguishpathwayscomparedtoMODEL-1forthe calatingionorthehoststructure’sanion/cationinthetestsetdiffersfrom
+systems in Fig. 3a. Similarly, MODEL-3 (green circles in Fig. 3a) and whatthemodelhasseeninthetrainset.
+Ve
+ni
+E
+detciderP
+m
+8
+6
+4
+2
+0
+0 2 4 6 8
+Ve
+ni
+E
+detciderP
+m
+a) b)
+10
+3.5
+8
+6 3.0
+4
+2
+2.5
+00.0 0.2 0.4 0.6 0.8 1.0 1.2
+Absolute error in eV
+2.0
+1.5
+1.0
+0.5
+Train R2 Score: 0.940 Test R2 Score: 0.703
+Train MAE : 0.085 eV 0.0 Test MAE : 0.261 eV
+0.0 0.5 1.0 1.5 2.0 2.5 3.0 3.5
+Target E in eV Target E in eV
+m m
+tnuoC
+https://doi.org/10.1038/s41524-026-01972-8 Article
+Fig.2|Predictionvs.targetE m.Parityplotsforatrainingandbtestdatasets,respectively.Theinsethistograminbshowsthefrequencydistributionoftheabsoluteerror
+rangeineV.ThehistogramsontherightandtopmarginsillustratethefrequencydistributioninthepredictionandtargetE inbothdatasets.
+m
+npjComputationalMaterials| (2026) 12:88 6
+
+Li3OCl Ca 2 Mn 2 O 5 MgMnSiO 4 a1-VOPO 4 _Na
+3.5
+3.0
+2.5
+2.0
+1.5
+1.0
+0.5
+1 2 3
+Figure3cplotstheabsoluteerror(ineV)intheE predictionsonthe sets.Figure3dillustratestheconfusionmatrix,whichtabulatesMODEL-3’s
+m
+testsetforthethreescenariosasviolins.Thelowerandtopedgesofthe performanceinidentifyingagoodorabadconductorinthetrain(lower
+violinscorrespondtotherangeoftheabsoluteerrorforeachscenario.The blue triangles) and the test (upper pink) sets, respectively. The overall
+empty circle is the mean, and the solid black line is the median of the accuracyofthetest(train)predictionsis80.0%(93.4%),whichrepresents
+distribution.ScenariosBandChavesimilarmean(~0.23eV)andmedian thenumberofcorrectpredictionsintheoveralltest(train)samples,high-
+(~0.14eV) absolute errors that are lower than Scenario A (~0.29 and lightingthepotentialuseofMODEL-3asaclassifierofstructuresasgood/
+0.20eV),andhavealargernumberofdatapointswithlowabsoluteerrors badconductors.Thesensitivity(recall)ortheabilityofthemodeltoclassify
+(<0.1eV). This indicates that MODEL-3 generalizes better across inter- actual good and bad conductors in the test set is 77.4% and 82.8%,
+calant composition and chemistry compared to migration pathways. respectively.Notably,theprecisioninclassifyinggoodconductorsishigher
+Additionally,predictionconfidenceishighestforscenarioC(followedby (82.8%) than that of bad conductors (77.4%), implying that statistically
+scenariosBandA),as68%ofsystemsinscenarioChaveatestMAEof MODEL-3ismarginallylesslikelytofalselyclassifyastructuretobeagood
+0.11eV (i.e., in the high/moderate accuracy range). Thus, our analysis conductor than a bad conductor. Note that the threshold criterion in
+suggests that MODEL-3 can offer robust predictions for a given system identifying good and bad conductors in this analysis (E =0.65eV) is
+m
+whenithasseenstructurally(notnecessarilycompositionallyorchemically) arbitrary,andusingadifferentthresholdwillmodifytheconfusionmatrix.
+similarsystemsduringtraining,whichcanbequiteusefulwhenusedasa
+screening tool. Importantly, our analysis indicates that distinguishing Discussion
+directionalityofmigrationwithinthesamestructureisperhapsthehardest FortheaccurateestimationofE inionicsolids,wepresentanMPT
+m
+task for the graph network architectures considered in this work, high- modelthathasbeenmodifiedandFTspecificallyforpreciseE pre-
+m
+lightingtheroleofdifficult-to-describelocalcoordinationenvironmentsin dictions over a wide range of crystal structures and migration path-
+differentiatingE . ways.Viamodifications to the pre-trained MPTmodel to introduce
+m
+inductive bias on the directionality of a migration path, we FT four
+Classificationmetrics differentMPTmodelarchitecturesonacurateddatasetof619DFT-
+ToexamineifMODEL-3canbeusedasascreeningtooltoclassifystruc- NEB-calculated E values obtained from literature. Importantly, we
+m
+turesasgood(E ≤0.65eV)orbad(E >0.65eV)ionicconductors,instead findourMODEL-3architecture,whichtakesabandinput,tobethe
+m m
+ofbeingusedasa’regression’tooltopredictabsoluteE ,wesegregatedthe bestperforming,withtestR2andMAEof0.703±0.109and0.261±
+m
+datapointsthatfallintotheabovetwocategoriesinboththetrainandtest 0.034eV,respectively.WeobserveMODEL-3tonotonlydistinguish
+)Ve(
+mE
+a) c)
+Model 4
+251
+Good (Em<=0.65 eV)
+dooG
+Bad (Em>0.65 eV)
+daB
+1.2
+1.0
+0.8
+0.6
+0.4
+0.2
+0.0
+Scenario-A Scenario-B Scenario-C
+d)
+Train Test
+24 5
+16
+7 24
+21 271
+PREDICTED
+)Ve(
+rorrE
+etulosbA
+1 2 1 2 3 1 2
+Model 1 Model 2 Model 3 Scenario-A Scenario-B Scenario-C
+erocS
+2R
+-1
+)Ve(
+EAM
+EURT
+https://doi.org/10.1038/s41524-026-01972-8 Article
+b)
+2.2 2.2 Train R2score
+2.0 Test R2score 2.0
+1.8 Train MAE 1.8
+1.6 Test MAE 1.6
+0.8 0.8
+0.7 0.7
+0.6 0.6
+0.5 0.5
+0.4 0.4
+0.3 0.3
+0.2 0.2
+0.1 0.1
+0.0 0.0
+100 200 400 559
+Training dataset size
+Fig.3|Analysisofmodelperformance.aPlotillustratingthepredictionsmadeby cViolinplotsignifyingthedistributionofabsoluteerrorsamongthetestdatapoints
+thefourdifferentFTmodels(representedbydistinctcoloredsymbols)fordifferent underscenariosA(blue),B(orange),andC(green).dConfusionmatrixquantifying
+pathwaysinagivenstructure.`a1'referstoaspecificVOPO polymorphofspace theclassificationperformanceofMODEL-3inthetrain(upperbluetriangles)and
+4
+groupP4/n.HorizontallinesarethetargetE valuesforeachpath.bBarchart test(lowerpink)datasets.
+m
+showingthetrainandtestscoresofMODEL-3withdifferentFTtraindatasetsizes.
+npjComputationalMaterials| (2026) 12:88 7
+
+https://doi.org/10.1038/s41524-026-01972-8 Article
+multiplepathwaysinagivenstructure,butalsogeneralizewellacross differenttrainingdatasizes,asshowninFig.S5oftheSI.Indeed,weobserve
+intercalantchemistriesandcompositions.Furthermore,wefindthat thatboththetrainingandtestscoresimproveconsistentlywithincreasing
+MODEL-3canbeusedasaclassificationtool,withanaccuracyrateof trainingdatasize,possiblyindicatingthattheattentionblockscanplaya
+80%onclassifyingastructureasagood(E ≤0.65eV)orabad(E > moresignificantroleasthedatasetsizeincreaseswithmorestudies.Indeed,
+m m
+0.65eV) conductor. Thus, our best-performing model should be a attention layers have been demonstrated to be highly effective in large
+usefultoolinthescreeningofmaterialswithhighμforbatteryappli- languagemodelstrainedonbillionsoftokens77,whileweonlyhaveatotalof
+cationsandbeyond. 619datapoints.However,itisalsoimportanttonotethatthemagnitudeof
+TheperformanceofFTmodelscanbefurtherimprovedbyincludinga improvementobservedinthecaseofMODEL-3withrespecttothetest
+largernumberofdatapointsinourdataset,whichwillrequiremoresys- scores(Fig.3b)ishigherthanMODEL-4,indicatingthatMODEL-3will
+tematic DFT-NEB calculations. Note that we expect our FT models to likelybethebestperformingmodelforafewhundredmoredatapoints.
+outperformscratchmodelswithadditionaldata,giventhattheFTmodels Nevertheless,asthescientificcommunitycontributesandmakestheE
+m
+thataretrainedwithfewerdatapoints(~200,Fig.3b)exhibitsimilarper- datasetmoregeneral,itwillbeworthwhiletorevisittheutilityofattention
+formancetoscratchmodelstrainedonthefulldataset(Fig.1b),identicalto blocksinextractingatom-levelimportanceinmaterialpropertypredictions.
+ourobservationsinourpreviouswork.63InadditiontopresentingMODEL- MACE-NEB-RELAXexhibitedconvergencedifficultiesin68sys-
+3 for efficient E predictions, our study highlights possible strategies to tems, which may be potentially resolved by adjusting BFGS steps,
+m
+modifytheMPTmodelfortargetedFTonspecificdatasets.Ourproposed interpolation methods, or other hyperparameters. In certain cases,
+modifications (in Fig. 1a) allow (partially) capturing global and local convergence issues observed in MACE-NEB-NO-RELAX were
+structuraldetailsthatcorrelatedirectlywithourtargetproperty(E ).Thus, resolveduponrelaxingtheinitialandfinalimages.Acrossthecomplete
+m
+similar modifications of our MPT model, with careful hyperparameter dataset,MACE-NEB-RELAXachievedanoverallR2scoreof0.10and
+optimization, can be used for FT on different target properties(such as an MAE of 0.36eV, emphasizing MODEL-3’s superior accuracy.
+adsorptionenergiesonsurfaces,pointdefectformationenergies,etc.76)that Despite its low R2 score, MACE-NEB-RELAX provided accurate E
+m
+aredifficulttocalculate/measure. estimationsandreasonablegeometriesforintermediateimagesupona
+The predictive accuracy of our best-performing MODEL-3 still NEB calculation, particularly for ‘simple’ systems containing single
+remainsconsiderablylowerthantheR2scoresandMAEsreportedinour anions such as spinel oxides, spinel chalcogenides, post-spinels, and
+previouswork63for‘simpler’propertypredictions,suchasformationenergy layeredstructures.Ifconvergencechallengescanbemitigated,output
+(R2andMAEof0.774and0.089eV).Weattributethisloweraccuracyto geometriesfromMACE-NEB-RELAXcanserveasinitialguessesfor
+threefactors.First,themodelmayhaveinadequatelevelofinductivebias DFT-NEBcalculations,whichmayreducecomputationalcosts.
+resultingininsufficientlearningofbothlocalandglobalstructuralfeatures In conclusion, precise E estimation is paramount for quantifying
+m
+thatdetermineE .Second,thedatasetmaycontainintrinsicnoise,sinceall ionicconductivity,amaterialpropertythatiscrucialinselectingmaterials
+m
+E havenotbeencalculatedatthesameleveloftheoryandensuringallE for batteries and other applications. Building upon our previous work
+m m
+are at the same levelof theory is beyond the scope of this work. Third, involvingsimultaneousPTofagraph-basedneuralnetworkonsevenbulk
+ALIGNN only considers bond and angle embeddings and using more materialproperties,weintroducedfourmodificationsintoanMPTmodel
+advancedGNN architecturesthatconsider many-body interactionsmay tobuildinductivebiasondistinctmigrationpathwayswithinastructure.
+improvepredictionaccuracy. Subsequently,weFTeachmodelusingacurateddatasetof619DFT-NEB-
+WeobservethatMODEL-3seemstogeneralizemoreefficientlyacross calculated E values sourced from literature for precise E predictions
+m m
+intercalant compositions and chemistries than it does across different acrossvariousmigrationpathways,structuralframeworks,andintercalant
+migration pathways within a specific structure (Fig. 3c), which can be chemistries.MODEL-3,whichinvolvedasingleMPTmodelinstancethat
+attributedtothefollowingfactors.First,theunderlyingmigrationpathway tookabandconfigurationasinput,demonstratedthebestperformance,
+can be identical (or similar) across different material compositions and achievinganR2scoreof0.703±0.109andaMAEof0.261±0.034eVonthe
+chemistries.Forinstance,spinelstructuresexhibitaconsistenttetrahedral- testsetandsuccessfullyidentifiedmultiple migrationpathwayswithina
+octahedral-tetrahedralmigrationpathregardlessofwhetherthecomposi- structure. Additionally, MODEL-3 showed an ability to generalize well
+tionischargedordischarged.Also,themigrationpathinspinelsremainsthe acrossintercalantcompositionsandchemistries.Furthermore,MODEL-3
+sameirrespectiveofvariationsinthemigratingion,transitionmetalcation, effectively classified good (E ≤0.65eV) and bad (E > 0.65eV) ionic
+m m
+ortheanion.Thus,ifamodellearnsthekeyfactorscontributingtotheE in conductors,achieving82.8%precisionand77.4%sensitivityforidentifying
+m
+one spinel structure, it may be able to generalize well on other spinels. goodconductors,highlightingitspossibleuseinhigh-throughputscreening
+Indeed, we find MODEL-3’s prediction accuracy to be high for spinels approachestoidentifynovelmaterials.BeyondimprovedE predictions,
+m
+(absolute errors in E < 0.1eV). Second, the magnitude of E can be ourworkdemonstrateseffectivestrategiesforadaptingandmodifyingPT
+m m
+determinedbylocalstructural‘motifs’thatdefinethemigrationpathway. grapharchitecturestoFTonmaterialpropertiesthatarescarcelyavailable,
+Whileglobalstructuralfeatureslikelatticeparameters,composition,and thereby addressing a critical challenge of data insufficiency for ML in
+transition metal/anion identity determine the overall potential energy materialsscience.
+landscape,localstructuralfeatures(suchascoordinationnumberchanges,
+bonddistances,rotationordistortionofpolyhedralunits)dictatethe’local’ Methods
+energeticsnearasaddlepoint.Thus,limitationsinthemodel’sabilityto Dataprocessing
+capturetheimportanceofsuchlocalfeaturesmayaffectitsgeneralization Thedatasetgeneratedfromref.64wassplitintothetrainingandtestsetin
+ability. theratio,90:10.Ourfinaltestsetconsistsof60datapointsacross21distinct
+Surprisingly,theadditionofattentionblocksintoMODEL-3(resulting structuralgroups,withthetrainingsetconsistingof559datapointsacross27
+inMODEL-4,Fig.1a)didnotyieldasignificantenhancementinthepre- groups.Asestablishedinourpreviouswork63,itisimportanttostandardize
+dictiveaccuracy(Fig.1b).Ourrationalefortheinclusionofattentionblocks and normalize the target metric when we perform PT/FT on different
+wastoprovidethemodelwithabetterunderstandingofthe“context”or propertiesofvaryingscalesandunits.Thus,westandardizedandnormal-
+importance of an atom or a local structural motif along the migration ized the training and the test datasets using the training data statistics,
+pathway.Thisiswhyweemployedthedual-inputapproach,whereweused namely, the minimum, the maximum, the mean, and the standard
+theoverallbandandthesub-graphoftheband’slocalcoordinationenvir- deviation.
+onment.Onepossiblereasonfortheineffectivenessofattentionblocksisthe PanelsaandbofFig.4showthestackedbarchartsillustratingthe
+limitedsizeofourdataset.Toverifythatlimiteddataisaffectingtheutilityof datadistributionacrossthestructuralgroupsinthetrainingandthetest
+the attention blocks,weevaluatedtheperformanceof MODEL-4across datasets,respectively.Thelengthofeachcolor-codedstackedbarineach
+npjComputationalMaterials| (2026) 12:88 8
+
+https://doi.org/10.1038/s41524-026-01972-8 Article
+Fig.4|Datadistributionoftrainingandtestdataset.Distributionofthedatainthe differentintercalantionswithinthatstructuralgroup.Notethatalluaudite,maricite,
+atrainandbtestdatasetsacrossdifferentstructuralgroupsinthefinaldataset.The oxyfluorides,Prussianblueanalogs,andsilicatesdonothaveanyrepresentationin
+coloredstackedbarheightswithineachbarcorrespondtothecontributionfrom thetestset.
+panelofFig.4representsauniqueintercalantandisequaltothenumber includingstructuraldiversity.Wecarefullyconstructedthetestdataset
+of datapoints with the corresponding intercalant in that structural byusingthefollowingstrategies:
+group.Ourgoalinsplittingthetrainandtestsubsetswastogeneratea
+structurallydiversetestsetwithafocusonthemostprevalentstructural (1) Quasi-weighted distribution: the data distribution in the test set is
+groupsinthetrainingdata,whichensuresthatmodelperformanceis similartothedistributionofstructuralgroupsfoundinthetrainingset,
+mainly assessed on groups with sufficient training data while also ensuringabalancedevaluation.
+npjComputationalMaterials| (2026) 12:88 9
+
+https://doi.org/10.1038/s41524-026-01972-8 Article
+(2) Structural groups constituting between 1–2% of the complete andbiaseswereallowedtobechanged),withmodelparameteriniti-
+(train+test)datasetwererepresentedbyasingledatapointinthetest alizationscomingfromtheMPTmodel,basedonourobservationsof
+set. This prevents the model from being unfairly penalized due to optimal FT strategies in our previous work63. The outputs from the
+limitedexposuretothesegroupsduringtraining.Examplesofstruc- (average)poolingortheattentionlayersoftheMPTmodel(s)corre-
+turalgroupsidentifiedinthisstepincluderutile,pyrophosphate,per- spondingtotheinitial/final/bandconfigurationswerecombinedusing
+ovskite,nitride,anti-perovskite,borates,andcarbonates. variousstrategies(asexplainedbelow)beforebeingpassedtoanMLP
+(3) Thetestsetexcludedstructuralgroupswithlimitedrepresentationin forthefinalproperty(E )prediction.Thus,weconstructedfourdis-
+m
+theoveralldataset(i.e.,<1%).Wealsoexcludedstructuralgroupsfrom tinctmodelconfigurationsforlearningE ,andtheassociatedhyper-
+m
+thetestsetwithsimilarchemicalcompositionstothosealreadypresent parametersforeachconfigurationareprovidedinSectionS2andTable
+inthetestsetbutwithdifferentspacegroups,eveniftheircontribution S1oftheSI.
+totheoveralldatasetisslightly>1%.Forexample,weexcludedsilicates
+thatcomprise~1.2%oftheoveralldatasetfromthetestset,becausewe MODEL-1: pooled embedding combination. In this model archi-
+alreadyincludedorthosilicateswithsimilarcompositionbutdifferent tecture(followtheorangelinesinFig.1a),weinitializedtwoinstancesof
+spacegroupsinthetestset.Thisstrategyprioritizesmoreabundantand theMPTmodel,withoneinstancereceivingtheinitialconfigurationof
+structurallydistinctgroupsinthetestdataset,thusprovidingarobust the migration pathway as its input and another receiving the final
+evaluationofourmodels. configuration.FollowingfourE-GGCoperationsintheALIGNNlayers
+(4) Randomsamplingwithingroups:once thedesiredpercentagecon- andsubsequentpooling,theresultingembeddingsfromthetwoMPT
+tributionforeachstructuralgroupwasdetermined,datapointswere model instances were either concatenated (CONCAT or CC), added
+randomlyselectedfrom the pool of availabledatato representthat (ADD),orsubtracted(SUB)fromeachotherbeforepassingtoafully
+groupinthetestset. connectedMLPwithtwohiddenlayersforE prediction.Forillustrative
+m
+purposes,emptycircleswithinthecubicstructuresrepresentvacantsites
+Graphnetworkmodelandpre-training inFig.1a.
+GNNs are well-suited for capturing the inherent atomic connectivity
+withincrystalstructures,leadingtoimprovedpropertypredictions.We MODEL-2: delta vector concatenation. Similar to MODEL-1, this
+employed the ALIGNN architecture, a GNN variant, due to its modelalsousestwoinstancesoftheMPTmodelandisrepresentedby
+demonstratedabilitytoenhancetheaccuracyofmaterialpropertypre- thegreenlinesinFig.1a.Thefirstembeddingvectorinthismodelwas
+dictionsandtogeneralizeonout-of-distributiontasks63,78.TheALIGNN thepooledoutputfollowingfourE-GGCoperationsintheMPTinstance
+architecture,typicallycomprisingsevenlayers,processesatom(X),bond thatreceivedtheinitialconfigurationasinput.Thesecondembedding
+(Y),andbond-angleembeddings(Z)inlayers1,2,and3,respectively. vector,whichwetermthedifferencevectorordelta,wascalculatedby
+The X, Y, and Z embeddings serve as input to layers 4 and 5, which subtractingthepooledvectorsfromtwoMPTmodels,withoneinstance
+performedge-gatedgraphconvolutions(E-GGC)multipletimes79.The receivingtheinitialconfigurationandtheotherinstancethefinalcon-
+outputsfromlayers4and5(typicallyreferredtoastheALIGNNlayers) figuration. Note that for calculating delta, the pooled vectors were
+are pooled and subsequently passed through a multi-layer perceptron obtained after one E-GGC operation instead of the standard four (as
+(MLP)to generate a property prediction. Further details regardingthe highlightedbydashedgreenlinesinsteadofsolidgreenlinesinFig.1a).
+constructionofGNNsandtheALIGNNarchitectureareavailableinthe Subsequently,thedeltavectorwasconcatenatedwiththefirstembed-
+literature62,80,81.ThedefaultALIGNNarchitecturethatweemployedand ding vector and the resultant vector passed to the final MLP for E
+m
+theassociatedhyperparametersarecompiledinSectionS2andTableS1 prediction.
+oftheSI.
+ThegeneralizedMPTmodel,asdevelopedinourpreviouswork63,was MODEL-3: interpolated images. MODEL-3 is perhaps our simplest
+trainedonacomprehensivemulti-propertydataset.Specifically,theMPT modelthatusesonlyoneinstanceofthepre-trainedMPTmodelandis
+modelwasconstructedbymodifyingthefinalMLPlayeroftheALIGNN indicatedbybluelinesinFig.1a.TheinputtotheMPTmodelinthis
+architecturetoincludesevenpredictionheads,eachcorrespondingtooneof architecture is the migration pathway, which we generate by a linear
+thesevenmaterialproperties,asillustratedinFig.S2oftheSI.Eachdata interpolationofthreeimagesbetweentheinitialandfinalatomiccon-
+point(structure)ismappedtoaone-hotencodedvectorandaproperty figurations.Notethatlinearinterpolationisthetypicaltechniqueutilized
+vector of dimension 7, where the former indicates the availability of a toinitializetheMEPinDFT-basedNEBcalculations.Thus,theinputto
+specificpropertyforthestructureandthelattercontainsthecorresponding theMPTmodelisasinglestructurewithinitial,final,andthreeinter-
+propertyvalues.Wemodifiedthelossfunction,asinEq.(2),wherey andy polated image sites being occupied by the migrating ion, with the
+p t
+representthepredictedandtargetvalues,iisthepropertyindex,Nisthe resultantpooledvector(afterfourE-GGCoperations)passedtotheMLP
+numberofproperties,andδiistheentryoftheone-hotencodedvectorfor forE prediction.
+m
+propertyi.ThisMPTmodel,whichwastrainedsimultaneouslyonallseven
+properties63,wasutilizedasaPTmodelforFTonthetargetproperty(E )in MODEL-4:interpolatedimageswithattention.MODEL-4buildsupon
+m
+ourwork. MODEL-3byincorporatingattentionblockstogeneratearefinedpooled
+representationoftheALIGNNoutputs,asrepresentedbythemagenta
+1 XN linesinFig.1a.Theobjectiveoftheattention-basedpoolingistoidentify
+L¼
+N
+jyi
+p
+(cid:2)yi
+t
+jδi ð2Þ andprioritizethemostinfluentialnodes(atoms)ofthestructureforthe
+i¼1
+targetvariable(E ).Tocalculatetheattentionscores(A),welearnpro-
+m
+jectionmatricesthatmapthegraph’satomembeddingvectors(X)toits
+Fine-tuningmodelarchitectures corresponding query (Q), key (K), and value (V) representations, via
+Figure1aillustratesthefourmodelarchitecturesexploredinthiswork, learnableweights(W).ReLUstandsfortherectifiedlinearunitactivation
+whichareexplainedindetailbelow.Wedesignedamodelarchitecture function.
+incorporatingeitheroneortwocopiesofthepre-trainedMPTmodel,
+sinceagivenMPT(orALIGNN)modelcantakeonlyonestructureas Q;K;V ¼ ReLUðXW
+Q;K;V
+Þ
+aninput.Eachcopyreceivedeithertheinitial,final,oraninterpolated
+bandconfigurationofthemigrationpathwayasinput.DuringFT,the QandKaresubjecttobatchmatrixmultiplicationfollowedbyprocessing
+modelwasallowedtore-trainfullyontheE dataset(i.e.,allweights through hyperbolic tangent and SoftMax functions to generate A.
+m
+npjComputationalMaterials| (2026) 12:88 10
+
+https://doi.org/10.1038/s41524-026-01972-8 Article
+Subsequently,AismultipliedwithVtoproduceanaggregatedvaluetensor and energy estimator for NEB calculations. We performed the NEB
+0
+(X). calculationsusingtwovariations,onewherewerelaxedtheendpoints
+usingMACE-MP-0beforeperformingtheNEB(werefertothesepre-
+A ¼ SoftMaxðtanhðQKTÞÞ dictionsasMACE-NEB-RELAXorMACE-RELAX)andtheotherwith
+X 0 ¼ AV no relaxation of the endpoints (MACE-NEB-NO-RELAX or MACE-
+NO-RELAX).NotethattheMACE-NEB-NO-RELAXisthecasethatis
+The final output vector is the sum of the average-pooled X and the X0 similartoourTLmodelimplementations,aswedonotrelaxtheend-
+calculatedwithintheattentionblock. pointsbeforetrainingthemodel,exceptforthechargedstatestructures
+thatwererelaxedwithDFTtoobtainthetrueGS64.SpecificsontheNEB
+X 00¼ meanðXÞþX 0 calculationsperformedusingMACEandASEaredescribedinSectionS4
+andTableS4oftheSI.
+InMODEL-4,weemployedtwodifferentattentionblocks,representedas
+‘ATTENTION LAYER 1’ and ‘ATTENTION LAYER 2’. The former is Dataavailability
+appliedontheembeddingfromtheMPTmodelthattakesthecomplete Allcomputeddataandconstructedmodelsassociatedwiththisworkare
+structurewiththeinterpolatedimages(orthemaingraph)astheinput.The availableonlinefreelytoallviaourGitHubrepositoryathttps://github.com/
+latter takes only a sub-structure corresponding to the initial, final, sai-mat-group/predicting-migration-barriers.
+interpolatedimages,andtheircorrespondingneighbors(orasub-graph)
+as the input. For generating the sub-graph, we considered neighboring Codeavailability
+atomsofeachimagethatwerewithinacut-offdistanceof3Åfromthe AllcodesrelatedtothisworkareavailableonlinefreelytoallviaourGitHub
+correspondingimage. repository.ThesourcecodeofALIGNNisavailableattheGitHubreposi-
+torymaintainedbythedevelopersofALIGNN.
+Modelperformancebenchmarking
+Scratchmodels.WerefertoscratchmodelsasthosemodifiedALIGNN Received:3September2025;Accepted:15January2026;
+architectures that were not pre-trained on any bulk property prior to
+being trained for E predictions. Thus, our scratch models provide a
+m
+baselineforperformancecomparisonswithourTLmodels.Specifically, References
+we used two instances of the ALIGNN architecture to process two 1. Simon,P.,Gogotsi,Y.&Dunn,B.Wheredobatteriesendand
+structures as input (i.e., the initial and final configurations, similar to supercapacitorsbegin?Science343,1210–1211(2014).
+MODEL-1),withoutanypre-training.Theresultantembeddingsfrom 2. Bachman,J.C.etal.Inorganicsolid-stateelectrolytesforlithium
+both instances were combined through addition (SCRATCH-ADD), batteries:mechanismsandpropertiesgoverningionconduction.
+subtraction(SCRATCH-SUB),orconcatenation(SCRATCH-CC).We Chem.Rev.116,140–162(2016).
+usedthistwo-input-structureapproachfortrainingscratchmodelssince 3. Sotoudeh,M.etal.Ionmobilityincrystallinebatterymaterials.Adv.
+thestandardALIGNNarchitectureiscapableoftakingonlyoneinput EnergyMater.14,2302550(2024).
+structureandanyscratchresultantmodelwillbeincapableofidentifying 4. Griesemer,S.D.,Xia,Y.&Wolverton,C.Acceleratingthepredictionof
+multiplemigrationpathwayswithinthesamestructure. stablematerialswithmachinelearning.Nat.Comput.Sci.3,934–945
+(2023).
+ClassicalMLmodels.Toestablishaperformancebenchmarkinaddi- 5. Maffettone,P.M.etal.Crystallographycompanionagentforhigh-
+tiontoscratchmodels,wecomparedourMPTmodelagainstclassicalML throughputmaterialsdiscovery.Nat.Comput.Sci.1,290–297(2021).
+models, namely an RFR and a GBR. Both classical models were con- 6. Fick,A.V.Onliquiddiffusion.Lond.Edinb.DublinPhilos.Mag.J.Sci.
+structed using a comprehensive feature set that originated from two 10,30–39(1855).
+sources:thematminer.featurizerspackagewithinthematminerlibrary82, 7. Li,X.etal.Hoppingrateandmigrationentropyastheoriginof
+and nine manually engineered features tailored to capture cation superionicconductionwithinsolid-stateelectrolytes.J.Am.Chem.
+migration pathways. Matminer provided elemental, stoichiometric, Soc.145,11701–11709(2023).
+electronic,environmental,structural,andinteraction-baseddescriptors. 8. Noori,K.,Olsen,B.A.&Rodin,A.Activationinsolidionicelectrolytes.
+SinceRFRandGBRmodelscannottaketwostructuresasinputconfig- Phys.Rev.Res.6,023322(2024).
+urationssimultaneously,weengineeredthemanualfeaturestocapture 9. Rong,Z.etal.Materialsdesignrulesformultivalentionmobilityin
+the characteristics of the migration pathway. The manual features intercalationstructures.Chem.Mater.27,6016–6021(2015).
+includedcationbondlengths,pathdistance,coordinationnumber,and 10. Wang,Y.etal.Designprinciplesforsolid-statelithiumsuperionic
+Voronoipolyhedra-derivedattributes.Theinputstructuretoderivethe conductors.Nat.Mater.14,1026–1031(2015).
+featureswastheinitialconfigurationofthemigratingion.Fromaninitial 11. Lu,W.,Wang,J.,SaiGautam,G.&Canepa,P.Searchingternary
+setof277features,Pearson’scorrelationcoefficient83wasusedforfeature oxidesandchalcogenidesaspositiveelectrodesforcalcium
+selection.Whileweremovedfeaturesthatwerehighlycorrelatedwith batteries.Chem.Mater.33,5809–5821(2021).
+each other, only features exhibiting some correlation (>0.10) with the 12. Canepa,P.etal.Highmagnesiummobilityinternaryspinel
+targetvariable(E )wereretained,resultinginafinalsetof75features. chalcogenides.Nat.Commun.8,1759(2017).
+m
+ThehyperparametersofbothRFRandGBRwereoptimizedusingfive- 13. Glaser,C.etal.Mgb2se4spinels(b=sc,y,er,tm)aspotentialmg-ion
+foldcross-validationscores.Detailsonthespecificfeaturesusedandthe solidelectrolytes–partialionicconductivityandtheionmigration
+optimizedhyperparametersarecompiledinSectionS2,TablesS2andS3 barrier.Adv.EnergyMater.14,2402269(2024).
+oftheSI. 14. Wang,L.-P.etal.Mgsc2se4—amagnesiumsolidionicconductor
+forall-solid-statemgbatteries?ChemSusChem12,2286–2293
+MACE-NEBEmcalculation.Inadditiontoscratchandclassicalmodels, (2019).
+wecomparetheperformanceofourTLmodelswithE predictionsfrom 15. Koettgen,J.,Bartel,C.J.&Ceder,G.Computationalinvestigationof
+m
+NEBcalculations,donewithauniversalMLIP,namelyMACE-MP-057,58. chalcogenidespinelconductorsforall-solid-statemgbatteries.
+ForNEBcalculationswithMACE,weusedtheimplementationavailable Chem.Commun.56,1952–1955(2020).
+intheatomicsimulationenvironment(ASE84).Notethatwedidnotfine- 16. Bölle,F.T.,Bhowmik,A.,Vegge,T.,MariaGarciaLastra,J.&Castelli,
+tunetheMACE-MP-0modelonourdatasetandweuseditonlyasaforce I.E.Automaticmigrationpathexplorationformultivalentbattery
+npjComputationalMaterials| (2026) 12:88 11
+
+https://doi.org/10.1038/s41524-026-01972-8 Article
+cathodesusinggeometricaldescriptors.BatteriesSupercaps4, 42. Deringer,V.L.,Caro,M.A.&Csányi,G.Machinelearninginteratomic
+1516–1524(2021). potentialsasemergingtoolsformaterialsscience.Adv.Mater.31,
+17. Sotoudeh,M.&Groß,A.Descriptorandscalingrelationsforion 1902765(2019).
+mobilityincrystallinesolids.JACSAu2,463–471(2022). 43. Chen,C.&Ong,S.P.Auniversalgraphdeeplearninginteratomic
+18. Peng,J.etal.Human-andmachine-centreddesignsofmoleculesand potentialfortheperiodictable.Nat.Comput.Sci.2,718–728(2022).
+materialsforsustainabilityanddecarbonization.Nat.Rev.Mater.7, 44. Du,X.etal.Machine-learning-acceleratedsimulationstoenable
+991–1009(2022). automaticsurfacereconstruction.Nat.Comput.Sci.3,1034–1044
+19. Barsukov,Y.etal.Electrochemicalimpedancespectroscopy. (2023).
+Charact.Mater.2,898–913(2012). 45. Devi,R.,Singh,B.,Canepa,P.&SaiGautam,G.Effectofexchange-
+20. Itagaki,M.etal.Licoo2electrode/electrolyteinterfaceofli-ion correlationfunctionalsontheestimationofmigrationbarriersin
+rechargeablebatteriesinvestigatedbyinsituelectrochemical batterymaterials.npjComput.Mater.8,160(2022).
+impedancespectroscopy.J.PowerSources148,78–84(2005). 46. Smidstrup,S.,Pedersen,A.,Stokbro,K.&Jónsson,H.Improved
+21. Kang,S.D.&Chueh,W.C.Galvanostaticintermittenttitration initialguessforminimumenergypathcalculations.J.Chem.Phys.
+techniquereinvented:partI.Acriticalreview.J.Electrochem.Soc. 140,214106(2014).
+168,120504(2021). 47. Rong,Z.,Kitchaev,D.,Canepa,P.,Huang,W.&Ceder,G.Anefficient
+22. Tang,K.,Yu,X.,Sun,J.,Li,H.&Huang,X.KineticanalysisonLiFePo4 algorithmforfindingtheminimumenergypathforcationmigrationin
+thinfilmsbyCV,GITT,andEIS.Electrochim.Acta56,4869–4875 ionicmaterials.J.Chem.Phys.145(2016).
+(2011). 48. Jalem,R.,Nakayama,M.&Kasuga,T.Anefficientrule-based
+23. Sun,X.etal.Ahighcapacitythiospinelcathodeformgbatteries. screeningapproachfordiscoveringfastlithiumionconductorsusing
+EnergyEnviron.Sci.9,2273–2277(2016). densityfunctionaltheoryandartificialneuralnetworks.J.Mater.
+24. Avvaru,V.S.etal.Alternativesolid-statesynthesisrouteforhighly Chem.A2,720–734(2014).
+fluorinateddisorderedrock-saltcathodematerialsforhigh-energy 49. Jalem,R.etal.Bayesian-drivenfirst-principlescalculationsfor
+lithium-ionbatteries.Adv.EnergyMater.15,2500492(2025). acceleratingexplorationoffastionconductorsforrechargeable
+25. Grey,C.P.&Dupré,N.Nmrstudiesofcathodematerialsforlithium- batteryapplication.Sci.Rep.8,5845(2018).
+ionrechargeablebatteries.Chem.Rev.104,4493–4512(2004). 50. Sendek,A.D.etal.Holisticcomputationalstructurescreeningofmore
+26. Verhoeven,V.etal.Lithiumdynamicsinlimn2o4probeddirectlyby than12000candidatesforsolidlithium-ionconductormaterials.
+two-dimensional7linmr.Phys.Rev.Lett.86,4314(2001). EnergyEnviron.Sci.10,306–320(2017).
+27. Huang,Z.etal.Enhancedanhydrousprotonconductivityinazole 51. Jain,A.etal.Commentary:Thematerialsproject:amaterialsgenome
+phosphonicacidmixtures.ACSAppl.EnergyMater.7,10826–10833 approachtoacceleratingmaterialsinnovation.APLMater.1(2013).
+(2024). 52. Kim,K.&Siegel,D.J.Machinelearningrevealsfactorsthatcontrolion
+28. Adams,S.Frombondvalencemapstoenergylandscapesformobile mobilityinanti-perovskitesolidelectrolytes.J.Mater.Chem.A10,
+ionsinion-conductingsolids.SolidStateIon.177,1625–1630(2006). 15169–15182(2022).
+29. Brown,I.D.Recentdevelopmentsinthemethodsandapplicationsof 53. Laskowski,F.A.,McHaffie,D.B.&See,K.A.Identificationofpotential
+thebondvalencemodel.Chem.Rev.109,6858–6919(2009). solid-stateLi-ionconductorswithsemi-supervisedlearning.Energy
+30. Hohenberg,P.&Kohn,W.Inhomogeneouselectrongas.Phys.Rev. Environ.Sci.16,1264–1276(2023).
+136,B864(1964). 54. Maevskiy,A.etal.Predictingionicconductivityinsolidsfromthe
+31. Kohn,W.&Sham,L.J.Self-consistentequationsincludingexchange machine-learnedpotentialenergylandscape.Phys.Rev.Res.7,
+andcorrelationeffects.Phys.Rev.140,A1133(1965). 023167(2025).
+32. Jónsson,H.,Mills,G.&Jacobsen,K.W.Nudgedelasticbandmethod 55. Choi,J.,Jun,B.&Jung,Y.ReliableLi-ionconductivitywithefficient
+forfindingminimumenergypathsoftransitions.inClassicaland datagenerationanduncertaintyestimationtowardlarge-scale
+QuantumDynamicsinCondensedPhaseSimulations,385–404 screening.Chem.Eng.J.516,163847(2025).
+(WorldScientific,1998).EditedbyBerne,B.J.,Ciccoti,G.,andCoker, 56. Dembitskiy,A.D.etal.Benchmarkingmachinelearningmodelsfor
+D.F. predictinglithiumionmigration.npjComput.Mater.11,131(2025).
+33. Henkelman,G.,Uberuaga,B.P.&Jónsson,H.Aclimbingimage 57. Batatia,I.etal.Thedesignspaceofe(3)-equivariantatom-centred
+nudgedelasticbandmethodforfindingsaddlepointsandminimum interatomicpotentials.Nat.Mach.Intell.7,56–67(2025).
+energypaths.J.Chem.Phys.113,9901–9904(2000). 58. Batatia,I.etal.Afoundationmodelforatomisticmaterialschemistry.
+34. Frenkel,D.&Smit,B.UnderstandingMolecularSimulation2,2–5 PreprintatarXivhttps://doi.org/10.48550/arXiv.2401.00096(2023).
+(AcademicPress,2002). 59. Park,Y.,Kim,J.,Hwang,S.&Han,S.Scalableparallelalgorithmfor
+35. Mo,Y.,Ong,S.P.&Ceder,G.Firstprinciplesstudyoftheli10gep2s12 graphneuralnetworkinteratomicpotentialsinmoleculardynamics
+lithiumsuperionicconductormaterial.Chem.Mater.24,15–17(2012). simulations.J.Chem.TheoryComput.20,4857–4868(2024).
+36. Car,R.&Parrinello,M.Unifiedapproachformoleculardynamicsand 60. Dunn,A.,Wang,Q.,Ganose,A.,Dopp,D.&Jain,A.Benchmarking
+density-functionaltheory.Phys.Rev.Lett.55,2471(1985). materialspropertypredictionmethods:thematbenchtestsetand
+37. Meutzner,F.etal.Computationalanalysisandidentificationofbattery automatminerreferencealgorithm.npjComput.Mater.6,138
+materials.Phys.Sci.Rev.4,20180044(2019). (2020).
+38. Nestler,T.,Fedotov,S.,Leisegang,T.&Meyer,D.C.Towardsal3+ 61. Kang,Y.,Park,H.,Smit,B.&Kim,J.Amulti-modalpre-training
+mobilityincrystallinesolids:criticalreviewandanalysis.Crit.Rev. transformerforuniversaltransferlearninginmetal–organic
+SolidStateMater.Sci.44,298–323(2019). frameworks.Nat.Mach.Intell.5,309–318(2023).
+39. Catlow,C.,Corish,J.,Jacobs,P.&Lidiard,A.Thethermodynamicsof 62. Choudhary,K.&DeCost,B.Atomisticlinegraphneuralnetworkfor
+characteristicdefectparameters.J.Phys.CSolidStatePhys.14, improvedmaterialspropertypredictions.npjComput.Mater.7,185
+L121(1981). (2021).
+40. Harding,J.Computersimulationofdefectsinionicsolids.Rep.Prog. 63. Devi,R.,Butler,K.T.&SaiGautam,G.Optimalpre-train/fine-tune
+Phys.53,1403(1990). strategiesforaccuratematerialpropertypredictions.npjComput.
+41. He,X.,Zhu,Y.,Epstein,A.&Mo,Y.Statisticalvariancesofdiffusional Mater.10,300(2024).
+propertiesfromabinitiomoleculardynamicssimulations.npj 64. Devi,R.,Balasubramanian,A.,Butler,K.T.&SaiGautam,G.A
+Comput.Mater.4,18(2018). literature-deriveddatasetofmigrationbarriersforquantifyingionic
+npjComputationalMaterials| (2026) 12:88 12
+
+https://doi.org/10.1038/s41524-026-01972-8 Article
+transportinbatterymaterials.Sci.Data12,1922https://doi.org/10. 1.G.S.G.acknowledgesfinancialsupportfromtheScienceandEngineering
+1038/s41597-025-06196-x(2025). ResearchBoard(SERB)oftheDepartmentofScienceandTechnology,
+65. Perdew,J.P.,Burke,K.&Ernzerhof,M.Generalizedgradient GovernmentofIndia,undersanctionnumberIPA/2021/000007.R.D.thanks
+approximationmadesimple.Phys.Rev.Lett.77,3865(1996). theMinistryofHumanResourceDevelopment,GovernmentofIndia,for
+66. Anisimov,V.I.,Zaanen,J.&Andersen,O.K.Bandtheoryandmott financialassistance.R.D.andG.S.G.acknowledgethecomputational
+insulators:HubbardUinsteadofStonerI.Phys.Rev.B44,943(1991). resourcesprovidedbytheSupercomputerEducationandResearchCentre,
+67. Sun,J.,Ruzsinszky,A.&Perdew,J.P.Stronglyconstrainedand IISc,forenablingsomeofthecalculationsshowcasedinthiswork.We
+appropriatelynormedsemilocaldensityfunctional.Phys.Rev.Lett. acknowledgeNationalSupercomputingMission(NSM)forproviding
+115,036402(2015). computingresourcesof‘PARAMUtkarsh’atCDACKnowledgePark,
+68. Jones,R.O.&Gunnarsson,O.Thedensityfunctionalformalism,its Bengaluru.PARAMUtkarshisimplementedbyCDACandsupportedbythe
+applicationsandprospects.Rev.Mod.Phys.61,689(1989). MinistryofElectronicsandInformationTechnology(MeitY)andDepartment
+69. VandeWalle,A.&Ceder,G.Correctingoverbindinginlocal-density- ofScienceandTechnology(DST),GovernmentofIndia.Viaourmembership
+approximationcalculations.Phys.Rev.B59,14992(1999). oftheUK’sHECMaterialsChemistryConsortium,whichisfundedby
+70. Hellenbrandt,M.Theinorganiccrystalstructuredatabase(ICSD)— EPSRC(EP/X035859/1),thisworkusedtheARCHER2UKNational
+presentandfuture.Crystallogr.Rev.10,17–22(2004). SupercomputingService(http://www.archer2.ac.uk).
+71. Chu,I.-H.,Roychowdhury,S.,Han,D.,Jain,A.&Ong,S.P.Predicting
+thevolumesofcrystals.Comput.Mater.Sci.146,184–192(2018). Authorcontributions
+72. Ong,S.P.etal.Pythonmaterialsgenomics(pymatgen):arobust, G.S.G.andK.T.B.envisionedtheproject,supervisedallaspectsofthework,
+open-sourcePythonlibraryformaterialsanalysis.Comput.Mater. obtainedfundingandresources,andeditedthemanuscript.R.D.executed
+Sci.68,314–319(2013). allaspectsofthework,includingdatageneration,datavisualization,and
+73. Zhang,E.Y.,Cheok,A.D.,Pan,Z.,Cai,J.&Yan,Y.Fromturingto writingthefirstdraftofthemanuscript.
+transformers:acomprehensivereviewandtutorialontheevolutionand
+applicationsofgenerativetransformermodels.Science5,46(2023). Competinginterests
+74. Vaswani,A.etal.Attentionisallyouneed.AdvancesinNeural Theauthorsdeclarenocompetingfinancialornon-financialinterests,except
+InformationProcessingSystems30(2017). therolesofK.T.B.andG.S.G.asadeputyeditorandanassociateeditorof
+75. SaiGautam,G.,Canepa,P.,Urban,A.,Bo,S.-H.&Ceder,G.Influence npjComputationalMaterials,respectively.
+ofinversiononmgmobilityandelectrochemistryinspinels.Chem.
+Mater.29,7918–7930(2017). Additionalinformation
+76. Witman,M.D.,Goyal,A.,Ogitsu,T.,McDaniel,A.H.&Lany,S.Defect SupplementaryinformationTheonlineversioncontains
+graphneuralnetworksformaterialsdiscoveryinhigh-temperature supplementarymaterialavailableat
+clean-energyapplications.Nat.Comput.Sci.3,675–686(2023). https://doi.org/10.1038/s41524-026-01972-8.
+77. DeRose,J.F.,Wang,J.&Berger,M.Attentionflows:analyzingand
+comparingattentionmechanismsinlanguagemodels.IEEETrans. Correspondenceandrequestsformaterialsshouldbeaddressedto
+Vis.Comput.Graph.27,1160–1170(2020). KeithT.ButlerorGopalakrishnanSaiGautam.
+78. Omee,S.S.,Fu,N.,Dong,R.,Hu,M.&Hu,J.Structure-basedout-of-
+distribution(ood)materialspropertyprediction:abenchmarkstudy. Reprintsandpermissionsinformationisavailableat
+npjComput.Mater.10,144(2024). http://www.nature.com/reprints
+79. Dwivedi,V.P.etal.Benchmarkinggraphneuralnetworks.J.Mach.
+Learn.Res.24,1–48(2023). Publisher’snoteSpringerNatureremainsneutralwithregardto
+80. Xie,T.&Grossman,J.C.Crystalgraphconvolutionalneuralnetworks jurisdictionalclaimsinpublishedmapsandinstitutionalaffiliations.
+foranaccurateandinterpretablepredictionofmaterialproperties.
+Phys.Rev.Lett.120,145301(2018). OpenAccessThisarticleislicensedunderaCreativeCommons
+81. Duval,A.etal.AHitchhiker’sguidetogeometricgnnsfor3datomic Attribution4.0InternationalLicense,whichpermitsuse,sharing,
+systems.arXivhttps://doi.org/10.48550/arXiv.2312.07511(2023). adaptation,distributionandreproductioninanymediumorformat,aslong
+82. Ward,L.etal.Matminer:anopensourcetoolkitformaterialsdata asyougiveappropriatecredittotheoriginalauthor(s)andthesource,
+mining.Comput.Mater.Sci.152,60–69(2018). providealinktotheCreativeCommonslicence,andindicateifchanges
+83. Sedgwick,P.Pearson’scorrelationcoefficient.BMJ345(2012). weremade.Theimagesorotherthirdpartymaterialinthisarticleare
+84. Larsen,A.H.etal.Theatomicsimulationenvironment—aPython includedinthearticle’sCreativeCommonslicence,unlessindicated
+libraryforworkingwithatoms.J.Phys.Condens.Matter29,273002 otherwiseinacreditlinetothematerial.Ifmaterialisnotincludedinthe
+(2017). article’sCreativeCommonslicenceandyourintendeduseisnotpermitted
+bystatutoryregulationorexceedsthepermitteduse,youwillneedto
+Acknowledgements obtainpermissiondirectlyfromthecopyrightholder.Toviewacopyofthis
+G.S.G.andK.T.B.wouldliketoacknowledgefinancialsupportfromthe licence,visithttp://creativecommons.org/licenses/by/4.0/.
+RoyalSocietyundergrantnumberIES\R3\223036,andtheUnitedKingdom
+ResearchandInnovation(UKRI)EngineeringandPhysicalSciences ©TheAuthor(s)2026
+ResearchCouncil(EPSRC),underprojectsEP/Y000552/1andEP/Y014405/
+npjComputationalMaterials| (2026) 12:88 13

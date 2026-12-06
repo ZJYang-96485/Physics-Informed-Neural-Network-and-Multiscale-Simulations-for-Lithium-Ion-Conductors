@@ -1,0 +1,14 @@
+{
+  "models": [
+    "XGBoost",
+    "GP",
+    "AIGINN"
+  ],
+  "weights": [
+    0.0,
+    0.4508293910473276,
+    0.5491706089526723
+  ],
+  "selection": "inner OOF only; nonnegative sum-to-one weighted least squares",
+  "outer_test_used": false
+}

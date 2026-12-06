@@ -1,0 +1,3 @@
+# Actual execution time
+
+Start: 2026-12-06T01:16:15.481283+00:00. Finalization: 2026-12-06T01:50:36.791536+00:00. Actual elapsed: 34.36 minutes (0.573 hours), including coding, source reading, training and review. Concurrent process times are not summed as productive effort. Persisted standard fit bundles: 3216; GP posteriors: 651; separate backbone pilot fits: 8. No multi-day/overnight duration is claimed. Per-stage attempt history is in stage_state.json and per-fit times in model_fit_registry.csv. The first figure verification caught a rasterized colorbar; the correction and successful rerun are retained. Training peak RSS was not instrumented and is not inferred from other checkpoints.

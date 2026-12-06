@@ -1,0 +1,20 @@
+{
+  "host_BVSE_scores": {
+    "AIGINN": 0.24692140918309158,
+    "Average": 0.2417599290737019,
+    "ElasticNet": 0.26114628243110705,
+    "GP": 0.24917545114537779,
+    "InnerStack": 0.24359749706302145,
+    "KernelRidge": 0.26352529995353036,
+    "Mean": 0.5552149445874642,
+    "Median": 0.5078521995862689,
+    "PhysicalMLP": 0.2616116051130581,
+    "RandomForest": 0.2540998525259188,
+    "Ridge": 0.2638450749574946,
+    "XGBoost": 0.26267935735999404
+  },
+  "bootstrap_scope": "2000 paired held-out-group resamples conditional on fitted folds; not 2000 new training runs; no multiplicity-adjusted winner claim",
+  "learning_curve_runs": 135,
+  "acquisition_scores": 810,
+  "profile_external_status": "NO_GO_INDEPENDENT_PROFILE_RANGE_VALIDATION"
+}

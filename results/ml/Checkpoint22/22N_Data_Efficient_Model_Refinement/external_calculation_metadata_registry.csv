@@ -1,0 +1,678 @@
+source_jid,system,SOFTWARE_INFO,PP_INFO,NEB_CONVERGENCE,RELAX_CONVERGENCE,OTHER_DETAILS_SPECIFIED
+0,Li4P2S7,Quantum Espresso,PAW-PBE,NAN,10⁻⁵ eV,NAN
+1,MgTb2Se4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+2,MgHo2S4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+3,Li2MnO3_4,VASP,"PAW-PBE; Li(1s,2s,2p), Mn(3d,4s), and O(2s,2p) orbital are treated as valence states","10⁻⁵ eV, 0.01 eV/Å",NAN,Hubbard U = 5 eV for Mn
+4,LiRuO2_2,VASP,"PAW (GGA-PW91; Li_sv, Ru, O pseudopotentials)","NEB with 7 and 15 images; forces < 0.03 eV/Å; 2×2×2 supercells (Li15Ru16O32, Li1Ru16O32)",Full relaxation of lattice + atoms until residual forces < 0.03 eV/Å,Plane-wave cutoff = 800 eV; k-point grid = 5×5×5 (Monkhorst–Pack); spin-polarized; Li_sv includes 1s as valence; fixed lattice for Li-rich and Li-poor phases; Li migration barriers via CI-NEB with perpendicular motion constraint and equal image spacing
+5,Na2MnSiO4_pc_1,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.02 eV/Å; energy conv 10⁻⁵ eV,"Plane-wave cutoff = 520 eV; supercell 2×2×2 (16 formula units) giving ≥10 Å between vacancy periodic images; k-point mesh for relaxations ~ 4×4×4; two non-equivalent Na diffusion paths considered via CI-NEB. U values for the d states of Mn, Fe, Co, and Ni are chosen to be 4.0, 2.7, 5.0 and 5.1 eV"
+6,Na3FePO4CO3_2,VASP,PAW (PBE-GGA + U(Fe)=4.0 eV),NAN,NAN,Plane-wave cutoff = 600 eV; spin-polarized DFT calculations for Fe-based system; PBE exchange–correlation functional applied
+7,Co2O4_Ca,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+8,MgMnSiO4_pbnm_2,VASP,PAW-PBE,NAN,NAN,NAN
+9,e-VOPO4_Na_1,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+10,a-MgV2O5,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+11,NaSc2Se4,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.01 eV/Å; electronic conv 1×10⁻⁶ eV (per cell),Plane-wave cutoff = 520 eV; k-point grid = 2×2×2 for 56-atom spinel cell; NEB uses 4 images; minimum periodic distance >10 Å between migrating species; one vacancy per supercell (low vacancy limit)
+13,CaCr2S3O12,,,,,
+14,b-Li3PS4_2,VASP,PAW-PBE,NAN,10⁻⁵ eV,"400 eV for oxygen containing systems, 280 eV otherwise"
+15,g-Li3PO4_6,Quantum ESPRESSO (PWSCF),Ultrasoft pseudopotentials (USPP),"Li ion migration via NEB, force convergence approx. 0.01 eV/Å (per image)",Relaxation: forces < 0.01 eV/Å,Plane-wave cutoff ≈ 30 Ry for supercells; k-point partition such that spacing ≤ 0.16 bohr⁻¹; supercells of 16 formula units; LDA (and some GGA) XC; vacancy + interstitial mechanisms; NEB used with concerted interstitialcy paths; band smearing σ = 0.1 eV; Brillouin sampling via Monkhorst–Pack  
+16,MgLu2Se4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+17,a1-VOPO4_Ca,VASP,PAW-PBE,NAN,10 meV/f.u,"GGA + U method, with Ueff of 3, 3.7, 4, 5.0, 4.0 and 6.2 eV for the d-states of V, Cr, Mn, Fe, Co and Ni. 600eV cut off. NEB image spacing maximum of 0.8 Å"
+18,LiNiS2,VASP,PAW (PBE),NAN,energy conv = 1×10⁻⁵ eV/atom; forces < 0.01 eV/Å,"Plane-wave cutoff = 500 eV; k-point mesh 5×5×3 for relaxations, denser 11×11×5 for DOS; NEB via CI-NEB with 2×2×1 supercell with one Li vacancy; 4+ images for Li migration barrier; interfacial supercell uses same mesh density as relaxations; AIMD 2×2×1, timestep 3 fs, total 30 ps at 300 K; phonon via DFPT"
+19,e-NaVOPO4_3,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+20,K3Co2F7,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+21,Na7P3Se11,VASP,PAW (PBE),NEB: forces (not explicitly stated),Relaxation: energy conv = 10⁻⁵ eV; forces implicit (default),"Plane-wave cutoff = 520 eV; k-point density ≥ 500 per number of atoms; NEB in 3×3×3 supercell, 2×2×2 k-grid; migrating Na only relaxed (anion lattice fixed); AIMD: timestep = 2 fs, NVT, up to 200 ps at multiple temperatures; lower cutoffs used in AIMD (400, 280, 270 eV for oxide/sulfide/selenide)"
+22,b-Li3PO4_1,Quantum ESPRESSO (PWSCF),Ultrasoft pseudopotentials (USPP),"Li ion migration via NEB, force convergence approx. 0.01 eV/Å (per image)",Relaxation: forces < 0.01 eV/Å,Plane-wave cutoff ≈ 30 Ry for supercells; k-point partition such that spacing ≤ 0.16 bohr⁻¹; supercells of 16 formula units; LDA (and some GGA) XC; vacancy + interstitial mechanisms; NEB used with concerted interstitialcy paths; band smearing σ = 0.1 eV; Brillouin sampling via Monkhorst–Pack  
+23,O-MnPO4_Li,VASP,PAW (Li_sv and transition metals PAW),"10⁻⁵ eV, 0.02 eV/Å","10⁻⁵ eV, 0.02 eV/Å",Plane wave cutoff 650 eV (500 eV for NEB)
+24,LiTi2P3O12,VASP,PAW (PBE),CI-NEB with 5 images (force tol NAN),NAN,Plane-wave cutoff = 400 eV; 1×1×1 supercell (108 atoms); 3×3×3 Monkhorst–Pack k-mesh; initial/final states connected by linear interpolation
+25,CrOF2_Na,,,,,
+26,b-Li3PS4_4,VASP,PAW-PBE,NAN,10⁻⁵ eV,"400 eV for oxygen containing systems, 280 eV otherwise"
+27,Ca1.5Ti2F7_1,,,,,
+28,Mn2F7_Ca_2,,,,,
+29,MgCoSiO4_2,VASP,"PAW (PBE; Ti_sv, V_sv, Cr_pv, Mn_pv, Fe, Co, Ni, Cu, Zn pseudopotentials)",NEB: Etot conv = 1×10⁻⁴ eV; climbing image NEB used (force tol NAN),Relaxation: Etot conv = 1×10⁻⁵ eV; forces < 0.05 eV/Å,"Plane-wave cutoff = 400 eV; k-point spacing = 0.25 Å⁻¹; Gaussian smearing = 0.2 eV; spin-polarized (initial moments: Mg, Si, O = 0; M = 5); unit cells 1×1×1 to 2×2×2; diffusion barriers from CI-NEB"
+30,Na3SeCl,VASP,"PAW (PBE-GGA; valence configs: Li 2s¹, Na 3s¹, O 2s²2p⁴, F 2s²2p⁵, S 3s²3p⁴, Cl 3s²3p⁵, Se 4s²4p⁴, Br 4s²4p⁵, I 5s²5p⁵)","NEB: 3 images; supercells = 3×3×3 (135 atoms, cubic) & 2×2×1 (80 atoms, quasi-orthorhombic); force conv = 0.03 eV/Å; Γ-only or 1×1×2 k-mesh",Energy conv = 1×10⁻⁵ eV; forces < 0.01 eV/Å for relaxation,Plane-wave cutoff = 450 eV; k-point grids = 8×8×8 to 2×2×2 (Γ-centered); energy conv 1–2 meV/atom; GW method used for band gaps; convex hull stability analysis (E_H) applied to assess phase stability
+31,CaNiO2,VASP, PAW pseudopotentials,NEB forces < 0.05 eV/Å,ionic relaxations: forces < 0.02 eV/Å; energy convergence ~10⁻⁵ eV,Plane-wave cutoff = 520 eV; k-point density = 1000 / N_atoms (Monkhorst–Pack);
+32,V2O4_Ca_P21m,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+33,CoF3_Ca,,,,,
+34,CaNaV2PS2O12_2,,,,,
+35,MgCo2S4,VASP,PAW (GGA–PBE),NAN,0.05 eV/Å,k-points 2×2×2; E_cut 520 eV; total-energy conv 1e-5 eV; 2×2×2 supercell (56 atoms); NEB 4 images; ≥10 Å between migrating Mg across PBC; low & high Mg-conc. limits considered
+36,Cr2O4_Zn,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+37,Ca1.5Ti2F7_3,,,,,
+38,TiS2_Mg,VASP (with van der Waals correction),PAW (PBE + D3 dispersion),NAN,Relaxation: forces < 0.01 eV/Å; energy conv = 1×10⁻⁵ eV,Plane-wave cutoff = 450 eV; k-point mesh 5×5×5 (bulk); supercells used to probe Ca/Mg diffusion; NEB used (number of images not given); migration barrier for Ca²⁺ ~ 0.75 eV (dilute limit)  
+39,Na2WO3_2,VASP,PAW (PBE + U),CI-NEB; force tol NAN; images NAN,Forces < 0.02 eV/Å on all atoms,"Plane-wave cutoff = 520 eV; k-point mesh = 4×4×4 (Monkhorst–Pack); supercell = Na₂MO₃ (32 f.u., ~14×14×11 Å); spin-polarized; U values per Table S7; energies well-converged with PBE + U and vdW corrections"
+40,MgTiSiO4_2,VASP,"PAW (PBE; Ti_sv, V_sv, Cr_pv, Mn_pv, Fe, Co, Ni, Cu, Zn pseudopotentials)",NEB: Etot conv = 1×10⁻⁴ eV; climbing image NEB used (force tol NAN),Relaxation: Etot conv = 1×10⁻⁵ eV; forces < 0.05 eV/Å,"Plane-wave cutoff = 400 eV; k-point spacing = 0.25 Å⁻¹; Gaussian smearing = 0.2 eV; spin-polarized (initial moments: Mg, Si, O = 0; M = 5); unit cells 1×1×1 to 2×2×2; diffusion barriers from CI-NEB"
+41,MgxTi2P3O12_2,,,,,
+42,MnBO3_Li_c2c_1,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+43,Ca2Mn2O5_2,VASP,PAW (PBE + U),NEB images = 5 or 10 (force tol NAN),Relaxation: energy conv ≈ 10 meV/f.u. (force tol NAN),"Plane-wave cutoff = 600 eV; Ueff values: Cr = 3.7 eV, Mn = 4.0 eV, Fe = 5.3 eV, Co = 3.0 eV, Ni = 6.9 eV; spin-polarized;"
+44,Li3OCl_2,VASP,PAW (PBE-GGA),CINEB for Li⁺ migration; force conv = 1×10⁻² eV/Å; electronic conv = 1×10⁻⁶ eV; 2×2×2 k-grid for supercell,Full relaxation until residual stress < 0.5 GPa and atomic forces < 0.01 eV/Å,"Plane-wave cutoff = 400 eV; k-point grid = 16×16×16 for DOS/total energy; supercell = 2×2×2 (40 atoms); AIMD: 2 fs timestep, 10 ps equilibration + 80 ps production; NVT and variable-cell AIMD at 300–2000 K; Li-ion hopping barriers and diffusion pathways analyzed"
+45,Na2MnO3_4,VASP,"PAW-PBE; The valence states of Na(3s), Li(1s,2s), Mn(3d,4s), and O(2s,2p) orbital",NAN,0.01 eV/Å,Hubbard U = 5 eV for Mn
+46,Mn2S4_Zn,VASP,PAW (GGA–PBE),1e-4 eV per supercell,NAN,k-points 8×8×8 (unit cell); NEB 8 images; dilute limit; 2×2×2 primitive supercell; inter-image distance ≥8 Å
+47,CaV2O4_P21m,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+48,CaMn2O4_cmcm,VASP,PAW-PBE,0.01 eV/Å,"10⁻⁵ eV, 0.01 eV/Å",NAN
+49,KCrO2,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+50,LiMnS2,VASP,PAW (PBE),NAN,energy conv = 1×10⁻⁵ eV/atom; forces < 0.01 eV/Å,"Plane-wave cutoff = 500 eV; k-point mesh 5×5×3 for relaxations, denser 11×11×5 for DOS; NEB via CI-NEB with 2×2×1 supercell with one Li vacancy; 4+ images for Li migration barrier; interfacial supercell uses same mesh density as relaxations; AIMD 2×2×1, timestep 3 fs, total 30 ps at 300 K; phonon via DFPT"
+51,KFeO2,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+52,Ca2FeSi2O7_3,VASP,PAW-PBE,NAN,10 meV/f.u,"GGA + U method, with Ueff of 3, 3.7, 4, 5.0, 4.0 and 6.2 eV for the d-states of V, Cr, Mn, Fe, Co and Ni. 600eV cut off. NEB image spacing maximum of 0.8 Å"
+53,MgCr2O4,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+54,CaCr2O4_P1,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+55,CaTi2O4_P21m,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+56,CaNaV2P2SO12_1,,,,,
+57,O-LiMnPO4,VASP,PAW (Li_sv and transition metals PAW),"10⁻⁵ eV, 0.02 eV/Å","10⁻⁵ eV, 0.02 eV/Å",Plane wave cutoff 650 eV (500 eV for NEB)
+58,g-Li3PS4_2,VASP,PAW-PBE,NAN,10⁻⁵ eV,"400 eV for oxygen containing systems, 280 eV otherwise"
+59,K2FePO4CO3,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+60,MnPO4F_Mg,VASP,PAW-PBE,NAN,"electronic minimization convergence criterion was set to 5 × 10–5 eV per atom, and the ionic minimization convergence criterion was set to 5 × 10–4 eV per atom",images were no more than 0.5 Å from each other.
+61,LiMo2P3O12,VASP,PAW (PBE),CI-NEB with 5 images (force tol NAN),NAN,Plane-wave cutoff = 400 eV; 1×1×1 supercell (108 atoms); 3×3×3 Monkhorst–Pack k-mesh; initial/final states connected by linear interpolation
+62,LiFeBO3_p21c_3,VASP,"PAW-PBE, 1s core electrons for Li, B, O; electrons up to 3p as core in Fe", 0.05 eV/Å,"10⁻4 eV, 0.05 eV/Å",NAN
+63,Li2MnO3_3,VASP,"PAW-PBE; Li(1s,2s,2p), Mn(3d,4s), and O(2s,2p) orbital are treated as valence states","10⁻⁵ eV, 0.01 eV/Å",NAN,Hubbard U = 5 eV for Mn
+64,a1-VOPO4_Li_3,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+65,NaMnOF2,,,,,
+66,MgVSiO4_1,VASP,"PAW (PBE; Ti_sv, V_sv, Cr_pv, Mn_pv, Fe, Co, Ni, Cu, Zn pseudopotentials)",NEB: Etot conv = 1×10⁻⁴ eV; climbing image NEB used (force tol NAN),Relaxation: Etot conv = 1×10⁻⁵ eV; forces < 0.05 eV/Å,"Plane-wave cutoff = 400 eV; k-point spacing = 0.25 Å⁻¹; Gaussian smearing = 0.2 eV; spin-polarized (initial moments: Mg, Si, O = 0; M = 5); unit cells 1×1×1 to 2×2×2; diffusion barriers from CI-NEB"
+67,VPO4F_Rb_3,VASP,PAW-PBE,"10⁻⁵ eV, 0.2 eV/Å","10⁻⁵ eV, 0.05 eV/Å",U = 3.2 eV for Ti
+68,MgLa2Se4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+69,g-Li3PO4_1,VASP (v6.1.2),Projector Augmented Wave (PAW) pseudopotentials supplied with VASP,NEB forces converged to < 0.05 eV Å⁻¹ (perpendicular to band),Total-energy convergence ≈ 10⁻⁵ eV and atomic forces < 0.03 eV Å⁻¹ for bulk relaxations,Plane-wave cutoff = 520 eV; k-point density ≈ 48 k-points per Å (for bulk) and ≈ 32 k-points per Å (for NEB); 7 intermediate images with spring constant = 5 eV Å⁻¹; Hubbard U values taken from previous oxidation-enthalpy fits; climbing-image NEB used where stated
+70,d-V2O5_Li,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+71,Mn2S4_Ca,VASP,PAW (GGA–PBE),1e-4 eV per supercell,NAN,k-points 8×8×8 (unit cell); NEB 8 images; dilute limit; 2×2×2 primitive supercell; inter-image distance ≥8 Å
+72,Mn2F7_Ca_3,,,,,
+73,Li-FeC4N4,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+74,VO2_Al,VASP,PAW-PBE,NAN,10⁻⁵ eV,Hubbard U = 3.1 eV
+75,a1-NaVOPO4_3,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+76,NaTiOF2,,,,,
+77,Na2RuO3_2,VASP,PAW (PBE + U),CI-NEB; force tol NAN; images NAN,Forces < 0.02 eV/Å on all atoms,"Plane-wave cutoff = 520 eV; k-point mesh = 4×4×4 (Monkhorst–Pack); supercell = Na₂MO₃ (32 f.u., ~14×14×11 Å); spin-polarized; U values per Table S7; energies well-converged with PBE + U and vdW corrections"
+78,LiMnPO4F,VASP,PAW-PBE,NAN,"electronic minimization convergence criterion was set to 5 × 10–5 eV per atom, and the ionic minimization convergence criterion was set to 5 × 10–4 eV per atom",images were no more than 0.5 Å from each other.
+79,d-AlV2O5,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+81,NaZr2P3O12,VASP,PAW (PBE),CI-NEB with 5 images (force tol NAN),NAN,Plane-wave cutoff = 400 eV; 1×1×1 supercell (108 atoms); 3×3×3 Monkhorst–Pack k-mesh; initial/final states connected by linear interpolation
+82,Ca1.5V2F7_2,,,,,
+83,RbVPO4F_4,VASP,PAW-PBE,"10⁻⁵ eV, 0.2 eV/Å","10⁻⁵ eV, 0.05 eV/Å",U = 3.2 eV for Ti
+84,KVF3,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+85,Ca2.5Co2P3O12,,,,,
+86,e-LiVOPO4_4,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+87,LiCoBO3_c2c_1,VASP,PAW-PBE,NAN,NAN,"Hubbard U values are Mn, 4.5 eV; Fe, 4.3 eV; Co, 5.7 eV"
+88,b-Li3PO4_3,Quantum ESPRESSO (PWSCF),Ultrasoft pseudopotentials (USPP),"Li ion migration via NEB, force convergence approx. 0.01 eV/Å (per image)",Relaxation: forces < 0.01 eV/Å,Plane-wave cutoff ≈ 30 Ry for supercells; k-point partition such that spacing ≤ 0.16 bohr⁻¹; supercells of 16 formula units; LDA (and some GGA) XC; vacancy + interstitial mechanisms; NEB used with concerted interstitialcy paths; band smearing σ = 0.1 eV; Brillouin sampling via Monkhorst–Pack  
+89,Cr2O4_Ca_P1,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+90,CaNaV2PSi2O12_1,,,,,
+91,a-V2O5_Sr,VASP 5.3,PAW (PBEsol + PBE + Grimme D2),CI-NEB: forces orthogonal < 0.02 eV/Å,Relaxation: forces < 0.01 eV/Å; energy conv implicit,"Plane-wave cutoff = 500 eV; valence configs: Li(2s¹), Na(3s¹), Mg(2p⁶3s²), Al(3s²3p¹), V(3p⁶3d⁴4s¹), O(2s²2p⁴); supercells: a-V₂O₅ (3×1×3, 127 atoms), b-V₂O₅ (3×1×1, 85 atoms), VO₂(R) (2×2×4, 97 atoms), VO₂(B) (1×3×2, 145 atoms); NEB with 3–6 images; U_eff = 3.0 eV on V 3d; spin polarization (FM); Gaussian smearing 0.1 eV; Monkhorst-Pack k-grids converged G-centered  "
+93,Na2TcO3_1,VASP,PAW (PBE + U),CI-NEB; force tol NAN; images NAN,Forces < 0.02 eV/Å on all atoms,"Plane-wave cutoff = 520 eV; k-point mesh = 4×4×4 (Monkhorst–Pack); supercell = Na₂MO₃ (32 f.u., ~14×14×11 Å); spin-polarized; U values per Table S7; energies well-converged with PBE + U and vdW corrections"
+94,b-LiVOPO4,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+95,LiRuO2_1,VASP,"PAW (GGA-PW91; Li_sv, Ru, O pseudopotentials)","NEB with 7 and 15 images; forces < 0.03 eV/Å; 2×2×2 supercells (Li15Ru16O32, Li1Ru16O32)",Full relaxation of lattice + atoms until residual forces < 0.03 eV/Å,Plane-wave cutoff = 800 eV; k-point grid = 5×5×5 (Monkhorst–Pack); spin-polarized; Li_sv includes 1s as valence; fixed lattice for Li-rich and Li-poor phases; Li migration barriers via CI-NEB with perpendicular motion constraint and equal image spacing
+96,Li2NiO2_2,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+98,g-Li3PO4_9,VASP (v6.1.2),Projector Augmented Wave (PAW) pseudopotentials supplied with VASP,NEB forces converged to < 0.05 eV Å⁻¹ (perpendicular to band),Total-energy convergence ≈ 10⁻⁵ eV and atomic forces < 0.03 eV Å⁻¹ for bulk relaxations,Plane-wave cutoff = 520 eV; k-point density ≈ 48 k-points per Å (for bulk) and ≈ 32 k-points per Å (for NEB); 7 intermediate images with spring constant = 5 eV Å⁻¹; Hubbard U values taken from previous oxidation-enthalpy fits; climbing-image NEB used where stated
+99,NaMn2O4,VASP,PAW (PBE + U),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.02 eV/Å; energy conv ~ 1×10⁻⁵ eV,"Plane-wave cutoff = 520 eV; k-point density = 1000 / N_atoms (Monkhorst–Pack); DFT + U used for transition metal oxides & phosphates; Python-based framework SIMAN used for NEB workflow; migration paths considered for Li, Na, K in spinel, olivine, tavorite polymorphs :contentReference[oaicite:0]{index=0}"
+100,AlFe2O4_1,VASP,PAW-PBE,0.02 eV/Å,"10⁻⁵ eV, 0.01 eV/Å",NAN
+101,K3Ni2F7,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+102,Na7P3S11,VASP,PAW (PBE),NEB: forces (not explicitly stated),Relaxation: energy conv = 10⁻⁵ eV; forces implicit (default),"Plane-wave cutoff = 520 eV; k-point density ≥ 500 per number of atoms; NEB in 3×3×3 supercell, 2×2×2 k-grid; migrating Na only relaxed (anion lattice fixed); AIMD: timestep = 2 fs, NVT, up to 200 ps at multiple temperatures; lower cutoffs used in AIMD (400, 280, 270 eV for oxide/sulfide/selenide)"
+103,LiFeBO3_p21c_4,VASP,"PAW-PBE, 1s core electrons for Li, B, O; electrons up to 3p as core in Fe", 0.05 eV/Å,"10⁻4 eV, 0.05 eV/Å",NAN
+104,e-VOPO4_Li_1,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+105,Fe2S3O12_Ca,,,,,
+107,ZnCr2O4,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+108,Ti2O4_Na_PS,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+109,LiCoO2_2,VASP (v6.1.2),Projector Augmented Wave (PAW) pseudopotentials supplied with VASP,NEB forces converged to < 0.05 eV Å⁻¹ (perpendicular to band),Total-energy convergence ≈ 10⁻⁵ eV and atomic forces < 0.03 eV Å⁻¹ for bulk relaxations,Plane-wave cutoff = 520 eV; k-point density ≈ 48 k-points per Å (for bulk) and ≈ 32 k-points per Å (for NEB); 7 intermediate images with spring constant = 5 eV Å⁻¹; Hubbard U values taken from previous oxidation-enthalpy fits; climbing-image NEB used where stated
+110,LiMgSO4F_3,VASP,PAW (PBEsol-GGA),NEB with 1×2×2 supercell; Γ-point sampling; energy conv ≈ 30 meV/f.u.,Total energy conv ≈ 3 meV/f.u.; forces NAN,"Plane-wave cutoff = 500 eV; k-point mesh = 5×4×3 (Monkhorst–Pack) for 16-atom cell; spin-polarized; Berry phase method for Born effective charge; structures from ICSD (LiAlPO₄F, LiMgSO₄F)"
+111,O3-NaVO2,VASP,PAW (PBE functional),NAN,NAN,Plane-wave cutoff = 500 eV; k-point mesh = 6×6×2 for DFT relaxations; 
+112,Mg2Mo3O8_1,VASP,"PAW (PAW, PBE + U)",NEB forces < ~0.05 eV/Å,Relaxation: forces < 0.02 eV/Å; energy conv 10⁻⁵ eV,"Plane-wave cutoff = 520 eV; k-point mesh ~ 4×4×4 (for primitive / supercell); U on Mo: 4.38 eV ([Materials Project metadata]); NEB: multiple images (3–6) depending on hop, inclusion of O–Mg–O dumbbell pathway; Mg vacancy (dilute limit)"
+113,CaNaV2P2SiO12,,,,,
+114,LiInSiO4,VASP,PAW (PBE),NAN,NAN,"Wavefunction cutoff = 1.3 × max element cutoff (≈ 30% higher than highest atomic cutoff); DFT relaxations use automated k-mesh via scripts; FPMD: 16 formula unit supercell, 1 fs timestep, 10,000 steps (10 ps), Γ-point only; BV + DFT workflow for screening + validation; BV grid resolution 0.1 Å, cutoff radius 10 Å"
+115,b-NaVP2O7_2,VASP,PAW-PBE,NAN,10 meV/f.u,"GGA + U method, with Ueff of 3, 3.7, 4, 5.0, 4.0 and 6.2 eV for the d-states of V, Cr, Mn, Fe, Co and Ni. 600eV cut off. NEB image spacing maximum of 0.8 Å"
+116,LiAlPO4F_2,VASP,PAW (PBEsol-GGA),NEB with 1×2×2 supercell; Γ-point sampling; energy conv ≈ 30 meV/f.u.,Total energy conv ≈ 3 meV/f.u.; forces NAN,"Plane-wave cutoff = 500 eV; k-point mesh = 5×4×3 (Monkhorst–Pack) for 16-atom cell; spin-polarized; Berry phase method for Born effective charge; structures from ICSD (LiAlPO₄F, LiMgSO₄F)"
+117,Na2NiSiO4_1,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.02 eV/Å; energy conv 10⁻⁵ eV,"Plane-wave cutoff = 520 eV; supercell 2×2×2 (16 formula units) giving ≥10 Å between vacancy periodic images; k-point mesh for relaxations ~ 4×4×4; two non-equivalent Na diffusion paths considered via CI-NEB. U values for the d states of Mn, Fe, Co, and Ni are chosen to be 4.0, 2.7, 5.0 and 5.1 eV"
+118,CaNaV2PSi2O12_2,,,,,
+119,Ca2Fe2O5_1,VASP,PAW (PBE + U),NEB images = 5 or 10 (force tol NAN),Relaxation: energy conv ≈ 10 meV/f.u. (force tol NAN),"Plane-wave cutoff = 600 eV; Ueff values: Cr = 3.7 eV, Mn = 4.0 eV, Fe = 5.3 eV, Co = 3.0 eV, Ni = 6.9 eV; spin-polarized;"
+120,RuO2_Li_1,VASP,"PAW (GGA-PW91; Li_sv, Ru, O pseudopotentials)","NEB with 7 and 15 images; forces < 0.03 eV/Å; 2×2×2 supercells (Li15Ru16O32, Li1Ru16O32)",Full relaxation of lattice + atoms until residual forces < 0.03 eV/Å,Plane-wave cutoff = 800 eV; k-point grid = 5×5×5 (Monkhorst–Pack); spin-polarized; Li_sv includes 1s as valence; fixed lattice for Li-rich and Li-poor phases; Li migration barriers via CI-NEB with perpendicular motion constraint and equal image spacing
+121,FeBO3_Li_2,VASP,"PAW-PBE, 1s core electrons for Li, B, O; electrons up to 3p as core in Fe", 0.05 eV/Å,"10⁻4 eV, 0.05 eV/Å",NAN
+122,KMnPO4,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+123,Li2MnSiO4_pmn21_1,VASP,PAW (PBE + U = 4 eV on Mn d),NAN,relax: forces < 0.01 eV/Å; electronic conv (implicit),"Plane-wave cutoff = 520 eV; k-point grid 6×6×6 for unit cell relaxations; NEB used for Li migration (paths in Li₂MnSiO₄ via vacancy mechanism, 2×2×2 supercell, CI-NEB, 5 images in some cases)  "
+125,g-Li3PO4_3,Quantum ESPRESSO (PWSCF),Ultrasoft pseudopotentials (USPP),"Li ion migration via NEB, force convergence approx. 0.01 eV/Å (per image)",Relaxation: forces < 0.01 eV/Å,Plane-wave cutoff ≈ 30 Ry for supercells; k-point partition such that spacing ≤ 0.16 bohr⁻¹; supercells of 16 formula units; LDA (and some GGA) XC; vacancy + interstitial mechanisms; NEB used with concerted interstitialcy paths; band smearing σ = 0.1 eV; Brillouin sampling via Monkhorst–Pack  
+126,O-CoPO4_Li,VASP,PAW (Li_sv and transition metals PAW),"10⁻⁵ eV, 0.02 eV/Å","10⁻⁵ eV, 0.02 eV/Å",Plane wave cutoff 650 eV (500 eV for NEB)
+127,LiMnBO3_c2c_2,VASP,PAW-PBE ,NAN,NAN,"Hubbard U values are Mn, 4.5 eV; Fe, 4.3 eV; Co, 5.7 eV"
+128,K2VPO4CO3,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+130,O-LiNiPO4,VASP,PAW (Li_sv and transition metals PAW),"10⁻⁵ eV, 0.02 eV/Å","10⁻⁵ eV, 0.02 eV/Å",Plane wave cutoff 650 eV (500 eV for NEB)
+131,a1-LiVOPO4_4,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+132,a-CaV2O5,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+133,CaCo2O4_P1,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+134,RuO2_Li_3,VASP,"PAW (GGA-PW91; Li_sv, Ru, O pseudopotentials)","NEB with 7 and 15 images; forces < 0.03 eV/Å; 2×2×2 supercells (Li15Ru16O32, Li1Ru16O32)",Full relaxation of lattice + atoms until residual forces < 0.03 eV/Å,Plane-wave cutoff = 800 eV; k-point grid = 5×5×5 (Monkhorst–Pack); spin-polarized; Li_sv includes 1s as valence; fixed lattice for Li-rich and Li-poor phases; Li migration barriers via CI-NEB with perpendicular motion constraint and equal image spacing
+135,Ca1.5Ti2F7_2,,,,,
+136,e-MgV2O5,,,,,
+137,a-V2O5_Na,VASP 5.3,PAW (PBEsol + PBE + Grimme D2),CI-NEB: forces orthogonal < 0.02 eV/Å,Relaxation: forces < 0.01 eV/Å; energy conv implicit,"Plane-wave cutoff = 500 eV; valence configs: Li(2s¹), Na(3s¹), Mg(2p⁶3s²), Al(3s²3p¹), V(3p⁶3d⁴4s¹), O(2s²2p⁴); supercells: a-V₂O₅ (3×1×3, 127 atoms), b-V₂O₅ (3×1×1, 85 atoms), VO₂(R) (2×2×4, 97 atoms), VO₂(B) (1×3×2, 145 atoms); NEB with 3–6 images; U_eff = 3.0 eV on V 3d; spin polarization (FM); Gaussian smearing 0.1 eV; Monkhorst-Pack k-grids converged G-centered  "
+138,b-Li3PS4_9,VASP,PAW-PBE,NAN,10⁻⁵ eV,"400 eV for oxygen containing systems, 280 eV otherwise"
+139,KCoO2,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+140,Co2O4_Ca_P1,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+141,Na2MoO3_2,VASP,PAW (PBE + U),CI-NEB; force tol NAN; images NAN,Forces < 0.02 eV/Å on all atoms,"Plane-wave cutoff = 520 eV; k-point mesh = 4×4×4 (Monkhorst–Pack); supercell = Na₂MO₃ (32 f.u., ~14×14×11 Å); spin-polarized; U values per Table S7; energies well-converged with PBE + U and vdW corrections"
+142,MgEr2S4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+143,MgY2Te4,VASP,PAW-PBE, 0.05 eV/Å,"10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+144,Na3OI,VASP,PAW (PBE-GGA),CI-NEB (force tol NAN; images NAN),NAN,"Plane-wave cutoff = 520 eV; structural tuning of Na-rich antiperovskites Na₃OX (X = Cl, Br, I) and solid solutions; ionic conductivity optimization via aliovalent substitution and lattice strain; conductivity measured and DFT barriers compared  "
+145,V2O4_Ca_P1,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+146,g-Li3PO4_7,Quantum ESPRESSO (PWSCF),Ultrasoft pseudopotentials (USPP),"Li ion migration via NEB, force convergence approx. 0.01 eV/Å (per image)",Relaxation: forces < 0.01 eV/Å,Plane-wave cutoff ≈ 30 Ry for supercells; k-point partition such that spacing ≤ 0.16 bohr⁻¹; supercells of 16 formula units; LDA (and some GGA) XC; vacancy + interstitial mechanisms; NEB used with concerted interstitialcy paths; band smearing σ = 0.1 eV; Brillouin sampling via Monkhorst–Pack  
+147,TiO2_Li,VASP,"PAW (GGA-PW91; Li_sv, Ru, O pseudopotentials)","NEB with 7 and 15 images; forces < 0.03 eV/Å; 2×2×2 supercells (Li15Ru16O32, Li1Ru16O32)",Full relaxation of lattice + atoms until residual forces < 0.03 eV/Å,Plane-wave cutoff = 800 eV; k-point grid = 5×5×5 (Monkhorst–Pack); spin-polarized; Li_sv includes 1s as valence; fixed lattice for Li-rich and Li-poor phases; Li migration barriers via CI-NEB with perpendicular motion constraint and equal image spacing
+148,MgxTi2P3O12_1,,,,,
+149,d-MgV2O5,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+150,CaV2S3O12,,,,,
+151,MgPm2Se4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+152,MgZnSiO4_2,VASP,"PAW (PBE; Ti_sv, V_sv, Cr_pv, Mn_pv, Fe, Co, Ni, Cu, Zn pseudopotentials)",NEB: Etot conv = 1×10⁻⁴ eV; climbing image NEB used (force tol NAN),Relaxation: Etot conv = 1×10⁻⁵ eV; forces < 0.05 eV/Å,"Plane-wave cutoff = 400 eV; k-point spacing = 0.25 Å⁻¹; Gaussian smearing = 0.2 eV; spin-polarized (initial moments: Mg, Si, O = 0; M = 5); unit cells 1×1×1 to 2×2×2; diffusion barriers from CI-NEB"
+153,Ca3MnN3_1,VASP,PAW-PBE,NAN,10 meV/f.u,"GGA + U method, with Ueff of 3, 3.7, 4, 5.0, 4.0 and 6.2 eV for the d-states of V, Cr, Mn, Fe, Co and Ni. 600eV cut off. NEB image spacing maximum of 0.8 Å"
+154,Ni2O4_Ca_P21m,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+155,d-V2O5_Zn,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+156,NiO2_Mg,VASP, PAW pseudopotentials,NEB forces < 0.05 eV/Å,ionic relaxations: forces < 0.02 eV/Å; energy convergence ~10⁻⁵ eV,Plane-wave cutoff = 520 eV; k-point density = 1000 / N_atoms (Monkhorst–Pack);
+157,LiGe2P3O12,VASP,PAW (PBE),CI-NEB with 5 images (force tol NAN),NAN,Plane-wave cutoff = 400 eV; 1×1×1 supercell (108 atoms); 3×3×3 Monkhorst–Pack k-mesh; initial/final states connected by linear interpolation
+158,FeSO4F_Li_3,VASP,PAW-PBE,NAN,"electronic minimization convergence criterion was set to 5 × 10–5 eV per atom, and the ionic minimization convergence criterion was set to 5 × 10–4 eV per atom",images were no more than 0.5 Å from each other.
+159,VOF2_Na,,,,,
+160,e-NaVOPO4_2,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+161,Ti2O4_Mg_PS,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+162,LiVS2,VASP,PAW (PBE),NAN,energy conv = 1×10⁻⁵ eV/atom; forces < 0.01 eV/Å,"Plane-wave cutoff = 500 eV; k-point mesh 5×5×3 for relaxations, denser 11×11×5 for DOS; NEB via CI-NEB with 2×2×1 supercell with one Li vacancy; 4+ images for Li migration barrier; interfacial supercell uses same mesh density as relaxations; AIMD 2×2×1, timestep 3 fs, total 30 ps at 300 K; phonon via DFPT"
+163,MgMn2S4,VASP,PAW (GGA–PBE),NAN,0.05 eV/Å,k-points 2×2×2; E_cut 520 eV; total-energy conv 1e-5 eV; 2×2×2 supercell (56 atoms); NEB 4 images; ≥10 Å between migrating Mg across PBC; low & high Mg-conc. limits considered
+164,V2O4_Na_PS,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+165,Na2PdO3_2,VASP,PAW (PBE + U),CI-NEB; force tol NAN; images NAN,Forces < 0.02 eV/Å on all atoms,"Plane-wave cutoff = 520 eV; k-point mesh = 4×4×4 (Monkhorst–Pack); supercell = Na₂MO₃ (32 f.u., ~14×14×11 Å); spin-polarized; U values per Table S7; energies well-converged with PBE + U and vdW corrections"
+166,RbVPO4F_1,VASP,PAW-PBE,"10⁻⁵ eV, 0.2 eV/Å","10⁻⁵ eV, 0.01 eV/Å",U = 3.2 eV for Ti
+167,Ca2RuO4_pbca,VASP,NAN,NAN,"10⁻⁵ eV, 0.01 eV/Å",Monkhorst-Pack k-point mesh with a k-point separation lower than 0.03 Å–1 was used. Energy cutoff of 520 eV
+168,Mn2O4_K,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+169,VPO4F_Rb_4,VASP,PAW-PBE,"10⁻⁵ eV, 0.2 eV/Å","10⁻⁵ eV, 0.05 eV/Å",U = 3.2 eV for Ti
+170,Na2MnO3_2,VASP,"PAW-PBE; The valence states of Na(3s), Li(1s,2s), Mn(3d,4s), and O(2s,2p) orbital",NAN,0.01 eV/Å,Hubbard U = 5 eV for Mn
+171,Co2O4_Zn,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+173,Ti2S4_Zn,VASP,PAW (GGA–PBE),1e-4 eV per supercell,NAN,k-points 8×8×8 (unit cell); NEB 8 images; dilute limit; 2×2×2 primitive supercell; inter-image distance ≥8 Å
+174,Ti2O4_Ca_P1,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+175,LiScS2,VASP,PAW (PBE),NAN,energy conv = 1×10⁻⁵ eV/atom; forces < 0.01 eV/Å,"Plane-wave cutoff = 500 eV; k-point mesh 5×5×3 for relaxations, denser 11×11×5 for DOS; NEB via CI-NEB with 2×2×1 supercell with one Li vacancy; 4+ images for Li migration barrier; interfacial supercell uses same mesh density as relaxations; AIMD 2×2×1, timestep 3 fs, total 30 ps at 300 K; phonon via DFPT"
+177,MgFe2S4,VASP,PAW (GGA–PBE),NAN,0.05 eV/Å,k-points 2×2×2; E_cut 520 eV; total-energy conv 1e-5 eV; 2×2×2 supercell (56 atoms); NEB 4 images; ≥10 Å between migrating Mg across PBC; low & high Mg-conc. limits considered
+178,d-ZnV2O5,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+179,LiFeS2,VASP,PAW (PBE),NAN,energy conv = 1×10⁻⁵ eV/atom; forces < 0.01 eV/Å,"Plane-wave cutoff = 500 eV; k-point mesh 5×5×3 for relaxations, denser 11×11×5 for DOS; NEB via CI-NEB with 2×2×1 supercell with one Li vacancy; 4+ images for Li migration barrier; interfacial supercell uses same mesh density as relaxations; AIMD 2×2×1, timestep 3 fs, total 30 ps at 300 K; phonon via DFPT"
+180,b-NaVOPO4,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+181,b-Li3PO4_6,Quantum ESPRESSO (PWSCF),Ultrasoft pseudopotentials (USPP),"Li ion migration via NEB, force convergence approx. 0.01 eV/Å (per image)",Relaxation: forces < 0.01 eV/Å,Plane-wave cutoff ≈ 30 Ry for supercells; k-point partition such that spacing ≤ 0.16 bohr⁻¹; supercells of 16 formula units; LDA (and some GGA) XC; vacancy + interstitial mechanisms; NEB used with concerted interstitialcy paths; band smearing σ = 0.1 eV; Brillouin sampling via Monkhorst–Pack  
+182,MgTb2S4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+184,KSc2S4,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.01 eV/Å; electronic conv 1×10⁻⁶ eV (per cell),Plane-wave cutoff = 520 eV; k-point grid = 2×2×2 for 56-atom spinel cell; NEB uses 4 images; minimum periodic distance >10 Å between migrating species; one vacancy per supercell (low vacancy limit)
+185,CaNi2O4_Pmmn,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+186,MgCr2S4,VASP,PAW (GGA–PBE),NAN,0.05 eV/Å,k-points 2×2×2; E_cut 520 eV; total-energy conv 1e-5 eV; 2×2×2 supercell (56 atoms); NEB 4 images; ≥10 Å between migrating Mg across PBC; low & high Mg-conc. limits considered
+187,ZnIn2Se4,VASP,PAW-PBE, 0.05 eV/Å,"10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+188,VPO4F_K_1,VASP (with DFT+U & dispersion corrections),PAW (PBE + D3),NAN,Relaxation: forces < 0.01 eV/Å; energy conv = 1×10⁻⁵ eV,"Plane-wave cutoff = 520 eV; k-point meshes: 3×3×5 for RbVPO₄F; DFT + U used with U(V) = 3.3 eV; magnetic spin polarization considered; NEB used via DFT + U to compute Rb⁺ migration barriers (~0.2 eV) along c-axis; interstitial / vacancy paths considered; supercell approach (dilute defects, large cell)"
+189,MgTm2Se4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+190,CaNi2S3O12,,,,,
+191,Ca2Co2O5_2,VASP,PAW-PBE,NAN,"10⁻4 eV/atom, 0.02 eV/Å",U_eff = 3 eV for Co
+192,MgNiSiO4_2,VASP,"PAW (PBE; Ti_sv, V_sv, Cr_pv, Mn_pv, Fe, Co, Ni, Cu, Zn pseudopotentials)",NEB: Etot conv = 1×10⁻⁴ eV; climbing image NEB used (force tol NAN),Relaxation: Etot conv = 1×10⁻⁵ eV; forces < 0.05 eV/Å,"Plane-wave cutoff = 400 eV; k-point spacing = 0.25 Å⁻¹; Gaussian smearing = 0.2 eV; spin-polarized (initial moments: Mg, Si, O = 0; M = 5); unit cells 1×1×1 to 2×2×2; diffusion barriers from CI-NEB"
+193,K2MnPO4CO3,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+194,MgLu2S4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+195,CaTi2O4_P1,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+196,O-LiCoPO4,VASP,PAW (Li_sv and transition metals PAW),"10⁻⁵ eV, 0.02 eV/Å","10⁻⁵ eV, 0.02 eV/Å",Plane wave cutoff 650 eV (500 eV for NEB)
+197,Li3OI,VASP,"PAW (PBE-GGA; valence configs: Li 2s¹, Na 3s¹, O 2s²2p⁴, F 2s²2p⁵, S 3s²3p⁴, Cl 3s²3p⁵, Se 4s²4p⁴, Br 4s²4p⁵, I 5s²5p⁵)","NEB: 3 images; supercells = 3×3×3 (135 atoms, cubic) & 2×2×1 (80 atoms, quasi-orthorhombic); force conv = 0.03 eV/Å; Γ-only or 1×1×2 k-mesh",Energy conv = 1×10⁻⁵ eV; forces < 0.01 eV/Å for relaxation,Plane-wave cutoff = 450 eV; k-point grids = 8×8×8 to 2×2×2 (Γ-centered); energy conv 1–2 meV/atom; GW method used for band gaps; convex hull stability analysis (E_H) applied to assess phase stability
+198,NiO2_Zn,VASP, PAW pseudopotentials,NEB forces < 0.05 eV/Å,ionic relaxations: forces < 0.02 eV/Å; energy convergence ~10⁻⁵ eV,Plane-wave cutoff = 520 eV; k-point density = 1000 / N_atoms (Monkhorst–Pack);
+199,V2F7_Ca_1,,,,,
+200,Ca0.5NiF3,,,,,
+201,Li7P3O11,VASP,PAW (PBE),NEB: forces (not explicitly stated),Relaxation: energy conv = 10⁻⁵ eV; forces implicit (default),"Plane-wave cutoff = 520 eV; k-point density ≥ 500 per number of atoms; NEB in 3×3×3 supercell, 2×2×2 k-grid; migrating Na only relaxed (anion lattice fixed); AIMD: timestep = 2 fs, NVT, up to 200 ps at multiple temperatures; lower cutoffs used in AIMD (400, 280, 270 eV for oxide/sulfide/selenide)"
+202,Li2MnO3_5,VASP,"PAW-PBE; Li(1s,2s,2p), Mn(3d,4s), and O(2s,2p) orbital are treated as valence states","10⁻⁵ eV, 0.01 eV/Å",NAN,Hubbard U = 5 eV for Mn
+203,CaCr2O4,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+204,LiMgAsO4,VASP,PAW (PBE),NAN,NAN,"Wavefunction cutoff = 1.3 × max element cutoff (≈ 30% higher than highest atomic cutoff); DFT relaxations use automated k-mesh via scripts; FPMD: 16 formula unit supercell, 1 fs timestep, 10,000 steps (10 ps), Γ-point only; BV + DFT workflow for screening + validation; BV grid resolution 0.1 Å, cutoff radius 10 Å"
+205,MgCuSiO4_2,VASP,"PAW (PBE; Ti_sv, V_sv, Cr_pv, Mn_pv, Fe, Co, Ni, Cu, Zn pseudopotentials)",NEB: Etot conv = 1×10⁻⁴ eV; climbing image NEB used (force tol NAN),Relaxation: Etot conv = 1×10⁻⁵ eV; forces < 0.05 eV/Å,"Plane-wave cutoff = 400 eV; k-point spacing = 0.25 Å⁻¹; Gaussian smearing = 0.2 eV; spin-polarized (initial moments: Mg, Si, O = 0; M = 5); unit cells 1×1×1 to 2×2×2; diffusion barriers from CI-NEB"
+206,MgEr2Se4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+207,MgNd2S4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+208,ZnY2S4,VASP,PAW-PBE, 0.05 eV/Å,"10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+209,RuO2_Li_2,VASP,"PAW (GGA-PW91; Li_sv, Ru, O pseudopotentials)","NEB with 7 and 15 images; forces < 0.03 eV/Å; 2×2×2 supercells (Li15Ru16O32, Li1Ru16O32)",Full relaxation of lattice + atoms until residual forces < 0.03 eV/Å,Plane-wave cutoff = 800 eV; k-point grid = 5×5×5 (Monkhorst–Pack); spin-polarized; Li_sv includes 1s as valence; fixed lattice for Li-rich and Li-poor phases; Li migration barriers via CI-NEB with perpendicular motion constraint and equal image spacing
+210,CaRh2O4,VASP,"PAW-PBE, Ca_sv (06Sep2000 3s3p4s), Cu (05Jan2001 d10p1
+), Ir
+(06Sep2000 s1
+d8
+), Mo_pv (08Apr2002 4p5s4d), Nb_pv
+(08Apr2002 4p5s4d), O (08Apr2002 2s2p), Rh (06Sep2000 s1d8
+), S (17Jan2003 s2p4
+), and V_pv (07Sep2000 p6d4s1)", 0.05 eV/Å,"10⁻6 eV, 0.01 eV/Å","Hubbard U values are 3.10 eV for
+V, 4.00 eV for Cu, 1.50 eV for Nb, and 4.38 eV for Mo"
+211,Mg3Ru2O7,VASP,NAN,NAN,"10⁻⁵ eV, 0.01 eV/Å",Monkhorst-Pack k-point mesh with a k-point separation lower than 0.03 Å–1 was used. Energy cutoff of 520 eV
+212,Ca3MnN3_3,VASP,PAW-PBE,NAN,10 meV/f.u,"GGA + U method, with Ueff of 3, 3.7, 4, 5.0, 4.0 and 6.2 eV for the d-states of V, Cr, Mn, Fe, Co and Ni. 600eV cut off. NEB image spacing maximum of 0.8 Å"
+213,LiMgSO4F_1,VASP,PAW (PBEsol-GGA),NEB with 1×2×2 supercell; Γ-point sampling; energy conv ≈ 30 meV/f.u.,Total energy conv ≈ 3 meV/f.u.; forces NAN,"Plane-wave cutoff = 500 eV; k-point mesh = 5×4×3 (Monkhorst–Pack) for 16-atom cell; spin-polarized; Berry phase method for Born effective charge; structures from ICSD (LiAlPO₄F, LiMgSO₄F)"
+214,Na2MnO3_1,VASP,"PAW-PBE; The valence states of Na(3s), Li(1s,2s), Mn(3d,4s), and O(2s,2p) orbital",NAN,0.01 eV/Å,Hubbard U = 5 eV for Mn
+215,e-NaVOPO4_1,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+216,g-Li3PO4_5,Quantum ESPRESSO (PWSCF),Ultrasoft pseudopotentials (USPP),"Li ion migration via NEB, force convergence approx. 0.01 eV/Å (per image)",Relaxation: forces < 0.01 eV/Å,Plane-wave cutoff ≈ 30 Ry for supercells; k-point partition such that spacing ≤ 0.16 bohr⁻¹; supercells of 16 formula units; LDA (and some GGA) XC; vacancy + interstitial mechanisms; NEB used with concerted interstitialcy paths; band smearing σ = 0.1 eV; Brillouin sampling via Monkhorst–Pack  
+217,MnPO4_K,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+218,Na4MnAlP3O12_3,VASP,PAW (PBE-GGA + U; U–J(Mn)=3.9 eV; spin-polarized),CI-NEB: force conv = 0.05 eV/Å; energy conv = 1×10⁻⁴ eV,Structure relaxation: forces < 0.02 eV/Å; energy conv = 1×10⁻⁴ eV,Plane-wave cutoff = 520 eV; k-point grid = 2×2×2; rotationally invariant DFT+U scheme; sodium diffusion barriers computed via CI-NEB
+219,CaMoO3,VASP,"PAW-PBE, Ca_sv (06Sep2000 3s3p4s), Cu (05Jan2001 d10p1
+), Ir
+(06Sep2000 s1
+d8
+), Mo_pv (08Apr2002 4p5s4d), Nb_pv
+(08Apr2002 4p5s4d), O (08Apr2002 2s2p), Rh (06Sep2000 s1d8
+), S (17Jan2003 s2p4
+), and V_pv (07Sep2000 p6d4s1)", 0.05 eV/Å,"10⁻6 eV, 0.01 eV/Å","Hubbard U values are 3.10 eV for
+V, 4.00 eV for Cu, 1.50 eV for Nb, and 4.38 eV for Mo"
+220,Ca0.5Fe2P3O12,,,,,
+221,K2NiPO4CO3,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+222,CaCu2S2_2,VASP,"PAW (PBE, with GGA + U correction)",NEB forces < 0.05 eV/Å,energy conv = 1×10⁻⁵ eV; forces fallback ~0.03 eV/Å,"Plane-wave cutoff = 520 eV; k-point density ~ 50 k-points/Å (bulk relax); NEB uses equally spaced images between endpoints; one Ca vacancy in dilute limit; U values applied for V, Cu, Nb, Mo (rotationally invariant) "
+223,e-VOPO4_Na_2,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+224,CaSc2S4,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.01 eV/Å; electronic conv 1×10⁻⁶ eV (per cell),Plane-wave cutoff = 520 eV; k-point grid = 2×2×2 for 56-atom spinel cell; NEB uses 4 images; minimum periodic distance >10 Å between migrating species; one vacancy per supercell (low vacancy limit)
+225,MgTm2S4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+226,Mn2O4_Al,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+227,MgNiSiO4_1,VASP,"PAW (PBE; Ti_sv, V_sv, Cr_pv, Mn_pv, Fe, Co, Ni, Cu, Zn pseudopotentials)",NEB: Etot conv = 1×10⁻⁴ eV; climbing image NEB used (force tol NAN),Relaxation: Etot conv = 1×10⁻⁵ eV; forces < 0.05 eV/Å,"Plane-wave cutoff = 400 eV; k-point spacing = 0.25 Å⁻¹; Gaussian smearing = 0.2 eV; spin-polarized (initial moments: Mg, Si, O = 0; M = 5); unit cells 1×1×1 to 2×2×2; diffusion barriers from CI-NEB"
+228,O-NaFePO4,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.02 eV/Å",NAN
+229,Ca3MnN3_2,VASP,PAW-PBE,NAN,10 meV/f.u,"GGA + U method, with Ueff of 3, 3.7, 4, 5.0, 4.0 and 6.2 eV for the d-states of V, Cr, Mn, Fe, Co and Ni. 600eV cut off. NEB image spacing maximum of 0.8 Å"
+230,MgV2S4,VASP,PAW (GGA–PBE),NAN,0.05 eV/Å,k-points 2×2×2; E_cut 520 eV; total-energy conv 1e-5 eV; 2×2×2 supercell (56 atoms); NEB 4 images; ≥10 Å between migrating Mg across PBC; low & high Mg-conc. limits considered
+231,Cr2F7_Ca_2,,,,,
+232,Li2MnO3_1,VASP,"PAW-PBE; Li(1s,2s,2p), Mn(3d,4s), and O(2s,2p) orbital are treated as valence states","10⁻⁵ eV, 0.01 eV/Å",NAN,Hubbard U = 5 eV for Mn
+233,LiFeBO3_p21c_1,VASP,"PAW-PBE, 1s core electrons for Li, B, O; electrons up to 3p as core in Fe", 0.05 eV/Å,"10⁻4 eV, 0.05 eV/Å",NAN
+234,Li2MnSiO4_4,VASP,PAW (PBE-GGA; spin-polarized),"CI-NEB with 2×2×2 supercell (16 f.u.); alkali vacancy model; lattice fixed, ions relaxed; hopping images separated by >10 Å to avoid image interactions",Full relaxation until forces NAN,Primitive cell: 4×4×4 k-point grid; supercell: 2×2×2 k-point grid; large supercell ensures dilute limit; standard GGA (no +U) used to prevent electron-transfer artifacts; accurate migration barrier estimation for isolated alkali-ion diffusion
+235,CaMn2S3O12,,,,,
+236,Cr2S4_Zn,VASP,PAW (GGA–PBE),1e-4 eV per supercell,NAN,k-points 8×8×8 (unit cell); NEB 8 images; dilute limit; 2×2×2 primitive supercell; inter-image distance ≥8 Å
+237,Cr2O4_Li,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+238,CaMn2O4_P1,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+239,g-LiTiO2,VASP,PAW-PBE,NAN,0.025 eV/f.u.,NAN
+240,Ni2O4_Ca_P1,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+241,KSc2Se4,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.01 eV/Å; electronic conv 1×10⁻⁶ eV (per cell),Plane-wave cutoff = 520 eV; k-point grid = 2×2×2 for 56-atom spinel cell; NEB uses 4 images; minimum periodic distance >10 Å between migrating species; one vacancy per supercell (low vacancy limit)
+242,CaMn2O4_pnma,VASP,PAW-PBE,0.02 eV/Å,"10⁻⁵ eV, 0.01 eV/Å",NAN
+243,ZnCo2O4,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+245,MgLa2S4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+246,Ca1.5Ni2F7_1,,,,,
+248,Ca1.5Mn2F7_1,,,,,
+249,M-MnPO4_Na_2,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å","Hubbard U 3.9 ev for Mn, 5.2 eV for Fe"
+250,VPO4F_Na_1,VASP,PAW (PBE-GGA + U; U(V)=4.0 eV; spin-polarized),NEB with 1×2×1 supercell (8 f.u.); [010] diffusion path; spring force = −5 eV/Å; force conv = 0.03 eV/Å,Unit cell optimizations: forces < 1×10⁻⁴ eV/Å,"Plane-wave cutoff = 700 eV; k-point mesh = 8×8×8; phonons via PHONOPY using 2×2×2 supercell (32 f.u.) with non-analytical corrections; >70 structures optimized for phase stability; average voltages, DOS, and band structures computed for magnetic configurations (AFM, FM, NM)"
+251,MgSm2Se4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+252,b-Li3PO4_4,Quantum ESPRESSO (PWSCF),Ultrasoft pseudopotentials (USPP),"Li ion migration via NEB, force convergence approx. 0.01 eV/Å (per image)",Relaxation: forces < 0.01 eV/Å,Plane-wave cutoff ≈ 30 Ry for supercells; k-point partition such that spacing ≤ 0.16 bohr⁻¹; supercells of 16 formula units; LDA (and some GGA) XC; vacancy + interstitial mechanisms; NEB used with concerted interstitialcy paths; band smearing σ = 0.1 eV; Brillouin sampling via Monkhorst–Pack  
+253,Ca2Fe2O5_2,VASP,PAW (PBE + U),NEB images = 5 or 10 (force tol NAN),Relaxation: energy conv ≈ 10 meV/f.u. (force tol NAN),"Plane-wave cutoff = 600 eV; Ueff values: Cr = 3.7 eV, Mn = 4.0 eV, Fe = 5.3 eV, Co = 3.0 eV, Ni = 6.9 eV; spin-polarized;"
+254,LiMgSO4F_2,VASP,PAW (PBEsol-GGA),NEB with 1×2×2 supercell; Γ-point sampling; energy conv ≈ 30 meV/f.u.,Total energy conv ≈ 3 meV/f.u.; forces NAN,"Plane-wave cutoff = 500 eV; k-point mesh = 5×4×3 (Monkhorst–Pack) for 16-atom cell; spin-polarized; Berry phase method for Born effective charge; structures from ICSD (LiAlPO₄F, LiMgSO₄F)"
+255,Mn2S3O12_Ca,,,,,
+256,O-LiMnO2_pmmn_2,VASP,"PAW, PBE + U (U = 4.0 eV on Mn)",NAN,For relaxations: forces < 0.01 eV/Å; energy convergence 1×10⁻⁵ eV,Plane-wave cutoff = 520 eV; Γ-centered k meshes: for hR12: 11×11×4; mC8: 9×11×9; oP8: 11×9×9; spin-polarized AFM / FM / nonmagnetic tested; fully relaxed cell + ionic positions; vacancy / triple vacancy + Mn migration modeled through interstitial tetrahedral O linking
+257,MgPr2S4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+258,Ca1.5V2F7_3,,,,,
+259,Li2NiO2_1,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+260,a-V2O5_Li,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+261,K4Fe2O5,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+262,NaAlPO4F_2,VASP,PAW (PBEsol-GGA),NEB with 1×2×2 supercell; Γ-point sampling; migration energy (ME) for Li/Na ions,Energy conv = 1×10⁻¹⁴ eV; Ionic conv = 1×10⁻¹³ eV,"Plane-wave cutoff = 500 eV; k-point grid = 5×4×3 (Monkhorst–Pack); spin-polarized; Born effective charges via DFPT; structures: LiAlPO₄F & LiMgSO₄F (P1, Z=2) from ICSD; Na analogues modeled; bond valence path on 2×2×2 supercell (50×50×50 mesh); visualization via VESTA; void analysis via Zeo++"
+264,Li7La3Zr2O12_2,VASP,PAW (PBE / PBEsol / GGA methods used),"CI-NEB for vacancy, interstitial, interstitialcy paths; force tolerances NAN",Full structural relaxations (atoms + cell) until energy convergence close to 10 meV/f.u.,"Plane-wave cutoff, k-point meshes not explicitly given in open summary; supercells built to model Li₇La₃Zr₂O₁₂ vacancy/interstitial diffusion; dopants (Al, Nb, Y) and localization effects studied  "
+265,Na4MnAlP3O12_2,VASP,PAW (PBE-GGA + U; U–J(Mn)=3.9 eV; spin-polarized),CI-NEB: force conv = 0.05 eV/Å; energy conv = 1×10⁻⁴ eV,Structure relaxation: forces < 0.02 eV/Å; energy conv = 1×10⁻⁴ eV,Plane-wave cutoff = 520 eV; k-point grid = 2×2×2; rotationally invariant DFT+U scheme; sodium diffusion barriers computed via CI-NEB
+266,Li3OBr_2,VASP,PAW (PBE-GGA),CINEB for Li⁺ migration; force conv = 1×10⁻² eV/Å; electronic conv = 1×10⁻⁶ eV; 2×2×2 k-grid for supercell,Full relaxation until residual stress < 0.5 GPa and atomic forces < 0.01 eV/Å,"Plane-wave cutoff = 400 eV; k-point grid = 16×16×16 for DOS/total energy; supercell = 2×2×2 (40 atoms); AIMD: 2 fs timestep, 10 ps equilibration + 80 ps production; NVT and variable-cell AIMD at 300–2000 K; Li-ion hopping barriers and diffusion pathways analyzed"
+267,b-Li3PO4_5,Quantum ESPRESSO (PWSCF),Ultrasoft pseudopotentials (USPP),"Li ion migration via NEB, force convergence approx. 0.01 eV/Å (per image)",Relaxation: forces < 0.01 eV/Å,Plane-wave cutoff ≈ 30 Ry for supercells; k-point partition such that spacing ≤ 0.16 bohr⁻¹; supercells of 16 formula units; LDA (and some GGA) XC; vacancy + interstitial mechanisms; NEB used with concerted interstitialcy paths; band smearing σ = 0.1 eV; Brillouin sampling via Monkhorst–Pack  
+268,V2F7_Ca_2,,,,,
+269,Li2MnSiO4_3,VASP,PAW (PBE-GGA; spin-polarized),"CI-NEB with 2×2×2 supercell (16 f.u.); alkali vacancy model; lattice fixed, ions relaxed; hopping images separated by >10 Å to avoid image interactions",Full relaxation until forces NAN,Primitive cell: 4×4×4 k-point grid; supercell: 2×2×2 k-point grid; large supercell ensures dilute limit; standard GGA (no +U) used to prevent electron-transfer artifacts; accurate migration barrier estimation for isolated alkali-ion diffusion
+270,Na3OCl,VASP,PAW (PBE-GGA),CI-NEB (force tol NAN; images NAN),NAN,"Plane-wave cutoff = 520 eV; structural tuning of Na-rich antiperovskites Na₃OX (X = Cl, Br, I) and solid solutions; ionic conductivity optimization via aliovalent substitution and lattice strain; conductivity measured and DFT barriers compared  "
+271,LiZr2P3O12,VASP,PAW (PBE),CI-NEB with 5 images (force tol NAN),NAN,Plane-wave cutoff = 400 eV; 1×1×1 supercell (108 atoms); 3×3×3 Monkhorst–Pack k-mesh; initial/final states connected by linear interpolation
+272,NaAlPO4F_1,VASP,PAW (PBEsol-GGA),NEB with 1×2×2 supercell; Γ-point sampling; migration energy (ME) for Li/Na ions,Energy conv = 1×10⁻¹⁴ eV; Ionic conv = 1×10⁻¹³ eV,"Plane-wave cutoff = 500 eV; k-point grid = 5×4×3 (Monkhorst–Pack); spin-polarized; Born effective charges via DFPT; structures: LiAlPO₄F & LiMgSO₄F (P1, Z=2) from ICSD; Na analogues modeled; bond valence path on 2×2×2 supercell (50×50×50 mesh); visualization via VESTA; void analysis via Zeo++"
+273,LiTiS2,VASP,PAW (PBE),NAN,energy conv = 1×10⁻⁵ eV/atom; forces < 0.01 eV/Å,"Plane-wave cutoff = 500 eV; k-point mesh 5×5×3 for relaxations, denser 11×11×5 for DOS; NEB via CI-NEB with 2×2×1 supercell with one Li vacancy; 4+ images for Li migration barrier; interfacial supercell uses same mesh density as relaxations; AIMD 2×2×1, timestep 3 fs, total 30 ps at 300 K; phonon via DFPT"
+274,AlSc2Se4,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.01 eV/Å; electronic conv 1×10⁻⁶ eV (per cell),Plane-wave cutoff = 520 eV; k-point grid = 2×2×2 for 56-atom spinel cell; NEB uses 4 images; minimum periodic distance >10 Å between migrating species; one vacancy per supercell (low vacancy limit)
+275,MgDy2Se4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+276,Ca3Mn2Si3O12,VASP,PAW-PBE,NAN,10 meV/f.u,"GGA + U method, with Ueff of 3, 3.7, 4, 5.0, 4.0 and 6.2 eV for the d-states of V, Cr, Mn, Fe, Co and Ni. 600eV cut off. NEB image spacing maximum of 0.8 Å"
+277,MgVSiO4_2,VASP,"PAW (PBE; Ti_sv, V_sv, Cr_pv, Mn_pv, Fe, Co, Ni, Cu, Zn pseudopotentials)",NEB: Etot conv = 1×10⁻⁴ eV; climbing image NEB used (force tol NAN),Relaxation: Etot conv = 1×10⁻⁵ eV; forces < 0.05 eV/Å,"Plane-wave cutoff = 400 eV; k-point spacing = 0.25 Å⁻¹; Gaussian smearing = 0.2 eV; spin-polarized (initial moments: Mg, Si, O = 0; M = 5); unit cells 1×1×1 to 2×2×2; diffusion barriers from CI-NEB"
+278,g-Li3PO4_8,Quantum ESPRESSO (PWSCF),Ultrasoft pseudopotentials (USPP),"Li ion migration via NEB, force convergence approx. 0.01 eV/Å (per image)",Relaxation: forces < 0.01 eV/Å,Plane-wave cutoff ≈ 30 Ry for supercells; k-point partition such that spacing ≤ 0.16 bohr⁻¹; supercells of 16 formula units; LDA (and some GGA) XC; vacancy + interstitial mechanisms; NEB used with concerted interstitialcy paths; band smearing σ = 0.1 eV; Brillouin sampling via Monkhorst–Pack  
+279,Na2MnSiO4_pn_2,VASP,PAW (PBE-GGA; spin-polarized),"CI-NEB with 2×2×2 supercell (16 f.u.); alkali vacancy model; lattice fixed, ions relaxed; hopping images separated by >10 Å to avoid image interactions",Full relaxation until forces NAN,Primitive cell: 4×4×4 k-point grid; supercell: 2×2×2 k-point grid; large supercell ensures dilute limit; standard GGA (no +U) used to prevent electron-transfer artifacts; accurate migration barrier estimation for isolated alkali-ion diffusion
+280,Na2TcO3_2,VASP,PAW (PBE + U),CI-NEB; force tol NAN; images NAN,Forces < 0.02 eV/Å on all atoms,"Plane-wave cutoff = 520 eV; k-point mesh = 4×4×4 (Monkhorst–Pack); supercell = Na₂MO₃ (32 f.u., ~14×14×11 Å); spin-polarized; U values per Table S7; energies well-converged with PBE + U and vdW corrections"
+281,NiO2_Ca,VASP, PAW pseudopotentials,NEB forces < 0.05 eV/Å,ionic relaxations: forces < 0.02 eV/Å; energy convergence ~10⁻⁵ eV,Plane-wave cutoff = 520 eV; k-point density = 1000 / N_atoms (Monkhorst–Pack);
+282,ZnNiO2_2,VASP, PAW pseudopotentials,NEB forces < 0.05 eV/Å,ionic relaxations: forces < 0.02 eV/Å; energy convergence ~10⁻⁵ eV,Plane-wave cutoff = 520 eV; k-point density = 1000 / N_atoms (Monkhorst–Pack);
+283,MgNiO2,VASP, PAW pseudopotentials,NEB forces < 0.05 eV/Å,ionic relaxations: forces < 0.02 eV/Å; energy convergence ~10⁻⁵ eV,Plane-wave cutoff = 520 eV; k-point density = 1000 / N_atoms (Monkhorst–Pack);
+284,Na2MnSiO4_pn_1,VASP,PAW (PBE-GGA; spin-polarized),"CI-NEB with 2×2×2 supercell (16 f.u.); alkali vacancy model; lattice fixed, ions relaxed; hopping images separated by >10 Å to avoid image interactions",Full relaxation until forces NAN,Primitive cell: 4×4×4 k-point grid; supercell: 2×2×2 k-point grid; large supercell ensures dilute limit; standard GGA (no +U) used to prevent electron-transfer artifacts; accurate migration barrier estimation for isolated alkali-ion diffusion
+285,Ca1.5Cr2F7_1,,,,,
+286,LiVPO4F_P-1,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+287,O3-NaCrO2,VASP,PAW (PBE functional),NAN,NAN,Plane-wave cutoff = 500 eV; k-point mesh = 6×6×2 for DFT relaxations; 
+288,O-LiFePO4,VASP,PAW (Li_sv and transition metals PAW),"10⁻⁵ eV, 0.02 eV/Å","10⁻⁵ eV, 0.02 eV/Å",Plane wave cutoff 650 eV (500 eV for NEB)
+289,LiNiO2_1,VASP, PAW pseudopotentials,NEB forces < 0.05 eV/Å,ionic relaxations: forces < 0.02 eV/Å; energy convergence ~10⁻⁵ eV,Plane-wave cutoff = 520 eV; k-point density = 1000 / N_atoms (Monkhorst–Pack);
+290,LiScGeO4,VASP,PAW (PBE),NAN,NAN,"Wavefunction cutoff = 1.3 × max element cutoff (≈ 30% higher than highest atomic cutoff); DFT relaxations use automated k-mesh via scripts; FPMD: 16 formula unit supercell, 1 fs timestep, 10,000 steps (10 ps), Γ-point only; BV + DFT workflow for screening + validation; BV grid resolution 0.1 Å, cutoff radius 10 Å"
+291,LiMgSO4F_4,VASP,PAW (PBEsol-GGA),NEB with 1×2×2 supercell; Γ-point sampling; energy conv ≈ 30 meV/f.u.,Total energy conv ≈ 3 meV/f.u.; forces NAN,"Plane-wave cutoff = 500 eV; k-point mesh = 5×4×3 (Monkhorst–Pack) for 16-atom cell; spin-polarized; Berry phase method for Born effective charge; structures from ICSD (LiAlPO₄F, LiMgSO₄F)"
+292,b-Li3PS4_7,VASP,PAW-PBE,NAN,10⁻⁵ eV,"400 eV for oxygen containing systems, 280 eV otherwise"
+293,VPO4F_Na_2,VASP,PAW (PBE-GGA + U; U(V)=4.0 eV; spin-polarized),NEB with 1×2×1 supercell (8 f.u.); [010] diffusion path; spring force = −5 eV/Å; force conv = 0.03 eV/Å,Unit cell optimizations: forces < 1×10⁻⁴ eV/Å,"Plane-wave cutoff = 700 eV; k-point mesh = 8×8×8; phonons via PHONOPY using 2×2×2 supercell (32 f.u.) with non-analytical corrections; >70 structures optimized for phase stability; average voltages, DOS, and band structures computed for magnetic configurations (AFM, FM, NM)"
+294,Li2MnSiO4_pmn21_2,VASP,PAW (PBE + U = 4 eV on Mn d),NAN,relax: forces < 0.01 eV/Å; electronic conv (implicit),"Plane-wave cutoff = 520 eV; k-point grid 6×6×6 for unit cell relaxations; NEB used for Li migration (paths in Li₂MnSiO₄ via vacancy mechanism, 2×2×2 supercell, CI-NEB, 5 images in some cases)  "
+295,Mn2O4_Ca_P1,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+296,MgNi2O4,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+297,CaCo2O4,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+298,Na2IrO3_2,VASP,PAW (PBE + U),CI-NEB; force tol NAN; images NAN,Forces < 0.02 eV/Å on all atoms,"Plane-wave cutoff = 520 eV; k-point mesh = 4×4×4 (Monkhorst–Pack); supercell = Na₂MO₃ (32 f.u., ~14×14×11 Å); spin-polarized; U values per Table S7; energies well-converged with PBE + U and vdW corrections"
+299,ZnY2Se4,VASP,PAW-PBE, 0.05 eV/Å,"10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+300,LiFeBO3_c2c_1,VASP,PAW-PBE,NAN,NAN,"Hubbard U values are Mn, 4.5 eV; Fe, 4.3 eV; Co, 5.7 eV"
+301,KNiF3,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+302,a1-VOPO4_Na_3,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+303,Li3SI,VASP,PAW (PBE-GGA),CI-NEB; force tol NAN; images NAN,NAN,Plane-wave cutoff = 520 eV; k-point mesh generation as needed; structural stability and diffusion modeling of Li₃AX and Li₆OSI₂ phases; modeling ionic conduction and activation barrier trends from alloying in anti-perovskite family  
+304,Ca1.5Mn2F7_3,,,,,
+305,FeBO3_Li_1,VASP,"PAW-PBE, 1s core electrons for Li, B, O; electrons up to 3p as core in Fe", 0.05 eV/Å,"10⁻4 eV, 0.05 eV/Å",NAN
+306,MgCrSiO4_1,VASP,"PAW (PBE; Ti_sv, V_sv, Cr_pv, Mn_pv, Fe, Co, Ni, Cu, Zn pseudopotentials)",NEB: Etot conv = 1×10⁻⁴ eV; climbing image NEB used (force tol NAN),Relaxation: Etot conv = 1×10⁻⁵ eV; forces < 0.05 eV/Å,"Plane-wave cutoff = 400 eV; k-point spacing = 0.25 Å⁻¹; Gaussian smearing = 0.2 eV; spin-polarized (initial moments: Mg, Si, O = 0; M = 5); unit cells 1×1×1 to 2×2×2; diffusion barriers from CI-NEB"
+307,d-V2O5_Al,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+308,Ca1.5V2F7_1,,,,,
+309,LiSn2P3O12,VASP,PAW (PBE),CI-NEB with 5 images (force tol NAN),NAN,Plane-wave cutoff = 400 eV; 1×1×1 supercell (108 atoms); 3×3×3 Monkhorst–Pack k-mesh; initial/final states connected by linear interpolation
+310,Na3OBr,VASP,PAW (PBE-GGA),CI-NEB (force tol NAN; images NAN),NAN,"Plane-wave cutoff = 520 eV; structural tuning of Na-rich antiperovskites Na₃OX (X = Cl, Br, I) and solid solutions; ionic conductivity optimization via aliovalent substitution and lattice strain; conductivity measured and DFT barriers compared  "
+311,M-NaMnPO4_1,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å","Hubbard U 3.9 ev for Mn, 5.2 eV for Fe"
+312,MgSc2Se4,VASP,PAW (GGA–PBE),NAN,0.05 eV/Å,k-points 2×2×2; E_cut 520 eV; total-energy conv 1e-5 eV; 2×2×2 supercell (56 atoms); NEB 4 images; ≥10 Å between migrating Mg across PBC; low & high Mg-conc. limits considered
+313,Li2FeSiO4_pmn21_2,VASP,PAW-PBE,NAN,NAN,NAN
+314,LiMgPO4,VASP,PAW (PBE),NAN,NAN,"Wavefunction cutoff = 1.3 × max element cutoff (≈ 30% higher than highest atomic cutoff); DFT relaxations use automated k-mesh via scripts; FPMD: 16 formula unit supercell, 1 fs timestep, 10,000 steps (10 ps), Γ-point only; BV + DFT workflow for screening + validation; BV grid resolution 0.1 Å, cutoff radius 10 Å"
+315,MgCrSiO4_2,VASP,"PAW (PBE; Ti_sv, V_sv, Cr_pv, Mn_pv, Fe, Co, Ni, Cu, Zn pseudopotentials)",NEB: Etot conv = 1×10⁻⁴ eV; climbing image NEB used (force tol NAN),Relaxation: Etot conv = 1×10⁻⁵ eV; forces < 0.05 eV/Å,"Plane-wave cutoff = 400 eV; k-point spacing = 0.25 Å⁻¹; Gaussian smearing = 0.2 eV; spin-polarized (initial moments: Mg, Si, O = 0; M = 5); unit cells 1×1×1 to 2×2×2; diffusion barriers from CI-NEB"
+317,Mo6S8_Ca,VASP,PAW (Projector Augmented Wave),For NEB: forces < 0.05 eV/Å,For relax: electronic conv = 1×10⁻⁵ eV; ionic forces conv = 0.05 eV/Å (in NEB context),"Plane-wave cutoff = 450 eV; initial bulk k-point grid 4×4×4; supercells for diffusion scaled k-grid; NEB images mostly 3 (some more as needed) using climbing-image NEB; PBE, RPBE, RPBE+D3 functionals; Mo₆X₈ Chevrel unit cell and channels"
+318,MgIn2Se4,VASP,PAW-PBE, 0.05 eV/Å,"10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+319,b-Li3PS4_8,VASP,PAW-PBE,NAN,10⁻⁵ eV,"400 eV for oxygen containing systems, 280 eV otherwise"
+320,VPO4F_Rb_1,VASP,PAW-PBE,"10⁻⁵ eV, 0.2 eV/Å","10⁻⁵ eV, 0.05 eV/Å",U = 3.2 eV for Ti
+321,CaCr2O4_Pmmn,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+322,Li4P2O7,Quantum Espresso,PAW-PBE,NAN,10⁻⁵ eV,NAN
+323,Na2MnSiO4_pc_2,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.02 eV/Å; energy conv 10⁻⁵ eV,"Plane-wave cutoff = 520 eV; supercell 2×2×2 (16 formula units) giving ≥10 Å between vacancy periodic images; k-point mesh for relaxations ~ 4×4×4; two non-equivalent Na diffusion paths considered via CI-NEB. U values for the d states of Mn, Fe, Co, and Ni are chosen to be 4.0, 2.7, 5.0 and 5.1 eV"
+324,Mn2O4_Li,VASP (v6.1.2),PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+325,Na3PSe4,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+326,Ni2O4_Ca,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+327,LiTiO2,VASP,"PAW (GGA-PW91; Li_sv, Ru, O pseudopotentials)","NEB with 7 and 15 images; forces < 0.03 eV/Å; 2×2×2 supercells (Li15Ru16O32, Li1Ru16O32)",Full relaxation of lattice + atoms until residual forces < 0.03 eV/Å,Plane-wave cutoff = 800 eV; k-point grid = 5×5×5 (Monkhorst–Pack); spin-polarized; Li_sv includes 1s as valence; fixed lattice for Li-rich and Li-poor phases; Li migration barriers via CI-NEB with perpendicular motion constraint and equal image spacing
+328,O-LiMnO2_pmmn_3,VASP,"PAW, PBE + U (U = 4.0 eV on Mn)",NAN,For relaxations: forces < 0.01 eV/Å; energy convergence 1×10⁻⁵ eV,Plane-wave cutoff = 520 eV; Γ-centered k meshes: for hR12: 11×11×4; mC8: 9×11×9; oP8: 11×9×9; spin-polarized AFM / FM / nonmagnetic tested; fully relaxed cell + ionic positions; vacancy / triple vacancy + Mn migration modeled through interstitial tetrahedral O linking
+329,Na2MnO3_5,VASP,"PAW-PBE; The valence states of Na(3s), Li(1s,2s), Mn(3d,4s), and O(2s,2p) orbital",NAN,0.01 eV/Å,Hubbard U = 5 eV for Mn
+330,Ti2F7_Ca_1,,,,,
+331,CaNi2O4_P21m,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+332,FeSO4F_Li_2,VASP,PAW-PBE,NAN,"electronic minimization convergence criterion was set to 5 × 10–5 eV per atom, and the ionic minimization convergence criterion was set to 5 × 10–4 eV per atom",images were no more than 0.5 Å from each other.
+333,MgCr3GaS4,,,,,
+334,Mg2RuO4_pbca,VASP,NAN,NAN,"10⁻⁵ eV, 0.01 eV/Å",Monkhorst-Pack k-point mesh with a k-point separation lower than 0.03 Å–1 was used. Energy cutoff of 520 eV
+335,CaV2O4,VASP,"PAW-PBE, Ca_sv (06Sep2000 3s3p4s), Cu (05Jan2001 d10p1
+), Ir
+(06Sep2000 s1
+d8
+), Mo_pv (08Apr2002 4p5s4d), Nb_pv
+(08Apr2002 4p5s4d), O (08Apr2002 2s2p), Rh (06Sep2000 s1d8
+), S (17Jan2003 s2p4
+), and V_pv (07Sep2000 p6d4s1)", 0.05 eV/Å,"10⁻6 eV, 0.01 eV/Å","Hubbard U values are 3.10 eV for
+V, 4.00 eV for Cu, 1.50 eV for Nb, and 4.38 eV for Mo"
+336,TiS2_Ca,VASP,PAW-PBE,NAN,"10⁻4 eV/atom, 0.02 eV/Å",NAN
+337,O3-NaNiO2,VASP,PAW (PBE functional),NAN,NAN,Plane-wave cutoff = 500 eV; k-point mesh = 6×6×2 for DFT relaxations; 
+338,Na2WO3_1,VASP,PAW (PBE + U),CI-NEB; force tol NAN; images NAN,Forces < 0.02 eV/Å on all atoms,"Plane-wave cutoff = 520 eV; k-point mesh = 4×4×4 (Monkhorst–Pack); supercell = Na₂MO₃ (32 f.u., ~14×14×11 Å); spin-polarized; U values per Table S7; energies well-converged with PBE + U and vdW corrections"
+339,CaCo2S3O12,,,,,
+340,LiCrS2,VASP,PAW (PBE),NAN,energy conv = 1×10⁻⁵ eV/atom; forces < 0.01 eV/Å,"Plane-wave cutoff = 500 eV; k-point mesh 5×5×3 for relaxations, denser 11×11×5 for DOS; NEB via CI-NEB with 2×2×1 supercell with one Li vacancy; 4+ images for Li migration barrier; interfacial supercell uses same mesh density as relaxations; AIMD 2×2×1, timestep 3 fs, total 30 ps at 300 K; phonon via DFPT"
+341,KVP2O7,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+342,CaTi2O4_Pmmn,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+343,Cr2F7_Ca_3,,,,,
+344,O-NiPO4_Li,VASP,PAW (Li_sv and transition metals PAW),"10⁻⁵ eV, 0.02 eV/Å","10⁻⁵ eV, 0.02 eV/Å",Plane wave cutoff 650 eV (500 eV for NEB)
+345,LiTmSiO4,VASP,PAW (PBE),NAN,NAN,"Wavefunction cutoff = 1.3 × max element cutoff (≈ 30% higher than highest atomic cutoff); DFT relaxations use automated k-mesh via scripts; FPMD: 16 formula unit supercell, 1 fs timestep, 10,000 steps (10 ps), Γ-point only; BV + DFT workflow for screening + validation; BV grid resolution 0.1 Å, cutoff radius 10 Å"
+346,Ca1.5Ni2F7_2,,,,,
+347,Ti2S4_Mg,VASP,PAW (GGA–PBE),1e-4 eV per supercell,NAN,k-points 8×8×8 (unit cell); NEB 8 images; dilute limit; 2×2×2 primitive supercell; inter-image distance ≥8 Å
+348,g-Li3PS4_5,VASP,PAW-PBE,NAN,10⁻⁵ eV,"400 eV for oxygen containing systems, 280 eV otherwise"
+349,a1-LiVOPO4_1,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+350,Ca0.5MnF3,,,,,
+351,MgMoN2,VASP,"PAW (PBE and optB86b-vdW; Mg_pv, Mo_sv, N pseudopotentials)",NEB: 3 and 6 images; constant volume; cubic spline fit; force tol NAN,Fully relaxed (atoms + cell + volume); total energy conv ≈ 10 meV/f.u.,Plane-wave cutoff = 650 eV; k-point grid = 8×8×6; spin-polarized; Mg17Mo18N36 supercell with one Mg vacancy; total energies recalculated after relaxation
+352,e-VOPO4_Na_3,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+353,K2CrPO4CO3,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+354,Na2RhO3_2,VASP,PAW (PBE + U),CI-NEB; force tol NAN; images NAN,Forces < 0.02 eV/Å on all atoms,"Plane-wave cutoff = 520 eV; k-point mesh = 4×4×4 (Monkhorst–Pack); supercell = Na₂MO₃ (32 f.u., ~14×14×11 Å); spin-polarized; U values per Table S7; energies well-converged with PBE + U and vdW corrections"
+355,Na2Fe3P3O12_1,VASP,PAW (PBE; GGA+U with U(Fe)=3.5 eV),CI/NEB: 9 images; forces to 0.1 eV/Å (barrier = max energy among images),Ionic: ΔE < 1×10⁻³ eV per step; Electronic (SCF): ΔE < 1×10⁻⁴ eV,Plane-wave cutoff = 520 eV; k-point mesh = 8×8×8 (Γ-centered); supercell = 2×2×1 (8 Na atoms); spin-polarized
+356,NaMgSO4F_2,VASP,PAW (PBEsol-GGA),NEB with 1×2×2 supercell; Γ-point sampling; migration energy (ME) for Li/Na ions,Energy conv = 1×10⁻¹⁴ eV; Ionic conv = 1×10⁻¹³ eV,"Plane-wave cutoff = 500 eV; k-point grid = 5×4×3 (Monkhorst–Pack); spin-polarized; Born effective charges via DFPT; structures: LiAlPO₄F & LiMgSO₄F (P1, Z=2) from ICSD; Na analogues modeled; bond valence path on 2×2×2 supercell (50×50×50 mesh); visualization via VESTA; void analysis via Zeo++"
+357,O-FePO4_K,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.02 eV/Å",NAN
+358,MgMn2O4_I41amd,VASP (v6.1.2),Projector Augmented Wave (PAW) pseudopotentials supplied with VASP,NEB forces converged to < 0.05 eV Å⁻¹ (perpendicular to band),Total-energy convergence ≈ 10⁻⁵ eV and atomic forces < 0.03 eV Å⁻¹ for bulk relaxations,Plane-wave cutoff = 520 eV; k-point density ≈ 48 k-points per Å (for bulk) and ≈ 32 k-points per Å (for NEB); 7 intermediate images with spring constant = 5 eV Å⁻¹; Hubbard U values taken from previous oxidation-enthalpy fits; climbing-image NEB used where stated
+359,CaCu2S2_1,VASP,"PAW (PBE, with GGA + U correction)",NEB forces < 0.05 eV/Å,energy conv = 1×10⁻⁵ eV; forces fallback ~0.03 eV/Å,"Plane-wave cutoff = 520 eV; k-point density ~ 50 k-points/Å (bulk relax); NEB uses equally spaced images between endpoints; one Ca vacancy in dilute limit; U values applied for V, Cu, Nb, Mo (rotationally invariant) "
+360,Li3OBr_1,VASP,PAW (PBE-GGA),CINEB for Li⁺ migration; force conv = 1×10⁻² eV/Å; electronic conv = 1×10⁻⁶ eV; 2×2×2 k-grid for supercell,Full relaxation until residual stress < 0.5 GPa and atomic forces < 0.01 eV/Å,"Plane-wave cutoff = 400 eV; k-point grid = 16×16×16 for DOS/total energy; supercell = 2×2×2 (40 atoms); AIMD: 2 fs timestep, 10 ps equilibration + 80 ps production; NVT and variable-cell AIMD at 300–2000 K; Li-ion hopping barriers and diffusion pathways analyzed"
+361,Ca3Co2O6_2,VASP,PAW-PBE,NAN,NAN,Hubbard U = 3.32 eV for Cu
+362,K2NiP2O7,VASP,PAW-PBE,NAN,"5 × 10⁻⁵ eV, 5 × 10⁻⁴ eV/Å",NAN
+363,b-Li3PO4_2,Quantum ESPRESSO (PWSCF),Ultrasoft pseudopotentials (USPP),"Li ion migration via NEB, force convergence approx. 0.01 eV/Å (per image)",Relaxation: forces < 0.01 eV/Å,Plane-wave cutoff ≈ 30 Ry for supercells; k-point partition such that spacing ≤ 0.16 bohr⁻¹; supercells of 16 formula units; LDA (and some GGA) XC; vacancy + interstitial mechanisms; NEB used with concerted interstitialcy paths; band smearing σ = 0.1 eV; Brillouin sampling via Monkhorst–Pack  
+364,LiSc2S4,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.01 eV/Å; electronic conv 1×10⁻⁶ eV (per cell),Plane-wave cutoff = 520 eV; k-point grid = 2×2×2 for 56-atom spinel cell; NEB uses 4 images; minimum periodic distance >10 Å between migrating species; one vacancy per supercell (low vacancy limit)
+365,MgNi2S4,VASP,PAW (GGA–PBE),NAN,0.05 eV/Å,k-points 2×2×2; E_cut 520 eV; total-energy conv 1e-5 eV; 2×2×2 supercell (56 atoms); NEB 4 images; ≥10 Å between migrating Mg across PBC; low & high Mg-conc. limits considered
+366,CaNi2O4_P1,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+368,b-Li3PS4_3,VASP,PAW-PBE,NAN,10⁻⁵ eV,"400 eV for oxygen containing systems, 280 eV otherwise"
+369,NaMnO2_c2m_1,VASP,"PAW, PBE + U (U = 4.0 eV on Mn)",NAN,For relaxations: forces < 0.01 eV/Å; energy convergence 1×10⁻⁵ eV,Plane-wave cutoff = 520 eV; Γ-centered k meshes: for hR12: 11×11×4; mC8: 9×11×9; oP8: 11×9×9; spin-polarized AFM / FM / nonmagnetic tested; fully relaxed cell + ionic positions; vacancy / triple vacancy + Mn migration modeled through interstitial tetrahedral O linking
+370,ZnSc2S4,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.01 eV/Å; electronic conv 1×10⁻⁶ eV (per cell),Plane-wave cutoff = 520 eV; k-point grid = 2×2×2 for 56-atom spinel cell; NEB uses 4 images; minimum periodic distance >10 Å between migrating species; one vacancy per supercell (low vacancy limit)
+371,a1-VOPO4_Li_2,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+372,NaVOF2,,,,,
+373,a1-LiVOPO4_3,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+374,Ti2S4_Ca,VASP,PAW (GGA–PBE),1e-4 eV per supercell,NAN,k-points 8×8×8 (unit cell); NEB 8 images; dilute limit; 2×2×2 primitive supercell; inter-image distance ≥8 Å
+375,a-TiO2_Li,VASP,PAW-PBE,NAN,0.025 eV/f.u.,NAN
+376,Li3SeCl,VASP,"PAW (PBE-GGA; valence configs: Li 2s¹, Na 3s¹, O 2s²2p⁴, F 2s²2p⁵, S 3s²3p⁴, Cl 3s²3p⁵, Se 4s²4p⁴, Br 4s²4p⁵, I 5s²5p⁵)","NEB: 3 images; supercells = 3×3×3 (135 atoms, cubic) & 2×2×1 (80 atoms, quasi-orthorhombic); force conv = 0.03 eV/Å; Γ-only or 1×1×2 k-mesh",Energy conv = 1×10⁻⁵ eV; forces < 0.01 eV/Å for relaxation,Plane-wave cutoff = 450 eV; k-point grids = 8×8×8 to 2×2×2 (Γ-centered); energy conv 1–2 meV/atom; GW method used for band gaps; convex hull stability analysis (E_H) applied to assess phase stability
+377,MgFe2O4,VASP,"PAW-PBE; 2p and 3s orbitals of Mg, the 2s, 2p of O, the 3d, 4s orbitals of Ti, Co, Ir, and the 3p, 3d, 4s orbitals for other transition metals",0.05 eV/Å,10⁻⁵ eV,"Hubbard U_Ti = 3.00 eV, U_V = 3.25 eV, U_Cr = 3.70 eV, U_Mn = 3.90 eV, U_Fe = 5.30 eV, U_Co = 3.32 eV, and U_Ni = 6.20 eV"
+378,K-FeC5N5,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+379,Li7La3Zr2O12_3,VASP,PAW (PBE / PBEsol / GGA methods used),"CI-NEB for vacancy, interstitial, interstitialcy paths; force tolerances NAN",Full structural relaxations (atoms + cell) until energy convergence close to 10 meV/f.u.,"Plane-wave cutoff, k-point meshes not explicitly given in open summary; supercells built to model Li₇La₃Zr₂O₁₂ vacancy/interstitial diffusion; dopants (Al, Nb, Y) and localization effects studied  "
+380,Ca3Cr2Si3O12,VASP,PAW-PBE,NAN,10 meV/f.u,"GGA + U method, with Ueff of 3, 3.7, 4, 5.0, 4.0 and 6.2 eV for the d-states of V, Cr, Mn, Fe, Co and Ni. 600eV cut off. NEB image spacing maximum of 0.8 Å"
+381,M-NaFePO4_1,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.02 eV/Å",Hubbard U 4.3 eV for Fe
+382,b-Li3PS4_10,VASP,PAW-PBE,NAN,10⁻⁵ eV,"400 eV for oxygen containing systems, 280 eV otherwise"
+383,TiOF2_Na,,,,,
+384,CaV2O4_Pmmn,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+385,Ca0.5Cr2P3O12,,,,,
+386,MgPr2Se4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+387,LiCoBO3_c2c_2,VASP,PAW-PBE,NAN,NAN,"Hubbard U values are Mn, 4.5 eV; Fe, 4.3 eV; Co, 5.7 eV"
+388,MgCo2O4,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+389,b-Li3PO4_8,Quantum ESPRESSO (PWSCF),Ultrasoft pseudopotentials (USPP),"Li ion migration via NEB, force convergence approx. 0.01 eV/Å (per image)",Relaxation: forces < 0.01 eV/Å,Plane-wave cutoff ≈ 30 Ry for supercells; k-point partition such that spacing ≤ 0.16 bohr⁻¹; supercells of 16 formula units; LDA (and some GGA) XC; vacancy + interstitial mechanisms; NEB used with concerted interstitialcy paths; band smearing σ = 0.1 eV; Brillouin sampling via Monkhorst–Pack  
+390,MgIr2O4,VASP,"PAW-PBE; 2p and 3s orbitals of Mg, the 2s, 2p of O, the 3d, 4s orbitals of Ti, Co, Ir, and the 3p, 3d, 4s orbitals for other transition metals",0.05 eV/Å,10⁻⁵ eV,"Hubbard U_Ti = 3.00 eV, U_V = 3.25 eV, U_Cr = 3.70 eV, U_Mn = 3.90 eV, U_Fe = 5.30 eV, U_Co = 3.32 eV, and U_Ni = 6.20 eV"
+392,e-LiVOPO4_2,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+393,Na2MnSiO4_pn_4,VASP,PAW (PBE-GGA; spin-polarized),"CI-NEB with 2×2×2 supercell (16 f.u.); alkali vacancy model; lattice fixed, ions relaxed; hopping images separated by >10 Å to avoid image interactions",Full relaxation until forces NAN,Primitive cell: 4×4×4 k-point grid; supercell: 2×2×2 k-point grid; large supercell ensures dilute limit; standard GGA (no +U) used to prevent electron-transfer artifacts; accurate migration barrier estimation for isolated alkali-ion diffusion
+394,MgMo3P3O13_2,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+396,MgFeSiO4_2,VASP,"PAW (PBE; Ti_sv, V_sv, Cr_pv, Mn_pv, Fe, Co, Ni, Cu, Zn pseudopotentials)",NEB: Etot conv = 1×10⁻⁴ eV; climbing image NEB used (force tol NAN),Relaxation: Etot conv = 1×10⁻⁵ eV; forces < 0.05 eV/Å,"Plane-wave cutoff = 400 eV; k-point spacing = 0.25 Å⁻¹; Gaussian smearing = 0.2 eV; spin-polarized (initial moments: Mg, Si, O = 0; M = 5); unit cells 1×1×1 to 2×2×2; diffusion barriers from CI-NEB"
+397,CaNaV2PSi2O12_3,,,,,
+398,Li2NiO2_3,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+399,Na2Fe3P3O12_2,VASP,PAW (PBE; GGA+U with U(Fe)=3.5 eV),CI/NEB: 9 images; forces to 0.1 eV/Å (barrier = max energy among images),Ionic: ΔE < 1×10⁻³ eV per step; Electronic (SCF): ΔE < 1×10⁻⁴ eV,Plane-wave cutoff = 520 eV; k-point mesh = 8×8×8 (Γ-centered); supercell = 2×2×1 (8 Na atoms); spin-polarized
+400,MgTi2O4_PS,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+401,Co2O4_Ca_P21m,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+402,O3-NaCoO2,VASP,PAW (PBE functional),NAN,NAN,Plane-wave cutoff = 500 eV; k-point mesh = 6×6×2 for DFT relaxations; 
+403,Na2CoSiO4_1,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.02 eV/Å; energy conv 10⁻⁵ eV,"Plane-wave cutoff = 520 eV; supercell 2×2×2 (16 formula units) giving ≥10 Å between vacancy periodic images; k-point mesh for relaxations ~ 4×4×4; two non-equivalent Na diffusion paths considered via CI-NEB. U values for the d states of Mn, Fe, Co, and Ni are chosen to be 4.0, 2.7, 5.0 and 5.1 eV"
+404,MgV2O4,VASP,"PAW-PBE; 2p and 3s orbitals of Mg, the 2s, 2p of O, the 3d, 4s orbitals of Ti, Co, Ir, and the 3p, 3d, 4s orbitals for other transition metals",0.05 eV/Å,10⁻⁵ eV,"Hubbard U_Ti = 3.00 eV, U_V = 3.25 eV, U_Cr = 3.70 eV, U_Mn = 3.90 eV, U_Fe = 5.30 eV, U_Co = 3.32 eV, and U_Ni = 6.20 eV"
+405,Ca3Mn2O7,VASP,PAW (PBE + D3 vdW),NAN,NAN,Plane-wave cutoff = 520 eV; k-point separation = 0.03 Å⁻¹; CI-NEB for ion migration; U parameters from Materials Project; magnetic ions initialized ferromagnetically
+406,Na2MnSiO4_pn_3,VASP,PAW (PBE-GGA; spin-polarized),"CI-NEB with 2×2×2 supercell (16 f.u.); alkali vacancy model; lattice fixed, ions relaxed; hopping images separated by >10 Å to avoid image interactions",Full relaxation until forces NAN,Primitive cell: 4×4×4 k-point grid; supercell: 2×2×2 k-point grid; large supercell ensures dilute limit; standard GGA (no +U) used to prevent electron-transfer artifacts; accurate migration barrier estimation for isolated alkali-ion diffusion
+407,O-LiMnO2_pmmn_1,VASP,PBE + U (U = 4.0 eV on Mn),NAN,For relaxations: forces < 0.01 eV/Å; energy convergence 1×10⁻⁵ eV,Plane-wave cutoff = 520 eV; Γ-centered k meshes: for hR12: 11×11×4; mC8: 9×11×9; oP8: 11×9×9; spin-polarized AFM / FM / nonmagnetic tested; fully relaxed cell + ionic positions; vacancy / triple vacancy + Mn migration modeled through interstitial tetrahedral O linking
+408,LiMnO2_c2m_1,VASP,"PAW, PBE + U (U = 4.0 eV on Mn)",NAN,For relaxations: forces < 0.01 eV/Å; energy convergence 1×10⁻⁵ eV,Plane-wave cutoff = 520 eV; Γ-centered k meshes: for hR12: 11×11×4; mC8: 9×11×9; oP8: 11×9×9; spin-polarized AFM / FM / nonmagnetic tested; fully relaxed cell + ionic positions; vacancy / triple vacancy + Mn migration modeled through interstitial tetrahedral O linking
+409,CaNaV2PS2O12_3,,,,,
+410,Ca2RuO4_cmce,VASP,NAN,NAN,"10⁻⁵ eV, 0.01 eV/Å",Monkhorst-Pack k-point mesh with a k-point separation lower than 0.03 Å–1 was used. Energy cutoff of 520 eV
+411,Fe2S3O12_Na_R-3_1,VASP,PAW (PBE; GGA+U with U–J(Fe)=4.2 eV),NEB used (force tol NAN; images NAN),Forces < 0.01 eV/Å,Plane-wave cutoff = 520 eV; unit-cell k-mesh = 3×1×3 (Monkhorst–Pack); supercell = 2×2×2 (rhombohedral) with Γ-point only; low-Na limit: one Na in 272-atom cell; spin-polarized; voltages from total-energy differences
+412,CaMnP2O7_1,VASP,PAW-PBE,NAN,10 meV/f.u,"GGA + U method, with Ueff of 3, 3.7, 4, 5.0, 4.0 and 6.2 eV for the d-states of V, Cr, Mn, Fe, Co and Ni. 600eV cut off. NEB image spacing maximum of 0.8 Å"
+413,CaNaV2PS2O12_1,,,,,
+414,Mn2F7_Ca_1,,,,,
+415,CaNaV2P2SO12_3,,,,,
+416,Na2RuO3_1,VASP,PAW (PBE + U),CI-NEB; force tol NAN; images NAN,Forces < 0.02 eV/Å on all atoms,"Plane-wave cutoff = 520 eV; k-point mesh = 4×4×4 (Monkhorst–Pack); supercell = Na₂MO₃ (32 f.u., ~14×14×11 Å); spin-polarized; U values per Table S7; energies well-converged with PBE + U and vdW corrections"
+417,Ca0.5VF3,,,,,
+418,K2MnP2O7,VASP,PAW-PBE,NAN,"5 × 10⁻⁵ eV, 5 × 10⁻⁴ eV/Å",NAN
+419,LiMn2O4,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+420,e-VOPO4_Li_2,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+421,Ca2.5Mn2P3O12,,,,,
+422,Mg0.148Ti2S4,VASP (v6.1.2),Projector Augmented Wave (PAW) pseudopotentials supplied with VASP,NEB forces converged to < 0.05 eV Å⁻¹ (perpendicular to band),Total-energy convergence ≈ 10⁻⁵ eV and atomic forces < 0.03 eV Å⁻¹ for bulk relaxations,Plane-wave cutoff = 520 eV; k-point density ≈ 48 k-points per Å (for bulk) and ≈ 32 k-points per Å (for NEB); 7 intermediate images with spring constant = 5 eV Å⁻¹; Hubbard U values taken from previous oxidation-enthalpy fits; climbing-image NEB used where stated
+423,LiAlPO4F_1,VASP,PAW (PBEsol-GGA),NEB with 1×2×2 supercell; Γ-point sampling; energy conv ≈ 30 meV/f.u.,Total energy conv ≈ 3 meV/f.u.; forces NAN,"Plane-wave cutoff = 500 eV; k-point mesh = 5×4×3 (Monkhorst–Pack) for 16-atom cell; spin-polarized; Berry phase method for Born effective charge; structures from ICSD (LiAlPO₄F, LiMgSO₄F)"
+424,Mg2Mo3O8_2,VASP,"PAW (PAW, PBE + U)",NEB forces < ~0.05 eV/Å,Relaxation: forces < 0.02 eV/Å; energy conv 10⁻⁵ eV,"Plane-wave cutoff = 520 eV; k-point mesh ~ 4×4×4 (for primitive / supercell); U on Mo: 4.38 eV ([Materials Project metadata]); NEB: multiple images (3–6) depending on hop, inclusion of O–Mg–O dumbbell pathway; Mg vacancy (dilute limit)"
+425,VPO4F_K_2,VASP (with DFT+U & dispersion corrections),PAW (PBE + D3),NAN,Relaxation: forces < 0.01 eV/Å; energy conv = 1×10⁻⁵ eV,"Plane-wave cutoff = 520 eV; k-point meshes: 3×3×5 for RbVPO₄F; DFT + U used with U(V) = 3.3 eV; magnetic spin polarization considered; NEB used via DFT + U to compute Rb⁺ migration barriers (~0.2 eV) along c-axis; interstitial / vacancy paths considered; supercell approach (dilute defects, large cell)"
+426,Ca3Ga2N4,VASP,NAN,NAN,"10⁻⁵ eV, 0.01 eV/Å",Monkhorst-Pack k-point mesh with a k-point separation lower than 0.03 Å–1 was used. Energy cutoff of 520 eV
+427,Cr2F7_Ca_1,,,,,
+429,Cr2S4_Ca,VASP,PAW (GGA–PBE),1e-4 eV per supercell,NAN,k-points 8×8×8 (unit cell); NEB 8 images; dilute limit; 2×2×2 primitive supercell; inter-image distance ≥8 Å
+430,Na2FeSiO4_2,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.02 eV/Å; energy conv 10⁻⁵ eV,"Plane-wave cutoff = 520 eV; supercell 2×2×2 (16 formula units) giving ≥10 Å between vacancy periodic images; k-point mesh for relaxations ~ 4×4×4; two non-equivalent Na diffusion paths considered via CI-NEB. U values for the d states of Mn, Fe, Co, and Ni are chosen to be 4.0, 2.7, 5.0 and 5.1 eV"
+431,NaSn2P3O12,VASP,PAW (PBE),CI-NEB with 5 images (force tol NAN),NAN,Plane-wave cutoff = 400 eV; 1×1×1 supercell (108 atoms); 3×3×3 Monkhorst–Pack k-mesh; initial/final states connected by linear interpolation
+432,LiMnO2_c2m_2,VASP,"PAW, PBE + U (U = 4.0 eV on Mn)",NAN,For relaxations: forces < 0.01 eV/Å; energy convergence 1×10⁻⁵ eV,Plane-wave cutoff = 520 eV; Γ-centered k meshes: for hR12: 11×11×4; mC8: 9×11×9; oP8: 11×9×9; spin-polarized AFM / FM / nonmagnetic tested; fully relaxed cell + ionic positions; vacancy / triple vacancy + Mn migration modeled through interstitial tetrahedral O linking
+433,CaCr2O4_P21m,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+434,Ca0.5Co2P3O12,,,,,
+435,Mn2S4_Mg,VASP,PAW (GGA–PBE),1e-4 eV per supercell,NAN,k-points 8×8×8 (unit cell); NEB 8 images; dilute limit; 2×2×2 primitive supercell; inter-image distance ≥8 Å
+436,NaTi2P3O12,VASP,PAW (PBE),CI-NEB with 5 images (force tol NAN),NAN,Plane-wave cutoff = 400 eV; 1×1×1 supercell (108 atoms); 3×3×3 Monkhorst–Pack k-mesh; initial/final states connected by linear interpolation
+437,NaMnO2_c2m_2,VASP,"PAW, PBE + U (U = 4.0 eV on Mn)",NAN,For relaxations: forces < 0.01 eV/Å; energy convergence 1×10⁻⁵ eV,Plane-wave cutoff = 520 eV; Γ-centered k meshes: for hR12: 11×11×4; mC8: 9×11×9; oP8: 11×9×9; spin-polarized AFM / FM / nonmagnetic tested; fully relaxed cell + ionic positions; vacancy / triple vacancy + Mn migration modeled through interstitial tetrahedral O linking
+438,LiAlPO4F_3,VASP,PAW (PBEsol-GGA),NEB with 1×2×2 supercell; Γ-point sampling; energy conv ≈ 30 meV/f.u.,Total energy conv ≈ 3 meV/f.u.; forces NAN,"Plane-wave cutoff = 500 eV; k-point mesh = 5×4×3 (Monkhorst–Pack) for 16-atom cell; spin-polarized; Berry phase method for Born effective charge; structures from ICSD (LiAlPO₄F, LiMgSO₄F)"
+439,Na4MnAlP3O12_1,VASP,PAW (PBE-GGA + U; U–J(Mn)=3.9 eV; spin-polarized),CI-NEB: force conv = 0.05 eV/Å; energy conv = 1×10⁻⁴ eV,Structure relaxation: forces < 0.02 eV/Å; energy conv = 1×10⁻⁴ eV,Plane-wave cutoff = 520 eV; k-point grid = 2×2×2; rotationally invariant DFT+U scheme; sodium diffusion barriers computed via CI-NEB
+440,MgCuSiO4_1,VASP,"PAW (PBE; Ti_sv, V_sv, Cr_pv, Mn_pv, Fe, Co, Ni, Cu, Zn pseudopotentials)",NEB: Etot conv = 1×10⁻⁴ eV; climbing image NEB used (force tol NAN),Relaxation: Etot conv = 1×10⁻⁵ eV; forces < 0.05 eV/Å,"Plane-wave cutoff = 400 eV; k-point spacing = 0.25 Å⁻¹; Gaussian smearing = 0.2 eV; spin-polarized (initial moments: Mg, Si, O = 0; M = 5); unit cells 1×1×1 to 2×2×2; diffusion barriers from CI-NEB"
+442,MgFeSiO4_1,VASP,"PAW (PBE; Ti_sv, V_sv, Cr_pv, Mn_pv, Fe, Co, Ni, Cu, Zn pseudopotentials)",NEB: Etot conv = 1×10⁻⁴ eV; climbing image NEB used (force tol NAN),Relaxation: Etot conv = 1×10⁻⁵ eV; forces < 0.05 eV/Å,"Plane-wave cutoff = 400 eV; k-point spacing = 0.25 Å⁻¹; Gaussian smearing = 0.2 eV; spin-polarized (initial moments: Mg, Si, O = 0; M = 5); unit cells 1×1×1 to 2×2×2; diffusion barriers from CI-NEB"
+443,Ca1.5Mn2F7_2,,,,,
+444,a-V2O5_Mg,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+445,Mo6S8_Mg,VASP,PAW (Projector Augmented Wave),For NEB: forces < 0.05 eV/Å,For relax: electronic conv = 1×10⁻⁵ eV; ionic forces conv = 0.05 eV/Å (in NEB context),"Plane-wave cutoff = 450 eV; initial bulk k-point grid 4×4×4; supercells for diffusion scaled k-grid; NEB images mostly 3 (some more as needed) using climbing-image NEB; PBE, RPBE, RPBE+D3 functionals; Mo₆X₈ Chevrel unit cell and channels"
+446,MgMn2O4_cmcm,VASP,PAW-PBE,NAN,25 meV/MnO2 unit,NAN
+447,NaMgSO4F_1,VASP,PAW (PBEsol-GGA),NEB with 1×2×2 supercell; Γ-point sampling; migration energy (ME) for Li/Na ions,Energy conv = 1×10⁻¹⁴ eV; Ionic conv = 1×10⁻¹³ eV,"Plane-wave cutoff = 500 eV; k-point grid = 5×4×3 (Monkhorst–Pack); spin-polarized; Born effective charges via DFPT; structures: LiAlPO₄F & LiMgSO₄F (P1, Z=2) from ICSD; Na analogues modeled; bond valence path on 2×2×2 supercell (50×50×50 mesh); visualization via VESTA; void analysis via Zeo++"
+448,AlSc2S4,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.01 eV/Å; electronic conv 1×10⁻⁶ eV (per cell),Plane-wave cutoff = 520 eV; k-point grid = 2×2×2 for 56-atom spinel cell; NEB uses 4 images; minimum periodic distance >10 Å between migrating species; one vacancy per supercell (low vacancy limit)
+450,MgCr3InS4,,,,,
+451,Li2MnO3_2,VASP,"PAW-PBE; Li(1s,2s,2p), Mn(3d,4s), and O(2s,2p) orbital are treated as valence states","10⁻⁵ eV, 0.01 eV/Å",NAN,Hubbard U = 5 eV for Mn
+452,Mn2O4_Mg,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+453,CaSc2Se4,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.01 eV/Å; electronic conv 1×10⁻⁶ eV (per cell),Plane-wave cutoff = 520 eV; k-point grid = 2×2×2 for 56-atom spinel cell; NEB uses 4 images; minimum periodic distance >10 Å between migrating species; one vacancy per supercell (low vacancy limit)
+454,O-KFePO4,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.02 eV/Å",NAN
+455,O-NaMnPO4,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å","Hubbard U 3.9 ev for Mn, 5.2 eV for Fe"
+456,Cr2O4_Ca_P21m,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+457,LiMnBO3_c2c_1,VASP,PAW-PBE ,NAN,NAN,"Hubbard U values are Mn, 4.5 eV; Fe, 4.3 eV; Co, 5.7 eV"
+458,CrO2_Li,VASP,PAW-PBE,NAN,NAN,NAN
+459,NaSc2S4,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.01 eV/Å; electronic conv 1×10⁻⁶ eV (per cell),Plane-wave cutoff = 520 eV; k-point grid = 2×2×2 for 56-atom spinel cell; NEB uses 4 images; minimum periodic distance >10 Å between migrating species; one vacancy per supercell (low vacancy limit)
+460,Ca2Co2O5_1,VASP,PAW-PBE,NAN,NAN,U_eff = 3 eV for Co
+461,Ca1.5Cr2F7_2,,,,,
+462,b-Li3PS4_6,VASP,PAW-PBE,NAN,10⁻⁵ eV,"400 eV for oxygen containing systems, 280 eV otherwise"
+463,Na3FePO4CO3_1,VASP,PAW (PBE-GGA + U(Fe)=4.0 eV),NAN,NAN,Plane-wave cutoff = 600 eV; spin-polarized DFT calculations for Fe-based system; PBE exchange–correlation functional applied
+464,Co2O4_Li,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+465,MgMo3P3O13_1,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+466,K2NiF4,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+467,NaTi2O4_PS,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+469,KVF4,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+470,Li7P3Se11,VASP,PAW (PBE),NEB: forces (not explicitly stated),Relaxation: energy conv = 10⁻⁵ eV; forces implicit (default),"Plane-wave cutoff = 520 eV; k-point density ≥ 500 per number of atoms; NEB in 3×3×3 supercell, 2×2×2 k-grid; migrating Na only relaxed (anion lattice fixed); AIMD: timestep = 2 fs, NVT, up to 200 ps at multiple temperatures; lower cutoffs used in AIMD (400, 280, 270 eV for oxide/sulfide/selenide)"
+471,Na2PtO3_2,VASP,PAW (PBE + U),CI-NEB; force tol NAN; images NAN,Forces < 0.02 eV/Å on all atoms,"Plane-wave cutoff = 520 eV; k-point mesh = 4×4×4 (Monkhorst–Pack); supercell = Na₂MO₃ (32 f.u., ~14×14×11 Å); spin-polarized; U values per Table S7; energies well-converged with PBE + U and vdW corrections"
+472,Ca2FeSi2O7_2,VASP,PAW-PBE,NAN,10 meV/f.u,"GGA + U method, with Ueff of 3, 3.7, 4, 5.0, 4.0 and 6.2 eV for the d-states of V, Cr, Mn, Fe, Co and Ni. 600eV cut off. NEB image spacing maximum of 0.8 Å"
+473,Ni2O4_Zn,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+474,Ca0.5V2P3O12,,,,,
+476,g-Li3PS4_3,VASP,PAW-PBE,NAN,10⁻⁵ eV,"400 eV for oxygen containing systems, 280 eV otherwise"
+477,Ni2O4_Li,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+478,LiRuO2_3,VASP,"PAW (GGA-PW91; Li_sv, Ru, O pseudopotentials)","NEB with 7 and 15 images; forces < 0.03 eV/Å; 2×2×2 supercells (Li15Ru16O32, Li1Ru16O32)",Full relaxation of lattice + atoms until residual forces < 0.03 eV/Å,Plane-wave cutoff = 800 eV; k-point grid = 5×5×5 (Monkhorst–Pack); spin-polarized; Li_sv includes 1s as valence; fixed lattice for Li-rich and Li-poor phases; Li migration barriers via CI-NEB with perpendicular motion constraint and equal image spacing
+479,e-LiVOPO4_6,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+480,a1-NaVOPO4_1,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+481,Ca2Co2O5_3,VASP,PAW-PBE,NAN,"10⁻4 eV/atom, 0.02 eV/Å",U_eff = 3 eV for Co
+482,Li7P3S11_1,VASP,PAW (PBE),NEB: forces (not explicitly stated),Relaxation: energy conv = 10⁻⁵ eV; forces implicit (default),"Plane-wave cutoff = 520 eV; k-point density ≥ 500 per number of atoms; NEB in 3×3×3 supercell, 2×2×2 k-grid; migrating Na only relaxed (anion lattice fixed); AIMD: timestep = 2 fs, NVT, up to 200 ps at multiple temperatures; lower cutoffs used in AIMD (400, 280, 270 eV for oxide/sulfide/selenide)"
+483,MgZnSiO4_1,VASP,"PAW (PBE; Ti_sv, V_sv, Cr_pv, Mn_pv, Fe, Co, Ni, Cu, Zn pseudopotentials)",NEB: Etot conv = 1×10⁻⁴ eV; climbing image NEB used (force tol NAN),Relaxation: Etot conv = 1×10⁻⁵ eV; forces < 0.05 eV/Å,"Plane-wave cutoff = 400 eV; k-point spacing = 0.25 Å⁻¹; Gaussian smearing = 0.2 eV; spin-polarized (initial moments: Mg, Si, O = 0; M = 5); unit cells 1×1×1 to 2×2×2; diffusion barriers from CI-NEB"
+484,M-MnPO4_Na_1,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å","Hubbard U 3.9 ev for Mn, 5.2 eV for Fe"
+485,Mg4Mn2O7,VASP,NAN,NAN,"10⁻⁵ eV, 0.01 eV/Å",Monkhorst-Pack k-point mesh with a k-point separation lower than 0.03 Å–1 was used. Energy cutoff of 520 eV
+486,CaV2O4_P1,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+487,LiCo2O4,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+488,e-VOPO4_Li_3,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+489,g-Li3PS4_1,VASP,PAW-PBE,NAN,10⁻⁵ eV,"400 eV for oxygen containing systems, 280 eV otherwise"
+490,b-VOPO4_Li,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+491,LiScSiO4,VASP,PAW (PBE),NAN,NAN,"Wavefunction cutoff = 1.3 × max element cutoff (≈ 30% higher than highest atomic cutoff); DFT relaxations use automated k-mesh via scripts; FPMD: 16 formula unit supercell, 1 fs timestep, 10,000 steps (10 ps), Γ-point only; BV + DFT workflow for screening + validation; BV grid resolution 0.1 Å, cutoff radius 10 Å"
+492,Cr2S4_Mg,VASP,PAW (GGA–PBE),1e-4 eV per supercell,NAN,k-points 8×8×8 (unit cell); NEB 8 images; dilute limit; 2×2×2 primitive supercell; inter-image distance ≥8 Å
+493,MgV2O4_PS,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+494,FeBO3_Li_3,VASP,"PAW-PBE, 1s core electrons for Li, B, O; electrons up to 3p as core in Fe", 0.05 eV/Å,"10⁻4 eV, 0.05 eV/Å",NAN
+495,MgIn2S4,VASP,PAW-PBE, 0.05 eV/Å,"10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+496,MgTiSiO4_1,VASP,"PAW (PBE; Ti_sv, V_sv, Cr_pv, Mn_pv, Fe, Co, Ni, Cu, Zn pseudopotentials)",NEB: Etot conv = 1×10⁻⁴ eV; climbing image NEB used (force tol NAN),Relaxation: Etot conv = 1×10⁻⁵ eV; forces < 0.05 eV/Å,"Plane-wave cutoff = 400 eV; k-point spacing = 0.25 Å⁻¹; Gaussian smearing = 0.2 eV; spin-polarized (initial moments: Mg, Si, O = 0; M = 5); unit cells 1×1×1 to 2×2×2; diffusion barriers from CI-NEB"
+497,Cr2O4_Mg,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+498,Mo6Se8_Ca,VASP,PAW (Projector Augmented Wave),For NEB: forces < 0.05 eV/Å,For relax: electronic conv = 1×10⁻⁵ eV; ionic forces conv = 0.05 eV/Å (in NEB context),"Plane-wave cutoff = 450 eV; initial bulk k-point grid 4×4×4; supercells for diffusion scaled k-grid; NEB images mostly 3 (some more as needed) using climbing-image NEB; PBE, RPBE, RPBE+D3 functionals; Mo₆X₈ Chevrel unit cell and channels"
+499,Na7P3O11,VASP,PAW (PBE),NEB: forces (not explicitly stated),Relaxation: energy conv = 10⁻⁵ eV; forces implicit (default),"Plane-wave cutoff = 520 eV; k-point density ≥ 500 per number of atoms; NEB in 3×3×3 supercell, 2×2×2 k-grid; migrating Na only relaxed (anion lattice fixed); AIMD: timestep = 2 fs, NVT, up to 200 ps at multiple temperatures; lower cutoffs used in AIMD (400, 280, 270 eV for oxide/sulfide/selenide)"
+500,a1-VOPO4_Na_2,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+501,e-LiVOPO4_5,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+502,K2CoSiO4,VASP,PAW-PBE,NAN,NAN,NAN
+503,Ca2V2O6,VASP,"PAW-PBE, Ca_sv (06Sep2000 3s3p4s), Cu (05Jan2001 d10p1
+), Ir
+(06Sep2000 s1
+d8
+), Mo_pv (08Apr2002 4p5s4d), Nb_pv
+(08Apr2002 4p5s4d), O (08Apr2002 2s2p), Rh (06Sep2000 s1d8
+), S (17Jan2003 s2p4
+), and V_pv (07Sep2000 p6d4s1)", 0.05 eV/Å,"10⁻6 eV, 0.01 eV/Å","Hubbard U values are 3.10 eV for
+V, 4.00 eV for Cu, 1.50 eV for Nb, and 4.38 eV for Mo"
+504,LiFeBO3_p21c_2,VASP,"PAW-PBE, 1s core electrons for Li, B, O; electrons up to 3p as core in Fe", 0.05 eV/Å,"10⁻4 eV, 0.05 eV/Å",NAN
+505,Li3OCl_1,VASP,PAW (PBE-GGA),CINEB for Li⁺ migration; force conv = 1×10⁻² eV/Å; electronic conv = 1×10⁻⁶ eV; 2×2×2 k-grid for supercell,Full relaxation until residual stress < 0.5 GPa and atomic forces < 0.01 eV/Å,"Plane-wave cutoff = 400 eV; k-point grid = 16×16×16 for DOS/total energy; supercell = 2×2×2 (40 atoms); AIMD: 2 fs timestep, 10 ps equilibration + 80 ps production; NVT and variable-cell AIMD at 300–2000 K; Li-ion hopping barriers and diffusion pathways analyzed"
+506,MgTi2O4,VASP,"PAW-PBE; 2p and 3s orbitals of Mg, the 2s, 2p of O, the 3d, 4s orbitals of Ti, Co, Ir, and the 3p, 3d, 4s orbitals for other transition metals",0.05 eV/Å,10⁻⁵ eV,"Hubbard U_Ti = 3.00 eV, U_V = 3.25 eV, U_Cr = 3.70 eV, U_Mn = 3.90 eV, U_Fe = 5.30 eV, U_Co = 3.32 eV, and U_Ni = 6.20 eV"
+507,b-VOPO4_Na,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+508,e-LiVOPO4_3,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+509,a1-NaVOPO4_2,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+510,LiNiO2_2,VASP, PAW pseudopotentials,NEB forces < 0.05 eV/Å,ionic relaxations: forces < 0.02 eV/Å; energy convergence ~10⁻⁵ eV,Plane-wave cutoff = 520 eV; k-point density = 1000 / N_atoms (Monkhorst–Pack);
+511,Ti2F7_Ca_2,,,,,
+512,b-NaVP2O7_1,VASP,PAW-PBE,NAN,10 meV/f.u,"GGA + U method, with Ueff of 3, 3.7, 4, 5.0, 4.0 and 6.2 eV for the d-states of V, Cr, Mn, Fe, Co and Ni. 600eV cut off. NEB image spacing maximum of 0.8 Å"
+513,MgTi2S4,VASP,PAW (GGA–PBE),NAN,0.05 eV/Å,k-points 2×2×2; E_cut 520 eV; total-energy conv 1e-5 eV; 2×2×2 supercell (56 atoms); NEB 4 images; ≥10 Å between migrating Mg across PBC; low & high Mg-conc. limits considered
+514,Ca1.5Ni2F7_3,,,,,
+515,K3CoPO4CO3,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+516,LiAlPO4F_4,VASP,PAW (PBEsol-GGA),NEB with 1×2×2 supercell; Γ-point sampling; energy conv ≈ 30 meV/f.u.,Total energy conv ≈ 3 meV/f.u.; forces NAN,"Plane-wave cutoff = 500 eV; k-point mesh = 5×4×3 (Monkhorst–Pack) for 16-atom cell; spin-polarized; Berry phase method for Born effective charge; structures from ICSD (LiAlPO₄F, LiMgSO₄F)"
+517,M-NaFePO4_2,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.02 eV/Å",Hubbard U 4.3 eV for Fe
+518,Ca1.5Cr2F7_3,,,,,
+520,MgPm2S4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+521,MnBO3_Li_p-6_1,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+522,Na2PdO3_1,VASP,PAW (PBE + U),CI-NEB; force tol NAN; images NAN,Forces < 0.02 eV/Å on all atoms,"Plane-wave cutoff = 520 eV; k-point mesh = 4×4×4 (Monkhorst–Pack); supercell = Na₂MO₃ (32 f.u., ~14×14×11 Å); spin-polarized; U values per Table S7; energies well-converged with PBE + U and vdW corrections"
+523,a-V2O5_K,VASP 5.3,PAW (PBEsol + PBE + Grimme D2),CI-NEB: forces orthogonal < 0.02 eV/Å,Relaxation: forces < 0.01 eV/Å; energy conv implicit,"Plane-wave cutoff = 500 eV; valence configs: Li(2s¹), Na(3s¹), Mg(2p⁶3s²), Al(3s²3p¹), V(3p⁶3d⁴4s¹), O(2s²2p⁴); supercells: a-V₂O₅ (3×1×3, 127 atoms), b-V₂O₅ (3×1×1, 85 atoms), VO₂(R) (2×2×4, 97 atoms), VO₂(B) (1×3×2, 145 atoms); NEB with 3–6 images; U_eff = 3.0 eV on V 3d; spin polarization (FM); Gaussian smearing 0.1 eV; Monkhorst-Pack k-grids converged G-centered  "
+524,MgY2Se4,VASP,PAW (GGA–PBE),NAN,0.05 eV/Å,k-points 2×2×2; E_cut 520 eV; total-energy conv 1e-5 eV; 2×2×2 supercell (56 atoms); NEB 4 images; ≥10 Å between migrating Mg across PBC; low & high Mg-conc. limits considered
+526,Na2FeSiO4_1,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.02 eV/Å; energy conv 10⁻⁵ eV,"Plane-wave cutoff = 520 eV; supercell 2×2×2 (16 formula units) giving ≥10 Å between vacancy periodic images; k-point mesh for relaxations ~ 4×4×4; two non-equivalent Na diffusion paths considered via CI-NEB. U values for the d states of Mn, Fe, Co, and Ni are chosen to be 4.0, 2.7, 5.0 and 5.1 eV"
+527,Mo6Se8_Mg,VASP,PAW (Projector Augmented Wave),For NEB: forces < 0.05 eV/Å,For relax: electronic conv = 1×10⁻⁵ eV; ionic forces conv = 0.05 eV/Å (in NEB context),"Plane-wave cutoff = 450 eV; initial bulk k-point grid 4×4×4; supercells for diffusion scaled k-grid; NEB images mostly 3 (some more as needed) using climbing-image NEB; PBE, RPBE, RPBE+D3 functionals; Mo₆X₈ Chevrel unit cell and channels"
+528,ZnNi2O4,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+529,Ca4Mn2O7,VASP,PAW (PBE + D3 vdW),NAN,NAN,Plane-wave cutoff = 520 eV; k-point separation = 0.03 Å⁻¹; CI-NEB for ion migration; U parameters from Materials Project; magnetic ions initialized ferromagnetically
+530,ZnMn2O4,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+531,CaNiN_1,VASP,PAW-PBE,NAN,10 meV/f.u,"GGA + U method, with Ueff of 3, 3.7, 4, 5.0, 4.0 and 6.2 eV for the d-states of V, Cr, Mn, Fe, Co and Ni. 600eV cut off. NEB image spacing maximum of 0.8 Å"
+532,Ti2O4_Ca_P21m,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+533,MgDy2S4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+534,a1-LiVOPO4_2,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+535,CaNaV2P2SO12_2,,,,,
+536,a1-VOPO4_Na_1,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+537,NiF3_Ca,,,,,
+538,d-V2O5_Ca,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+539,RbVPO4F_2,VASP,PAW-PBE,"10⁻⁵ eV, 0.2 eV/Å","10⁻⁵ eV, 0.05 eV/Å",U = 3.2 eV for Ti
+540,MgP2Ru2,VASP,NAN,NAN,"10⁻⁵ eV, 0.01 eV/Å",Monkhorst-Pack k-point mesh with a k-point separation lower than 0.03 Å–1 was used. Energy cutoff of 520 eV
+541,Li2MnSiO4_1,VASP,PAW (PBE-GGA; spin-polarized),"CI-NEB with 2×2×2 supercell (16 f.u.); alkali vacancy model; lattice fixed, ions relaxed; hopping images separated by >10 Å to avoid image interactions",Full relaxation until forces NAN,Primitive cell: 4×4×4 k-point grid; supercell: 2×2×2 k-point grid; large supercell ensures dilute limit; standard GGA (no +U) used to prevent electron-transfer artifacts; accurate migration barrier estimation for isolated alkali-ion diffusion
+542,LiSc2Se4,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.01 eV/Å; electronic conv 1×10⁻⁶ eV (per cell),Plane-wave cutoff = 520 eV; k-point grid = 2×2×2 for 56-atom spinel cell; NEB uses 4 images; minimum periodic distance >10 Å between migrating species; one vacancy per supercell (low vacancy limit)
+543,ZnNiO2_1,VASP, PAW pseudopotentials,NEB forces < 0.05 eV/Å,ionic relaxations: forces < 0.02 eV/Å; energy convergence ~10⁻⁵ eV,Plane-wave cutoff = 520 eV; k-point density = 1000 / N_atoms (Monkhorst–Pack);
+544,Na2Ti3O7_1,VASP,PAW (PBE-GGA),NAN,Electronic conv = 1×10⁻⁸ eV; Ionic forces < 1×10⁻³ eV/Å,"Lattice dynamics: cutoff = 1000 eV; k-point mesh = 8×4×4 (Monkhorst–Pack); phonons via PHONOPY with 3×2×2 supercell, 0.01 Å displacement; AIMD: 3×2×2 supercell of Na₂Ti₃O₇ with one Na vacancy; Γ-point only; energy cutoff = 1000 eV; SCF conv = 1×10⁻⁶ eV; NVT ensemble (Nosé–Hoover) at 300–1800 K; timestep = 2 fs; total time ≈ 60 ps (100 ps at 1000 K); MSD and quasiharmonic thermal expansion analyzed"
+545,Mn2O4_Zn,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+546,LiCoO2_1,VASP (v6.1.2),Projector Augmented Wave (PAW) pseudopotentials supplied with VASP,NEB forces converged to < 0.05 eV Å⁻¹ (perpendicular to band),Total-energy convergence ≈ 10⁻⁵ eV and atomic forces < 0.03 eV Å⁻¹ for bulk relaxations,Plane-wave cutoff = 520 eV; k-point density ≈ 48 k-points per Å (for bulk) and ≈ 32 k-points per Å (for NEB); 7 intermediate images with spring constant = 5 eV Å⁻¹; Hubbard U values taken from previous oxidation-enthalpy fits; climbing-image NEB used where stated
+547,Na2CoSiO4_2,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.02 eV/Å; energy conv 10⁻⁵ eV,"Plane-wave cutoff = 520 eV; supercell 2×2×2 (16 formula units) giving ≥10 Å between vacancy periodic images; k-point mesh for relaxations ~ 4×4×4; two non-equivalent Na diffusion paths considered via CI-NEB. U values for the d states of Mn, Fe, Co, and Ni are chosen to be 4.0, 2.7, 5.0 and 5.1 eV"
+548,Ni2F7_Ca_1,,,,,
+549,Ca2Mn2O5_3,VASP,PAW (PBE + U),NEB images = 5 or 10 (force tol NAN),Relaxation: energy conv ≈ 10 meV/f.u. (force tol NAN),"Plane-wave cutoff = 600 eV; Ueff values: Cr = 3.7 eV, Mn = 4.0 eV, Fe = 5.3 eV, Co = 3.0 eV, Ni = 6.9 eV; spin-polarized;"
+550,Ti2F7_Ca_3,,,,,
+551,RbVPO4F_3,VASP,PAW-PBE,"10⁻⁵ eV, 0.2 eV/Å","10⁻⁵ eV, 0.05 eV/Å",U = 3.2 eV for Ti
+552,MgNd2Se4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+553,Ca2Mn2O5_1,VASP,PAW (PBE + U),NEB images = 5 or 10 (force tol NAN),Relaxation: energy conv ≈ 10 meV/f.u. (force tol NAN),"Plane-wave cutoff = 600 eV; Ueff values: Cr = 3.7 eV, Mn = 4.0 eV, Fe = 5.3 eV, Co = 3.0 eV, Ni = 6.9 eV; spin-polarized;"
+554,Ca2FeSi2O7_1,VASP (PBE),PAW (standard VASP PAW),NAN,NAN,"GGA + U method, with Ueff of 3, 3.7, 4, 5.0, 4.0 and 6.2 eV for the d-states of V, Cr, Mn, Fe, Co and Ni. 600eV cut off. NEB image spacing maximum of 0.8 Å"
+555,a-Mg0.25V2O5,,,,,
+556,Ca3Ru2O7,VASP,NAN,NAN,"10⁻⁵ eV, 0.01 eV/Å",Monkhorst-Pack k-point mesh with a k-point separation lower than 0.03 Å–1 was used. Energy cutoff of 520 eV
+557,V2O4_Mg_PS,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+558,TiS2_Sr,VASP (with van der Waals correction),PAW (PBE + D3 dispersion),NAN,Relaxation: forces < 0.01 eV/Å; energy conv = 1×10⁻⁵ eV,Plane-wave cutoff = 450 eV; k-point mesh 5×5×5 (bulk); supercells used to probe Ca/Mg diffusion; NEB used (number of images not given); migration barrier for Ca²⁺ ~ 0.75 eV (dilute limit)  
+559,Ni2S3O12_Ca,,,,,
+560,K5V3F14,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+561,VPO4F_Mg,VASP,PAW-PBE,NAN,"electronic minimization convergence criterion was set to 5 × 10–5 eV per atom, and the ionic minimization convergence criterion was set to 5 × 10–4 eV per atom",images were no more than 0.5 Å from each other.
+562,TiPO4F_K,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+563,Co2O4_Mg,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+564,CaNb2O4,VASP,"PAW-PBE, Ca_sv (06Sep2000 3s3p4s), Cu (05Jan2001 d10p1
+), Ir
+(06Sep2000 s1
+d8
+), Mo_pv (08Apr2002 4p5s4d), Nb_pv
+(08Apr2002 4p5s4d), O (08Apr2002 2s2p), Rh (06Sep2000 s1d8
+), S (17Jan2003 s2p4
+), and V_pv (07Sep2000 p6d4s1)", 0.05 eV/Å,"10⁻6 eV, 0.01 eV/Å","Hubbard U values are 3.10 eV for
+V, 4.00 eV for Cu, 1.50 eV for Nb, and 4.38 eV for Mo"
+565,g-Li3PS4_4,VASP,PAW-PBE,NAN,10⁻⁵ eV,"400 eV for oxygen containing systems, 280 eV otherwise"
+566,LiSi2P3O12,VASP,PAW (PBE),CI-NEB with 5 images (force tol NAN),NAN,Plane-wave cutoff = 400 eV; 1×1×1 supercell (108 atoms); 3×3×3 Monkhorst–Pack k-mesh; initial/final states connected by linear interpolation
+567,VF3_Ca,,,,,
+568,CaFeSO,VASP,PAW-PBE,NAN,10 meV/f.u,"GGA + U method, with Ueff of 3, 3.7, 4, 5.0, 4.0 and 6.2 eV for the d-states of V, Cr, Mn, Fe, Co and Ni. 600eV cut off. NEB image spacing maximum of 0.8 Å"
+569,VPO4F_Rb_2,VASP,PAW-PBE,"10⁻⁵ eV, 0.2 eV/Å","10⁻⁵ eV, 0.05 eV/Å",U = 3.2 eV for Ti
+570,KMn2O4,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+571,CaV3O7,VASP,"PAW-PBE, Ca_sv (06Sep2000 3s3p4s), Cu (05Jan2001 d10p1
+), Ir
+(06Sep2000 s1
+d8
+), Mo_pv (08Apr2002 4p5s4d), Nb_pv
+(08Apr2002 4p5s4d), O (08Apr2002 2s2p), Rh (06Sep2000 s1d8
+), S (17Jan2003 s2p4
+), and V_pv (07Sep2000 p6d4s1)", 0.05 eV/Å,"10⁻6 eV, 0.01 eV/Å","Hubbard U values are 3.10 eV for
+V, 4.00 eV for Cu, 1.50 eV for Nb, and 4.38 eV for Mo"
+572,b-Li3PS4_1,VASP,PAW-PBE,NAN,10⁻⁵ eV,"400 eV for oxygen containing systems, 280 eV otherwise"
+573,MgMn2O4_pnma,VASP,"PAW (PBE + U, U-J = 3.9 on Mn d)",NEB (force tolerance not stated explicitly),Relaxation: convergence to < 2.5 meV per MnO₂ unit (ionic + cell),Plane-wave cutoff = 550 eV; k-point mesh density at least 0.03 Å⁻¹; initial relax then fixed-volume SCF; GGA+U used for d electrons; Mg²⁺ migration in CF-type MgMn₂O₄ barrier ~0.4 eV
+574,Na2PtO3_1,VASP,PAW (PBE + U),CI-NEB; force tol NAN; images NAN,Forces < 0.02 eV/Å on all atoms,"Plane-wave cutoff = 520 eV; k-point mesh = 4×4×4 (Monkhorst–Pack); supercell = Na₂MO₃ (32 f.u., ~14×14×11 Å); spin-polarized; U values per Table S7; energies well-converged with PBE + U and vdW corrections"
+575,NaMn2O4_pnma,VASP,"PAW (PBE + U, U-J = 3.9 on Mn d)",NEB (force tolerance not stated explicitly),Relaxation: convergence to < 2.5 meV per MnO₂ unit (ionic + cell),Plane-wave cutoff = 550 eV; k-point mesh density at least 0.03 Å⁻¹; initial relax then fixed-volume SCF; GGA+U used for d electrons; Mg²⁺ migration in CF-type MgMn₂O₄ barrier ~0.4 eV
+576,O-FePO4_Li,VASP,PAW (Li_sv and transition metals PAW),"10⁻⁵ eV, 0.02 eV/Å","10⁻⁵ eV, 0.02 eV/Å",Plane wave cutoff 650 eV (500 eV for NEB)
+577,g-Li3PO4_2,VASP (v6.1.2),Projector Augmented Wave (PAW) pseudopotentials supplied with VASP,NEB forces converged to < 0.05 eV Å⁻¹ (perpendicular to band),Total-energy convergence ≈ 10⁻⁵ eV and atomic forces < 0.03 eV Å⁻¹ for bulk relaxations,Plane-wave cutoff = 520 eV; k-point density ≈ 48 k-points per Å (for bulk) and ≈ 32 k-points per Å (for NEB); 7 intermediate images with spring constant = 5 eV Å⁻¹; Hubbard U values taken from previous oxidation-enthalpy fits; climbing-image NEB used where stated
+578,Ca0.5Mn2P3O12,,,,,
+579,V2S3O12_Ca,,,,,
+580,MgSm2S4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+581,Na2MnO3_3,VASP,"PAW-PBE; The valence states of Na(3s), Li(1s,2s), Mn(3d,4s), and O(2s,2p) orbital",NAN,0.01 eV/Å,Hubbard U = 5 eV for Mn
+582,MgSc2S4,VASP,PAW (GGA–PBE),NAN,0.05 eV/Å,k-points 2×2×2; E_cut 520 eV; total-energy conv 1e-5 eV; 2×2×2 supercell (56 atoms); NEB 4 images; ≥10 Å between migrating Mg across PBC; low & high Mg-conc. limits considered
+583,MgV4O9,VASP,NAN,NAN,"10⁻⁵ eV, 0.01 eV/Å",Monkhorst-Pack k-point mesh with a k-point separation lower than 0.03 Å–1 was used. Energy cutoff of 520 eV
+584,CaCo2O4_P21m,VASP,PAW-PBE,atomic force tolerance of 0.05 eV Å−1,"10⁻⁵ eV, 0.02 eV/Å"," inter-image distance was set to be at least 9 Å, 520 eV energy cut off"
+585,ZnSc2Se4,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.01 eV/Å; electronic conv 1×10⁻⁶ eV (per cell),Plane-wave cutoff = 520 eV; k-point grid = 2×2×2 for 56-atom spinel cell; NEB uses 4 images; minimum periodic distance >10 Å between migrating species; one vacancy per supercell (low vacancy limit)
+586,MgRh2O4,VASP,"PAW-PBE; 2p and 3s orbitals of Mg, the 2s, 2p of O, the 3d, 4s orbitals of Ti, Co, Ir, and the 3p, 3d, 4s orbitals for other transition metals",0.05 eV/Å,10⁻⁵ eV,"Hubbard U_Ti = 3.00 eV, U_V = 3.25 eV, U_Cr = 3.70 eV, U_Mn = 3.90 eV, U_Fe = 5.30 eV, U_Co = 3.32 eV, and U_Ni = 6.20 eV"
+587,Ca2.5V2P3O12,,,,,
+588,CaIrO3,VASP,"PAW-PBE, Ca_sv (06Sep2000 3s3p4s), Cu (05Jan2001 d10p1
+), Ir
+(06Sep2000 s1
+d8
+), Mo_pv (08Apr2002 4p5s4d), Nb_pv
+(08Apr2002 4p5s4d), O (08Apr2002 2s2p), Rh (06Sep2000 s1d8
+), S (17Jan2003 s2p4
+), and V_pv (07Sep2000 p6d4s1)", 0.05 eV/Å,"10⁻6 eV, 0.01 eV/Å","Hubbard U values are 3.10 eV for
+V, 4.00 eV for Cu, 1.50 eV for Nb, and 4.38 eV for Mo"
+590,MgSc2Te4,VASP,PAW-PBE, 0.05 eV/Å,"10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+591,Mg2RuO4_bmab,VASP,NAN,NAN,"10⁻⁵ eV, 0.01 eV/Å",Monkhorst-Pack k-point mesh with a k-point separation lower than 0.03 Å–1 was used. Energy cutoff of 520 eV
+592,NaV2O4,VASP (v6.1.2),Projector Augmented Wave (PAW) pseudopotentials supplied with VASP,NEB forces converged to < 0.05 eV Å⁻¹ (perpendicular to band),Total-energy convergence ≈ 10⁻⁵ eV and atomic forces < 0.03 eV Å⁻¹ for bulk relaxations,Plane-wave cutoff = 520 eV; k-point density ≈ 48 k-points per Å (for bulk) and ≈ 32 k-points per Å (for NEB); 7 intermediate images with spring constant = 5 eV Å⁻¹; Hubbard U values taken from previous oxidation-enthalpy fits; climbing-image NEB used where stated
+593,b-Li3PO4_7,Quantum ESPRESSO (PWSCF),Ultrasoft pseudopotentials (USPP),"Li ion migration via NEB, force convergence approx. 0.01 eV/Å (per image)",Relaxation: forces < 0.01 eV/Å,Plane-wave cutoff ≈ 30 Ry for supercells; k-point partition such that spacing ≤ 0.16 bohr⁻¹; supercells of 16 formula units; LDA (and some GGA) XC; vacancy + interstitial mechanisms; NEB used with concerted interstitialcy paths; band smearing σ = 0.1 eV; Brillouin sampling via Monkhorst–Pack  
+594,a1-VOPO4_Li_1,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+595,a-V2O5_Zn,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+596,Na3PS4,VASP (v6.1.2),Projector Augmented Wave (PAW) pseudopotentials supplied with VASP,NEB forces converged to < 0.05 eV Å⁻¹ (perpendicular to band),Total-energy convergence ≈ 10⁻⁵ eV and atomic forces < 0.03 eV Å⁻¹ for bulk relaxations,Plane-wave cutoff = 520 eV; k-point density ≈ 48 k-points per Å (for bulk) and ≈ 32 k-points per Å (for NEB); 7 intermediate images with spring constant = 5 eV Å⁻¹; Hubbard U values taken from previous oxidation-enthalpy fits; climbing-image NEB used where stated
+597,KTiPO4F,VASP,PAW-PBE,NAN,"1 meV/unit cell, 10 meV/unit cell",NAN
+598,MgY2S4,VASP,PAW (GGA–PBE),NAN,0.05 eV/Å,k-points 2×2×2; E_cut 520 eV; total-energy conv 1e-5 eV; 2×2×2 supercell (56 atoms); NEB 4 images; ≥10 Å between migrating Mg across PBC; low & high Mg-conc. limits considered
+599,Na-FeC5N5,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å",NAN
+600,Ni2O4_Mg,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+601,O-MnPO4_Na,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å","Hubbard U 3.9 ev for Mn, 5.2 eV for Fe"
+602,b-Li3PS4_5,VASP,PAW-PBE,NAN,10⁻⁵ eV,"400 eV for oxygen containing systems, 280 eV otherwise"
+603,CaV4O9,VASP,PAW (PBE + D3 vdW),NAN,NAN,Plane-wave cutoff = 520 eV; k-point separation = 0.03 Å⁻¹; CI-NEB for ion migration; U parameters from Materials Project; magnetic ions initialized ferromagnetically
+604,e-LiVOPO4_1,VASP,PAW-PBE,0.03 eV/A,"10⁻⁵ eV, 0.01 eV/Å",Hubbard U value 3.25 eV for V. a plane wave energy cutoff of 520 eV and k-point density of at least 1000/(number of atoms in the unit cell)
+605,VO2_Mg,VASP,PAW-PBE,NAN,10⁻⁵ eV,Hubbard U = 3.1 eV
+606,a-V2O5_Ca,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+607,Li2FeSiO4_pmn21_1,VASP,PAW-PBE,NAN,NAN,NAN
+608,CaNiN_2,VASP,PAW-PBE,NAN,10 meV/f.u,"GGA + U method, with Ueff of 3, 3.7, 4, 5.0, 4.0 and 6.2 eV for the d-states of V, Cr, Mn, Fe, Co and Ni. 600eV cut off. NEB image spacing maximum of 0.8 Å"
+609,d-LiV2O5,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+610,MgMnSiS4,VASP,PAW-PBE,NAN,NAN,"U and J values of 5 and 1 eV, respectively, for the d orbitals of transition metal ions (Ueff = 4 eV)"
+611,VPO4F_K_3,VASP (with DFT+U & dispersion corrections),PAW (PBE + D3),NAN,Relaxation: forces < 0.01 eV/Å; energy conv = 1×10⁻⁵ eV,"Plane-wave cutoff = 520 eV; k-point meshes: 3×3×5 for RbVPO₄F; DFT + U used with U(V) = 3.3 eV; magnetic spin polarization considered; NEB used via DFT + U to compute Rb⁺ migration barriers (~0.2 eV) along c-axis; interstitial / vacancy paths considered; supercell approach (dilute defects, large cell)"
+612,LiMnBO3_p-6_1,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+613,Ni2F7_Ca_2,,,,,
+614,CaV2P2O10,VASP,PAW-PBE,NAN,10 meV/f.u,"GGA + U method, with Ueff of 3, 3.7, 4, 5.0, 4.0 and 6.2 eV for the d-states of V, Cr, Mn, Fe, Co and Ni. 600eV cut off. NEB image spacing maximum of 0.8 Å"
+615,Na2NiSiO4_2,VASP,PAW (PBE),NEB forces < 0.05 eV/Å,Relaxation: forces < 0.02 eV/Å; energy conv 10⁻⁵ eV,"Plane-wave cutoff = 520 eV; supercell 2×2×2 (16 formula units) giving ≥10 Å between vacancy periodic images; k-point mesh for relaxations ~ 4×4×4; two non-equivalent Na diffusion paths considered via CI-NEB. U values for the d states of Mn, Fe, Co, and Ni are chosen to be 4.0, 2.7, 5.0 and 5.1 eV"
+616,M-NaMnPO4_2,VASP,PAW-PBE,NAN,"10⁻⁵ eV, 0.01 eV/Å","Hubbard U 3.9 ev for Mn, 5.2 eV for Fe"
+617,Na2Ti3O7_2,VASP,PAW (PBE-GGA),NAN,Electronic conv = 1×10⁻⁸ eV; Ionic forces < 1×10⁻³ eV/Å,"Lattice dynamics: cutoff = 1000 eV; k-point mesh = 8×4×4 (Monkhorst–Pack); phonons via PHONOPY with 3×2×2 supercell, 0.01 Å displacement; AIMD: 3×2×2 supercell of Na₂Ti₃O₇ with one Na vacancy; Γ-point only; energy cutoff = 1000 eV; SCF conv = 1×10⁻⁶ eV; NVT ensemble (Nosé–Hoover) at 300–1800 K; timestep = 2 fs; total time ≈ 60 ps (100 ps at 1000 K); MSD and quasiharmonic thermal expansion analyzed"
+618,Na2MoO3_1,VASP,PAW (PBE + U),CI-NEB; force tol NAN; images NAN,Forces < 0.02 eV/Å on all atoms,"Plane-wave cutoff = 520 eV; k-point mesh = 4×4×4 (Monkhorst–Pack); supercell = Na₂MO₃ (32 f.u., ~14×14×11 Å); spin-polarized; U values per Table S7; energies well-converged with PBE + U and vdW corrections"
+619,Li7La3Zr2O12_1,VASP,PAW (PBE / PBEsol / GGA methods used),"CI-NEB for vacancy, interstitial, interstitialcy paths; force tolerances NAN",Full structural relaxations (atoms + cell) until energy convergence close to 10 meV/f.u.,"Plane-wave cutoff, k-point meshes not explicitly given in open summary; supercells built to model Li₇La₃Zr₂O₁₂ vacancy/interstitial diffusion; dopants (Al, Nb, Y) and localization effects studied  "
+620,Li2MnSiO4_2,VASP,PAW (PBE-GGA; spin-polarized),"CI-NEB with 2×2×2 supercell (16 f.u.); alkali vacancy model; lattice fixed, ions relaxed; hopping images separated by >10 Å to avoid image interactions",Full relaxation until forces NAN,Primitive cell: 4×4×4 k-point grid; supercell: 2×2×2 k-point grid; large supercell ensures dilute limit; standard GGA (no +U) used to prevent electron-transfer artifacts; accurate migration barrier estimation for isolated alkali-ion diffusion
+621,LiInGeO4,VASP,PAW (PBE),NAN,NAN,"Wavefunction cutoff = 1.3 × max element cutoff (≈ 30% higher than highest atomic cutoff); DFT relaxations use automated k-mesh via scripts; FPMD: 16 formula unit supercell, 1 fs timestep, 10,000 steps (10 ps), Γ-point only; BV + DFT workflow for screening + validation; BV grid resolution 0.1 Å, cutoff radius 10 Å"
+622,Na3SI,VASP,"PAW (PBE-GGA; valence configs: Li 2s¹, Na 3s¹, O 2s²2p⁴, F 2s²2p⁵, S 3s²3p⁴, Cl 3s²3p⁵, Se 4s²4p⁴, Br 4s²4p⁵, I 5s²5p⁵)","NEB: 3 images; supercells = 3×3×3 (135 atoms, cubic) & 2×2×1 (80 atoms, quasi-orthorhombic); force conv = 0.03 eV/Å; Γ-only or 1×1×2 k-mesh",Energy conv = 1×10⁻⁵ eV; forces < 0.01 eV/Å for relaxation,Plane-wave cutoff = 450 eV; k-point grids = 8×8×8 to 2×2×2 (Γ-centered); energy conv 1–2 meV/atom; GW method used for band gaps; convex hull stability analysis (E_H) applied to assess phase stability
+623,Ni2F7_Ca_3,,,,,
+624,Na2IrO3_1,VASP,PAW (PBE + U),CI-NEB; force tol NAN; images NAN,Forces < 0.02 eV/Å on all atoms,"Plane-wave cutoff = 520 eV; k-point mesh = 4×4×4 (Monkhorst–Pack); supercell = Na₂MO₃ (32 f.u., ~14×14×11 Å); spin-polarized; U values per Table S7; energies well-converged with PBE + U and vdW corrections"
+625,Cr2O4_Ca,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+626,Na2RhO3_1,VASP,PAW (PBE + U),CI-NEB; force tol NAN; images NAN,Forces < 0.02 eV/Å on all atoms,"Plane-wave cutoff = 520 eV; k-point mesh = 4×4×4 (Monkhorst–Pack); supercell = Na₂MO₃ (32 f.u., ~14×14×11 Å); spin-polarized; U values per Table S7; energies well-converged with PBE + U and vdW corrections"
+627,Co2S3O12_Ca,,,,,
+628,d-V2O5_Mg,VASP,PAW-PBE,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+629,ZnIn2S4,VASP,PAW-PBE, 0.05 eV/Å,"10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+630,CaMnP2O7_2,VASP,PAW-PBE,NAN,10 meV/f.u,"GGA + U method, with Ueff of 3, 3.7, 4, 5.0, 4.0 and 6.2 eV for the d-states of V, Cr, Mn, Fe, Co and Ni. 600eV cut off. NEB image spacing maximum of 0.8 Å"
+631,Li7P3S11_2,VASP,PAW (PBE),NEB: forces (not explicitly stated),Relaxation: energy conv = 10⁻⁵ eV; forces implicit (default),"Plane-wave cutoff = 520 eV; k-point density ≥ 500 per number of atoms; NEB in 3×3×3 supercell, 2×2×2 k-grid; migrating Na only relaxed (anion lattice fixed); AIMD: timestep = 2 fs, NVT, up to 200 ps at multiple temperatures; lower cutoffs used in AIMD (400, 280, 270 eV for oxide/sulfide/selenide)"
+632,LiCoS2,VASP,PAW (PBE),NAN,energy conv = 1×10⁻⁵ eV/atom; forces < 0.01 eV/Å,"Plane-wave cutoff = 500 eV; k-point mesh 5×5×3 for relaxations, denser 11×11×5 for DOS; NEB via CI-NEB with 2×2×1 supercell with one Li vacancy; 4+ images for Li migration barrier; interfacial supercell uses same mesh density as relaxations; AIMD 2×2×1, timestep 3 fs, total 30 ps at 300 K; phonon via DFPT"
+633,NiO2_Li,VASP, PAW pseudopotentials,NEB forces < 0.05 eV/Å,ionic relaxations: forces < 0.02 eV/Å; energy convergence ~10⁻⁵ eV,Plane-wave cutoff = 520 eV; k-point density = 1000 / N_atoms (Monkhorst–Pack);
+634,MgMnSiO4_pbnm_1,VASP,PAW-PBE,NAN,NAN,NAN
+635,CaFe2S3O12,,,,,
+636,Mn2O4_Ca,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+637,VO2_Li,VASP,PAW-PBE,NAN,NAN,Hubbard U = 3.1 eV
+638,g-Li3PO4_4,Quantum ESPRESSO (PWSCF),Ultrasoft pseudopotentials (USPP),"Li ion migration via NEB, force convergence approx. 0.01 eV/Å (per image)",Relaxation: forces < 0.01 eV/Å,Plane-wave cutoff ≈ 30 Ry for supercells; k-point partition such that spacing ≤ 0.16 bohr⁻¹; supercells of 16 formula units; LDA (and some GGA) XC; vacancy + interstitial mechanisms; NEB used with concerted interstitialcy paths; band smearing σ = 0.1 eV; Brillouin sampling via Monkhorst–Pack  
+639,Ca3Co2O6_1,VASP,PAW-PBE,NAN,NAN,Hubbard U = 3.32 eV for Cu
+640,LiNi2O4,VASP,PBE-GGA,"0.01 meV for each image, ∣0.05∣ eV per Å","10⁻⁵ eV, 0.01 eV/Å","Energy cut off – 520eV, K point for relax: 48 per Å and for NEB 32 per Å"
+641,FeSO4F_Li_1,VASP,PAW-PBE,NAN,"electronic minimization convergence criterion was set to 5 × 10–5 eV per atom, and the ionic minimization convergence criterion was set to 5 × 10–4 eV per atom",images were no more than 0.5 Å from each other.
+642,CaCu2O3,VASP,PAW (PBE + D3 vdW),NAN,NAN,Plane-wave cutoff = 520 eV; k-point separation = 0.03 Å⁻¹; CI-NEB for ion migration; U parameters from Materials Project; magnetic ions initialized ferromagnetically
+643,MgCoSiO4_1,VASP,"PAW (PBE; Ti_sv, V_sv, Cr_pv, Mn_pv, Fe, Co, Ni, Cu, Zn pseudopotentials)",NEB: Etot conv = 1×10⁻⁴ eV; climbing image NEB used (force tol NAN),Relaxation: Etot conv = 1×10⁻⁵ eV; forces < 0.05 eV/Å,"Plane-wave cutoff = 400 eV; k-point spacing = 0.25 Å⁻¹; Gaussian smearing = 0.2 eV; spin-polarized (initial moments: Mg, Si, O = 0; M = 5); unit cells 1×1×1 to 2×2×2; diffusion barriers from CI-NEB"
+644,MgHo2Se4,VASP,PAW; PBE for mobility (rTPSS for stability),NAN,1e-5 eV (electronic); 1e-2 eV/Å (ionic),E_cut 520 eV; 2×2×2 supercells; k-points 2×2×2; NEB 7 images; vacancy with neutralizing background
+645,LiFeBO3_c2c_2,VASP,PAW-PBE,NAN,NAN,"Hubbard U values are Mn, 4.5 eV; Fe, 4.3 eV; Co, 5.7 eV"

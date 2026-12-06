@@ -1,0 +1,542 @@
+–Electronic Supporting Information–
+Leveraging transfer learning for accurate estimation
+of ionic migration barriers in solids
+Reshma Devi1, Keith T. Butler2,*, and Gopalakrishnan Sai Gautam1,*
+1DepartmentofMaterialsEngineering,IndianInstituteofScience,Bengaluru560012,Karnataka,India
+2DepartmentofChemistry,UniversityCollegeLondon,LondonWC1E6BT,UnitedKingdom
+*k.t.butler@ucl.ac.uk;saigautamg@iisc.ac.in
+S1 Comparison of calculated barriers against experimental migration enthalpies
+Nudgedelasticband(NEB)calculatedmigrationbarrierscorrespondtothe0Kinternalenergybarrier(i.e.,E )atfixedlattice
+m
+parameterand,byconstruction,excludesthe p−V contributionsthataretypically‘small’insolids,especiallyinframeworks
+thathavelowisothermalcompressibilities. Thus,itisoftenassumedthattheexperimentalmigrationenthalpy(h )≈E .
+m m
+ToassessthevalidityoftheE ≈h approximation,wecompareNEB-calculatedE withliteratureexperimental
+m m m
+h for15compoundsinFigureS1. Specifically,weconsiderLiVPO F,1LiCoO ,2LiFePO ,3–5Mg · Ti S ,6MgSc Se ,7
+m 4 2 4 0 148 2 4 2 4
+Na PS ,8 LiMn O ,9 LiCoPO ,10 O3-NaCoO ,11 Li GeP S ,12 Na PSe ,13 Na V (PO ) ,14 LiGe (PO ) ,15 d LiV O ,16
+3 4 2 4 4 2 10 2 12 3 4 3 2 4 3 2 4 3 2 5
+andLi P S 17. Theexperimentalh arefromtemperature-dependentgalvanostaticintermittenttitrationtechniqueorelectronic
+7 3 11 m
+impedancespectroscopymeasurements,wheretheArrheniusslopeofthediffusivityyields(h )andthusimplicitlyincludes
+m
+(p−V) effects. Eight of the 15 points lie ‘close’ to the parity line (dashed black line), indicating that E is a reliable
+m
+approximation for h in many cases. The largest deviations (Na PSe and Na PS ) stem from experimental “activation
+m 3 4 3 4
+energies" that include defect-formation contributions in addition to migration. The remaining discrepancies are primarily
+attributable to known limitations of the exchange–correlation functionals used in the density functional theory based E
+m
+estimates.18
+S2 Default model configuration and other hyperparmeters
+Thedefaultatomisticlinegraphneuralnetwork(ALIGNN)modelconfigurationutilizedforthestudyislistedinTableS1.
+Wemaintainedthenumberofepochsat500forthetrainingofallfourmodels,asweconsistentlyobservedthevalidation
+lossconvergingaroundthisepochcountinallinstances. Thedefaultbatchsizewassetto16forallthescratchandmodified
+multi-propertypre-trained(MPT)modelsduringtheinitialperformanceanalysis.Theoptimalbatchsizeforthebest-performing
+model(MODEL-3)andthemodelwithattentionblocks(MODEL-4)werefurthertunedandthebatchsizethatofferedthebest
+testscoreisreportedinTableS1. ThearchitectureoftheMPTmodelisvisualizedinFigureS2.
+
+0.7
+0.6
+0.5
+0.4
+0.3
+0.2
+0.1
+0.0
+0.0 0.1 0.2 0.3 0.4 0.5 0.6 0.7
+Computational Barriers (eV)
+)Ve(
+sreirraB
+latnemirepxE
+LiFePO
+4
+Mg Ti S
+LiMn O 0.148 2 4
+2 4
+LiCoPO Na V (PO )
+LiCoO 4 3 2 4 3
+2 LiGe (PO )
+Na PS O3-NaCoO 2 4 3
+3 4 2
+MgSc Se
+2 4 Li P S
+7 3 11
+Na PSe
+3 4
+Li GeP S LiVPO F
+10 2 12 4
+d-LiV O
+2 5
+FigureS1. Comparisonofexperimentalh andcomputationalE . Acomparisonoftheexperimentallyand
+m m
+computationallyreportedmigrationbarriersfor15differentsystems,thatareapartoftheoveralldatasetusedinthiswork.
+BOND GRAPH LINE GRAPH
+x 4
+Y1
+Y4
+Z
+1
+x
+1
+Y1
+x 3 Y4 Y3 Y3 Z 4 Z 3
+Y2 x 2 Z 2 Y2
+LOSS FUNCTION :
+7 MATERIAL PROPERTIES
+PREDICTION ON 7 MATERIAL
+ALIGNN
+ONE-HOT ENCODED VECTOR PROPERTIES
+FigureS2. ArchitectureoftheMPTmodel. Thefinalmulti-layerperceptronlayerofALIGNNismodifiedsuchthatthere
+aresevenpredictionheadscorrespondingtoeachofthesevenpropertiesinthecumulativedataset. Themodeltakesboththe
+propertyandtheone-hotencodedvectorandistrainedusingamodifiedlossfunction,asdepictedwithinthecentralpanelof
+thefigure.
+2/12
+
+Parameter Value
+ALIGNNlayers 4
+Graphconvolutionalnetworklayers 4
+Atominputfeatures 92
+Edgeinputfeatures 80
+Bondangleinputfeatures 40
+Embeddingfeatures 64
+Hiddenfeatures 256
+Normalization Batch
+DefaultBatchsize 16
+BatchsizeforMODEL-3 128
+BatchsizeforMODEL-4 64
+Pre-training(PT)learningrate 0.0001
+Fine-tuning(FT)learningrate 0.001
+Optimizer Adaptivemomentestimationwithweightdecay
+Weightdecay 0.00001
+Randomseed 123
+Epochs 500
+TableS1. ConfigurationoftheALIGNNmodelusedinthiswork.
+3/12
+
+S3 Construction of classical machine learning models
+Thefeaturesusedintheclassicalmachinelearningmodels, namelyrandomforestregression(RFR)andgradientboosted
+regression(GBR),wereobtainedprimarilyfromtwosources: thematminer.featuresmodulewithinthematminerlibrary,and
+a collection of nine manually engineered features designed to describe characteristics of cation migration pathways. The
+matminer library can comprehensively generate numerical descriptors from materials data, covering a broad spectrum of
+features,includingelementalfeatures(derivedfrompropertiessuchasatomicmass,electronegativity,andionizationenergy),
+stoichiometriccharacteristics,valenceelectronconfigurations,statisticalfeaturesrepresentingthelocalatomicenvironment,
+crystalgraph-baseddescriptors, Coulombicinteractions, andradialdistributionfunction-baseddescriptors. Themanually
+engineeredfeaturesencompassedtheaveragebondlengthofthemigratingcationatbothitsinitialandfinalpositions,the
+totalmigrationpathdistance,andthecoordinationnumberofthemigratingcation. Additionally,Voronoipolyhedrawere
+constructedaroundeachsiteoccupiedbythemigratingcation. Fromthesepolyhedra,severalmetricswerecalculated,including
+theaveragesolidanglesubtendedbyeachpolyhedralface,averagefacetarea,facetdistance,thenumberoffacetvertices,and
+polyhedralvolume.
+Starting from an initial pool of 277 features, Pearson’s correlation coefficient was applied to identify the most
+informativefeatures. Weexcludedfeaturesshowinghighinter-correlation(correlationcoefficient>0.95)andretainedonly
+those demonstrating at least a modest correlation (≥ 0.10) with the target variable. We chose a relatively low correlation
+threshold for discarding features since the overall correlation observed between all features and the target variable is low.
+Ourfilteringstrategyultimatelyledtoarefined,finalfeaturesetconsistingof75features. Theselected75(with5manually
+engineeredfeatures)featureswiththeirbriefdescriptionsarelistedinTableS2. Notethatthestatistics(mean,median,mode,
+standarddeviation,maxima,minima,andrange)areobtainedconsideringalltheelementsformingtherespectivecompounds.
+ThehyperparametersusedfortheconstructionofRFRandGBRarelistedinTableS3.
+TableS2. Selectedmatminer-derivedandmanuallyengineeredfeaturesandtheirdescriptions
+Index FeatureName Description
+Matminerfeatures
+1 MagpieDatamodeNumber Modeoftheatomicnumber
+2 MagpieDataminimumMendeleevNumber MinimumMendeleevnumber
+3 MagpieDatameanMendeleevNumber MeanMendeleevnumber
+4 MagpieDataavg_devMendeleevNumber AveragedeviationofMendeleevnumber
+5 MagpieDataminimumMeltingT Minimummeltingtemperature(K)
+6 MagpieDatamaximumMeltingT Maximummeltingtemperature(K)
+7 MagpieDataavg_devMeltingT Averagedeviationofmeltingtemperature(K)
+8 MagpieDatamodeMeltingT Modeofthemeltingtemperature(K)
+9 MagpieDatameanColumn Meangroupnumber(column)intheperiodictable
+10 MagpieDataavg_devColumn Averagedeviationofgroupnumberintheperiodictable
+11 MagpieDataminimumRow Minimumrownumberintheperiodictable
+12 MagpieDatarangeRow Rangeofrownumbersintheperiodictable
+13 MagpieDataavg_devRow Averagedeviationofrownumbersintheperiodictable
+14 MagpieDatarangeCovalentRadius Rangeofcovalentradii(pm)
+15 MagpieDatameanCovalentRadius Meancovalentradius(pm)
+Continuedonnextpage
+4/12
+
+TableS2: (continued)
+Index FeatureName Description
+16 MagpieDataavg_devCovalentRadius Averagedeviationofcovalentradius(pm)
+17 MagpieDatamaximumElectronegativity Maximumelectronegativity
+18 MagpieDatarangeElectronegativity Rangeofelectronegativity
+19 MagpieDatameanElectronegativity Meanelectronegativity
+20 MagpieDataavg_devElectronegativity Averagedeviationofelectronegativity
+21 MagpieDatamodeElectronegativity Modeofelectronegativity
+22 MagpieDataminimumNsValence Minimumnumberofs-valenceelectrons
+23 MagpieDatarangeNsValence Rangeofnumberofs-valenceelectrons
+24 MagpieDatameanNsValence Meannumberofs-valenceelectrons
+25 MagpieDataavg_devNsValence Averagedeviationofnumberofs-valenceelectrons
+26 MagpieDatameanNpValence Meannumberofp-valenceelectrons
+27 MagpieDatamodeNdValence Modeofthenumberofd-valenceelectrons
+28 MagpieDataminimumNValence Minimumtotalnumberofvalenceelectrons
+29 MagpieDatarangeNValence Rangeoftotalnumberofvalenceelectrons
+30 MagpieDataavg_devNValence Averagedeviationoftotalnumberofvalenceelectrons
+31 MagpieDataavg_devNpUnfilled Averagedeviationofnumberofunfilledp-orbitals
+32 MagpieDatamodeNpUnfilled Modeofthenumberofunfilledp-orbitals
+33 MagpieDataminimumNUnfilled Minimumnumberofunfilledorbitals
+34 MagpieDatameanNUnfilled Meannumberofunfilledorbitals
+35 MagpieDatamodeNUnfilled Modeofthenumberofunfilledorbitals
+MagpieDataminimumgroundstate(GS)
+36 MinimumatomicvolumefromtheGS
+volume_pa
+37 MagpieDatameanGSvolume_pa MeanatomicvolumefromtheGS
+38 MagpieDatamodeGSvolume_pa ModeoftheatomicvolumefromtheGS
+MeancoordinationnumberusingVoronoiNearest
+39 meanCN_VoronoiNN
+Neighbors
+AveragedeviationofcoordinationnumberusingVoronoi
+40 avg_devCN_VoronoiNN
+NearestNeighbors
+41 maxrelativebondlength Maximumrelativebondlengthinthestructure
+42 maximumneighbordistancevariation Maximumvariationinneighbordistances
+43 meanneighbordistancevariation Meanvariationinneighbordistances
+44 meanorderingparametershell1 Meanorderingparameterforthefirstcoordinationshell
+Meanorderingparameterforthesecondcoordination
+45 meanorderingparametershell2
+shell
+Continuedonnextpage
+5/12
+
+TableS2: (continued)
+Index FeatureName Description
+meanlocaldifferencein
+46 MeanoflocaldifferencesinMendeleevnumber
+MendeleevNumber
+47 minimumlocaldifferenceinMeltingT Minimumoflocaldifferencesinmeltingtemperature
+48 rangelocaldifferenceinMeltingT Rangeoflocaldifferencesinmeltingtemperature
+49 meanlocaldifferenceinMeltingT Meanoflocaldifferencesinmeltingtemperature
+Averagedeviationoflocaldifferencesinmelting
+50 avg_devlocaldifferenceinMeltingT
+temperature
+51 meanlocaldifferenceinColumn Meanoflocaldifferencesincolumnnumber
+52 minimumlocaldifferenceinRow Minimumoflocaldifferencesinrownumber
+53 maximumlocaldifferenceinRow Maximumoflocaldifferencesinrownumber
+54 meanlocaldifferenceinRow Meanoflocaldifferencesinrownumber
+55 rangelocaldifferenceinCovalentRadius Rangeoflocaldifferencesincovalentradius
+56 meanlocaldifferenceinCovalentRadius Meanoflocaldifferencesincovalentradius
+57 avg_devlocaldifferenceinCovalentRadius Averagedeviationoflocaldifferencesincovalentradius
+58 rangelocaldifferenceinElectronegativity Rangeoflocaldifferencesinelectronegativity
+avg_devlocaldifferencein
+59 Averagedeviationoflocaldifferencesinelectronegativity
+Electronegativity
+Averagedeviationoflocaldifferencesins-valence
+60 avg_devlocaldifferenceinNsValence
+electrons
+61 maximumlocaldifferenceinNpValence Maximumoflocaldifferencesinp-valenceelectrons
+Averagedeviationoflocaldifferencesinp-valence
+62 avg_devlocaldifferenceinNpValence
+electrons
+63 rangelocaldifferenceinNdValence Rangeoflocaldifferencesind-valenceelectrons
+Averagedeviationoflocaldifferencesind-valence
+64 avg_devlocaldifferenceinNdValence
+electrons
+65 minimumlocaldifferenceinNValence Minimumoflocaldifferencesintotalvalenceelectrons
+66 maximumlocaldifferenceinNValence Maximumoflocaldifferencesintotalvalenceelectrons
+67 rangelocaldifferenceinNValence Rangeoflocaldifferencesintotalvalenceelectrons
+Averagedeviationoflocaldifferencesintotalvalence
+68 avg_devlocaldifferenceinNValence
+electrons
+69 maximumlocaldifferenceinNpUnfilled Maximumoflocaldifferencesinunfilledp-orbitals
+maximumlocaldifferencein
+70 Maximumoflocaldifferencesinspacegroupnumber
+SpaceGroupNumber
+Manuallyengineeredfeatures
+71 ini_cn Coordinationnumberoftheintercalatingion
+72 avg_ini_solid_angle AveragesolidangleoftheVoronoipolyhedra
+Continuedonnextpage
+6/12
+
+TableS2: (continued)
+Index FeatureName Description
+73 avg_ini_facet_area Averagefacetarea
+74 n_verts_ini Averagenumberofverticesperfacet
+75 path_distance Pathdistance
+Parameter Value
+n_estimators 150
+Randomstate 123
+Cross-foldvalidation 5
+TableS3. HyperparametersforRFRandGBR.
+S4 MACE-NEB E Calculations
+m
+Multiatomicclusterexpansion(MACE)basedNEBcalculationswereperformedusingthePTfoundationalmodel‘MACE-
+MP-0‘,whichleveragesadatasetofdensityfunctionaltheoryrelaxationtrajectoriesfromallcompoundswithinthematerials
+project to accurately predict forces and energies. During the NEB calculations, the Broyden–Fletcher–Goldfarb–Shanno
+(BFGS)algorithmwasusedtoconvergetheforcestoathresholdof|0.05|eV/Å,withamaximumof1000stepsallowedfor
+convergence. ForMACE-NEB-RELAXmigrationbarrier(E )estimation,theendpointsofthemigrationpathwaywererelaxed
+m
+usingaquasi-Newtonoptimizer,againwithaforceconvergencethresholdof|0.05|eV/Å.Thespecificparametersemployed
+fortheMACE-NEBcalculationsaredetailedinTableS4.
+Parameter Value
+BFGSforcethreshold |0.05|eV/Å
+Maximumnumberofconvergencesteps 1000
+Optimizerforendpointrelaxation quasi-Newton
+OptimizerforNEBcalculation BFGS
+MACEmodel MACE-MP-0
+MACEmodeltype large
+Floattype float64
+TableS4. MACE-NEBcalculationparameters.
+7/12
+
+S5 Performance metrics
+Train Test
+MODELS
+R2score MAE(eV) R2score MAE(eV)
+RFR 0.837 0.178 0.396±0.295 0.318±0.055
+GBR 0.879 0.198 0.097±0.679 0.299±0.073
+SCRATCH-ADD 0.575 0.203 -0.035±0.325 0.451±0.067
+SCRATCH-SUB -17.179 2.434 -11.842±4.798 2.623±0.118
+SCRATCH-CC 0.777 0.157 -1.241±1.231 0.536±0.111
+SCRATCH-MODEL-3 0.981 0.074 -2.414±0.386 0.541±0.065
+MODEL-1-ADD 0.533 0.246 -0.076±0.307 0.400±0.074
+MODEL-1-SUB 0.165 0.4411 -0.083±0.100 0.462±0.068
+MODEL-1-CC 0.562 0.241 0.219±0.148 0.379±0.060
+MODEL-1-CC-
+0.912 0.107 0.603±0.263 0.249±0.045
+SINGLE-PATH
+MODEL-2 0.579 0.218 0.261±0.348 0.382±0.059
+MODEL-3 0.940 0.085 0.703±0.109 0.261±0.034
+MODEL-4 0.822 0.171 0.634±0.107 0.277±0.039
+MACE-NEB-RELAX 0.099 0.363 0.185±0.601 0.340±0.064
+TableS5. Modelperformancemetricsfortrainingandtestsets. MAEisthemeanabsoluteerror. ADD,SUB,andCCreferto
+addition,subtraction,andconcatenationofembeddingsfromtwoMPTmodelinstances. Descriptionsofthedifferentmodel
+architecturesareprovidedintheMethodssectionofthemaintext. ‘SCRATCH-MODEL-3’referstotheMODEL-3
+architecture,i.e.,structurewithafive-imagebandinput,thatistrainedfromscratchdirectlyonthetraindataset. Thestandard
+errorsreportedforthetestsetforallmodelsareobtainedfromthebootstrappedtestset.
+S6 Parity plots
+8/12
+
+8 3.5
+3.0
+6
+2.5
+2.0
+4
+1.5
+1.0
+2
+0.5
+0 0.0
+0 2 4 6 8 0 1 2 3
+3.5
+8
+3.0
+6 2.5
+2.0
+4
+1.5
+1.0
+2
+0.5
+0 0.0
+0 2 4 6 8 0.0 0.5 1.0 1.5 2.0 2.5 3.0 3.5
+3.5
+8
+3.0
+6 2.5
+2.0
+4
+1.5
+1.0
+2
+0.5
+0 0.0
+0 2 4 6 8 0.0 0.5 1.0 1.5 2.0 2.5 3.0 3.5
+Ve
+ni
+E
+detciderP
+m
+Ve
+ni
+E
+detciderP
+m
+a) b)
+Target E in eV Target E in eV
+m m
+Ve
+ni
+E
+detciderP
+m
+Ve
+ni
+E
+detciderP
+m
+c) d)
+Target E in eV Target E in eV
+m m
+Ve
+ni
+E
+detciderP
+m
+Ve
+ni
+E
+detciderP
+m
+Train R2 Score: 0.562 Test R2 Score: 0.219
+Train MAE : 0.241 eV Test MAE : 0.379 eV
+Train R2 Score: 0.579 Test R2 Score: 0.261
+Train MAE : 0.218 eV Test MAE : 0.382 eV
+e) f)
+Train R2 Score: 0.822 Test R2 Score: 0.634
+Train MAE : 0.171 eV Test MAE : 0.277 eV
+Target E in eV Target E in eV
+m m
+FigureS3. Predictionvs. targetforMODEL-1,MODEL-2,andMODEL-4. Parityplotillustratingthepredictionversus
+thetargetfortrainingandtestdatasetforMODEL-1(panelsaandb),MODEL-2(panelscandd),andMODEL-4(panelseand
+f). ThehistogramsontherightandtopmarginscorrespondtothefrequencydistributionofpredictionandtargetE ,
+m
+respectively.
+9/12
+
+5
+8
+4
+6
+3
+4
+2
+2
+1
+0 0
+0 2 4 6 8 0 1 2 3 4 5
+7
+8 6
+5
+6
+4
+4 3
+2
+2
+1
+0 0
+0 2 4 6 8 0 1 2 3 4 5 6 7
+8 4
+6 3
+4 2
+2 1
+0 0
+0 2 4 6 8 0 1 2 3 4
+Ve
+ni
+E
+detciderP
+m
+Ve
+ni
+E
+detciderP
+m
+a) b)
+Target E in eV Target E in eV
+m m
+Ve
+ni
+E
+detciderP
+m
+Ve
+ni
+E
+detciderP
+m
+c) d)
+Target E in eV Target E in eV
+m m
+Ve
+ni
+E
+detciderP
+m
+Ve
+ni
+E
+detciderP
+m
+Train R2 Score: 0.837 Test R2 Score: 0.396
+Train MAE : 0.178 eV Test MAE : 0.318 eV
+Train R2 Score: 0.879 Test R2 Score: 0.097
+Train MAE : 0.198 eV Test MAE : 0.299 eV
+e) f)
+Train R2 Score: 0.099 Test R2 Score: 0.185
+Train MAE : 0.363 eV Test MAE : 0.340 eV
+Target E in eV Target E in eV
+m m
+FigureS4. PredictionvstargetforRFR,GBR,andMACE-NEB-RELAX.Parityplotillustratingthepredictionversusthe
+targetfortrainingandtestdatasetforRFR(panelsaandb),GBR(panelscandd),andMACE-NEB-RELAX(panelseandf).
+NotationsusedareidenticaltoFigureS3.
+10/12
+
+S7 Dataset size influence in MODEL-4
+0.7 0.7
+1.0
+Train R2score
+0.6 Test R2score 0.6
+Train MAE
+0.8
+Test MAE
+0.5 0.5
+0.6
+0.4 0.4
+0.3 0.4 0.3
+0.2 0.2 0.2
+0.1 0.1
+0.0
+RFR GBR MODEL-1 MODEL-2 MO
+0.0 0.0
+0.5 0.0 0.5 1.0 1.5 2.0 2.5 3.0 3.5
+erocS
+2R
+-1
+)Ve(
+EAM
+100 200 400 559
+Training dataset size
+FigureS5. PerformanceofMODEL-4asafunctionoftrainingdatasetsize. Theperformancemetrics,namely1-R2
+scores(bluebars)andMAEs(redbars)forMODEL-4areplottedforfourdifferenttrainingdatasetsizes. Notethatthe
+performanceofMODEL-4,asquantifiedusingtestR2scoresandMAEs,improvesasthetrainingdatasetsizeincreases.
+11/12
+
+References
+1. Xiao,P.,Lai,M.&Lu,L. Transportandelectrochemicalpropertiesofhighpotentialtavoritelivpo4f. SolidStateIonics
+242,10–19(2013).
+2. Qiu,X.-Y.etal. Electrochemicalandelectronicpropertiesoflicoo2cathodeinvestigatedbygalvanostaticcyclingandeis.
+Phys.chemistrychemicalphysics14,2617–2630(2012).
+3. Schmidt, J.P.etal. StudiesonLiFePO asCathodeMaterialUsingImpedanceSpectroscopy. J.PowerSources196,
+4
+5342–5348(2011).
+4. Takahashi,M.,Tobishima,S.-i.,Takei,K.&Sakurai,Y. Reactionbehavioroflifepo4asacathodematerialforrechargeable
+lithiumbatteries. Solidstateionics148,283–289(2002).
+5. Maier,J.&Amin,R. Defectchemistryoflifepo4. J.TheElectrochem.Soc.155,A339(2008).
+6. Sun,X.etal. AHighCapacityThiospinelCathodeforMgBatteries. EnergyEnviron.Sci.9,2273–2277(2016).
+7. Canepa,P.etal. HighMagnesiumMobilityinTernarySpinelChalcogenides. Nat.Commun8,1–8(2017).
+8. Moon,C.K.etal. Vacancy-DrivenNa+ SuperionicConductioninNewCa-dopedNa PS forAll-Solid-StateNa-ion
+3 4
+Batteries. ACSEnergyLett.3,2504–2512(2018).
+9. Kuwata,N.,Nakane,M.,Miyazaki,T.,Mitsuishi,K.&Kawamura,J. Lithiumdiffusioncoefficientinlimn2o4thinfilms
+measuredbysecondaryionmassspectrometrywithion-exchangemethod. SolidStateIonics320,266–271(2018).
+10. Prabu,M.,Selvasekarapandian,S.,Reddy,M.&Chowdari,B. Impedancestudiesonthe5-vcathodematerial,licopo4. J.
+SolidStateElectrochem.16,1833–1839(2012).
+11. Shibata,T.,Fukuzumi,Y.,Kobayashi,W.&Moritomo,Y. Fastdischargeprocessoflayeredcobaltoxidesduetohighna+
+diffusion. Sci.reports5,9006(2015).
+12. Kamaya,N.etal. Alithiumsuperionicconductor. Nat.materials10,682–686(2011).
+13. Bo,S.-H.,Wang,Y.,Kim,J.C.,Richards,W.D.&Ceder,G. Computationalandexperimentalinvestigationsofna-ion
+conductionincubicna3pse4. Chem.Mater.28,252–258(2016).
+14. Wang,Q.,Zhang,M.,Zhou,C.&Chen,Y. Concertedion-exchangemechanismforsodiumdiffusionanditspromotionin
+na3v2(po4)3framework. TheJ.Phys.Chem.C122,16649–16654(2018).
+15. Francisco,B.E.,Stoldt,C.R.&M’Peko,J.-C. Energeticsofiontransportinnasicon-typeelectrolytes. TheJ.Phys.Chem.
+C119,16432–16442(2015).
+16. Vijayakumar,M.&Selvasekarapandian,S.Transportpropertiesoflixv2o5(x=0.6–1.6)electrodematerial.Mater.research
+bulletin38,1735–1743(2003).
+17. Xu,R.etal. Preparationofli7p3s11glass-ceramicelectrolytebydissolution-evaporationmethodforall-solid-statelithium
+ionbatteries. ElectrochimicaActa219,235–240(2016).
+18. Devi,R.,Singh,B.,Canepa,P.&SaiGautam,G. Effectofexchange-correlationfunctionalsontheestimationofmigration
+barriersinbatterymaterials. npjComput.Mater.8,160(2022).
+12/12

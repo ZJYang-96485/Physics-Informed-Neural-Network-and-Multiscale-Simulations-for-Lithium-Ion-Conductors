@@ -1,0 +1,74 @@
+[
+  {
+    "name": "literature_dataset.json",
+    "url": "https://raw.githubusercontent.com/sai-mat-group/migration-barrier-dataset/9e85526f75bd836f1ca1bc6ee12e923ed25c4785/EM-COMPLETE-DATASET.json",
+    "status": "downloaded",
+    "bytes": 8874202,
+    "sha256": "fe8347abbbdb6d941805f645b7d5651eb919ecd3649c12f44535b948a737d8cd",
+    "retrieved_UTC": "2026-12-06T01:24:29.808928+00:00"
+  },
+  {
+    "name": "transfer_article.pdf",
+    "url": "https://sai-mat-group.github.io/pdfs/papers/devi-npjcm-2026.pdf",
+    "status": "downloaded",
+    "bytes": 1263881,
+    "sha256": "f956e7d966a23932c3ee1b335fec77982416a2e5552b6816fdaa4aca1ff6380f",
+    "retrieved_UTC": "2026-12-06T01:24:30.402029+00:00"
+  },
+  {
+    "name": "transfer_SI.pdf",
+    "url": "https://sai-mat-group.github.io/pdfs/papers/devi-npjcm-2026-si.pdf",
+    "status": "downloaded",
+    "bytes": 2829206,
+    "sha256": "ca5a709843a3d038cdb573a867cd83cd48924f18a049009ea3810b7801925aa0",
+    "retrieved_UTC": "2026-12-06T01:24:31.265206+00:00"
+  },
+  {
+    "name": "transfer_license.txt",
+    "url": "https://raw.githubusercontent.com/sai-mat-group/predicting-migration-barriers/main/LICENSE",
+    "status": "downloaded",
+    "bytes": 1103,
+    "sha256": "f2726c19c4a452e973380198c0caa806485b5bfeec688fea6de67692f7315733",
+    "retrieved_UTC": "2026-12-06T01:24:31.431604+00:00"
+  },
+  {
+    "name": "transfer_model3.py",
+    "url": "https://raw.githubusercontent.com/sai-mat-group/predicting-migration-barriers/main/MODEL-3/alignn_multi.py",
+    "status": "downloaded",
+    "bytes": 16519,
+    "sha256": "3be987c063f882a8440e2cec5fef7d771a81fd75c248ff4f1162849ee157fc8c",
+    "retrieved_UTC": "2026-12-06T01:24:31.636265+00:00"
+  },
+  {
+    "name": "transfer_train.py",
+    "url": "https://raw.githubusercontent.com/sai-mat-group/predicting-migration-barriers/main/MODEL-3/fine-tune-new-prop.py",
+    "status": "downloaded",
+    "bytes": 9532,
+    "sha256": "8782c67f63c505cb04c7732c8cf1552a907033c8087cd21d2367cb522dca9cad",
+    "retrieved_UTC": "2026-12-06T01:24:31.880898+00:00"
+  },
+  {
+    "name": "transfer_split_test.json",
+    "url": "https://raw.githubusercontent.com/sai-mat-group/predicting-migration-barriers/main/DATA_FILES/MODEL-1-2/RAW/BOTH-RAW-Em-TEST.json",
+    "status": "downloaded",
+    "bytes": 801373,
+    "sha256": "e4593adbeaa029967b1cdf5e2484399ddf679c7f16cb18396863c34de297892f",
+    "retrieved_UTC": "2026-12-06T01:24:32.245611+00:00"
+  },
+  {
+    "name": "zenodo_record.json",
+    "url": "https://zenodo.org/api/records/17240095",
+    "status": "downloaded",
+    "bytes": 8656,
+    "sha256": "1b1ef821f3d7fb91185068129197e7283fbcc8af2294286dcd6f6134adc53c7b",
+    "retrieved_UTC": "2026-12-06T01:24:32.783887+00:00"
+  },
+  {
+    "name": "zenodo_with_metadata.json",
+    "url": "https://zenodo.org/records/17240095",
+    "sha256": "1fae0e22f837e33cf1384ef5624a920d383565d9100714ca8b42e7bade974e2b",
+    "bytes": 9108391,
+    "license": "CC BY 4.0",
+    "verified_MD5": "878646be7126dd30175576a494b726b4"
+  }
+]

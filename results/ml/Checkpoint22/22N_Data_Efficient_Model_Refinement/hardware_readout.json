@@ -1,0 +1,6 @@
+{
+  "CPU": "Apple M1 Pro",
+  "physical_RAM_bytes": 17179869184,
+  "logical_CPUs": 8,
+  "method": "sysctl -n hw.memsize hw.ncpu machdep.cpu.brand_string; independently read during CP22N"
+}

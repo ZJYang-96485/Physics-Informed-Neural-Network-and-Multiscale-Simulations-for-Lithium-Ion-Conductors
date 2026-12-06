@@ -1,0 +1,11 @@
+family,config_index,config,inner_group_MAE_eV
+Median,0,{},
+Mean,0,{},
+Ridge,1,"{""alpha"": 10.0}",0.26426790521562643
+ElasticNet,0,"{""alpha"": 0.01, ""l1_ratio"": 0.2}",0.262562024650113
+RandomForest,1,"{""n_estimators"": 160, ""max_depth"": null, ""min_samples_leaf"": 3, ""max_features"": 0.7}",0.2582569665151423
+KernelRidge,0,"{""alpha"": 0.1, ""gamma"": 0.03}",0.25330871676465494
+XGBoost,3,"{""max_depth"": 4, ""n_estimators"": 500, ""learning_rate"": 0.025, ""min_child_weight"": 10, ""reg_lambda"": 30, ""reg_alpha"": 0.05, ""subsample"": 0.85, ""colsample_bytree"": 0.85}",0.25875075926062874
+GP,3,"{""kernel"": ""Additive_RBF_Matern"", ""ard"": false, ""noise"": 0.2}",0.24617775472470194
+AIGINN,0,"{""width"": 32, ""depth"": 2, ""dropout"": 0.1, ""weight_decay"": 0.001}",0.2598443030275769
+PhysicalMLP,1,"{""width"": 64, ""depth"": 2, ""dropout"": 0.3, ""weight_decay"": 0.01}",0.262989592002811
