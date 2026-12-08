@@ -1,0 +1,302 @@
+[
+  {
+    "id": "CP22Q-F01",
+    "title": "Research framework and qualification",
+    "scientific_question": "Research framework and qualification",
+    "source_dataset": "data/analysis_protocol_v1.json; data/candidate_decision.json; models/model_registry.json",
+    "model_version": "9f8daff827d49cc36f622b99ee90fd786c3a053b03d13abe8d4e8a71005ba234",
+    "generation_script": "source_scripts/generate_figures.py",
+    "report": [
+      "report_versions/CP22Q_01_research_framework.pdf",
+      "report_versions/CP22Q_01_research_framework.svg",
+      "report_versions/CP22Q_01_research_framework.png"
+    ],
+    "presentation": [
+      "presentation_versions/CP22Q_01_research_framework.pdf",
+      "presentation_versions/CP22Q_01_research_framework.svg",
+      "presentation_versions/CP22Q_01_research_framework.png"
+    ],
+    "caption": "The workflow combines operating variables, structure evidence and scoped transport predictions. Electrical mobility needs additional charge-transport evidence. The five structures are provisional research cases.",
+    "short_caption": "Cathode screening and evidence-based prediction are linked at the level of qualified samples.",
+    "literature_basis": "Urban et al. 10.1038/npjcompumats.2016.2",
+    "audience": "Report, poster, presentation",
+    "scientific_qualification": "Completed computational work and planned physics",
+    "known_limitations": "The workflow combines operating variables, structure evidence and scoped transport predictions. Electrical mobility needs additional charge-transport evidence. The five structures are provisional research cases.",
+    "selected_for_presentation": true
+  },
+  {
+    "id": "CP22Q-F02",
+    "title": "Records and independent support",
+    "scientific_question": "Records and independent support",
+    "source_dataset": "data/inventory_summary.json; data/gitt_admission.json",
+    "model_version": null,
+    "generation_script": "source_scripts/generate_figures.py",
+    "report": [
+      "report_versions/CP22Q_02_dataset_and_materials.pdf",
+      "report_versions/CP22Q_02_dataset_and_materials.svg",
+      "report_versions/CP22Q_02_dataset_and_materials.png"
+    ],
+    "presentation": [
+      "presentation_versions/CP22Q_02_dataset_and_materials.pdf",
+      "presentation_versions/CP22Q_02_dataset_and_materials.svg",
+      "presentation_versions/CP22Q_02_dataset_and_materials.png"
+    ],
+    "caption": "Records are separated by target. The 122,421 optimized BVSE ranges, 1,681 original paired preconditioners and 14,525 checked source frames have distinct roles. The GITT population has two cells. Three tomography parents provide no qualified sample-level transport labels.",
+    "short_caption": "Transport estimates and energy ranges provide different evidence.",
+    "literature_basis": "Li et al. 10.1038/s41467-023-42992-y",
+    "audience": "Report, poster, presentation",
+    "scientific_qualification": "Target and independent-group inventory",
+    "known_limitations": "Records are separated by target. The 122,421 optimized BVSE ranges, 1,681 original paired preconditioners and 14,525 checked source frames have distinct roles. The GITT population has two cells. Three tomography parents provide no qualified sample-level transport labels.",
+    "selected_for_presentation": true
+  },
+  {
+    "id": "CP22Q-F03",
+    "title": "Actual segmented cathode microstructure",
+    "scientific_question": "Actual segmented cathode microstructure",
+    "source_dataset": "data/tomography_display_cubes.npz; data/tomography_geometric_subvolumes.csv",
+    "model_version": null,
+    "generation_script": "source_scripts/generate_figures.py",
+    "report": [
+      "report_versions/CP22Q_03_microstructure.pdf",
+      "report_versions/CP22Q_03_microstructure.svg",
+      "report_versions/CP22Q_03_microstructure.png"
+    ],
+    "presentation": [
+      "presentation_versions/CP22Q_03_microstructure.pdf",
+      "presentation_versions/CP22Q_03_microstructure.svg",
+      "presentation_versions/CP22Q_03_microstructure.png"
+    ],
+    "caption": "The BM03 isosurfaces use a subsampled actual crop. BM01 and BM10 show central measured cross sections. Contact-face density uses internal faces per volume on native and twofold aggregated fixed windows. Three independent parent specimens support these geometric diagnostics.",
+    "short_caption": "Three source specimens and fixed-window checks at two effective voxel spacings.",
+    "literature_basis": "Minnmann and Schubert, 10.22029/jlupub-18458 (CC BY-NC 4.0)",
+    "audience": "Report, poster, presentation",
+    "scientific_qualification": "Source geometry · RVE NO-GO",
+    "known_limitations": "The BM03 isosurfaces use a subsampled actual crop. BM01 and BM10 show central measured cross sections. Contact-face density uses internal faces per volume on native and twofold aggregated fixed windows. Three independent parent specimens support these geometric diagnostics.",
+    "selected_for_presentation": true
+  },
+  {
+    "id": "CP22Q-F04",
+    "title": "What turns a pathway into a transport model?",
+    "scientific_question": "What turns a pathway into a transport model?",
+    "source_dataset": "22P specs/candidate_inputs/CP22I_P18.json; scripts/transport_physics.py",
+    "model_version": null,
+    "generation_script": "source_scripts/generate_figures.py",
+    "report": [
+      "report_versions/CP22Q_04_transport_physics.pdf",
+      "report_versions/CP22Q_04_transport_physics.svg",
+      "report_versions/CP22Q_04_transport_physics.png"
+    ],
+    "presentation": [
+      "presentation_versions/CP22Q_04_transport_physics.pdf",
+      "presentation_versions/CP22Q_04_transport_physics.svg",
+      "presentation_versions/CP22Q_04_transport_physics.png"
+    ],
+    "caption": "The P18 arrow is the signed x–z projection. A common saddle permits two different endpoint-relative barriers. Rates additionally require prefactors, and charge diffusion needs correlations, occupations and connected periodic pathways.",
+    "short_caption": "One mapped periodic path and an illustrative energy reference.",
+    "literature_basis": "Van der Ven et al. 10.1103/PhysRevB.64.184307",
+    "audience": "Report, poster, presentation",
+    "scientific_qualification": "Archived geometry plus schematic barriers",
+    "known_limitations": "The P18 arrow is the signed x–z projection. A common saddle permits two different endpoint-relative barriers. Rates additionally require prefactors, and charge diffusion needs correlations, occupations and connected periodic pathways.",
+    "selected_for_presentation": false
+  },
+  {
+    "id": "CP22Q-F05",
+    "title": "What the transport predictor actually learns",
+    "scientific_question": "What the transport predictor actually learns",
+    "source_dataset": "models/model_registry.json; data/analysis_protocol_v1.json",
+    "model_version": "9f8daff827d49cc36f622b99ee90fd786c3a053b03d13abe8d4e8a71005ba234",
+    "generation_script": "source_scripts/generate_figures.py",
+    "report": [
+      "report_versions/CP22Q_05_model_architecture.pdf",
+      "report_versions/CP22Q_05_model_architecture.svg",
+      "report_versions/CP22Q_05_model_architecture.png"
+    ],
+    "presentation": [
+      "presentation_versions/CP22Q_05_model_architecture.pdf",
+      "presentation_versions/CP22Q_05_model_architecture.svg",
+      "presentation_versions/CP22Q_05_model_architecture.png"
+    ],
+    "caption": "XGBoost and GP use temperature, Li fraction and branch. Historical frozen structural representations and modeled transport quantities were audited as auxiliary evidence. Independent geometry and charge-transport outcomes are missing.",
+    "short_caption": "The learned output is the apparent GITT chemical diffusivity of the original NMC811 study population.",
+    "literature_basis": "Kang and Chueh 10.1149/1945-7111/ac3940",
+    "audience": "Report, poster, presentation",
+    "scientific_qualification": "Fitted pipeline and separate physical gates",
+    "known_limitations": "XGBoost and GP use temperature, Li fraction and branch. Historical frozen structural representations and modeled transport quantities were audited as auxiliary evidence. Independent geometry and charge-transport outcomes are missing.",
+    "selected_for_presentation": true
+  },
+  {
+    "id": "CP22Q-F06",
+    "title": "Prediction reliability on held cells",
+    "scientific_question": "Prediction reliability on held cells",
+    "source_dataset": "data/gitt_predictions.csv.gz; data/gitt_scores.csv",
+    "model_version": "9f8daff827d49cc36f622b99ee90fd786c3a053b03d13abe8d4e8a71005ba234",
+    "generation_script": "source_scripts/generate_figures.py",
+    "report": [
+      "report_versions/CP22Q_06_model_validation.pdf",
+      "report_versions/CP22Q_06_model_validation.svg",
+      "report_versions/CP22Q_06_model_validation.png"
+    ],
+    "presentation": [
+      "presentation_versions/CP22Q_06_model_validation.pdf",
+      "presentation_versions/CP22Q_06_model_validation.svg",
+      "presentation_versions/CP22Q_06_model_validation.png"
+    ],
+    "caption": "Held-cell parity and curve-balanced log MAE use 4,998 values on 20 curves. The parity panel plots every fourth point within each cell for legibility. Two parent cells cannot qualify cross-study or material transfer.",
+    "short_caption": "Entire same-source cells were held out in turn.",
+    "literature_basis": "O’Regan et al. 10.5281/zenodo.5171874; MatFold 10.1039/D4DD00250D",
+    "audience": "Report, poster, presentation",
+    "scientific_qualification": "Grouped within-study validation · log₁₀ diffusivity",
+    "known_limitations": "Held-cell parity and curve-balanced log MAE use 4,998 values on 20 curves. The parity panel plots every fourth point within each cell for legibility. Two parent cells cannot qualify cross-study or material transfer.",
+    "selected_for_presentation": true
+  },
+  {
+    "id": "CP22Q-F07",
+    "title": "Why the microstructure ablation is still open",
+    "scientific_question": "Why the microstructure ablation is still open",
+    "source_dataset": "data/matched_microstructure_transport.csv; reports/Microstructure_Qualification.md",
+    "model_version": null,
+    "generation_script": "source_scripts/generate_figures.py",
+    "report": [
+      "report_versions/CP22Q_07_microstructure_contribution.pdf",
+      "report_versions/CP22Q_07_microstructure_contribution.svg",
+      "report_versions/CP22Q_07_microstructure_contribution.png"
+    ],
+    "presentation": [
+      "presentation_versions/CP22Q_07_microstructure_contribution.pdf",
+      "presentation_versions/CP22Q_07_microstructure_contribution.svg",
+      "presentation_versions/CP22Q_07_microstructure_contribution.png"
+    ],
+    "caption": "Microstructure evidence exists at the study and processing-population level. No independent eligible varied geometry–transport pairs were fitted. The square-length example illustrates how an assumed input can partly reconstruct the target algebra.",
+    "short_caption": "Geometry and transport must share a specimen and a defensible measurement definition.",
+    "literature_basis": "Kang and Chueh 10.1149/1945-7111/ac3940; Tu et al. 10.1002/aenm.202506427",
+    "audience": "Report, poster, presentation",
+    "scientific_qualification": "Evidence gap plus illustrative sensitivity",
+    "known_limitations": "Microstructure evidence exists at the study and processing-population level. No independent eligible varied geometry–transport pairs were fitted. The square-length example illustrates how an assumed input can partly reconstruct the target algebra.",
+    "selected_for_presentation": false
+  },
+  {
+    "id": "CP22Q-F08",
+    "title": "When lower-fidelity information helped",
+    "scientific_question": "When lower-fidelity information helped",
+    "source_dataset": "22P data/ml_summary.csv and ml_paired_bootstrap.csv",
+    "model_version": "Locked 22P fits",
+    "generation_script": "source_scripts/generate_figures.py",
+    "report": [
+      "report_versions/CP22Q_08_data_efficient_learning.pdf",
+      "report_versions/CP22Q_08_data_efficient_learning.svg",
+      "report_versions/CP22Q_08_data_efficient_learning.png"
+    ],
+    "presentation": [
+      "presentation_versions/CP22Q_08_data_efficient_learning.pdf",
+      "presentation_versions/CP22Q_08_data_efficient_learning.svg",
+      "presentation_versions/CP22Q_08_data_efficient_learning.png"
+    ],
+    "caption": "At 80 host fit groups, UMA Li/Na warm start changed range MAE by −0.0103 eV versus the same head without auxiliary training. At full budget the paired interval contains zero. Neither result qualifies diffusivity or mobility prediction.",
+    "short_caption": "The archived comparison is a sampled DFT profile-range task.",
+    "literature_basis": "Devi et al. 10.1038/s41524-026-01972-8; Checkpoint 22P",
+    "audience": "Report, poster, presentation",
+    "scientific_qualification": "Historical internal energy-only evaluation",
+    "known_limitations": "At 80 host fit groups, UMA Li/Na warm start changed range MAE by −0.0103 eV versus the same head without auxiliary training. At full budget the paired interval contains zero. Neither result qualifies diffusivity or mobility prediction.",
+    "selected_for_presentation": false
+  },
+  {
+    "id": "CP22Q-F09",
+    "title": "Screening the 15 retained cathode systems",
+    "scientific_question": "Screening the 15 retained cathode systems",
+    "source_dataset": "data/candidate_qualification.csv; data/candidate_primary_curation.csv",
+    "model_version": null,
+    "generation_script": "source_scripts/generate_figures.py",
+    "report": [
+      "report_versions/CP22Q_09_candidate_screening.pdf",
+      "report_versions/CP22Q_09_candidate_screening.svg",
+      "report_versions/CP22Q_09_candidate_screening.png"
+    ],
+    "presentation": [
+      "presentation_versions/CP22Q_09_candidate_screening.pdf",
+      "presentation_versions/CP22Q_09_candidate_screening.svg",
+      "presentation_versions/CP22Q_09_candidate_screening.png"
+    ],
+    "caption": "Heatmap values are research evidence grades. Capacity assumes the formal ion count recorded for each formula. Reported practical values and comparable transport prediction are unavailable for many rows.",
+    "short_caption": "Evidence grades compare research fitness under five criteria.",
+    "literature_basis": "Checkpoint 22L; primary sources in the candidate dossiers",
+    "audience": "Report, poster, presentation",
+    "scientific_qualification": "Evidence rubric and theoretical capacity scenarios",
+    "known_limitations": "Heatmap values are research evidence grades. Capacity assumes the formal ion count recorded for each formula. Reported practical values and comparable transport prediction are unavailable for many rows.",
+    "selected_for_presentation": true
+  },
+  {
+    "id": "CP22Q-F10",
+    "title": "Five provisional cathode structures",
+    "scientific_question": "Five provisional cathode structures",
+    "source_dataset": "data/structure_points.json; data/structure_registry.csv; data/five_structure_shortlist.csv",
+    "model_version": null,
+    "generation_script": "source_scripts/generate_figures.py",
+    "report": [
+      "report_versions/CP22Q_10_selected_structures.pdf",
+      "report_versions/CP22Q_10_selected_structures.svg",
+      "report_versions/CP22Q_10_selected_structures.png"
+    ],
+    "presentation": [
+      "presentation_versions/CP22Q_10_selected_structures.pdf",
+      "presentation_versions/CP22Q_10_selected_structures.svg",
+      "presentation_versions/CP22Q_10_selected_structures.png"
+    ],
+    "caption": "Orange marks Li sites. The mixed NMC811 sublattice is plotted with its majority coordinate label. Prepared vacancy-cell symmetry is distinguished from parent phase. None of these projections certifies material-specific charge mobility.",
+    "short_caption": "Original projections of source-defined crystal coordinates and vacancy states.",
+    "literature_basis": "Mukherjee and Dutton 10.17863/CAM.62029; Devi et al. 10.1038/s41597-025-06196-x",
+    "audience": "Report, poster, presentation",
+    "scientific_qualification": "Source structures · provisional qualification",
+    "known_limitations": "Orange marks Li sites. The mixed NMC811 sublattice is plotted with its majority coordinate label. Prepared vacancy-cell symmetry is distinguished from parent phase. None of these projections certifies material-specific charge mobility.",
+    "selected_for_presentation": true
+  },
+  {
+    "id": "CP22Q-F11",
+    "title": "How stable is the research shortlist?",
+    "scientific_question": "How stable is the research shortlist?",
+    "source_dataset": "data/candidate_qualification.csv; data/analysis_protocol_v1.json",
+    "model_version": null,
+    "generation_script": "source_scripts/generate_figures.py",
+    "report": [
+      "report_versions/CP22Q_11_selection_uncertainty.pdf",
+      "report_versions/CP22Q_11_selection_uncertainty.svg",
+      "report_versions/CP22Q_11_selection_uncertainty.png"
+    ],
+    "presentation": [
+      "presentation_versions/CP22Q_11_selection_uncertainty.pdf",
+      "presentation_versions/CP22Q_11_selection_uncertainty.svg",
+      "presentation_versions/CP22Q_11_selection_uncertainty.png"
+    ],
+    "caption": "Top-five frequencies measure policy sensitivity from four engineering profiles and perturbed evidence grades. The unconstrained display shows reserves that would move up after coordinate qualification. It is not a probability of physical performance.",
+    "short_caption": "The weights probe priorities and leave several reserves scientifically competitive.",
+    "literature_basis": "Checkpoint 22Q prespecified evidence weighting",
+    "audience": "Report, poster, presentation",
+    "scientific_qualification": "Evidence weighting and perturbation, distinct from prediction uncertainty",
+    "known_limitations": "Top-five frequencies measure policy sensitivity from four engineering profiles and perturbed evidence grades. The unconstrained display shows reserves that would move up after coordinate qualification. It is not a probability of physical performance.",
+    "selected_for_presentation": false
+  },
+  {
+    "id": "CP22Q-F12",
+    "title": "What the physical investigations need next",
+    "scientific_question": "What the physical investigations need next",
+    "source_dataset": "data/five_structure_shortlist.csv; reports/Physical_Research_Plans.md",
+    "model_version": null,
+    "generation_script": "source_scripts/generate_figures.py",
+    "report": [
+      "report_versions/CP22Q_12_future_investigation.pdf",
+      "report_versions/CP22Q_12_future_investigation.svg",
+      "report_versions/CP22Q_12_future_investigation.png"
+    ],
+    "presentation": [
+      "presentation_versions/CP22Q_12_future_investigation.pdf",
+      "presentation_versions/CP22Q_12_future_investigation.svg",
+      "presentation_versions/CP22Q_12_future_investigation.png"
+    ],
+    "caption": "Each case has a proposed electronic structure, dynamics and phase-field or particle investigation. Shared performance comparisons require verified state, independent labels, resolved geometry and uncertainty.",
+    "short_caption": "Five material-state-specific plans connect atomistic, transport and particle measurements.",
+    "literature_basis": "Nadkarni et al. 10.1103/PhysRevMaterials.2.085406; 22P QE scope",
+    "audience": "Report, poster, presentation",
+    "scientific_qualification": "Future work · approval required",
+    "known_limitations": "Each case has a proposed electronic structure, dynamics and phase-field or particle investigation. Shared performance comparisons require verified state, independent labels, resolved geometry and uncertainty.",
+    "selected_for_presentation": true
+  }
+]
