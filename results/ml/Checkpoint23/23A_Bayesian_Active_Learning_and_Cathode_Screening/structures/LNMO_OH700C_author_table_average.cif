@@ -1,0 +1,53 @@
+data_OH700C
+_audit_creation_method 'Reconstructed from Cabana et al. reported refinement; OH700C occupation order follows prose'
+_publ_section_title 'Cabana et al. https://doi.org/10.1021/cm301148d; OH700C'
+_space_group_name_H-M_alt 'P 43 3 2'
+_space_group_IT_number 212
+_cell_length_a 8.1644
+_cell_length_b 8.1644
+_cell_length_c 8.1644
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+loop_
+_space_group_symop_id
+_space_group_symop_operation_xyz
+1 'x,y,z'
+2 '-y+3/4,x+1/4,z+3/4'
+3 '-x+1/2,-y,z+1/2'
+4 'y+3/4,-x+3/4,z+1/4'
+5 'x+1/2,-y+1/2,-z'
+6 '-y+1/4,-x+1/4,-z+1/4'
+7 '-x,y+1/2,-z+1/2'
+8 'y+1/4,x+3/4,-z+3/4'
+9 'z,x,y'
+10 'z+3/4,-y+3/4,x+1/4'
+11 'z+1/2,-x+1/2,-y'
+12 'z+1/4,y+3/4,-x+3/4'
+13 '-z,x+1/2,-y+1/2'
+14 '-z+1/4,-y+1/4,-x+1/4'
+15 '-z+1/2,-x,y+1/2'
+16 '-z+3/4,y+1/4,x+3/4'
+17 '-x+3/4,z+1/4,y+3/4'
+18 'y,z,x'
+19 'x+1/4,z+3/4,-y+3/4'
+20 '-y,z+1/2,-x+1/2'
+21 '-x+1/4,-z+1/4,-y+1/4'
+22 'y+1/2,-z+1/2,-x'
+23 'x+3/4,-z+3/4,y+1/4'
+24 '-y+1/2,-z,x+1/2'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_symmetry_multiplicity
+MnTM12d Mn 0.125 0.381 0.869 0.948 12
+NiTM12d Ni 0.125 0.381 0.869 0.052 12
+NiTM4b Ni 0.625 0.625 0.625 0.79 4
+MnTM4b Mn 0.625 0.625 0.625 0.21 4
+LiLi_site Li 0.006 0.006 0.006 1.0 8
+OO1 O 0.3866 0.3866 0.3866 1.0 8
+OO2 O 0.1471 0.8584 0.1258 1.0 24

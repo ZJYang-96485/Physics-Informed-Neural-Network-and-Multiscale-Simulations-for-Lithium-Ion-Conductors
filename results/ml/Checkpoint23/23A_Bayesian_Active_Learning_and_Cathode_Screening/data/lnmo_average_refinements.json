@@ -1,0 +1,94 @@
+[
+  {
+    "source": "https://doi.org/10.1021/cm301148d",
+    "source_locator": "Table 1 coordinates and precise occupation values; twice-repeated results prose assigns 4b Ni/Mn order; capacity from Table 6",
+    "source_table_values": {
+      "a_A": "8.1644(2)",
+      "Mn12d_Ni12d_per_fu": "1.422(8)/0.078(8)",
+      "printed_Ni4b_Mn4b_per_fu": "0.105(5)/0.395(5)",
+      "applied_Ni4b_Mn4b_per_fu": "0.395(5)/0.105(5) in agreement with twice-repeated prose",
+      "conflict_status": "Table label order conflicts with narrative; table-literal Ni sum would be 0.183/fu. Validate against author model or independent chemistry before use."
+    },
+    "source_record_name": "OH700C",
+    "context": "OH700C synthesis treatment; partially ordered average diffraction model, not 700 C transport",
+    "coordinates": "structures\\LNMO_OH700C_author_table_average.cif",
+    "sha256": "9b7a609c3366b39d6ac2346059d5eaba0456b28732c07eb15732e2d219f9c544",
+    "space_group": "P 43 3 2",
+    "SG_number": 212,
+    "cell_a_A": 8.1644,
+    "cell_volume_A3": 544.2178999379842,
+    "sites": 56,
+    "formula_per_fu": {
+      "Mn": 1.527,
+      "Ni": 0.47300000000000003,
+      "Li": 1.0,
+      "O": 4.0
+    },
+    "shortest_noncoincident_A": 1.9051952346296763,
+    "LiO_tetrahedron_A_range": [
+      1.9328604444760602,
+      2.0165287904587688
+    ],
+    "TMO_octahedron_A_range": [
+      1.9051952346296763,
+      2.047044985971176
+    ],
+    "refined_average": true,
+    "Li_occupancy_basis": "no free Li occupancy in table; full as reported model convention",
+    "stoichiometric_exact_nominal": false,
+    "unresolved_vacancy_configuration": true,
+    "candidate_geometric_pairs_within_3p6A": 16,
+    "geometric_pair_status": "nearest 8-site Li endpoint pairs only; no vacancy/TM ordering or validated saddle",
+    "C_over_10_halfcell_discharge_mAh_g": [
+      125,
+      105
+    ],
+    "exact_match_to_charge_transport": false,
+    "transport_retrain_eligible": false
+  },
+  {
+    "source": "https://doi.org/10.1021/cm301148d",
+    "source_locator": "Table 2 OH600C; capacity comparison from Table 6",
+    "source_table_values": {
+      "a_A": "8.165(1)",
+      "O_u": "0.2632(4)",
+      "Mn16d_Ni16d_per_fu": "1.55(2)/0.45(2)"
+    },
+    "source_record_name": "OH600C",
+    "context": "OH600C synthesis treatment; disordered average with evidence of short range order",
+    "coordinates": "structures\\LNMO_OH600C_author_table_average.cif",
+    "sha256": "d4c13d51f8832ef47835910e9cf1258f83cbe78916d75de27395d136394966c9",
+    "space_group": "F d -3 m:2",
+    "SG_number": 227,
+    "cell_a_A": 8.165,
+    "cell_volume_A3": 544.3378921249998,
+    "sites": 56,
+    "formula_per_fu": {
+      "Mn": 1.55,
+      "Ni": 0.45,
+      "Li": 1.0,
+      "O": 4.0
+    },
+    "shortest_noncoincident_A": 1.9394705899683036,
+    "LiO_tetrahedron_A_range": [
+      1.9544513274131434,
+      1.9544513274131434
+    ],
+    "TMO_octahedron_A_range": [
+      1.9394705899683036,
+      1.9394705899683036
+    ],
+    "refined_average": true,
+    "Li_occupancy_basis": "no free Li occupancy in table; full as reported model convention",
+    "stoichiometric_exact_nominal": false,
+    "unresolved_vacancy_configuration": true,
+    "candidate_geometric_pairs_within_3p6A": 16,
+    "geometric_pair_status": "nearest 8-site Li endpoint pairs only; no vacancy/TM ordering or validated saddle",
+    "C_over_10_halfcell_discharge_mAh_g": [
+      115,
+      100
+    ],
+    "exact_match_to_charge_transport": false,
+    "transport_retrain_eligible": false
+  }
+]

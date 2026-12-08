@@ -1,0 +1,90 @@
+[
+  {
+    "material_id": "NMC811",
+    "structure_id": "ORegan-LGM50-positive",
+    "target": "apparent_GITT_chemical_diffusivity",
+    "units": "m2/s",
+    "missing_inputs": [],
+    "interval": [
+      6.488141553177901e-16,
+      2.5032618791348697e-15
+    ],
+    "prediction": 1.27442212066886e-15,
+    "applicability": "limited_protocol_domain",
+    "model": "XGB_depth3",
+    "feature_use": [
+      "temperature_K",
+      "x_li",
+      "branch"
+    ],
+    "no_migration_or_microstructure_used": true,
+    "log10_prediction": -14.894686698913574,
+    "model_run_id": "9f8daff827d49cc36f622b99ee90fd786c3a053b03d13abe8d4e8a71005ba234",
+    "interval_type": "descriptive Q90 absolute log residual from two held-cell folds, population coverage unverified",
+    "gp_posterior_sd_log10": null,
+    "source_training_cells": 2,
+    "structure_reference_used_as_feature": false,
+    "condition": {
+      "temperature_K": 298.15,
+      "x_li": 0.7,
+      "branch": "lit"
+    },
+    "reason": "Protocol reference; chemical diffusivity reflects the published reduction and assumed area.",
+    "input_completeness": "required protocol fields present; structure, migration and microstructure not modeled",
+    "declared_user_inputs_ignored": [],
+    "model_version": "TransportXGB-v0/22Q-XGB_depth3",
+    "requested_structure_file": null,
+    "prospective_label": false
+  },
+  {
+    "material_id": "NMC811",
+    "structure_id": "ORegan-LGM50-positive",
+    "target": "electrical_mobility",
+    "units": "m2/(V s)",
+    "missing_inputs": [],
+    "interval": null,
+    "prediction": null,
+    "applicability": "unsupported",
+    "model": null,
+    "feature_use": [],
+    "no_migration_or_microstructure_used": true,
+    "reason": "This estimator predicts protocol-specific apparent GITT chemical diffusivity.",
+    "model_version": null,
+    "requested_structure_file": null,
+    "prospective_label": false
+  },
+  {
+    "material_id": "LFP",
+    "structure_id": "LFP-Devi275",
+    "target": "apparent_GITT_chemical_diffusivity",
+    "units": "m2/s",
+    "missing_inputs": [],
+    "interval": null,
+    "prediction": null,
+    "applicability": "unsupported",
+    "model": null,
+    "feature_use": [],
+    "no_migration_or_microstructure_used": true,
+    "reason": "Only the original LG M50 NMC811 Li GITT protocol is supported.",
+    "model_version": null,
+    "requested_structure_file": null,
+    "prospective_label": false
+  },
+  {
+    "material_id": "NMC811",
+    "structure_id": "ORegan-LGM50-positive",
+    "target": "apparent_GITT_chemical_diffusivity",
+    "units": "m2/s",
+    "missing_inputs": [],
+    "interval": null,
+    "prediction": null,
+    "applicability": "out_of_domain",
+    "model": null,
+    "feature_use": [],
+    "no_migration_or_microstructure_used": true,
+    "reason": "Temperature is outside the protocol support.",
+    "model_version": null,
+    "requested_structure_file": null,
+    "prospective_label": false
+  }
+]

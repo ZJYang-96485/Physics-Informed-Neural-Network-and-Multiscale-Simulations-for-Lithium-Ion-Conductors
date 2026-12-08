@@ -1,0 +1,60 @@
+{
+  "version": "23A-preregistered-v1",
+  "recorded_local_date": "2026-12-08",
+  "priorities": "Predictors fixed; acquisition policy is the variable.",
+  "transport": {
+    "target": "apparent GITT chemical diffusivity log10(D/(1 m²/s))",
+    "source": "22Q ORegan 10.5281/zenodo.5171874",
+    "outer": "each of 2 cells completely held out in turn",
+    "unit": "complete branch-by-temperature curves",
+    "initial_groups": 2,
+    "budgets": [
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "paired_seeds": 20,
+    "threshold_log10_MAE": 0.2,
+    "reference": "calendar and overlapping fit-cell x grid, synthetic feature-only reference; no test features or labels",
+    "policies": [
+      "random",
+      "maximin",
+      "maxvar",
+      "ivr"
+    ],
+    "cost_status": "no retrospective lab times; prospective designated effort sensitivity kept separate"
+  },
+  "structural": {
+    "target": "nonspin-PBE sampled profile range eV",
+    "outer": "three locked 22N host-chemistry folds",
+    "reference": "held-out-from-acquisition training-domain host groups; no reference labels are revealed",
+    "initial_groups": [
+      24,
+      40
+    ],
+    "budgets": [
+      24,
+      40,
+      56,
+      80,
+      120
+    ],
+    "seed_count": 4,
+    "threshold_eV": 0.33,
+    "policies": [
+      "random",
+      "maximin",
+      "maxvar",
+      "ivr",
+      "ivr_row",
+      "ivr_cost",
+      "ivr_rbf"
+    ],
+    "cost_status": "proxy exact number of archived pathways acquired; no wall-clock time equivalence",
+    "ranking_scope": "fixed conditional comparisons, host-cluster bootstrap across archived held-out predictions; seeds share test groups"
+  },
+  "promotion": "Require evidence of independent coverage and meaningful matched benefit. Existing primary versions remain if insufficient.",
+  "physical_executed": false
+}

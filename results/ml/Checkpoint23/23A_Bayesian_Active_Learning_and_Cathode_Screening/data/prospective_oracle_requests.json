@@ -1,0 +1,92 @@
+[
+  {
+    "request": {
+      "material": "LNMO",
+      "physical_label": "composition, occupancy, structure ID",
+      "objective": "Recover near-nominal, state-registered coordinates with ICP + diffraction",
+      "exact_target_scope": "OH700C/OH600C exact neutron refinements plus named nominal comparator"
+    },
+    "status": "unresolved_prospective",
+    "label": null
+  },
+  {
+    "request": {
+      "material": "LMSO",
+      "physical_label": "directional NEB barriers, eV",
+      "objective": "Recover spin/U, magnetic consistency and exact periodic map",
+      "exact_target_scope": "mp-559240 127-atom reference; first P18 and winding-extending edge if recovered"
+    },
+    "status": "unresolved_prospective",
+    "label": null
+  },
+  {
+    "request": {
+      "material": "NMC811",
+      "physical_label": "apparent GITT D, m\u00b2/s and same-specimen descriptors",
+      "objective": "Acquire specimen-level images and repeated reference GITT by temperature and branch",
+      "exact_target_scope": "same production lot and each independent donor electrode with tomography and GITT"
+    },
+    "status": "unresolved_prospective",
+    "label": null
+  },
+  {
+    "request": {
+      "material": "LNMO",
+      "physical_label": "sigma_ion, S/m; chemistry-linked n_mobile, m\u207b\u00b3",
+      "objective": "Measure charge-carrier density and ion/electron separated conductivity",
+      "exact_target_scope": "near-nominal ordered and disordered matched SOC and density, same batch per phase"
+    },
+    "status": "unresolved_prospective",
+    "label": null
+  },
+  {
+    "request": {
+      "material": "LFP",
+      "physical_label": "D_chem or tracer D, m\u00b2/s, method-specific",
+      "objective": "Recovery of phase-resolved macroscale and b-axis transport",
+      "exact_target_scope": "oriented olivine grains with verified Li fraction, separate independent specimens"
+    },
+    "status": "unresolved_prospective",
+    "label": null
+  },
+  {
+    "request": {
+      "material": "LMO",
+      "physical_label": "directional barriers, eV",
+      "objective": "Identify exact x and a spanning spinel pathway",
+      "exact_target_scope": "Devi310 parent variant, Li-vacancy states predeclared with ordering"
+    },
+    "status": "unresolved_prospective",
+    "label": null
+  },
+  {
+    "request": {
+      "material": "LCO",
+      "physical_label": "tracer D tensor, m\u00b2/s",
+      "objective": "Separate in-plane, out-of-plane and interface effects",
+      "exact_target_scope": "Devi520 initial cell with corrected atom mapping; separate grain-oriented x series"
+    },
+    "status": "unresolved_prospective",
+    "label": null
+  },
+  {
+    "request": {
+      "material": "NMC811",
+      "physical_label": "effective solid chemical transport tensor, m\u00b2/s",
+      "objective": "Bound effective solid-phase transport under controlled orientation and contact",
+      "exact_target_scope": "spherical and cracked polycrystalline parameterized images with known tensor inputs"
+    },
+    "status": "unresolved_prospective",
+    "label": null
+  },
+  {
+    "request": {
+      "material": "LNMO",
+      "physical_label": "directional NEB barriers, eV",
+      "objective": "Check spinel winding and state-specific octa/tetra migration",
+      "exact_target_scope": "one validated ordered and two disordered explicit configuration examples at common x"
+    },
+    "status": "unresolved_prospective",
+    "label": null
+  }
+]
