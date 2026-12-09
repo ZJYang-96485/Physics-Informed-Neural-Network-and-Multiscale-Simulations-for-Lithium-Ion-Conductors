@@ -1,0 +1,29 @@
+{
+  "candidates_queried": 28,
+  "equal_budget_directional_queries": 28,
+  "replays": 8,
+  "independent_test_parents": 4,
+  "winning_bayesian_candidate": 4,
+  "nominal_candidate": 4,
+  "comparisons": [
+    {
+      "comparator": "Random",
+      "paired_replay_mean": 0.022578958891938512,
+      "bootstrap_CI": [
+        0.005348031252629712,
+        0.04362282712709756
+      ]
+    },
+    {
+      "comparator": "Space filling",
+      "paired_replay_mean": 0.005348031252629712,
+      "bootstrap_CI": [
+        0.0,
+        0.016044093757889136
+      ]
+    }
+  ],
+  "elapsed_s": 2.6980356000021857,
+  "discovery_mesh_solves": 224,
+  "validation_mesh_solves": 40
+}

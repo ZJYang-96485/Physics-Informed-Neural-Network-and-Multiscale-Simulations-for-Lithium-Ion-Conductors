@@ -1,0 +1,77 @@
+{
+  "history_audit_central": "2026-12-08T17:59:18.865899-06:00",
+  "isolated_validation_central": "2026-12-08T18:24:45.342392-06:00",
+  "timed_scientific_stages_wall_s": {
+    "Core_Numerical_Summary": 40.76839330000075,
+    "Sensitivity_Numerical_Summary": 8.730411900000036,
+    "Size_Aspect_Texture_Verification": 3.642806300002121,
+    "Robust_Design_Qualification": 2.6980356000021857,
+    "Robust_Qualified_Mesh_Audit": 3.9080948999981047,
+    "Learning_Qualification": 2.5022143999995023
+  },
+  "tracked_scientific_total_wall_s": 62.2499564000027,
+  "first_core_attempt_serialization_failures": 932,
+  "first_core_attempt_wall_s_approx": 36.7,
+  "released_distinct_case_records": 1992,
+  "released_distinct_qualified_labels": 1967,
+  "qualified_labels_by_table": {
+    "Core_Spatial_Features_and_Transport.csv": {
+      "case_records": 932,
+      "qualified": 932
+    },
+    "Sensitivity_Spatial_Features_and_Transport.csv": {
+      "case_records": 552,
+      "qualified": 552
+    },
+    "Size_Aspect_Texture_Cases.csv": {
+      "case_records": 264,
+      "qualified": 264
+    },
+    "Robust_Discovery_Cases.csv": {
+      "case_records": 112,
+      "qualified": 87
+    },
+    "Robust_Qualified_Mesh_Discovery_Cases.csv": {
+      "case_records": 112,
+      "qualified": 112
+    },
+    "Robust_Independent_Cases.csv": {
+      "case_records": 20,
+      "qualified": 20
+    }
+  },
+  "frozen_archive_commit": "33cc58912ee826a71eff970a8995e92d24bee163",
+  "frozen_archive_fingerprints_verified": 13,
+  "evaluated_notebook_code_cells": 5,
+  "verified_figure_layouts": 10,
+  "verified_figure_formats": 30,
+  "numerical_versions": {
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.0",
+    "xgboost": "3.4.1"
+  },
+  "numerical_python": "3.12.13",
+  "graphics_versions": {
+    "python": "3.13.5",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "pillow": "11.1.0",
+    "nbformat": "5.10.4",
+    "nbclient": "0.10.2",
+    "jupyter-client": "8.6.3",
+    "ipykernel": "6.30.1"
+  },
+  "portable_archive_smoke": {
+    "file_hashes_verified": 2121,
+    "example_case": "9219f9598d154003f7",
+    "example_prediction": 0.3941089336731966,
+    "maximum_example_prediction_and_endpoint_delta": 6.217248937900877e-15,
+    "example_fresh_fe_delta": 0.0,
+    "independent_model_rows_reproduced": 4128,
+    "max_refit_prediction_delta": 0.0
+  },
+  "release_verification_wall_s": 15.797793999998248
+}

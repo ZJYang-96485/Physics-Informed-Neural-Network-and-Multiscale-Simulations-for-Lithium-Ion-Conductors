@@ -1,0 +1,37 @@
+{
+  "audit_unix": 1796774358.8658986,
+  "archive_head": "33cc58912ee826a71eff970a8995e92d24bee163",
+  "parallel_series_2d": [
+    0.5271765280600014,
+    0.2185792349726462
+  ],
+  "parallel_series_3d": [
+    0.5272357161801451,
+    0.2185792349726844
+  ],
+  "independent_bayes_positive": {
+    "0.02": 5,
+    "0.12": 5
+  },
+  "locked_23C_Hill_and_GP_MAE": [
+    0.0409885547608573,
+    0.0255521813708609
+  ],
+  "independent_measured_transport_available": false,
+  "registered_measured_3D_volume_admitted": false,
+  "sources": {
+    "results/ml/Checkpoint23/23E_Learning_Microstructure_Transport/data/Same_Histogram_Contrasts.csv": "d9657d3d70db697591d2919af1ef69aac7a79b8c79b15a4f3f8413597437e701",
+    "results/ml/Checkpoint23/23E_Learning_Microstructure_Transport/data/Matched_3D_Contrasts.csv": "885e308522126e17c9c32b5639a828ffa2d722f1b4885ec34eea31c8d3badfc9",
+    "results/ml/Checkpoint23/23E_Learning_Microstructure_Transport/data/Design_Verification_Contrasts.csv": "3a9d89e7c3c940f9f4843ebc963545dee4829ea152f25df28ffbb87768446b68",
+    "results/ml/Checkpoint23/23E_Learning_Microstructure_Transport/data/GP_benchmark_summary.csv": "30643f4555395b03e0d9df3f020495b76becf140e3e799a411289c8bb318146d",
+    "results/ml/Checkpoint23/23E_Learning_Microstructure_Transport/data/GP_frozen_evaluation_predictions.csv": "123575237ef37f096390434c2e99d6c09a7d57fd2e80fffe3f8e919b42a5d67a",
+    "results/ml/Checkpoint23/23E_Learning_Microstructure_Transport/bundle/Checkpoint23E_Portable_Reproduction.zip": "5b2301c12f82c39f169422e293be94f6533550bb75492da8cbda346f77193470",
+    "results/ml/Checkpoint23/23E_Learning_Microstructure_Transport/models/Hill_Matern_GP.json": "7f7fb5012a29b7233965351f4d3c90c2866f9d24163f0be3239236d7216a7165",
+    "results/ml/Checkpoint23/23E_Learning_Microstructure_Transport/figures/Friday_Presentation/Presentation/Flagship_Figure_01_Microstructure_Transport.pdf": "db9124f259fd906015067778021feda4eebf86a7a48b9c81cca7ebfc285bd8be",
+    "results/ml/Checkpoint23/23E_Learning_Microstructure_Transport/figures/Friday_Presentation/Presentation/Flagship_Figure_02_Physics_Informed_Predictions.pdf": "66b31b0e8fd7c5a8b0f58e9fe3e8367acd5719d084bb0e0a0f52a0d975db77dc",
+    "results/ml/Checkpoint23/23E_Learning_Microstructure_Transport/sources/reproduction/Site5_Native_Masks.npz": "a2dff98c9b47bdfcc732216ebc1c7d2f6748d5ef395ca7edaacbdd21b0f18785",
+    "results/ml/Checkpoint23/23E_Learning_Microstructure_Transport/data/Five_Cathode_Comparison.csv": "8830c8a2d85b41af68d0d8ce90d80f01ff1fd787c4e8faaa17197093650cb8a0",
+    "results/ml/Checkpoint23/23E_Learning_Microstructure_Transport/data/LNMO_Reserve_Comparison.csv": "2723580a7f9dbdff43d33e6e9707f5a2f75fa23f5e3bc95adb440a61fd7567df",
+    "results/ml/Checkpoint23/23E_Learning_Microstructure_Transport/data/RVE_Continuation_Basis.csv": "bc0abd412c8c8f48d9cd4c1beebad29399be90d21e75b888ac74bbc9e20b2805"
+  }
+}

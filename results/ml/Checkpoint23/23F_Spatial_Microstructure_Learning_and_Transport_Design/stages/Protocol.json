@@ -1,0 +1,26 @@
+{
+  "registration": "Before generation, fitting, inspection of new target labels or search.",
+  "target": "Steady normalized solid-phase F for opposing Dirichlet faces and insulated other surfaces; beta normalized to unit length. 2D reduction eliminates local normal flux; 3D solves full tensor.",
+  "independent_unit": "geometry parent seed, with matched variants and directions clustered inside each parent",
+  "parent_plan": {
+    "development": "2D 30 parents across equiaxed, elongated and high-jitter equal-capacity mosaics",
+    "calibration": "2D 12 reserved parents across those families",
+    "test": "2D 15 fresh in-family parents and 5 separate clipped-domain edge-waisted parents; no use in selection",
+    "dimension_transfer": "3D 8 fresh irregular parents, true 3D, conditional on mesh qualification",
+    "sensitivity": "6 disjoint 2D seeds, intrinsic ratio and beta factorial",
+    "robust": "Separate design oracle and locked fresh verification parents",
+    "measured": "Read-only historical EBSD-derived masks, constrained exact pixel-count permutations. Descriptive only; no training."
+  },
+  "numerical_gates": {
+    "relative_mesh_change": 0.02,
+    "flux_balance": 1e-8,
+    "linear_residual": 1e-9,
+    "fixed_geometry_subdivision": "2D base 24 x 24, refine 2x,3x then 4x for flagged cases, 3D base 12 x 12 x 8 refine 2x,3x then 4x subject to max 80k cells per solve.",
+    "contrast": "paired absolute difference > sum of finest observed mesh changes and both qualified."
+  },
+  "descriptor_precommit": "Six directional correlation or path statistics families, grain-graph conductance and exact topology computed before finite elements. Held graph fitting remains separate.",
+  "selection": "Grouped donor CV on qualified 2D train parents only. Split conformal using per-parent max standardized log-residual on 12 separately frozen parents. Rank signs require mesh resolution. Parent bootstrap 12000 draws. No selection on locked or OOD datasets.",
+  "sensitivity": "Crossed controlled finite differences, descriptive effects restricted to design levels; factor allocation defined before analysis.",
+  "robust_objective": "Mean of the two worst normalized transport values from a four-scenario common uncertainty bundle; fixed candidate pool and 4 sequential choices after 3 common designs; 8 replays. Additional high-grid independent verification on 4 fresh geometry parents with changed scenarios, and common nominal and heuristic alternatives.",
+  "continuation": "Use CPU sparse solvers. Stop mesh growth after registered cap and report unresolved; physical validation requires independent measured orientation and transport. Keep checkpoint historical paths and Git intact."
+}

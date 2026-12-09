@@ -1,0 +1,89 @@
+{
+  "chosen": {
+    "Bayesian robust": {
+      "index": 4,
+      "arch": "blend",
+      "blend": 0.0,
+      "fraction": 0.67,
+      "band": 0.16
+    },
+    "Nominal-best from EI queries": {
+      "index": 4,
+      "arch": "blend",
+      "blend": 0.0,
+      "fraction": 0.67,
+      "band": 0.16
+    },
+    "Random search winner": {
+      "index": 5,
+      "arch": "blend",
+      "blend": 0.0,
+      "fraction": 0.67,
+      "band": 0.28
+    },
+    "Space-filling search winner": {
+      "index": 4,
+      "arch": "blend",
+      "blend": 0.0,
+      "fraction": 0.67,
+      "band": 0.16
+    },
+    "Conventional radial": {
+      "index": 4,
+      "arch": "radial",
+      "blend": 0.0,
+      "fraction": 0.67,
+      "band": 0.16
+    },
+    "Matched mixed texture": {
+      "index": 4,
+      "arch": "random",
+      "blend": 0.0,
+      "fraction": 0.67,
+      "band": 0.16
+    },
+    "Connectivity heuristic": {
+      "index": 4,
+      "arch": "connected",
+      "blend": 0.0,
+      "fraction": 0.67,
+      "band": 0.16
+    }
+  },
+  "scenarios": [
+    [
+      239100,
+      "high_jitter",
+      7.0,
+      0.035,
+      15.0
+    ],
+    [
+      239101,
+      "elongated",
+      5.0,
+      0.11,
+      18.0
+    ],
+    [
+      239102,
+      "equiaxed",
+      13.0,
+      0.17,
+      22.0
+    ],
+    [
+      239103,
+      "high_jitter",
+      3.3,
+      0.015,
+      26.0
+    ]
+  ],
+  "refinement": [
+    2,
+    3,
+    4
+  ],
+  "frozen_discovery_replay": 0
+}

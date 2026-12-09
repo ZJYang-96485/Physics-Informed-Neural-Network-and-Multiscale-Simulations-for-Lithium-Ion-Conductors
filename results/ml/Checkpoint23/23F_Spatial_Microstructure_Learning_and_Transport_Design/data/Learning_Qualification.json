@@ -1,0 +1,25 @@
+{
+  "elapsed_s": 2.5022143999995023,
+  "train_parents": 30,
+  "train_rows": 420,
+  "calibration_parents": 12,
+  "calibration_rows": 168,
+  "test_parents": {
+    "dimension_transfer": 8,
+    "held_family": 5,
+    "test": 15
+  },
+  "test_rows": {
+    "dimension_transfer": 64,
+    "held_family": 70,
+    "test": 210
+  },
+  "group_cv": {
+    "GP conventional": 3.0,
+    "GP spatial": 3.0,
+    "GP graph": 3.0,
+    "GP spatial+graph": 3.0,
+    "GP graph prior": 3.0,
+    "XGBoost": 240
+  }
+}

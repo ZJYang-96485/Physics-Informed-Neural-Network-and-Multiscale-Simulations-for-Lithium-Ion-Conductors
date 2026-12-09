@@ -1,0 +1,30 @@
+{
+  "winner": 4,
+  "scenarios": 4,
+  "policies": [
+    "Bayesian EI",
+    "Random",
+    "Space filling"
+  ],
+  "comparison": {
+    "Random": {
+      "mean": 0.022590308356919164,
+      "interval": [
+        0.005342824392672765,
+        0.043618001154614505
+      ]
+    },
+    "Space filling": {
+      "mean": 0.005342824392672765,
+      "interval": [
+        0.0,
+        0.016028473178018296
+      ]
+    }
+  },
+  "queried_candidates": 28,
+  "qualified_cases": 112,
+  "mesh_solves": 224,
+  "verification_objective": 0.3921577909763454,
+  "elapsed_s": 3.9080948999981047
+}

@@ -1,0 +1,10 @@
+partition,descriptor,parent_count,association_spearman,mean_descriptor_change
+dimension_transfer,lineal_path_2,8,0.8503146459584138,0.3128616898148149
+dimension_transfer,graph_fast_spanning,8,,1.0
+dimension_transfer,graph_min_cut,8,0.8095238095238096,0.6848994937499999
+held_family,lineal_path_2,5,-0.6,0.0951388888888889
+held_family,graph_fast_spanning,5,0.28867513459481287,0.8
+held_family,graph_min_cut,5,0.3,0.33204700000000004
+test,lineal_path_2,15,0.4392857142857142,0.25000000000000006
+test,graph_fast_spanning,15,-0.06185895741317418,0.9666666666666667
+test,graph_min_cut,15,0.6321428571428571,0.59275609

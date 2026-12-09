@@ -1,0 +1,257 @@
+{
+  "candidates": [
+    {
+      "index": 0,
+      "arch": "blend",
+      "blend": 0.0,
+      "fraction": 0.33,
+      "band": 0.16
+    },
+    {
+      "index": 1,
+      "arch": "blend",
+      "blend": 0.0,
+      "fraction": 0.33,
+      "band": 0.28
+    },
+    {
+      "index": 2,
+      "arch": "blend",
+      "blend": 0.0,
+      "fraction": 0.5,
+      "band": 0.16
+    },
+    {
+      "index": 3,
+      "arch": "blend",
+      "blend": 0.0,
+      "fraction": 0.5,
+      "band": 0.28
+    },
+    {
+      "index": 4,
+      "arch": "blend",
+      "blend": 0.0,
+      "fraction": 0.67,
+      "band": 0.16
+    },
+    {
+      "index": 5,
+      "arch": "blend",
+      "blend": 0.0,
+      "fraction": 0.67,
+      "band": 0.28
+    },
+    {
+      "index": 6,
+      "arch": "blend",
+      "blend": 0.22,
+      "fraction": 0.33,
+      "band": 0.16
+    },
+    {
+      "index": 7,
+      "arch": "blend",
+      "blend": 0.22,
+      "fraction": 0.33,
+      "band": 0.28
+    },
+    {
+      "index": 8,
+      "arch": "blend",
+      "blend": 0.22,
+      "fraction": 0.5,
+      "band": 0.16
+    },
+    {
+      "index": 9,
+      "arch": "blend",
+      "blend": 0.22,
+      "fraction": 0.5,
+      "band": 0.28
+    },
+    {
+      "index": 10,
+      "arch": "blend",
+      "blend": 0.22,
+      "fraction": 0.67,
+      "band": 0.16
+    },
+    {
+      "index": 11,
+      "arch": "blend",
+      "blend": 0.22,
+      "fraction": 0.67,
+      "band": 0.28
+    },
+    {
+      "index": 12,
+      "arch": "blend",
+      "blend": 0.44,
+      "fraction": 0.33,
+      "band": 0.16
+    },
+    {
+      "index": 13,
+      "arch": "blend",
+      "blend": 0.44,
+      "fraction": 0.33,
+      "band": 0.28
+    },
+    {
+      "index": 14,
+      "arch": "blend",
+      "blend": 0.44,
+      "fraction": 0.5,
+      "band": 0.16
+    },
+    {
+      "index": 15,
+      "arch": "blend",
+      "blend": 0.44,
+      "fraction": 0.5,
+      "band": 0.28
+    },
+    {
+      "index": 16,
+      "arch": "blend",
+      "blend": 0.44,
+      "fraction": 0.67,
+      "band": 0.16
+    },
+    {
+      "index": 17,
+      "arch": "blend",
+      "blend": 0.44,
+      "fraction": 0.67,
+      "band": 0.28
+    },
+    {
+      "index": 18,
+      "arch": "blend",
+      "blend": 0.68,
+      "fraction": 0.33,
+      "band": 0.16
+    },
+    {
+      "index": 19,
+      "arch": "blend",
+      "blend": 0.68,
+      "fraction": 0.33,
+      "band": 0.28
+    },
+    {
+      "index": 20,
+      "arch": "blend",
+      "blend": 0.68,
+      "fraction": 0.5,
+      "band": 0.16
+    },
+    {
+      "index": 21,
+      "arch": "blend",
+      "blend": 0.68,
+      "fraction": 0.5,
+      "band": 0.28
+    },
+    {
+      "index": 22,
+      "arch": "blend",
+      "blend": 0.68,
+      "fraction": 0.67,
+      "band": 0.16
+    },
+    {
+      "index": 23,
+      "arch": "blend",
+      "blend": 0.68,
+      "fraction": 0.67,
+      "band": 0.28
+    },
+    {
+      "index": 24,
+      "arch": "blend",
+      "blend": 1.0,
+      "fraction": 0.33,
+      "band": 0.16
+    },
+    {
+      "index": 25,
+      "arch": "blend",
+      "blend": 1.0,
+      "fraction": 0.33,
+      "band": 0.28
+    },
+    {
+      "index": 26,
+      "arch": "blend",
+      "blend": 1.0,
+      "fraction": 0.5,
+      "band": 0.16
+    },
+    {
+      "index": 27,
+      "arch": "blend",
+      "blend": 1.0,
+      "fraction": 0.5,
+      "band": 0.28
+    },
+    {
+      "index": 28,
+      "arch": "blend",
+      "blend": 1.0,
+      "fraction": 0.67,
+      "band": 0.16
+    },
+    {
+      "index": 29,
+      "arch": "blend",
+      "blend": 1.0,
+      "fraction": 0.67,
+      "band": 0.28
+    }
+  ],
+  "scenarios": [
+    [
+      238100,
+      "equiaxed",
+      8.0,
+      0.025,
+      10.0
+    ],
+    [
+      238101,
+      "elongated",
+      4.0,
+      0.09,
+      22.0
+    ],
+    [
+      238102,
+      "high_jitter",
+      12.0,
+      0.14,
+      14.0
+    ],
+    [
+      238103,
+      "equiaxed",
+      3.0,
+      0.01,
+      22.0
+    ]
+  ],
+  "methods": [
+    "Bayesian EI",
+    "Random",
+    "Space filling"
+  ],
+  "starts": 3,
+  "adaptive_choices": 4,
+  "replays": 8,
+  "proxy_mesh_subdivisions": [
+    1,
+    2
+  ],
+  "shared_objective": "mean of worst two of four normalized FE scores"
+}

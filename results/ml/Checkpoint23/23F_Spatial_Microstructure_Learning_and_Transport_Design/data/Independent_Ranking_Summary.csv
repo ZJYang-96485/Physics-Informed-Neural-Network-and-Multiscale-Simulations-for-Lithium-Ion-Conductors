@@ -1,0 +1,181 @@
+partition,model,control,parent_macro_accuracy,parents
+dimension_transfer,Frozen 23E GP (proxy audit),correlated,0.5625,8
+dimension_transfer,Frozen 23E GP (proxy audit),interrupted,0.4375,8
+dimension_transfer,Frozen 23E GP (proxy audit),random,0.5,8
+dimension_transfer,Frozen 23E GP (scope gate),correlated,0.25,8
+dimension_transfer,Frozen 23E GP (scope gate),interrupted,0.1875,8
+dimension_transfer,Frozen 23E GP (scope gate),random,0.25,8
+dimension_transfer,GP conventional,correlated,0.0,8
+dimension_transfer,GP conventional,interrupted,0.0,8
+dimension_transfer,GP conventional,random,0.0,8
+dimension_transfer,GP graph,correlated,0.8125,8
+dimension_transfer,GP graph,interrupted,1.0,8
+dimension_transfer,GP graph,random,0.875,8
+dimension_transfer,GP graph prior,correlated,0.375,8
+dimension_transfer,GP graph prior,interrupted,1.0,8
+dimension_transfer,GP graph prior,random,0.5,8
+dimension_transfer,GP spatial,correlated,0.9375,8
+dimension_transfer,GP spatial,interrupted,1.0,8
+dimension_transfer,GP spatial,random,1.0,8
+dimension_transfer,GP spatial+graph,correlated,1.0,8
+dimension_transfer,GP spatial+graph,interrupted,1.0,8
+dimension_transfer,GP spatial+graph,random,1.0,8
+dimension_transfer,Grain graph,correlated,0.6875,8
+dimension_transfer,Grain graph,interrupted,0.625,8
+dimension_transfer,Grain graph,random,0.5625,8
+dimension_transfer,Hill,correlated,0.0,8
+dimension_transfer,Hill,interrupted,0.0,8
+dimension_transfer,Hill,random,0.0,8
+dimension_transfer,Reuss,correlated,0.0,8
+dimension_transfer,Reuss,interrupted,0.0,8
+dimension_transfer,Reuss,random,0.0,8
+dimension_transfer,Voigt,correlated,0.0,8
+dimension_transfer,Voigt,interrupted,0.0,8
+dimension_transfer,Voigt,random,0.0,8
+dimension_transfer,XGBoost,correlated,1.0,8
+dimension_transfer,XGBoost,interrupted,1.0,8
+dimension_transfer,XGBoost,random,0.9375,8
+held_family,Frozen 23E GP (proxy audit),bottleneck,0.2,5
+held_family,Frozen 23E GP (proxy audit),clustered,0.3,5
+held_family,Frozen 23E GP (proxy audit),correlated,0.1,5
+held_family,Frozen 23E GP (proxy audit),dispersed,0.5,5
+held_family,Frozen 23E GP (proxy audit),interrupted,0.1,5
+held_family,Frozen 23E GP (proxy audit),random,0.2,5
+held_family,Frozen 23E GP (scope gate),bottleneck,0.0,5
+held_family,Frozen 23E GP (scope gate),clustered,0.0,5
+held_family,Frozen 23E GP (scope gate),correlated,0.0,5
+held_family,Frozen 23E GP (scope gate),dispersed,0.0,5
+held_family,Frozen 23E GP (scope gate),interrupted,0.0,5
+held_family,Frozen 23E GP (scope gate),random,0.0,5
+held_family,GP conventional,bottleneck,0.0,5
+held_family,GP conventional,clustered,0.0,5
+held_family,GP conventional,correlated,0.0,5
+held_family,GP conventional,dispersed,0.0,5
+held_family,GP conventional,interrupted,0.0,5
+held_family,GP conventional,random,0.0,5
+held_family,GP graph,bottleneck,0.8,5
+held_family,GP graph,clustered,1.0,5
+held_family,GP graph,correlated,0.7,5
+held_family,GP graph,dispersed,0.8,5
+held_family,GP graph,interrupted,0.8,5
+held_family,GP graph,random,0.9,5
+held_family,GP graph prior,bottleneck,0.8,5
+held_family,GP graph prior,clustered,1.0,5
+held_family,GP graph prior,correlated,0.9,5
+held_family,GP graph prior,dispersed,0.8,5
+held_family,GP graph prior,interrupted,1.0,5
+held_family,GP graph prior,random,0.9,5
+held_family,GP spatial,bottleneck,0.9,5
+held_family,GP spatial,clustered,1.0,5
+held_family,GP spatial,correlated,1.0,5
+held_family,GP spatial,dispersed,0.8,5
+held_family,GP spatial,interrupted,0.9,5
+held_family,GP spatial,random,0.9,5
+held_family,GP spatial+graph,bottleneck,0.8,5
+held_family,GP spatial+graph,clustered,1.0,5
+held_family,GP spatial+graph,correlated,1.0,5
+held_family,GP spatial+graph,dispersed,0.9,5
+held_family,GP spatial+graph,interrupted,0.9,5
+held_family,GP spatial+graph,random,0.9,5
+held_family,Grain graph,bottleneck,0.8,5
+held_family,Grain graph,clustered,1.0,5
+held_family,Grain graph,correlated,0.9,5
+held_family,Grain graph,dispersed,0.8,5
+held_family,Grain graph,interrupted,0.9,5
+held_family,Grain graph,random,1.0,5
+held_family,Hill,bottleneck,0.0,5
+held_family,Hill,clustered,0.0,5
+held_family,Hill,correlated,0.0,5
+held_family,Hill,dispersed,0.0,5
+held_family,Hill,interrupted,0.0,5
+held_family,Hill,random,0.0,5
+held_family,Reuss,bottleneck,0.0,5
+held_family,Reuss,clustered,0.0,5
+held_family,Reuss,correlated,0.0,5
+held_family,Reuss,dispersed,0.0,5
+held_family,Reuss,interrupted,0.0,5
+held_family,Reuss,random,0.0,5
+held_family,Voigt,bottleneck,0.0,5
+held_family,Voigt,clustered,0.0,5
+held_family,Voigt,correlated,0.0,5
+held_family,Voigt,dispersed,0.0,5
+held_family,Voigt,interrupted,0.0,5
+held_family,Voigt,random,0.0,5
+held_family,XGBoost,bottleneck,0.7,5
+held_family,XGBoost,clustered,1.0,5
+held_family,XGBoost,correlated,1.0,5
+held_family,XGBoost,dispersed,0.8,5
+held_family,XGBoost,interrupted,0.9,5
+held_family,XGBoost,random,1.0,5
+test,Frozen 23E GP (proxy audit),bottleneck,0.6333333333333333,15
+test,Frozen 23E GP (proxy audit),clustered,0.7,15
+test,Frozen 23E GP (proxy audit),correlated,0.5333333333333333,15
+test,Frozen 23E GP (proxy audit),dispersed,0.43333333333333335,15
+test,Frozen 23E GP (proxy audit),interrupted,0.5666666666666667,15
+test,Frozen 23E GP (proxy audit),random,0.7,15
+test,Frozen 23E GP (scope gate),bottleneck,0.0,15
+test,Frozen 23E GP (scope gate),clustered,0.0,15
+test,Frozen 23E GP (scope gate),correlated,0.0,15
+test,Frozen 23E GP (scope gate),dispersed,0.0,15
+test,Frozen 23E GP (scope gate),interrupted,0.0,15
+test,Frozen 23E GP (scope gate),random,0.0,15
+test,GP conventional,bottleneck,0.0,15
+test,GP conventional,clustered,0.0,15
+test,GP conventional,correlated,0.0,15
+test,GP conventional,dispersed,0.0,15
+test,GP conventional,interrupted,0.0,15
+test,GP conventional,random,0.0,15
+test,GP graph,bottleneck,0.7333333333333333,15
+test,GP graph,clustered,1.0,15
+test,GP graph,correlated,0.8666666666666667,15
+test,GP graph,dispersed,0.9333333333333333,15
+test,GP graph,interrupted,1.0,15
+test,GP graph,random,0.9333333333333333,15
+test,GP graph prior,bottleneck,0.7666666666666667,15
+test,GP graph prior,clustered,1.0,15
+test,GP graph prior,correlated,0.9333333333333333,15
+test,GP graph prior,dispersed,0.9,15
+test,GP graph prior,interrupted,1.0,15
+test,GP graph prior,random,1.0,15
+test,GP spatial,bottleneck,0.8,15
+test,GP spatial,clustered,1.0,15
+test,GP spatial,correlated,0.9333333333333333,15
+test,GP spatial,dispersed,0.9666666666666667,15
+test,GP spatial,interrupted,1.0,15
+test,GP spatial,random,1.0,15
+test,GP spatial+graph,bottleneck,0.8333333333333334,15
+test,GP spatial+graph,clustered,1.0,15
+test,GP spatial+graph,correlated,0.9666666666666667,15
+test,GP spatial+graph,dispersed,0.9333333333333333,15
+test,GP spatial+graph,interrupted,1.0,15
+test,GP spatial+graph,random,1.0,15
+test,Grain graph,bottleneck,0.6666666666666666,15
+test,Grain graph,clustered,0.8333333333333334,15
+test,Grain graph,correlated,0.6,15
+test,Grain graph,dispersed,0.7666666666666667,15
+test,Grain graph,interrupted,0.7,15
+test,Grain graph,random,0.8,15
+test,Hill,bottleneck,0.0,15
+test,Hill,clustered,0.0,15
+test,Hill,correlated,0.0,15
+test,Hill,dispersed,0.0,15
+test,Hill,interrupted,0.0,15
+test,Hill,random,0.0,15
+test,Reuss,bottleneck,0.0,15
+test,Reuss,clustered,0.0,15
+test,Reuss,correlated,0.0,15
+test,Reuss,dispersed,0.0,15
+test,Reuss,interrupted,0.0,15
+test,Reuss,random,0.0,15
+test,Voigt,bottleneck,0.0,15
+test,Voigt,clustered,0.0,15
+test,Voigt,correlated,0.0,15
+test,Voigt,dispersed,0.0,15
+test,Voigt,interrupted,0.0,15
+test,Voigt,random,0.0,15
+test,XGBoost,bottleneck,0.8666666666666667,15
+test,XGBoost,clustered,1.0,15
+test,XGBoost,correlated,1.0,15
+test,XGBoost,dispersed,0.9333333333333333,15
+test,XGBoost,interrupted,1.0,15
+test,XGBoost,random,1.0,15
