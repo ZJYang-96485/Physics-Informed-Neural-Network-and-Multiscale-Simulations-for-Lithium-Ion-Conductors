@@ -1,0 +1,33 @@
+{
+  "sha256": "81cbce129c67fe45373e0ca8cc208f802e0f07fdb8ec0869952a156632fdb314",
+  "bytes": 237232350,
+  "files": 507,
+  "private_replay": {
+    "hashes": 506,
+    "reference_solves": 229,
+    "max_abs_J": 0.0,
+    "notebook": "passed",
+    "VTK": 9,
+    "tables": [
+      "Verification",
+      "Manufactured_Convergence",
+      "Matched_Contrasts",
+      "Trace_Admissibility",
+      "Affine_Response_Tensors",
+      "Port_Recovery",
+      "Transient_Balance",
+      "Time_Step_Probe",
+      "Model_Comparison_Table",
+      "Model_Group_Means",
+      "Spatial_Uncertainty",
+      "Time_Comparison",
+      "Time_Model_Index",
+      "Paired_Group_Bootstrap",
+      "Isotexture",
+      "Principal_Tracer_Checks",
+      "Resolution_Probe"
+    ],
+    "wall_s": 50.993300800000725
+  },
+  "wall_s": 58.8631635999991
+}

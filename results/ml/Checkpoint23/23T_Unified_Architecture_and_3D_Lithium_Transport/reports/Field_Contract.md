@@ -1,0 +1,24 @@
+# Field and provenance contract
+
+**Version 1.** Load NPZ arrays with allow_pickle=False. The [simulation manifest](../data/Simulation_Manifest.csv) joins case_id to parent_geometry_id, material_id, parameter_set_id, boundary_condition_id, mesh_id, split, source group, n, drive axis, contrast, β, τ, conditions and SHA-256. Link geometry_id to Geometry_Manifest, material_id to Material_Registry, measured input to Source_Manifest and paths to the full local Provenance_Manifest. The GitHub selection has its own [review manifest](../Review_Manifest.csv). Detailed_Fields and Detailed_Geometries use the same format. Original masks are preserved. All field predictions in this release are conditional simulations.
+
+| Array or group | Units and convention |
+|---|---|
+| labels, phase_id, grain_id | Integer grid indexed x,y,z. Negative label means inactive. Phase 1 marks active cells. grain_id is the active-cell vector, ordered as argwhere(labels >= 0). CT uses a single phase placeholder. |
+| coordinates, face_coordinates | Right-handed box, origin at lower corner, normalized by L. For B, see conditional L_um. For C, TIFF z,y,x is transposed with the central crop origin in the source description. |
+| grain_orientation, diffusion_tensor | Grain-indexed orthogonal crystal-to-lab matrices and active-cell lab tensors D/D₀. Identity for isotropic CT carries no crystallographic observation. |
+| face_ids, normal_axis, adjacent, pairs | Six incident faces per cell ordered x−, x+, y−, y+, z−, z+. Global normal points along the positive axis. Adjacent cells and grain pairs are ordered minus to plus with −1 exterior. Each face has normalized area h². |
+| lines, gb, accessible | Segment center x,y,z, axis and four sorted incident labels. Count three or more distinct active grains. Each segment length h. GB marks internal contacts. Exterior access requires void connectivity to the box boundary. |
+| jump_beta, sheet_links, sheet_q | Face jump coefficient, pairs of global face IDs and signed integrated sheet flow from first to second. β = RₙD₀/L and τ = P/(D₀L). Geometry uncertainty includes steps interrupting links. |
+| concentration, chemical_potential, trace | Active-cell perturbation, normalized conjugate potential and auxiliary face value, all dimensionless. Linear law μ = c. No conversion to occupancy. |
+| flux_vector, flux_magnitude | Cell mean in x,y,z and Euclidean magnitude scaled by D₀Δc/L. |
+| face_flux, outward | Integrated current positive out of the incident cell and net exterior outflow, scaled by D₀Δc L. Opposite half-face currents can differ at sheets. |
+| conservation_residual, face_residual | Signed cell equation including storage and source, and free trace equation. Same integrated flow scale. Prescribed face residual slots are zeroed. |
+| effective_transport, numerical_uncertainty | Cap conductance G relative to D₀ on a nominal unit cube. For reservoir arrays this generic cap moment has no effective-property meaning. Use uptake and inventory instead. Numerical uncertainty stores scaled local residual only. Pair with Resolution_Probe, Focused_Refinement, Trace_Admissibility and Time_Step_Probe for discretization evidence. No probabilistic error bound is implied. |
+| time | Leading time axis on transient solution arrays only, in units L²/D₀. Geometry does not change. Time zero conditions appear in transient.py and time_data.py. |
+| coarse_trace, short_trace | Input-only iteration-limited solves. No change of mesh or target. |
+| Predicted fields | Representative NPZ files append method to case ID. c, J, q, trace and sigma are indexed as above. Sigma is componentwise three-fit SD for the residual, otherwise empty. Projection leaves the potential unchanged. Full predictions are reconstructible from models/predicted_traces.npz and pulse_traces.npz via the evaluation scripts. |
+
+For atomic and thermodynamic parameters use **Quantity** with explicit kind, unit, evidence, uncertainty, source, frame and state. Bare SI parameters require a matching state before scaling. Inputs from simulated operating grids are exact by design with epistemic uncertainty unspecified. Evidence and original limitations for literature numbers remain in the 23P and 23S tables. The matched-study contrast, tracer clock tests and the independent controls have separate scopes.
+
+Pass an integer mask and proper rotation matrices to Geometry, then a crystal tensor or per-grain tensors to its tensors method. Hybrid accepts the resulting lab-frame table. It accepts optional face-specific β in topology order. A scalar τ is supported. D may be updated between solves by rebuilding the local blocks. Nonlinear state advancement, sheet storage and field-driven geometry updates require additional equations. The 2D section adapter never implicitly converts a section to a measured volume.

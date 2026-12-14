@@ -1,0 +1,87 @@
+{
+  "start_observed": "2026-12-14T05:22:43-06:00",
+  "cutoff": "2026-12-14T05:54:08.516968-06:00",
+  "elapsed_to_packaging_s": 1885.516968,
+  "stages": {
+    "Verification": {
+      "wall_s": 0.1556138000014471,
+      "cpu_s": 0.28125
+    },
+    "Production": {
+      "wall_s": 13.34152990000075,
+      "cpu_s": 11.109375
+    },
+    "Pulse": {
+      "wall_s": 5.067720499999268,
+      "cpu_s": 5.03125
+    },
+    "Port": {
+      "wall_s": 1.7477160000016738,
+      "cpu_s": 1.71875
+    },
+    "Resolution": {
+      "wall_s": 4.571104700000433,
+      "cpu_s": 4.578125
+    },
+    "Fine": {
+      "wall_s": 61.4180809999998,
+      "cpu_s": 60.78125
+    },
+    "Detailed": {
+      "wall_s": 7.5513928000000305,
+      "cpu_s": 7.1875
+    },
+    "Tensors": {
+      "wall_s": 2.2791338000024552,
+      "cpu_s": 2.171875
+    },
+    "Bridge": {
+      "wall_s": 1.0368350999997347,
+      "cpu_s": 1.0
+    },
+    "Feature": {
+      "wall_s": 3.869326200001524,
+      "cpu_s": 3.765625
+    },
+    "Training": {
+      "wall_s": 53.56232870000167,
+      "cpu_s": 38.234375
+    },
+    "Evaluation": {
+      "wall_s": 3.123219199998857,
+      "cpu_s": 3.078125
+    },
+    "Reload": {
+      "wall_s": 1.985024900001008
+    },
+    "Time_data": {
+      "wall_s": 3.9397766000001866,
+      "cpu_s": 3.921875
+    },
+    "Time_fit": {
+      "wall_s": 8.306888299997809,
+      "cpu_s": 7.015625
+    },
+    "Time_eval": {
+      "wall_s": 1.6483396000003268,
+      "cpu_s": 1.484375
+    },
+    "Figures": {
+      "wall_s": 9.02961470000082,
+      "cpu_s": 8.921875
+    },
+    "Exports": {
+      "wall_s": 9.103957499999524,
+      "cpu_s": 8.984375
+    },
+    "Preservation_before": {
+      "wall_s": 77.46989410000242
+    },
+    "Preservation_after": {
+      "wall_s": 9.241448499997205
+    }
+  },
+  "measured_process_cpu_s": 169.265625,
+  "training_stage_wall_s": 61.86921699999948,
+  "notes": "Latest recorded execution per stage only. Overlap possible. No power sampling. Excludes environment startup, notebooks, prose, initial pilots, other failed attempts and final packaging. External bundle receipt has extraction and replay time."
+}

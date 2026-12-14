@@ -1,0 +1,45 @@
+test,error,tolerance,passed
+"axis 0, principal [1.0, 1.0, 1.0]",2.55351295664e-14,1e-09,True
+"axis 0, principal [0.3, 1.0, 0.02]",7.38298311376e-15,1e-09,True
+"axis 1, principal [1.0, 1.0, 1.0]",2.48689957516e-14,1e-09,True
+"axis 1, principal [0.3, 1.0, 0.02]",7.1054273576e-15,1e-09,True
+"axis 2, principal [1.0, 1.0, 1.0]",2.0872192863e-14,1e-09,True
+"axis 2, principal [0.3, 1.0, 0.02]",7.5384143372e-14,1e-09,True
+"full tensor rotated affine, J vector",5.28743715478e-15,1e-09,True
+rotated affine concentration,1.88737914186e-15,1e-09,True
+blocked,9.62193288008e-16,1e-09,True
+layer beta 0,2.44249065418e-15,1e-09,True
+interface continuity 0,1.34892097492e-14,1e-09,True
+layer beta 0.2,3.77475828373e-15,1e-09,True
+interface continuity 0.2,2.34937069798e-14,1e-09,True
+layer beta 3,1.73749903354e-14,1e-09,True
+interface continuity 3,7.77503061933e-14,1e-09,True
+23L tetrahedral RT0 vs cubical trace,7.1054273576e-15,1e-09,True
+23R series reduction,2.22044604925e-16,1e-09,True
+23K symmetry trigonal,1.63465784933e-15,1e-09,True
+23K symmetry cubic,0,1e-09,True
+23K symmetry orthorhombic,0,1e-09,True
+conducting plane with contacted ends,5.77315972805e-15,1e-09,True
+total bulk and sheet injection,2.73114864058e-14,1e-09,True
+sheet nodal continuity,3.39728245535e-14,1e-09,True
+sheet edge magnitude,4.2674197509e-16,1e-09,True
+coordinate cycle flux,7.43849426499e-15,1e-09,True
+full interface conservation,7.85127009689e-15,1e-09,True
+manufactured convergence c,0.0653064929476,0.2,True
+manufactured convergence J,0.0897056981368,0.2,True
+mass step 0,2.68565623611e-15,1e-09,True
+mass step 1,3.74595347208e-15,1e-09,True
+mass step 2,6.27533749994e-15,1e-09,True
+mass step 3,1.06843939995e-14,1e-09,True
+mass step 4,1.39264056945e-14,1e-09,True
+mass step 5,1.42399032119e-14,1e-09,True
+mass step 6,1.35688749935e-14,1e-09,True
+mass step 7,1.62408445305e-14,1e-09,True
+mass step 8,2.52939480439e-14,1e-09,True
+mass step 9,2.6358605391e-14,1e-09,True
+mass step 10,2.68761192037e-14,1e-09,True
+mass step 11,3.76142706833e-14,1e-09,True
+reject wrong D_tracer,0,1e-09,True
+reject wrong normal_resistance,0,1e-09,True
+scaling,0,1e-09,True
+reject tracer as chemical,0,1e-09,True
