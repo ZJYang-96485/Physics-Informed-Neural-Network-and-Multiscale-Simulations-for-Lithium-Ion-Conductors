@@ -1,0 +1,16 @@
+scope,status,reason
+LiCoO2 migration,CONDITIONAL,Five-image climbing band at one state. No transfer of bulk chemical mobility.
+Long-time MD tensor,NO-GO,"Site counts, window stability and potential transfer are insufficient."
+KMC,CONDITIONAL,Uniform-rate exclusion model only.
+Directional tracer,GO,"Matched units, ideal slab and 3D rotation checks at 673.15 K."
+Closed phase evolution,GO,"Free energy, mass, bounds and mesh comparisons at admitted steps."
+Phase-to-probe transfer,GO,One way. No electrochemical clock inferred.
+Aligned fixed geometry,GO,Conservative G and regional fields subject to per-case checks.
+General oblique flux,NO-GO,Out-of-bounds reconstructed values under high contrast.
+Fine-response prediction,GO,Parent-held simulation labels within modeled support.
+Unrestricted uncertainty,NO-GO,Large mechanism and orientation shifts degrade coverage.
+Prospective model update,GO,Improved within-support errors on 80 fresh forecasts.
+Bayesian advantage,NO-GO,Leading policies reach the same four winners.
+Candidate design,CONDITIONAL,Trade-off choices for 4 micrometre bounding cubes.
+Independent particle validation,NO-GO,No matched experimental transport labels.
+900 second charging,NO-GO,Required kinetic scales can be computed. Full-cell response is unknown.

@@ -1,0 +1,55 @@
+{
+  "start_local": "2026-12-14T07:14:46-06:00",
+  "last_receipt": "2026-12-14T12:32:29-06:00",
+  "elapsed_s": 19063.209189,
+  "gpu_device_Wh": 236.81352638888887,
+  "gpu_telemetry_busy_equiv_s": 4344.29,
+  "observed_s": 18781.0,
+  "samples": 938,
+  "min_available_GiB": 7.86,
+  "min_free_disk_GiB": 222.54,
+  "gpu_C_max": 76,
+  "gpu_VRAM_MiB_max": 4642,
+  "on_battery_samples": 0,
+  "cpu_h": 30.927543055555557,
+  "unparsed_cpu": 0,
+  "gpu_process_h": 5.1781589891666675,
+  "by_group": {
+    "Analysis and protection": {
+      "wall_s": 35.09703560001071,
+      "cpu_s": 25.296875,
+      "gpu_wall_s": 0.0
+    },
+    "Dynamics": {
+      "wall_s": 15064.800231200003,
+      "cpu_s": 27606.015625,
+      "gpu_wall_s": 15040.004688699999
+    },
+    "Figures and review": {
+      "wall_s": 63.187198700004956,
+      "cpu_s": 52.234375,
+      "gpu_wall_s": 0.0
+    },
+    "Phase evolution and transfer": {
+      "wall_s": 479.58391680000204,
+      "cpu_s": 912.71875,
+      "gpu_wall_s": 0.0
+    },
+    "Quantum ESPRESSO": {
+      "wall_s": 32582.5691918,
+      "cpu_s": 72644.78,
+      "gpu_wall_s": 3601.3676723
+    },
+    "Simulation and learning": {
+      "wall_s": 405.7451956000077,
+      "cpu_s": 736.46875,
+      "gpu_wall_s": 0.0
+    },
+    "Three-dimensional design": {
+      "wall_s": 8710.945133999987,
+      "cpu_s": 9361.640625,
+      "gpu_wall_s": 0.0
+    }
+  },
+  "limitations": "Overlapping wall intervals cannot be summed as elapsed time. GPU process hours include host work. Power samples include system GPU use. CPU includes QE footer precision and recorded processes, excluding uninstrumented preparation, first failed wrappers, monitor and most rendering subprocesses. Final pack and reproduction times are in the bundle receipt."
+}

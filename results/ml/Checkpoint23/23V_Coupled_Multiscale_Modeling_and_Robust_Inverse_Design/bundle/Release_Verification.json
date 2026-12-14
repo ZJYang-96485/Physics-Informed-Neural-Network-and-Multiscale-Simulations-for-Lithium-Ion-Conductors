@@ -1,0 +1,21 @@
+{
+  "files": 3125,
+  "compression_and_test_s": 27.408395700003894,
+  "pack_cpu_s": 8.6875,
+  "sha256": "8f6d687f9965ca23e6e7ea5033cf6c56c8b3de670ad9f18092596e9270c92b6a",
+  "bundle_bytes": 576200427,
+  "clean_extraction": {
+    "verified_files": 3124,
+    "matched_designs": 2,
+    "recovered_ridge_test_mae": 0.001964975747953318,
+    "forecast_records": 264,
+    "phase_transfer": 171,
+    "training_parents": 96,
+    "band_max_eV": 0.6633777543,
+    "wall_s": 17.42698800000653,
+    "cpu_s": 6.46875,
+    "status": "PASS"
+  },
+  "end_central": "2026-12-14T12:34:28-06:00",
+  "campaign_wall_s": 19182.561539
+}

@@ -1,0 +1,146 @@
+stage,case,reason,response,evidence
+Inherited 23U,105 Ry interrupted,Battery operation. Historical calculation excluded.,Fresh 105 Ry work in 23V on AC.,Stoichiometric_Response
+NEB build,Dependency lookup in the first local build,Private copy required dependent make targets.,Reused compiled PW and modules of matching source in private directory.,scripts/neb_build.sh
+Periodic phase evolution,"48 squared 270 K, step 0.0001, iteration 364",Li fraction reached -0.00161627. Rejected.,Reran sensitive cases at 0.00002 and 0.00001. No clipping.,Phase_Field_Convergence
+Probe export,duplicate scalar balance key,Initial export stopped.,Corrected merge and reran.,Probe_Admission
+Orientation assignment,duplicate n key,First merge failed.,Corrected summary export and repeated.,Site5_Assignment
+Design confirmation,NumPy integer at JSON serialization,Initial four runs could not be reused.,Converted identifiers to native integer and repeated.,Independent_Selection
+Figure preparation,3D axis padding and flux array key,Initial summary render stopped.,Set axis padding separately and use stored flux_magnitude.,scripts/summary_figures.py
+Physical transfer,potential validation,Endpoint and bridge forces disagree with PBE.,Use trajectories only as conditional stability and residence diagnostics.,Potential_Validation
+Field_Qualification_Table,"1600, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 266
+Field_Qualification_Table,"1602, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 268
+Field_Qualification_Table,"1603, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 269
+Field_Qualification_Table,"1604, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 270
+Field_Qualification_Table,"1605, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 271
+Field_Qualification_Table,"1606, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 272
+Field_Qualification_Table,"1607, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 273
+Field_Qualification_Table,"1608, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 274
+Field_Qualification_Table,"1609, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 275
+Field_Qualification_Table,"1610, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 276
+Field_Qualification_Table,"1611, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 277
+Field_Qualification_Table,"1612, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 278
+Field_Qualification_Table,"1613, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 279
+Field_Qualification_Table,"1614, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 280
+Field_Qualification_Table,"1615, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 281
+Field_Qualification_Table,"1616, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 282
+Field_Qualification_Table,"1617, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 283
+Field_Qualification_Table,"1618, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 284
+Field_Qualification_Table,"1619, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 285
+Field_Qualification_Table,"1620, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 286
+Field_Qualification_Table,"1621, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 287
+Field_Qualification_Table,"1622, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 288
+Field_Qualification_Table,"1623, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 289
+Field_Qualification_Table,"1624, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 290
+Field_Qualification_Table,"1625, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 291
+Field_Qualification_Table,"1628, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 294
+Field_Qualification_Table,"1629, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 295
+Field_Qualification_Table,"1630, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 296
+Field_Qualification_Table,"1631, channel, 8.0, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Field_Qualification_Table.csv row 297
+Site5_Assignment,"12, 0, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 3
+Site5_Assignment,"12, 1, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 5
+Site5_Assignment,"12, 2, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 7
+Site5_Assignment,"12, 3, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 9
+Site5_Assignment,"12, 4, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 11
+Site5_Assignment,"12, 5, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 13
+Site5_Assignment,"12, 6, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 15
+Site5_Assignment,"12, 7, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 17
+Site5_Assignment,"12, 8, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 19
+Site5_Assignment,"12, 9, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 21
+Site5_Assignment,"12, 0, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 23
+Site5_Assignment,"12, 1, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 25
+Site5_Assignment,"12, 2, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 27
+Site5_Assignment,"12, 3, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 29
+Site5_Assignment,"12, 4, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 31
+Site5_Assignment,"12, 5, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 33
+Site5_Assignment,"12, 6, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 35
+Site5_Assignment,"12, 7, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 37
+Site5_Assignment,"12, 8, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 39
+Site5_Assignment,"12, 9, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 41
+Site5_Assignment,"34, 0, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 43
+Site5_Assignment,"34, 1, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 45
+Site5_Assignment,"34, 2, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 47
+Site5_Assignment,"34, 3, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 49
+Site5_Assignment,"34, 4, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 51
+Site5_Assignment,"34, 5, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 53
+Site5_Assignment,"34, 6, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 55
+Site5_Assignment,"34, 7, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 57
+Site5_Assignment,"34, 8, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 59
+Site5_Assignment,"34, 9, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 61
+Site5_Assignment,"34, 0, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 63
+Site5_Assignment,"34, 1, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 65
+Site5_Assignment,"34, 2, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 67
+Site5_Assignment,"34, 3, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 69
+Site5_Assignment,"34, 4, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 71
+Site5_Assignment,"34, 5, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 73
+Site5_Assignment,"34, 6, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 75
+Site5_Assignment,"34, 7, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 77
+Site5_Assignment,"34, 8, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 79
+Site5_Assignment,"34, 9, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 81
+Site5_Assignment,"9430, 0, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 83
+Site5_Assignment,"9430, 1, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 85
+Site5_Assignment,"9430, 2, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 87
+Site5_Assignment,"9430, 3, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 89
+Site5_Assignment,"9430, 4, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 91
+Site5_Assignment,"9430, 5, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 93
+Site5_Assignment,"9430, 6, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 95
+Site5_Assignment,"9430, 7, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 97
+Site5_Assignment,"9430, 8, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 99
+Site5_Assignment,"9430, 9, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 101
+Site5_Assignment,"9430, 0, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 103
+Site5_Assignment,"9430, 1, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 105
+Site5_Assignment,"9430, 2, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 107
+Site5_Assignment,"9430, 3, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 109
+Site5_Assignment,"9430, 4, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 111
+Site5_Assignment,"9430, 5, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 113
+Site5_Assignment,"9430, 7, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 117
+Site5_Assignment,"9430, 8, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 119
+Site5_Assignment,"9430, 9, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 121
+Site5_Assignment,"9548, 0, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 123
+Site5_Assignment,"9548, 1, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 125
+Site5_Assignment,"9548, 2, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 127
+Site5_Assignment,"9548, 3, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 129
+Site5_Assignment,"9548, 4, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 131
+Site5_Assignment,"9548, 5, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 133
+Site5_Assignment,"9548, 7, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 137
+Site5_Assignment,"9548, 8, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 139
+Site5_Assignment,"9548, 9, 8.0, ranked, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 141
+Site5_Assignment,"9548, 0, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 143
+Site5_Assignment,"9548, 1, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 145
+Site5_Assignment,"9548, 2, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 147
+Site5_Assignment,"9548, 3, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 149
+Site5_Assignment,"9548, 4, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 151
+Site5_Assignment,"9548, 5, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 153
+Site5_Assignment,"9548, 6, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 155
+Site5_Assignment,"9548, 7, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 157
+Site5_Assignment,"9548, 8, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 159
+Site5_Assignment,"9548, 9, 8.0, as_drawn, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Site5_Assignment.csv row 161
+Expanded_Robustness,"9618, tilt12, 8, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Expanded_Robustness.csv row 76
+Expanded_Robustness,"34, tilt12, 8, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Expanded_Robustness.csv row 96
+Expanded_Robustness,"12, tilt12, 8, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Expanded_Robustness.csv row 116
+Expanded_Robustness,"32, tilt12, 8, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Expanded_Robustness.csv row 136
+Candidate_Robustness_Table,"34, tilt12, 8, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Candidate_Robustness_Table.csv row 16
+Candidate_Robustness_Table,"12, tilt12, 8, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Candidate_Robustness_Table.csv row 36
+Candidate_Robustness_Table,"13, exchangeFast, 8, 32",failed time_screen,Exclude failed observable at this resolution. Cohorts can overlap.,Candidate_Robustness_Table.csv row 52
+Candidate_Robustness_Table,"13, large, 8, 32",failed time_screen,Exclude failed observable at this resolution. Cohorts can overlap.,Candidate_Robustness_Table.csv row 54
+Candidate_Robustness_Table,"13, open, 8, 32",failed time_screen,Exclude failed observable at this resolution. Cohorts can overlap.,Candidate_Robustness_Table.csv row 61
+Candidate_Robustness_Table,"32, tilt12, 8, 32","failed scalar, field",Exclude failed observable at this resolution. Cohorts can overlap.,Candidate_Robustness_Table.csv row 76
+Coupled_Probe,"baseline, baseline, 4, 1, vacancy, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 44
+Coupled_Probe,"baseline, baseline, 5, 1, vacancy, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 54
+Coupled_Probe,"baseline, baseline, 6, 1, vacancy, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 63
+Coupled_Probe,"baseline, baseline, 7, 1, vacancy, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 72
+Coupled_Probe,"baseline, baseline, 8, 1, vacancy, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 81
+Coupled_Probe,"rotated, rotated, 4, 0, vacancy, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 209
+Coupled_Probe,"rotated, rotated, 5, 0, vacancy, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 219
+Coupled_Probe,"rotated, rotated, 6, 0, vacancy, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 228
+Coupled_Probe,"rotated, rotated, 7, 0, vacancy, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 237
+Coupled_Probe,"rotated, rotated, 8, 0, vacancy, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 246
+Coupled_Probe,"texture2, texture2, 5, 1, vacancy, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 474
+Coupled_Probe,"texture2, texture2, 6, 1, vacancy, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 483
+Coupled_Probe,"texture2, texture2, 7, 1, vacancy, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 492
+Coupled_Probe,"texture2, texture2, 8, 1, vacancy, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 501
+Coupled_Probe,"baseline, baseline, 3, 1, symmetric, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 517
+Coupled_Probe,"baseline, baseline, 4, 1, symmetric, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 520
+Coupled_Probe,"baseline, baseline, 5, 1, symmetric, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 523
+Coupled_Probe,"baseline, baseline, 6, 1, symmetric, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 526
+Coupled_Probe,"baseline, baseline, 7, 1, symmetric, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 529
+Coupled_Probe,"baseline, baseline, 8, 1, symmetric, 24","failed scalar, field",Refined in Probe_Admission,Coupled_Probe.csv row 532

@@ -1,0 +1,94 @@
+task,group,wall_s,cpu_s,gpu_wall_s,record,scope
+ab_105_4,Quantum ESPRESSO,44.8231789,40.91,44.8231789,electronic/ab_105_4/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+ab_105_4half,Quantum ESPRESSO,45.8095006,41.91,45.8095006,electronic/ab_105_4half/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+ab_105_4neg,Quantum ESPRESSO,47.2518318,43.15,47.2518318,electronic/ab_105_4neg/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+ab_105_6,Quantum ESPRESSO,82.3641566,76.24,82.3641566,electronic/ab_105_6/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+affine_bridge_m,Quantum ESPRESSO,589.2363879,1536.99,0,electronic/affine_bridge_m/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+affine_bridge_p,Quantum ESPRESSO,582.5389373,1494.32,0,electronic/affine_bridge_p/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+affine_minimum_m,Quantum ESPRESSO,394.8772129,972.18,0,electronic/affine_minimum_m/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+affine_minimum_p,Quantum ESPRESSO,405.9509028,993.93,0,electronic/affine_minimum_p/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+c_105_4,Quantum ESPRESSO,39.8630372,35.87,39.8630372,electronic/c_105_4/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+c_105_4half,Quantum ESPRESSO,40.1633765,36.39,40.1633765,electronic/c_105_4half/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+c_105_4neg,Quantum ESPRESSO,40.2136519,36.47,40.2136519,electronic/c_105_4neg/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+c_105_6,Quantum ESPRESSO,63.5861259,58.55,63.5861259,electronic/c_105_6/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+CI5,Quantum ESPRESSO,872.6318178,748.97,872.6318178,electronic/CI5/neb.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+curv_bridge_0_minus,Quantum ESPRESSO,372.8579784,847.64,0,electronic/curv_bridge_0_minus/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+curv_bridge_0_plus,Quantum ESPRESSO,370.7925058,844.63,0,electronic/curv_bridge_0_plus/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+curv_bridge_1_minus,Quantum ESPRESSO,325.6342308,718.55,0,electronic/curv_bridge_1_minus/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+curv_bridge_1_plus,Quantum ESPRESSO,334.8861162,749.34,0,electronic/curv_bridge_1_plus/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+curv_bridge_2_minus,Quantum ESPRESSO,354.009476,798.17,0,electronic/curv_bridge_2_minus/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+curv_bridge_2_plus,Quantum ESPRESSO,349.4688602,780.02,0,electronic/curv_bridge_2_plus/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+curv_site_0_minus,Quantum ESPRESSO,351.4810341,792.71,0,electronic/curv_site_0_minus/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+curv_site_0_plus,Quantum ESPRESSO,329.810027,727.23,0,electronic/curv_site_0_plus/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+curv_site_1_minus,Quantum ESPRESSO,329.073392,729,0,electronic/curv_site_1_minus/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+curv_site_1_plus,Quantum ESPRESSO,332.8230695,739.11,0,electronic/curv_site_1_plus/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+curv_site_2_minus,Quantum ESPRESSO,331.4420768,729.97,0,electronic/curv_site_2_minus/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+curv_site_2_plus,Quantum ESPRESSO,361.6771696,806.79,0,electronic/curv_site_2_plus/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+dense_bridge,Quantum ESPRESSO,1954.508699,4980,0,electronic/dense_bridge/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+dense_bridge_cminus,Quantum ESPRESSO,4084.505117,10140,0,electronic/dense_bridge_cminus/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+dense_bridge_cplus,Quantum ESPRESSO,4995.456016,12720,0,electronic/dense_bridge_cplus/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+dense_minimum,Quantum ESPRESSO,2238.207851,5400,0,electronic/dense_minimum/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+dense_minimum_cminus,Quantum ESPRESSO,1553.998134,3720,0,electronic/dense_minimum_cminus/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+dense_minimum_cplus,Quantum ESPRESSO,1401.864735,3399.15,0,electronic/dense_minimum_cplus/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+left_standard,Quantum ESPRESSO,326.2873624,721.39,0,electronic/left_standard/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+NEB5,Quantum ESPRESSO,1833.46682,1600.23,1833.46682,electronic/NEB5/neb.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+ref_105_4,Quantum ESPRESSO,34.5684765,28.76,34.5684765,electronic/ref_105_4/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+ref_105_6,Quantum ESPRESSO,45.2083249,41.22,45.2083249,electronic/ref_105_6/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+right_standard,Quantum ESPRESSO,330.6927555,739.02,0,electronic/right_standard/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+saddle90,Quantum ESPRESSO,416.7122392,945.21,0,electronic/saddle90/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+saddle_dense,Quantum ESPRESSO,773.1180585,2021.28,0,electronic/saddle_dense/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+saddle_hard,Quantum ESPRESSO,341.4890998,546.33,0,electronic/saddle_hard/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+saddle_narrow,Quantum ESPRESSO,357.8852898,795.12,0,electronic/saddle_narrow/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+saddle_spin1,Quantum ESPRESSO,637.8895721,1563.46,0,electronic/saddle_spin1/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+site_dense,Quantum ESPRESSO,547.8874923,1306.03,0,electronic/site_dense/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+site_hard,Quantum ESPRESSO,286.2375023,416.66,0,electronic/site_hard/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+site_narrow,Quantum ESPRESSO,307.9525832,647.52,0,electronic/site_narrow/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+site_spin1,Quantum ESPRESSO,580.3605158,1373.76,0,electronic/site_spin1/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+site_standard,Quantum ESPRESSO,326.2100198,662.38,0,electronic/site_standard/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+soft275_m,Quantum ESPRESSO,370.8641136,836.07,0,electronic/soft275_m/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+soft275_p,Quantum ESPRESSO,335.7857733,746.26,0,electronic/soft275_p/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+soft550_m,Quantum ESPRESSO,359.5386744,794.49,0,electronic/soft550_m/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+soft550_p,Quantum ESPRESSO,337.1905377,745.38,0,electronic/soft550_p/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+tight_bridge,Quantum ESPRESSO,48.3526698,45,48.3526698,electronic/tight_bridge/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+tight_site,Quantum ESPRESSO,40.4365461,32.79,40.4365461,electronic/tight_site/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+vac_bridge,Quantum ESPRESSO,38.4113707,34.4,38.4113707,electronic/vac_bridge/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+vac_final,Quantum ESPRESSO,31.3884615,27.67,31.3884615,electronic/vac_final/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+vac_relax,Quantum ESPRESSO,252.8283255,236.16,252.8283255,electronic/vac_relax/scf.out,Parent PWSCF or NEB footer. Rounded when printed in minutes.
+Inputs,Analysis and protection,0.3338821,0.15625,0,logs/Inputs.json,Recorded process time plus explicit worker receipts if available.
+Preservation_before,Analysis and protection,12.3066993,11.859375,0,logs/Preservation_before.json,Recorded process time plus explicit worker receipts if available.
+Preservation_after,Analysis and protection,17.9683658,9.046875,0,logs/Preservation_after.json,Recorded process time plus explicit worker receipts if available.
+Context,Analysis and protection,0.38106,0.265625,0,logs/Context.json,Recorded process time plus explicit worker receipts if available.
+Charge,Analysis and protection,2.4829493,2.4375,0,logs/Charge.json,Recorded process time plus explicit worker receipts if available.
+Diagnostics,Analysis and protection,0.165023,0.15625,0,logs/Diagnostics.json,Recorded process time plus explicit worker receipts if available.
+Experiment,Analysis and protection,1.4452178,1.375,0,logs/Experiment.json,Recorded process time plus explicit worker receipts if available.
+Registry,Analysis and protection,0.0138383,0,0,logs/Registry.json,Recorded process time plus explicit worker receipts if available.
+Dynamics,Dynamics,15040.00469,27581.76562,15040.00469,logs/Dynamics.json,"Whole CHGNet process including force checks, four equilibration seeds plus pilot seed, pilots, production and serialization."
+MD_Analysis,Dynamics,6.489866,6.40625,0,logs/MD_Analysis.json,Recorded process time plus explicit worker receipts if available.
+Residence,Dynamics,10.887216,10.734375,0,logs/Residence.json,Recorded process time plus explicit worker receipts if available.
+KMC,Dynamics,7.4184605,7.109375,0,logs/KMC.json,Recorded process time plus explicit worker receipts if available.
+Evolution,Phase evolution and transfer,64.6157448,115.203125,0,logs/Evolution.json,Recorded process time plus explicit worker receipts if available.
+Coupling,Phase evolution and transfer,86.6312821,165.515625,0,logs/Coupling.json,Recorded process time plus explicit worker receipts if available.
+Additional_Probes,Phase evolution and transfer,133.8280733,258.484375,0,logs/Additional_Probes.json,Recorded process time plus explicit worker receipts if available.
+Phase_Generalization,Phase evolution and transfer,194.5088166,373.515625,0,logs/Phase_Generalization.json,Recorded process time plus explicit worker receipts if available.
+Robust,Three-dimensional design,156.3839703,164.421875,0,logs/Robust.json,Recorded process time plus explicit worker receipts if available.
+Refinement,Three-dimensional design,130.5860025,128.015625,0,logs/Refinement.json,Recorded process time plus explicit worker receipts if available.
+Selection,Three-dimensional design,157.6102048,509.96875,0,logs/Selection.json,Recorded process time plus explicit worker receipts if available.
+Joint,Three-dimensional design,355.1426914,685.5625,0,logs/Joint.json,Recorded process time plus explicit worker receipts if available.
+Margins,Three-dimensional design,715.3247873,701.8125,0,logs/Margins.json,Recorded process time plus explicit worker receipts if available.
+TimeAudit,Three-dimensional design,2095.479536,2064.859375,0,logs/TimeAudit.json,Recorded process time plus explicit worker receipts if available.
+Clock,Three-dimensional design,5015.797733,4948.8125,0,logs/Clock.json,Recorded process time plus explicit worker receipts if available.
+Assimilation,Three-dimensional design,84.6202084,158.1875,0,logs/Assimilation.json,Recorded process time plus explicit worker receipts if available.
+First_Cohort,Simulation and learning,126.2538376,243.375,0,logs/First_Cohort.json,Recorded process time plus explicit worker receipts if available.
+Fresh,Simulation and learning,17.5595944,29.734375,0,logs/Fresh.json,Added cohort only. Previously cached workers removed.
+Fit,Simulation and learning,22.196162,16.34375,0,logs/Fit.json,Recorded process time plus explicit worker receipts if available.
+Prospective,Simulation and learning,193.8549406,364.984375,0,logs/Prospective.json,Recorded process time plus explicit worker receipts if available.
+Feedback,Simulation and learning,45.880661,82.03125,0,logs/Feedback.json,Recorded process time plus explicit worker receipts if available.
+Art,Figures and review,26.3205271,25.5625,0,logs/Art.json,Recorded process time plus explicit worker receipts if available.
+ArtB,Figures and review,11.2638981,10.90625,0,logs/ArtB.json,Recorded process time plus explicit worker receipts if available.
+Atomic_Figures,Figures and review,5.527638,5.359375,0,logs/Atomic_Figures.json,Recorded process time plus explicit worker receipts if available.
+MD_Figure,Figures and review,2.5468609,2.5,0,logs/MD_Figure.json,Recorded process time plus explicit worker receipts if available.
+Transfer_Figure,Figures and review,1.0834081,1.0625,0,logs/Transfer_Figure.json,Recorded process time plus explicit worker receipts if available.
+Strain_Figure,Figures and review,0.6514925,0.59375,0,logs/Strain_Figure.json,Recorded process time plus explicit worker receipts if available.
+Updated_Robustness_Figures,Figures and review,3.0572353,2.984375,0,logs/Updated_Robustness_Figures.json,Recorded process time plus explicit worker receipts if available.
+Format_Checks,Figures and review,9.2685282,2.71875,0,logs/Format_Checks.json,Recorded process time plus explicit worker receipts if available.
+Notebook,Figures and review,3.4676105,0.546875,0,logs/Notebook.json,Recorded process time plus explicit worker receipts if available.

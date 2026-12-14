@@ -1,0 +1,3 @@
+material,phase,x,branch,direction,initial,final,dx_A,dy_A,dz_A,source,barrier_eV,scenario_min_eV,scenario_max_eV,kinetics,prefactor,qualification
+LiCoO2,O3 ordered periodic,0.75,one vacancy per four Li sites,basal,A,B,2.815,0,0,CI5,0.6633777543,0.663354139797,0.681181271328,CONDITIONAL,1e12 to 1e14 /s hypothetical,fixed model only
+LiCoO2,O3 ordered periodic,0.75,one vacancy per four Li sites,basal,B,A,-2.815,-0,-0,CI5,0.6633776795,0.663354139797,0.681181271328,CONDITIONAL,1e12 to 1e14 /s hypothetical,fixed model only

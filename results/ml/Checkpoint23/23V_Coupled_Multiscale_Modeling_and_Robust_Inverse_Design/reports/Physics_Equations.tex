@@ -1,0 +1,73 @@
+\documentclass[10pt]{article}
+\usepackage[margin=18mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx}
+\begin{document}
+\section*{Cathode transport equations, Checkpoint 23V}
+Numbers match the source guide. See the guide for the variable definitions, limiting assumptions and references.
+\par\medskip\noindent\textbf{1. Mass balance in the active solid}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle \partial_t C+\nabla\!\cdot{\bf J}=0,\qquad {\bf J}=-{\bf M}\nabla\mu$}\par
+\par\medskip\noindent\textbf{2. Linear perturbation used for design}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle u=\frac{C-C_0}{\Delta C},\quad \hat\mu=u,\quad {\bf j}=\frac{L{\bf J}}{D_0\Delta C}=-{\bf D}^{*}\nabla_* u$}\par
+\par\medskip\noindent\textbf{3. Length and time scales}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle {\bf x}_*={\bf x}/L,\quad t_*={D_0t}/{L^2},\quad {\bf D}^*={\bf D}/{D_0},\quad t_{80}=t^*_{80}L^2/D_0$}\par
+\par\medskip\noindent\textbf{4. Rotate the principal transport tensor}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle {\bf D}_g^*={\bf R}_g\,{\rm diag}(d_a,d_b,d_c)\,{\bf R}_g^{T}$}\par
+\par\medskip\noindent\textbf{5. Normal exchange with a common boundary trace}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle \beta=\frac{R_nD_0}{L},\qquad j_{g\to b}=\frac{2}{\beta}\,(u_g^{\rm wall}-z_b)$}\par
+\par\medskip\noindent\textbf{6. Tangential sheet and junction conservation}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle P=\delta D_{\parallel},\quad \tau=\frac{P}{D_0 L},\quad {\bf j}_s=-\tau\nabla_s z,\quad \nabla_s\!\cdot{\bf j}_s=\sum_g j_{g\to b}$}\par
+\par\medskip\noindent\textbf{7. Six half-face currents in a cubic cell}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle {\bf H}=h[{\bf B}{\bf D}^*{\bf B}^{T}+|{\bf B}|\,{\rm diag}(D^*_{ii})|{\bf B}|^{T}]$}\par
+\par\medskip\noindent\textbf{8. Half-resistance and cell conservation}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle {\bf q}=[{\bf H}^{-1}+{\rm diag}(\beta_f/2h^2)]^{-1}(u{\bf 1}-{\bf z}),\quad \sum_f q_f+\frac{h^3(u-u^o)}{\Delta t_*}=0$}\par
+\par\medskip\noindent\textbf{9. Outputs under two separate loadings}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle {\bf j}_{\rm cell}={\bf B}^T{\bf q}/(2h^2),\quad G_i=\frac{Q_{\rm in}+Q_{\rm out}}{2},\quad K_{ij}^{D}={\bf z}_i^T{\bf A}{\bf z}_j$}\par
+\par\medskip\noindent\textbf{10. A finite reservoir exchange rate}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle j_{\rm out}={\rm Bi}\,w\,(z-u_{\rm bath}),\quad {\rm Bi}=k_sL/D_0,\quad \bar u=\sum_i V_i u_i/\sum_i V_i$}\par
+\par\medskip\noindent\textbf{11. Response and heterogeneity}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle t^*_{80}=\inf\{t_*:\bar u\geq0.8\},\quad \sigma_{\max}=\max_{t_*}\sqrt{\langle(u-\bar u)^2\rangle_V}$}\par
+\par\medskip\noindent\textbf{12. Registered screening utility}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle S=\frac{1}{2}(G_{1}+G_{3}-t^*_{80}-\sigma_{\max})+0.3(\phi-0.78)$}\par
+\par\medskip\noindent\textbf{13. Kohn--Sham forces and local curvature}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle \hat H_{\rm KS}\psi_i=\epsilon_i\hat S\psi_i,\quad {\bf F}_a=-\partial E/\partial{\bf R}_a,\quad K_\alpha\simeq-F_\alpha(\delta)/\delta$}\par
+\par\medskip\noindent\textbf{14. From path forces to a candidate saddle}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle {\bf F}^{\rm NEB}_i=-\nabla E_i|_\perp+{\bf F}^{s}_{i,\parallel},\quad {\bf F}^{\rm CI}_i=-\nabla E_i+2(\nabla E_i\cdot\hat t_i)\hat t_i$}\par
+\par\medskip\noindent\textbf{15. Electron-density redistribution}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle \rho({\bf r})=\sum_{\bf G}\rho_{\bf G}e^{i{\bf G}\cdot{\bf r}},\qquad N_{\Delta}=\frac{1}{2}\int|\rho_2-\rho_1|\,dV$}\par
+\par\medskip\noindent\textbf{16. Fixed-volume molecular dynamics}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle m_i\ddot{\bf r}_i=-\nabla_i E_{\rm ML},\qquad {\bf v}_{n+1}={\bf v}_n+\frac{\Delta t}{2}({\bf a}_n+{\bf a}_{n+1})$}\par
+\par\medskip\noindent\textbf{17. Tracer tensor and collective correlations}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle D^{\rm tr}_{ij}=\lim_{t\to\infty}\frac{\langle\Delta r_i\Delta r_j\rangle}{2t},\quad D^{\rm coll}_{ij}=\lim_{t\to\infty}\frac{\langle\sum_a\Delta r_{ai}\sum_b\Delta r_{bj}\rangle}{2Nt}$}\par
+\par\medskip\noindent\textbf{18. Chemical transport and zero-count limit}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle D_{\rm chem}=D_{\rm coll}\frac{\partial\ln a}{\partial\ln C},\qquad \lambda_{95}(N_{\rm hop}=0)=\frac{-\ln(0.05)}{\sum_r N_r t_r}$}\par
+\par\medskip\noindent\textbf{19. Shared saddle and detailed balance}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle k_{ij}=\nu e^{-(E^\ddagger-E_i)/k_BT},\qquad \frac{k_{ij}}{k_{ji}}=e^{-(E_j-E_i)/k_BT}$}\par
+\par\medskip\noindent\textbf{20. Residence-time sampling}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle K=\sum_{e\in{\cal A}} k_e,\qquad \Delta t=-\ln U/K,\qquad {\Pr}(e)=k_e/K$}\par
+\par\medskip\noindent\textbf{21. Sensitivity of a candidate jump}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle \partial\ln k/\partial E_a=-1/(k_BT),\quad D^{(0)}_{\rm 2D}=za^2 k p_v/4$}\par
+\par\medskip\noindent\textbf{22. Regular-solution energy density}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle f(c)=\rho_s[k_BT(c\ln c+(1-c)\ln(1-c))+\Omega c(1-c)]+\frac{1}{2}\nabla c\cdot{\boldsymbol{\kappa}}\nabla c$}\par
+\par\medskip\noindent\textbf{23. Scaled variational potential}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle \theta=k_BT/\Omega,\quad \kappa_i^*=\kappa_i/(\rho_s\Omega L^2),\quad \mu^*=\theta\ln\frac{c}{1-c}+1-2c-\sum_i\kappa_i^*\partial_i^2 c$}\par
+\par\medskip\noindent\textbf{24. Conserved periodic evolution}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle \partial_s c=\nabla_*\cdot({\bf M}^*\nabla_*\mu^*),\quad \frac{dF^*}{ds}=-\int\nabla_*\mu^*\cdot{\bf M}^*\nabla_*\mu^*\,dV_*\leq 0$}\par
+\par\medskip\noindent\textbf{25. Fourier update at each wave vector}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle \hat c^{n+1}=\frac{\hat c^n-\Delta s\,m\,\widehat{(g(c^n)-b c^n)}}{1+\Delta s\,m(K+b)},\quad m=\sum_i M_i^*k_i^2,\quad K=\sum_i\kappa_i^*k_i^2$}\par
+\par\medskip\noindent\textbf{26. Cell-average transfer at a fixed time}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle \bar c_B=\frac{\sum_{i\in B}V_i c_i}{\sum_{i\in B}V_i},\qquad \sum_B V_B\bar c_B=\sum_i V_i c_i$}\par
+\par\medskip\noindent\textbf{27. Two deliberately different probe laws}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle a_v=0.1+0.9(1-\bar c),\quad a_m=0.1+3.6\bar c(1-\bar c),\quad {\bf D}_p^*=a\,{\rm diag}(1/8,1,1/8)$}\par
+\par\medskip\noindent\textbf{28. Temperature interpolation by direction}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle \ln D_j=\ln D_{0j}-E_j/(k_BT),\qquad \min_b\sum_i[(\ln D_i-{\bf x}_i^T b)/(\delta D_i/D_i)]^2$}\par
+\par\medskip\noindent\textbf{29. Two maintained faces of a slab}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle \frac{M(t)}{M_\infty}=1-\frac{8}{\pi^2}\sum_{m=0}^{\infty}\frac{\exp[-(2m+1)^2\pi^2 D t/L^2]}{(2m+1)^2}$}\par
+\par\medskip\noindent\textbf{30. Two aligned blocks with perfect contact}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle D_{\rm series}=\frac{2}{1/D_{ab}+1/D_c},\qquad D_{\rm parallel}=\frac{D_{ab}+D_c}{2}$}\par
+\par\medskip\noindent\textbf{31. Residual transfer between grids}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle \hat G_{32}=G_8+\hat f({\bf x}),\quad {\bf w}_\lambda=\arg\min_{\bf w}\{\|{\bf y}-{\bf Xw}\|^2+\lambda\|{\bf w}\|^2\}$}\par
+\par\medskip\noindent\textbf{32. Parent-level calibration}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle r_i=|G_i-\hat G_i|,\quad k=\lceil(n+1)(1-\alpha)\rceil,\quad I({\bf x})=[\hat G-r_{(k)},\hat G+r_{(k)}]$}\par
+\par\medskip\noindent\textbf{33. Expected improvement for maximization}\par\smallskip
+\noindent\resizebox{0.92\linewidth}{!}{$\displaystyle {\rm EI}=(m-S_{\rm best})\Phi(z)+s\varphi(z),\qquad z=(m-S_{\rm best})/s$}\par
+\end{document}

@@ -1,0 +1,33 @@
+{
+  "policies": [
+    "EI",
+    "coarse",
+    "random",
+    "maximin",
+    "heuristic",
+    "hybrid"
+  ],
+  "features": [
+    "G8",
+    "G8_stress",
+    "t8",
+    "sd8",
+    "fast_x",
+    "solid",
+    "gbx",
+    "turn",
+    "spans",
+    "c_flux_cv"
+  ],
+  "utility": "(G+stress-t80-sd)/2+.3*(solid-.78)",
+  "reference": [
+    0,
+    0.6
+  ],
+  "budgets": "6 initial then 10",
+  "length_um": 4,
+  "crack": 0,
+  "pools": 4,
+  "at": "2026-12-14T07:29:57-06:00",
+  "code": "cc426f575a8f4d2be067e37f6a3dc9301c388039b0adf7fd2104ccd859b2588c"
+}
