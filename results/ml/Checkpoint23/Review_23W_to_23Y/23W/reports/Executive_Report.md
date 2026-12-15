@@ -1,0 +1,26 @@
+# Checkpoint 23W · Which cathode design should advance?
+
+**Keep V9430 for aligned through-flow and V9548 for a conditional compromise. Retain U12 when filling uniformity matters most. No design earns an orientation-independent recommendation.** These are predictions under specified dimensionless loads. The 3D particles are simulations, including those assigned measured grain orientations.
+
+[Five-page review](23W_Decision_and_Figures.pdf) · [Executed notebook](../notebooks/Checkpoint23W_Review.ipynb) · [Decision register](../data/Decision_Register.csv)
+
+## What the plan got right and what needed testing
+
+The plan correctly separated cap flow from bath uptake, used common input settings and required fresh families. Three qualifications govern the decision. A small difference that survives averaging can still fall below grid movement for an individual pair. Higher normal resistance and fast-axis alignment can favor different particles. A steady solution that satisfies conservation can still give inadmissible concentrations under a changing load. We froze the decision rules before new reference labels, then ran separate follow-ups on numerical ties and transient failures. [Original plan review](Plan_Review_and_Lock.md) · [Timestamp](../logs/PreRegistration.json).
+
+## Verified in simulation
+
+- **Nominal case.** With $r=8$, $\beta=0.06$, $\tau=0.003$ and $\mathrm{Bi}=1$, V9430, V9548 and U12 give $G^*=0.60746,0.59286,0.55978$, respectively. V9548 exceeds U12 by 0.03308, above the 0.00973 movement. Its peak filling spread is 0.11195 versus 0.11861 for V9430, a reduction of 0.00666 against movement of 0.00251. It clears the uniformity check at ratios 4, 8 and 16, with a tie at 1.5. U12 and V9548 tie on peak spread. U12 is more uniform at 80% filling. None of the three filling-time gaps clears refinement. [Design evidence](Design_Mechanisms.md).
+- **Normal resistance.** At fixed nominal orientations, V9430 beats V9548 at every sampled β from 0.04 to 0.18 on the field test. A separate scalar check favors V9548 at zero and V9430 at 0.01. The switch between these values is unresolved. On the historical 64 inputs, V9548 cleared 57 flow and 32 uniformity comparisons, including 30 jointly. Further work on the 12 V9430 flow ties resolved seven. Five remain open. [Numerical review](Numerical_Review.md).
+- **Orientation transfer.** The revised steady calculation restored the historical 8× pass count from 2/80 to 80/80 without clipping. All 36 reserved 32→64 fields passed. V9548 beat U12 six times and lost six times. V9430 beat V9548 nine times and lost three. In the reserved 32³ fine bath test the first step failed the concentration bounds on all 36 assignments. We reject those histories for ranking. The repeated orientations come from [one NMC811 EBSD section](https://doi.org/10.5281/zenodo.18037709). Counts describe scenarios, with no claim about manufacturing probabilities. [Paired results](../data/High_Reserve_Decision.csv).
+- **Prediction and search.** On 48 untouched pairs the field GP had MAE 0.00139 versus 0.00160 for coarse flow. Both supported 19 correct calls. The GP also made 24 unsupported calls on numerical ties. At equal CPU limits coarse-leader selection recovered the maximum-G family in all four pools and six of eleven Pareto families. The GP selection found none of those leaders. Use the coarse solve to shortlist, verify with finer fields and abstain on unresolved margins. Four pools do not establish general superiority. [Prospective comparison](Prospective_Screen.md).
+
+## Conditional hypothesis and next decision
+
+Fewer contacts normal to the drive help when the fast directions are already favorable and normal resistance matters. All 18 controlled increases in projected contact area reduced G on the fine scalar checks at both tested resistances. Total area also changed. At 64³ the axial sibling beat the radial one in 10 of 12 new aligned families with two ties. The same supports with measured frames gave seven wins, one loss and four ties. [Finer family audit](../data/Family64_Summary.csv). Before advancing a physical particle, re-evaluate its actual contact network and orientation field.
+
+**Highest-value measurement.** Measure the current and normal concentration jump across a registered NMC811 boundary, with independent bulk diffusivity, length and surface exchange at matched lithium fraction, phase and temperature. In synthetic recovery, adding spatial profiles to inventory reduced the median spread of estimated Bi from 0.170 to 0.072, but β barely changed (0.050 to 0.048). Reserve complete particles and a separate batch for validation.
+
+**Highest-value numerical test.** Require a conservative transient scheme that preserves concentration bounds on the rejected oblique pulses under simultaneous time and space refinement. Retain the affine, jump and sheet tests and use unseen orientation assignments. Until this passes, leave high-contrast uniformity unresolved. The other material checks provide no NMC811 calibration. Real cell charging, lifetime and manufacturability remain unsupported.
+
+[Equations and primary sources](Equations_and_Evidence.md) · [Parameter recovery and other materials](Physical_Transfer.md) · [Cost, failures and preservation](Execution_Record.md) · [Reproduction](../README.md)

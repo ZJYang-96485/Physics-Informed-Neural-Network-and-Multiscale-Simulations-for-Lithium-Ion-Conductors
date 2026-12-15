@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-15T20:05:32.276152+00:00",
+  "n": 432,
+  "inputs": {
+    "scripts/forecast.py": "a54e88cca4237f20d091e6ce57f91afdb37637173502781382dd34fc1b8da62d",
+    "scripts/batches.py": "9c945727e046d2ba9e518473f8b8d5c56857e2afd81814672aa7ca92c2b7b5f1",
+    "locks/input.json": "be7d1c3002a52013b06552dd22475fa97e9a708eccb37895573acc56220523cb",
+    "locks/historical_training.json": "68d7ba99d696b60e994901a1ba66af536cd14b0c6203096c140767cef17bc8b3",
+    "scripts/engine.py": "4ca6d94bd79a422b69d3b24836d3588a8a2ae887f95fba7cd57855f377b3fb52",
+    "scripts/diag.py": "470cca1f53e4050ba99add0b70e17302a81dcb413bb3eb5a6295035e53e162c7",
+    "data/hold_forecasts.csv": "ae6d85f8e64708dc5a6aceaaf36c8f1dba359e5bd3aa3003f6c8554dcc205d93",
+    "data/hold_training.csv": "15b30794049e994a206ef11d8871628e7c1cd1f6ed32ae4dabe06a2ccd11b801"
+  },
+  "wall": 5.094451427459717,
+  "cpu": 1.25,
+  "features": [
+    "coarse",
+    "Mxx",
+    "Myy",
+    "gb_density",
+    "L",
+    "ng",
+    "beta",
+    "exposure"
+  ],
+  "version": "all prior data seen, scalar residuals only"
+}

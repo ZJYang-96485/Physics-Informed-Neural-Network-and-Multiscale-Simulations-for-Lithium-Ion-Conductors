@@ -1,0 +1,28 @@
+{
+  "start": "2026-12-14T21:34:33-06:00",
+  "end": "2026-12-14T21:35:56-06:00",
+  "archive": "Checkpoint23W_Portable_Reproduction.zip",
+  "archive_bytes": 164475414,
+  "sha256": "a2ddd421277d1b3a0213665b8f7fdbb73377269b83bc56719a9492a2ad47dc8e",
+  "manifest_sha256": "70046eead7ecc8cc816be4b83607ed3554c32c1de41ef82fb0b981bf9a551913",
+  "entries": 10368,
+  "check": "CRC, SHA-256 and isolated extraction",
+  "extracted_to": "c1",
+  "clean_regression": {
+    "status": "PASS",
+    "indexed": 10367,
+    "nominal32": {
+      "9430": 0.6025303785034763,
+      "9548": 0.587970814522683,
+      "12": 0.5549413204425975
+    },
+    "peak16": 0.10771607192972113,
+    "manufactured_jump_error": 2.0239174919334198e-12,
+    "forecasts": 60,
+    "wall_s": 63.69946720000007,
+    "cpu_s": 10.953125
+  },
+  "elapsed_s": 82.55445460000192,
+  "pack_cpu_s": 16.375,
+  "campaign_s": 14276.0
+}

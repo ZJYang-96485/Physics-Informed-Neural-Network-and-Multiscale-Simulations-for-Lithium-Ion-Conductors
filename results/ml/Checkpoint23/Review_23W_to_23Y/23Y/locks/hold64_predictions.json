@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-15T20:45:57.178645+00:00",
+  "n": 144,
+  "inputs": {
+    "scripts/extra_steady.py": "e87ac5a2cea3ab603d7c98987115263133ce901365ccb49563c30f663b8813b7",
+    "scripts/engine.py": "4ca6d94bd79a422b69d3b24836d3588a8a2ae887f95fba7cd57855f377b3fb52",
+    "scripts/batches.py": "9c945727e046d2ba9e518473f8b8d5c56857e2afd81814672aa7ca92c2b7b5f1",
+    "scripts/forecast.py": "a54e88cca4237f20d091e6ce57f91afdb37637173502781382dd34fc1b8da62d",
+    "scripts/quality.py": "9868e92bef7736760eef7952ddeda77685e3b633417f1c50b6ce5ba175eb404b",
+    "locks/input.json": "be7d1c3002a52013b06552dd22475fa97e9a708eccb37895573acc56220523cb",
+    "locks/supplement.json": "b5ac71dc274d8509d2c7ae3534502c3df421bdee11965fd4e1fcc33827b25bdf",
+    "data/hold64_forecasts.csv": "203d396652ce95df807c73732dcca756989fb1f001814473ccefff7bc3dc4b5a",
+    "data/hold64_training.csv": "4f0d225ae568989ba1f163782321bc5c8600238000f1c986899dfbdbe13ace5c"
+  },
+  "wall": 1.4061250686645508,
+  "cpu": 0.328125,
+  "features": [
+    "coarse",
+    "Mxx",
+    "Myy",
+    "gb_density",
+    "L",
+    "ng",
+    "beta",
+    "exposure"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "utc": "2026-12-15T20:59:14.626142+00:00",
+  "primary_jobs": 1656,
+  "checks": 309793,
+  "reference_steps": 123613,
+  "failures": [],
+  "min": -4.713129210452551e-10,
+  "max": 1.0,
+  "global_max": 1.0699176653959914e-11,
+  "constitutive_max": 1.0821011297644515e-10,
+  "original_max": 0.9282989477627336,
+  "primary_qualified": 1683,
+  "primary_states": 1683,
+  "eligible_local_maps": 1683,
+  "min_rms": {
+    "J_rms": 0.1778733925500777,
+    "c_rms": 0.219678530734451
+  },
+  "primary_CPU_h": 8.406766493055555,
+  "primary_GPU_h": 0.23305868209944833,
+  "wall": 3.9669620990753174,
+  "steady64_positive": 4,
+  "steady64_negative": 7,
+  "steady64_switch": 5,
+  "rank_texture64": {
+    "one_third": 0.8999999999999999,
+    "reference": 0.9217391304347825,
+    "triple": 0.9286956521739129
+  }
+}

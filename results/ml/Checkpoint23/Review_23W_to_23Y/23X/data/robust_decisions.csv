@@ -1,0 +1,35 @@
+seed,quantity,domain,tested,levels,finest_gap,finest_allowance,finest_decision,across_paths,decision
+-1,G,nominal only,steady,positive,0.0146038268309581,0.0098189268451637,positive,positive,positive
+-1,peak_sd,nominal only,primary historical_path bridge fine,unresolved unresolved positive positive,0.0017905081486581,0.0016917493013146,positive,unresolved,positive
+30000,G,reserve only,steady,negative,-0.1301282328801253,0.006948558680438,negative,negative,negative
+30000,peak_sd,reserve only,primary historical_path bridge fine,negative negative negative negative,-0.015086330816617,0.0007954273758005,negative,negative,negative
+30001,G,reserve only,steady,negative,-0.0298832401701965,0.0074309729181622,negative,negative,negative
+30001,peak_sd,reserve only,primary historical_path bridge fine,negative negative negative negative,-0.0199942599245906,0.0008011930824984,negative,negative,negative
+30002,G,reserve only,steady,negative,-0.0959234306023568,0.0063195405822839,negative,negative,negative
+30002,peak_sd,reserve only,primary historical_path bridge fine,negative negative negative negative,-0.0021254400255946,0.0007779073529023,negative,negative,negative
+30003,G,reserve only,steady,positive,0.1136543670977777,0.0065335959515774,positive,positive,positive
+30003,peak_sd,reserve only,primary historical_path,negative negative,-0.0175361373062875,0.0014864406700683,negative,negative,negative
+30004,G,reserve only,steady,positive,0.1097078830789879,0.0051154991433308,positive,positive,positive
+30004,peak_sd,reserve only,primary historical_path,positive positive,0.002937968804262,0.0015378322816291,positive,positive,positive
+30005,G,reserve only,steady,positive,0.0895942171452676,0.006568726814611,positive,positive,positive
+30005,peak_sd,reserve only,primary historical_path,negative negative,-0.0052786815851528,0.0015498681569702,negative,negative,negative
+30006,G,reserve only,steady,positive,0.0962724619427785,0.0076376513393868,positive,positive,positive
+30006,peak_sd,reserve only,primary historical_path,negative negative,-0.0052511100638546,0.0015147715564761,negative,negative,negative
+30007,G,reserve only,steady,positive,0.0638979323764232,0.00620399785028,positive,positive,positive
+30007,peak_sd,reserve only,primary historical_path,negative negative,-0.0076611428824828,0.0014878241217576,negative,negative,negative
+30008,G,reserve only,steady,positive,0.1090628917797745,0.0055625457345317,positive,positive,positive
+30008,peak_sd,reserve only,primary historical_path,negative negative,-0.0048249470965151,0.001501740477479,negative,negative,negative
+30009,G,reserve only,steady,positive,0.1145485221485386,0.006143038214846,positive,positive,positive
+30009,peak_sd,reserve only,primary historical_path,positive positive,0.0185597368621483,0.0015773959147544,positive,positive,positive
+30010,G,reserve only,steady,positive,0.1112551895073572,0.0062698850298459,positive,positive,positive
+30010,peak_sd,reserve only,primary historical_path,positive positive,0.0148677137902867,0.0015147088583772,positive,positive,positive
+30011,G,reserve only,steady,positive,0.0913852338789583,0.007109470331186,positive,positive,positive
+30011,peak_sd,reserve only,primary historical_path,positive positive,0.0269518886765834,0.0015856623109067,positive,positive,positive
+230810,G,matched,steady,negative,-0.0525858663331658,0.0053147713276542,negative,negative,negative
+230810,peak_sd,matched,primary historical_path bridge fine,negative negative negative negative,-0.002032266592563,0.0007425447354098,negative,negative,negative
+230811,G,matched,steady,positive,0.0775753528235667,0.0062807101075863,positive,positive,positive
+230811,peak_sd,matched,primary historical_path bridge fine,negative negative negative negative,-0.0151037209279135,0.0007608925770534,negative,negative,negative
+230812,G,matched,steady,positive,0.0223553028471019,0.0065683824254493,positive,positive,positive
+230812,peak_sd,matched,primary historical_path bridge fine,negative negative negative negative,-0.0198180981572938,0.0007596846700609,negative,negative,negative
+230813,G,matched,steady,positive,0.0658534766735645,0.0057595617019344,positive,positive,positive
+230813,peak_sd,matched,primary historical_path bridge fine,unresolved unresolved unresolved unresolved,4.517390875814764e-05,0.0007313570340591,unresolved,unresolved,unresolved

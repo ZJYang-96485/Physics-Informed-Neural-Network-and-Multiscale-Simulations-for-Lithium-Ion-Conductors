@@ -1,0 +1,38 @@
+{
+  "verified": true,
+  "utc": "2026-12-15T21:02:14.396810+00:00",
+  "hashes": 2570,
+  "plans": 657,
+  "scores": 32,
+  "margins": 676,
+  "raw_GP_error": 1.7763568394002505e-15,
+  "simulation_ML_max": 3.3306690738754696e-16,
+  "replays": [
+    {
+      "name": "O09_V9430_32_0_0.060000_inh_hyb",
+      "diff": 0.0,
+      "target": "G"
+    },
+    {
+      "name": "O09_V9548_16_125000_0.060000_inh_hyb",
+      "diff": 2.7755575615628914e-17,
+      "target": "sd_peak"
+    },
+    {
+      "name": "S01_4_V9430_32_125000_0.060000_con_fv",
+      "diff": 0.0,
+      "target": "sd_peak"
+    }
+  ],
+  "wall": 22.503735780715942,
+  "cpu": 8.96875,
+  "archive": "Checkpoint23Y_Review.zip",
+  "bytes": 91198714,
+  "sha256": "164ef552be3b544555cdcba5b5e34a42c2152b9b3c6850fcca58a1b05bfcc1b4",
+  "post_extract_ok": true,
+  "unpacked": "test_9537400",
+  "tracked_and_status_preserved": true,
+  "pack_wall": 30.79662847518921,
+  "pack_cpu": 4.625,
+  "total_runtime_min": 85.54048813581467
+}

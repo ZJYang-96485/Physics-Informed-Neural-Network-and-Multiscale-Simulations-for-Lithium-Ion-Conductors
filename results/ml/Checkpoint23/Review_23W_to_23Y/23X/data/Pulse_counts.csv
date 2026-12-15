@@ -1,0 +1,21 @@
+cell,cycle,branch,scope,status,n
+1,1,charge,excluded,no preceding OCP,1
+1,1,charge,outside voltage,accepted,29
+1,1,charge,window,accepted,35
+1,1,discharge,outside voltage,accepted,27
+1,1,discharge,window,accepted,31
+1,2,charge,other cycle,accepted,67
+1,2,charge,other cycle,author exclusion,1
+1,2,discharge,other cycle,accepted,60
+1,2,discharge,other cycle,terminal block excluded by GITT,1
+2,1,charge,excluded,author exclusion,1
+2,1,charge,excluded,no preceding OCP,1
+2,1,charge,outside voltage,accepted,28
+2,1,charge,window,accepted,35
+2,1,discharge,excluded,author exclusion,1
+2,1,discharge,outside voltage,accepted,27
+2,1,discharge,window,accepted,31
+2,2,charge,other cycle,accepted,67
+2,2,charge,other cycle,author exclusion,1
+2,2,discharge,other cycle,accepted,61
+2,2,discharge,other cycle,terminal block excluded by GITT,1

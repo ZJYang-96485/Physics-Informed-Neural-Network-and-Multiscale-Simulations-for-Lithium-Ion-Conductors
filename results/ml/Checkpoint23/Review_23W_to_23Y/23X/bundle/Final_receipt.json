@@ -1,0 +1,42 @@
+{
+  "start": "2026-12-15T09:29:38Z",
+  "finished": "2026-12-15T10:47:39.101900+00:00",
+  "elapsed_s": 4681.101905584335,
+  "jobs": 662,
+  "cpu_h_jobs": 7.5822135416666665,
+  "cpu_s_clean_check": 21.046875,
+  "gpu_jobs": 0,
+  "sha256": "536078a8829dd4c795eac5bcf909c571e5f45643cf50ec333750e384d467e1bc",
+  "clean": {
+    "checked": 1135,
+    "tables": [
+      "scores_rebuilt",
+      "model_differences",
+      "Marker_audit",
+      "Pulse_counts"
+    ],
+    "ledger_rows": 632,
+    "pair_decisions": 234,
+    "frozen": "matched",
+    "solve": "R00_9430_bath_32_12500",
+    "steps": 387,
+    "abs_differences": {
+      "peak_sd": 0.0,
+      "t80": 0.0,
+      "sd80": 0.0,
+      "cell_min": 0.0,
+      "trace_min": 0.0,
+      "wall_min": 0.0,
+      "inventory10": 0.0,
+      "max_fraction": 0.0
+    },
+    "cpu_s": 21.046875,
+    "wall_s": 25.209280014038086,
+    "utc": "2026-12-15T10:47:12.113652+00:00"
+  },
+  "review_page": "2a971b824a50e61df71f81f46b1ee6c58c987f618a183c67b427cebaafdf01ed",
+  "review_packet": "d0fb215d4c4b3b8dd6cf09a48f4058e398b5ca93a3ac9d933bcc17c2a99b0645",
+  "pending": [],
+  "git": "unchanged",
+  "history_check": "21b4984a25d1a859db6be83a79160995c7525dca8fbf6cfb6f908388f6781aaa"
+}

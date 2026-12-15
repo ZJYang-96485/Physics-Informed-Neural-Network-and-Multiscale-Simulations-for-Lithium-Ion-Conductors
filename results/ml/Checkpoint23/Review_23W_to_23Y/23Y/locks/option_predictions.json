@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "scripts/expand.py": "fe85dc76eea17251d918a0bb50f0d5afef3b141b4df94822ba562c54c44bf773",
+    "scripts/cuda_check.py": "e6c5bd5c13ab844df4ec2609a05352dd91565eaa1015cdfdeace4cdd80442f91",
+    "locks/input.json": "be7d1c3002a52013b06552dd22475fa97e9a708eccb37895573acc56220523cb",
+    "data/option_forecasts.csv": "f40b9af087137e086503740a9936b56e4ef44afd37b7d27abf64e3f322264b70",
+    "data/option_training.csv": "48d125d01764234445c3405922c3a9e6eab4b0142c384561b6e893eb72e2ffc3",
+    "data/size_quality.csv": "8224751b37dfecb41eaafd2fd0e26a6d0c5b49dc784cbf29ab6da72cd15a8d90"
+  },
+  "utc": "2026-12-15T20:14:52.490549+00:00",
+  "wall": 0.7770345211029053,
+  "cpu": 0.5,
+  "n": 27,
+  "rule": "Leave out same S block, train on other two blocks of 4/8 um only. Extrapolation."
+}
