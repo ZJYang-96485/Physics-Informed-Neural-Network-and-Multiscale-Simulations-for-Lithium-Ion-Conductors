@@ -1,0 +1,77 @@
+{
+  "parent": 331100,
+  "shapes": 104,
+  "fit_rows": 1080,
+  "calibration_rows": 213,
+  "test_rows": 574,
+  "models": {
+    "input_only": {
+      "model": {
+        "lane": "physical",
+        "geometry": "graph",
+        "nu": "52",
+        "ell": 2.5
+      },
+      "calibration": {
+        "calibration_parents": 12,
+        "rows": 213,
+        "q90": 2.8074788634122596,
+        "q_joint": 4.914593006029506,
+        "q_fixed6": 4.914593006029506
+      },
+      "coefficients": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_refit_absolute_deviation": 2.220446049250313e-16
+    },
+    "coarse_assisted": {
+      "model": {
+        "lane": "ar",
+        "geometry": "spatial",
+        "nu": "32",
+        "ell": 2.5
+      },
+      "calibration": {
+        "calibration_parents": 12,
+        "rows": 213,
+        "q90": 1.930503232689887,
+        "q_joint": 7.590974125010509,
+        "q_fixed6": 7.590974125010509
+      },
+      "coefficients": [
+        1.2766927219475273,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.03961037622986213
+      ],
+      "max_refit_absolute_deviation": 2.220446049250313e-16
+    }
+  },
+  "source_sha256": {
+    "src/cathode_transport/continuum.py": "449a983cc709a949e229529ce08a5eae02279e03d87a12da185f0e873474e8b6",
+    "src/cathode_transport/evaluation.py": "a7646ffaa3a004d85d32dc3b719b34f0856290d9b12eefb3e062cd7b72958c71",
+    "src/cathode_transport/surrogate.py": "febdd7899dc30f930298bd384fde1ea86517df0a9d4d22d3404c6a1676d3b7ed",
+    "src/cathode_transport/registration.py": "4730d6d15060d1c0af541c75657b4f24e518d2f3d303ca2ff668d76990eb8947",
+    "results/ml/Checkpoint23/23H_High_Anisotropy_and_Experimental_Benchmarking/scripts/learning_h.py": "cbee0d3dd77df4627f84e36d64a9b520ea932ee0068f7a959464f135196239b1",
+    "results/ml/Checkpoint23/23H_High_Anisotropy_and_Experimental_Benchmarking/scripts/geometry_g.py": "5c870f55f61bccbe2a85b2afcabf52ac887794d79eb00fd43a93376b5f6357d1",
+    "results/ml/Checkpoint23/23H_High_Anisotropy_and_Experimental_Benchmarking/scripts/production_h.py": "60d6fb3de3038c6e0b87372391936a8d65eff3882310889f53abccd6e89b23f5",
+    "results/ml/Checkpoint23/23H_High_Anisotropy_and_Experimental_Benchmarking/scripts/numerical_h.py": "2dca16ed5a1b7a3ac1bbb97deb0ea2d3dca2306ea6f1d5b6b678e7f366831e3c",
+    "results/ml/Checkpoint23/23I_Adaptive_Multifidelity_and_Research_Consolidation/data/oracle.csv": "a1e43143aca8d4ffbefd13abcc722efa7a17d0d8a1874baf18e7566cf5d5b1d6",
+    "results/ml/Checkpoint23/23I_Adaptive_Multifidelity_and_Research_Consolidation/data/Canonical_Paired_Fidelity.csv": "e2ce5cb4ccf15937bfb1ffc35cb8945a95f7f86d9154e1142196e9008ad081fb",
+    "results/ml/Checkpoint23/23I_Adaptive_Multifidelity_and_Research_Consolidation/data/Heldout_Predictions.csv": "3fbbaf249a8d6094c7f1a22a77c6b28279c1a3068f85794039ee2c89de4b2d76",
+    "results/ml/Checkpoint23/23I_Adaptive_Multifidelity_and_Research_Consolidation/stages/Frozen_Model_Selection.json": "a4299f2344f6362fcdf4990b916c0c0c26a7091f35dbecec58a908b777a9a1a4",
+    "results/ml/Checkpoint23/23I_Adaptive_Multifidelity_and_Research_Consolidation/data/Matched_Budget_Model_Comparison.csv": "1c93fb7a31a97e1714a647316f30ff0292f153d6adaa8d4f741f0b67181313a1",
+    "results/ml/Checkpoint23/23I_Adaptive_Multifidelity_and_Research_Consolidation/data/Heldout_Paired_Gains.csv": "7e2a387f2a8cb8310f792aa3ec9b2508798f09a8622a96123a1d0bb80a7e9190"
+  }
+}
