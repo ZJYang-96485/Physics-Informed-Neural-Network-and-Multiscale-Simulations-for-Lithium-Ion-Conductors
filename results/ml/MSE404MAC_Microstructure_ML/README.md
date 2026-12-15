@@ -1,5 +1,7 @@
 # MSE 404 MAC | Machine learning for lithium transport
 
+**[New individual figures and physics equations](standalone/README.md)** · [Four W01 EBSD PDFs](standalone/W01_individual_PDFs.zip) · [All EBSD windows](standalone/EBSD/README.md) · [Detailed report](standalone/Physics_informed_transport.pdf)
+
 **Does a coarse physical calculation help a model predict transport in unfamiliar grain structures?** On 32 held-out simulated geometries, a Gaussian process (GP) corrected a systematic overestimate by coarse finite element modeling (FEM). That improved the predicted magnitude in 31 geometries. For deciding which orientation arrangement performed better, both methods correctly ranked 91 of 92 numerically resolved pairs.
 
 [Read the methods and four figures together](MSE404MAC_ML_Methods_and_Figures.pdf) · [Editable methods with equations](Methodology.md) · [Report captions, takeaways and short captions](Figure_descriptions.md)

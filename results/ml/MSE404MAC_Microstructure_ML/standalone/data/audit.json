@@ -1,0 +1,97 @@
+{
+  "sha256": {
+    "results/ml/Checkpoint23/23I_Adaptive_Multifidelity_and_Research_Consolidation/runs/paired/331100.json": "aa18beec29519ca787b48c633cc777739e04e9c3550c6e136974198406763adf",
+    "results/ml/Checkpoint23/23H_High_Anisotropy_and_Experimental_Benchmarking/solvers/tensor_fem.py": "b32e6d7f0ff2340dce0e1f9c13438243b294742125de1deab65e94c329ff6706",
+    "results/ml/Checkpoint23/23H_High_Anisotropy_and_Experimental_Benchmarking/scripts/descriptors.py": "b1927468401325212fd875e52a115d6f94dc1e071bdced51fe70b71ef9869ccd",
+    "results/ml/Checkpoint23/23H_High_Anisotropy_and_Experimental_Benchmarking/scripts/multiscale.py": "34ea560a2ada8fe97f15e7ecee2adeeaaaf0166bd72fd3d2f8a2db4a5403a056"
+  },
+  "connected": {
+    "id": "332bbf66ac8ba4c37454",
+    "terminal_flux": 0.42981129625922787,
+    "energy": 0.4298112962597054,
+    "solve_s": 1.0115079999959562,
+    "iterations": 517,
+    "free_residual_absolute": 4.526457333953182e-14,
+    "free_residual_relative": 6.133082762416043e-13,
+    "condition_estimate_1": null,
+    "pinned_floating_components": 0
+  },
+  "interrupted": {
+    "id": "a468191be6042560283a",
+    "terminal_flux": 0.053403118886265616,
+    "energy": 0.05340311888639103,
+    "solve_s": 1.2045811999996658,
+    "iterations": 571,
+    "free_residual_absolute": 5.274836015027595e-14,
+    "free_residual_relative": 7.145690137427346e-13,
+    "condition_estimate_1": null,
+    "pinned_floating_components": 0
+  },
+  "a": -0.03961037622986213,
+  "rho": 1.2766927219475273,
+  "offset": 6.579099405186113e-18,
+  "amp": 0.05440028352335551,
+  "noise_range": [
+    0.009,
+    0.009
+  ],
+  "q": 7.590974125010451,
+  "max_abs_errors": {
+    "assisted": 1.532107773982716e-14,
+    "lower": 1.176836406102666e-14,
+    "upper": 1.9539925233402755e-14
+  },
+  "mae": {
+    "prior": 0.19547091574836462,
+    "coarse": 0.05670348931671944,
+    "scaled": 0.02841750949959016,
+    "assisted": 0.018284390943464433
+  },
+  "case_counts": [
+    1080,
+    213,
+    574
+  ],
+  "feature_order": [
+    "neck_min",
+    "neck_harm",
+    "neck_cv",
+    "terminal_min",
+    "boundary_normal_density",
+    "surface_access",
+    "tangent_area",
+    "compatibility",
+    "volume_cv",
+    "aspect_mean",
+    "solid",
+    "s2_1",
+    "s2_2",
+    "lineal_path_2",
+    "lineal_path_4",
+    "fast_connected_domain_fraction",
+    "cut_plane_min",
+    "neighbor_axial_alignment",
+    "mean_projection",
+    "log_ratio",
+    "beta",
+    "tau",
+    "tensor_channel",
+    "tensor_orthorhombic",
+    "axis"
+  ],
+  "seed": 404,
+  "gain_vs_assisted_95": [
+    [
+      0.1332038629908313,
+      0.027503149315938016,
+      0.004913579707618841
+    ],
+    [
+      0.2250415694066913,
+      0.051715287396975035,
+      0.015977231867090977
+    ]
+  ],
+  "better_than_scaled": 25,
+  "n_upper_clipped": 0
+}
