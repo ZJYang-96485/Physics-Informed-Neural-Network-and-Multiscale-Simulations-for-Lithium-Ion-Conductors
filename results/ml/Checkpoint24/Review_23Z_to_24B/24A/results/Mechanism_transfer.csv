@@ -1,0 +1,9 @@
+method,source_material,quantity,status,record,interpretation
+DFT,LiCoO2 ordered vacancy path,0.66338 eV,unavailable for primary coefficients,23V,"Require state- and direction-resolved NMC barriers, prefactors and carrier fractions."
+BVSE,structural pathways,connectivity descriptor,unavailable for primary coefficients,23V and earlier,Recheck percolation and site chemistry. No absolute rate follows.
+MD,short trajectory,"80 ps, zero hops",unavailable,23V,Collect resolved directional transitions with uncertainty across independent runs. Zero events cannot identify a hopping rate.
+PFM,LiFePO4 regular solution,"conserved mean 0.46, scaled time 0 to 0.08",sensitivity only,23V Probe_Admission.csv,Frozen and evolving composition probes under vacancy and symmetric laws. No evolving NMC grain geometry.
+Microstructure,axial / radial / equiaxed,"grain labels, slow axis, contacts and removal",used,23Z and 24A,Inputs to the graph solve and residual models.
+Electronic and electrolyte losses,full cell,unknown,unavailable,scope audit,"Need electrolyte access by depth, electronic contact, anode balance and full-cell voltage."
+Surface EIS,single particles,Rct in Ω,used for separate component score,Li et al.,Measure actual active wall area and same-state interfacial response. No rate substitution.
+Transport calculation,simulated,coarse and fine normalized quantities,used,24A,New labels update the development model only. Held groups remain excluded.

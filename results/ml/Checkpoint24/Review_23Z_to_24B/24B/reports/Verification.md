@@ -1,0 +1,51 @@
+# Numerical evidence and exclusions
+
+## Known solutions first
+
+The production code removes lithium from a homogeneous cube with unit exchange on six faces. Analytical cell averages are integrated over the same cells as each discrete output. Signed biases and absolute errors for all three components appear in [cube.csv](../results/cube.csv). The 64³ results below use Δt* = 0.00125.
+
+| t* | Mean c, computed / exact | Outward total rate, computed / exact | Relative vector change |
+|---|---|---|---:|
+| 0.01 | 0.947780 / 0.947344 | 4.914107 / 4.899470 | 2.466% |
+| 0.10 | 0.623262 / 0.622288 | 2.779816 / 2.773574 | 0.196% |
+| Analytical 80% time | 0.200881 / 0.200000 | 0.853603 / 0.849743 | 0.415% |
+
+The exact t* is 0.36293270. The production estimate is 0.363969, about 0.29% high. At the exact time the predicted integrated removal is 0.799119. Independent changes of grid and step show a remaining temporal contribution. The two-layer slab gives 0.2192982456 with absolute errors below 7 × 10⁻¹³ on 16³, 32³ and 64³ grids. A separate kit control did not substitute for production verification.
+
+The 21 CPU/CUDA pilot comparisons have maximum recorded discrepancy 3.24 × 10⁻¹¹ or less. The [P01 assembly checks](../results/assembly.csv) include independent face and cell formulations and a 64³ CPU/GPU comparison. On the first held parent in numerical order, the independent [P03 hybrid calculation](../results/confirmation.csv) reassembles static and transient systems for intact, both openings, X01 and X04, including sealed X01 and supply-limited narrow. Across 12 cases, the largest scalar discrepancy is 3.63 × 10⁻¹³ or less and relative vector discrepancy is at most 2.21 × 10⁻¹¹. This verifies assembly on shared geometry. Only reconstruction can expose sensitivity to the actual cut.
+
+Across 63 P01 sections, total current at 64³ remains 0.779955, 0.749593 and 0.717109 for intact, narrow and wide. Omitting the grain-boundary sheet changes the answer by as much as 0.01193 in the intact case. The three transverse and axial tests on each development geometry are [coarse calculations](../results/cross_section.csv). Need independent refinement before using their magnitudes as design constraints.
+
+## Mesh tests and sign rules
+
+Every accepted model run checks local residual, cell, trace and wall bounds, inventory against cumulative signed normal flux and discrete conservation. Rebuilt 32³, 64³, 96³ and 128³ grids at 4 µm have pitches of 125, 62.5, 41.67 and 31.25 nm. Time steps of 0.0025 and 0.00125 are tested independently at each decisive level. Finite supply also doubles its own 32 stations to 64. Wall and inlet currents represent one transfer. A time gap must retain its sign at all sampled levels and exceed both members' summed absolute movements and both event brackets. This conservative empirical screen is neither a truncation error proof nor material uncertainty.
+
+The [overlap ledger](../results/field_tests.csv) projects fine concentrations and each signed flux component onto common active volume. Hot and cold deciles are computed with shared volume weights. The vector norm is the criterion. A small transverse component can have a large relative error while the vector passes. Consult its signed and absolute errors before interpreting that component. We did not assert pointwise component accuracy or infer electrochemical resistance from a flux map.
+
+- Of the 468 matrix conditions, 156 belong to the primary β = 0.06 comparison. The 52 development and 104 reserved conditions have a complete 96³ check. All 104 held fields at matched time, peak and 80% passed the local masks as well as the norm tests. The remaining 312 cases are resistance screens at 32³ only. [Coverage](../results/matrix_coverage.csv) never counts an access variant as another parent.
+- **The 45° series is excluded from inverse selection.** Temporal errors below 0.09% at 80% removal coexist with 12.79–15.67% spatial vector errors on 16 held comparisons. These simulations are preserved in [mixed_checks.csv](../results/mixed_checks.csv). The canonical inverse table describes eligible mixed data as steady only. The failed transient diagnostics are preserved separately.
+- **P06, X07, full contact** fails the frozen 96³ comparison. From 32→64, 64→96 and 96→128 the relative vector errors are 13.732%, 10.0115% and 8.3654%. At 96³ temporal change is 0.0343%, hot/cold overlap 0.655/0.885 and hot magnitude movement 0.335%. Peak vector change also exceeds 10% (10.047%). The limiting error comes from spatial resolution. The arrival time changes little, 0.301091 to 0.301279. The [separate five-design 128³ check](../results/sensitivity_P06.csv) supports the same narrow lead. It does not replace a primary rejection or change the frozen recommendation.
+- The two historical wide-slot ties and two disconnected wall cases remain unresolved or unavailable. [Historical audit](Historical_audit.md) preserves their original branch and identities. The new entrance and tip paths use different masks. All 48 partial-contact layouts on the primary 96³ matrix realize exactly one-quarter wet area with amplitude correction one.
+- The P01 synchronized movie displays only the 56 joint times at 0.045–0.320. The first eight samples do not pass jointly. The three MP4 panels are native 96³ sections. Within each of 168 encoded frames all designs share one physical clock. The interactive plate instead uses conservative 32³ blocks from qualified 128³ data. No early field from a rejected case is shown as validated.
+
+## Scope of the extensions
+
+The 32³ resistance screen on held base orientations gives 12.19%, 12.32% and 12.64% mean narrow time savings at β = 0.02, 0.06 and 0.18. For weak exchange the corresponding values are −0.065%, 0.043% and 0.289%. They are much smaller than the observed refinement shifts. No dependence of the sign on a physical boundary resistance is established. On the P01 idealized time-reversed linear law the maximum concentration complement error is below 8 × 10⁻¹⁵ and opposite flux discrepancy below 3.5 × 10⁻¹⁴. The bath calculation demonstrates extraction under the assumed symmetric law. It cannot establish charge-specific chemistry.
+
+The optional [fixed-pitch size screen](../results/size_check.csv) rescales the same continuous P01 parent to lengths 4, 8 and 16 µm. At fixed physical bulk diffusivity, surface coefficient, normal resistance and sheet coefficient, Bi increases from 1 to 2 to 4, β falls from 0.06 to 0.03 to 0.015 and τ falls from 0.003 to 0.0015 to 0.00075. The nominal width stays fixed and length and depth grow. At the common 125 nm pitch the narrow time ratios are 0.889, 0.846 and 0.827. Wide approaches narrow at 16 µm (0.832). This comparison samples the narrow aperture with only two cells. No finer paired size study qualifies that small gap. The dimensionless times shrink while the physical factor L² grows. For narrow, the required D₀ grows from 4.83 × 10⁻¹⁵ to 2.81 × 10⁻¹⁴ m²/s when all groups at each size are held. No general size ranking follows.
+
+## Computing record
+
+The campaign began at 21:18:08 Chicago time on 15 December 2026. The final independent 128³ science block finished at 02:14:49 on 16 December, before the 03:48:08 launch cutoff. The run ledger (local) covers 2,827 job requests, 2,700 distinct completed job receipts and 127 repeated requests. One failed pilot attempt is stored separately. The 16,516 associated files were hashed again with all input, solver and protocol fingerprints. The journal figures, source audit, known-solution checks, imposed-current runs, media creation, notebook and clean-extraction replay are separately metered or tracked outside those counts.
+
+Across the 2,700 distinct jobs, summed worker wall time was 28,742.7 s, process CPU time 28,060.5 s and CUDA event time 12,801.8 s. The last two include overlapping work. CPU process time includes the host threads of GPU jobs. CUDA time uses events within solver steps and excludes some setup, transfers, I/O and CPU orchestration. None of these sums is elapsed campaign time. The three motion recomputations added 264.3 worker seconds, 259.8 process CPU seconds and 91.7 CUDA event seconds. The cube, slab and imposed-current tests added about 254 worker seconds. Device and resolution breakdowns are in [compute.csv](../results/compute.csv). All recorded power checks used AC, peak sampled GPU temperature was 83 °C and minimum sampled available memory was 10.7 GiB through the ledger check.
+
+Concentrations and physical traces remained in [0,1] for the ledger. Maximum stored inventory discrepancy 1.50 × 10⁻¹², imbalance 1.55 × 10⁻¹¹, local residual 3.60 × 10⁻¹⁰ and mouth mismatch 4.11 × 10⁻⁸ are below the protocol ceilings. Passing these checks does not waive mesh or field requirements.
+
+### Failures and recoveries
+
+The initial 16³ CPU channel attempt mixed 2,055 and 32 entries. The wall and station quantities were separated and rechecked before production. A development attempt to construct the deep mask was superseded by a connected shortest path to the tip with an edge-connected expansion. The original failed historical masks remain distinct. A Windows contention on the status file required a retry on that heartbeat only. The 8 and 16 µm setup initially lacked scikit-image in the GPU interpreter. The CPU environment prepared identical geometry inputs and the isolated GPU interpreter then solved them. An initial native TIFF writer failed during export. The replacement uses lossless Deflate and verified exact pixel equality against 600 dpi PDF renders. No numerical tolerance changed.
+
+For the final development rotations and the separate P06 128³ investigation, streamB.py passed the same solver a memory-backed array sink. Each full-precision volume was hashed and assessed in memory. Native midsections, histories, full-volume digests and comparison statistics were persisted. Regenerate these special full volumes from inputs if needed. Prior raw volumes were left in place.
+
+The first test extraction verified its hashes and stopped at an import of the kit's CSV reader. The bundle builder now includes audit24b.py alongside inverse24b.py. The final replay receipt is written only after separate extraction and numerical comparisons, followed by another hash pass.

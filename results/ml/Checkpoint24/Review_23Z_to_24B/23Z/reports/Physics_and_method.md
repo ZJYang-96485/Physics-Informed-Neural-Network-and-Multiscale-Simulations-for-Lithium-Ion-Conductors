@@ -1,0 +1,57 @@
+# A matched transport test for NMC811-like grain networks
+
+The team’s MSE 494 presentation, slide 11 links effective transport prediction to the selection of promising microstructures. Here the simulator supplies directional transport and spatial filling targets. The statistical model predicts a correction to a cheaper numerical calculation. The design decision still requires mesh, time, resistance and manufacturing checks. A particle test and a full electrode have different boundary conditions.
+
+## From grain geometry to a field
+
+The experiment starts with a rounded prism of length $L$ with flat opposing $x$ caps. In coordinates centred on the box the cross-section obeys $|y|^{2.4}+|z|^{2.4}<(0.485L)^{2.4}$. The blind opening occupies $|x|<0.375L$, $y>-L/16$ and a strip along $z$. It opens toward $+y$. The three centre offsets are $0,L/16,-L/16$. At $L=4$ µm an odd one-voxel width offsets the centre by +0.125 µm. A mirror control and an independently regenerated master check this effect. The larger slot centres coincide exactly. The 8 µm fixed and scaled cuts are identical and counted once.
+
+The axial family uses a distance metric with $x$ scaled by 0.45. The radial metric at nucleus $i$ is $|\mathbf d|^2-0.75(\mathbf d\cdot\hat{\mathbf r}_i)^2$ over up to 48 nearest centres. Equiaxed cells use Euclidean distance. The nominal counts are 9, 9 and 19 per 64 µm³ of box, respectively. Disconnected pieces of the same nucleus retain the original frame. Physical grain counts report connected components using six-neighbour connectivity. No new grain is nucleated on cutting. A shared seed across families creates dependence and the three lengths contain different networks. Comparisons control nominal density within family. Grain count, distribution and phase fraction still vary. No new measured particle has been reconstructed.
+
+Crystal frames draw slow-axis proportions from the archived V9430, V9548 and U12 templates. Rotating the tensor gives
+
+$$
+\mathbf K_g=\mathbf R_g\,\mathrm{diag}(1,1,1/8)\mathbf R_g^{T},\qquad
+\mathbf J^*=-\mathbf K_g\nabla^*c^*,\qquad
+\partial_{t^*}c^*=-\nabla^*\!\cdot\mathbf J^* .
+$$
+
+Here $c^*=(c-c_0)/\Delta C$, $\mathbf x^*=\mathbf x/L$, $t^*=D_0t/L^2$, and $\mathbf J=(D_0\Delta C/L)\mathbf J^*$. The principal axes are permutations of the box axes, so the two-point face construction is valid for the represented tensors. It cannot be assumed valid for arbitrary off-axis EBSD tensors. The ratio of eight is a scenario. No NMC811 absolute $D_0$ was inferred.
+
+At a contact use a storage-free common trace $z_f$, outward half-currents $q_{if}$, and solid-side wall values $u_{if}$. A dimensionless grid cell has side $h=1/n$. Let $K_{i,n}$ be its normal tensor component. Integrated current has scale $D_0\Delta C L$.
+
+$$
+q_{if}= \frac{c_i^*-z_f}{1/(2hK_{i,n})+\beta/(2h^2)},\quad
+u_{if}=c_i^*-\frac{q_{if}}{2hK_{i,n}},\quad
+u_{-f}-u_{+f}=\beta\frac{q_{-f}-q_{+f}}{2h^2}.
+$$
+
+An ordinary internal face uses $\beta=0$. At an edge where $m$ interface faces meet, each incident pair contributes $q_{ff'}^s=(2\tau/m)(z_f-z_{f'})$. The trace equation is $\sum_i q_{if}=\sum_{f'}q_{ff'}^s$. Thus two normal currents need not cancel locally when sheet flow redistributes inventory. The plot reports $|J_n^*|=|q_{-f}-q_{+f}|/(2h^2)$ separately from the half-sum of absolute incident sheet currents. The latter is an integrated routing statistic. It is not a normal flux density. The reconstructed cell vector is $(q_{+a}-q_{-a})/(2h^2)$ along each coordinate $a$. Conservation uses face currents. Cell vectors are for field comparisons and display.
+
+## Loading, scale and verification
+
+Under opposing fixed concentrations 1 and 0, all other exterior faces are insulating. Normalized cap conductance is $G^*=(Q_\mathrm{in}+Q_\mathrm{out})/2$ using positive net inward and outward cap currents. With a unit concentration drop, unit normalized length and box area, the same number is the directional effective coefficient relative to $D_0$. The preserved cap area fraction enters this definition. There is only one cap solve per geometry, shared between wall-access states.
+
+For a bath step the exterior law is $q=\mathrm{Bi}\,h^2(u-1)$, initially $c_i^*=0$. Bath exchange acts only on faces reachable from the exterior. Sealing the entire slot sets the exchange there to zero. The finite-access control gives each slot face one quarter of the usual exchange coefficient. Eliminating the outer wall leaves a positive series conductance. The backward Euler update is
+
+$$
+h^3(c_i^{k+1}-c_i^k)/\Delta t^*+\sum_f q_{if}^{k+1}=0.
+$$
+
+Lengths use µm. The fixed products $R_nD_0=0.24$ µm, $k_s/D_0=0.25$ µm⁻¹ and $P/D_0=0.012$ µm imply $\beta=R_nD_0/L$, $\mathrm{Bi}=k_sL/D_0$ and $\tau=P/(D_0L)$. Resistance controls multiply the first product by 1/3 or 3. The 4, 8 and 16 µm nominal values of $\beta$ are 0.060, 0.030 and 0.015. These are matched scenarios. High current and a concentration jump generated by the same equation cannot estimate $R_n$ experimentally.
+
+The filling time is interpolated when active-cell mean first reaches 0.80. The scaled time $D_0t_{80}=L^2t_{80}^*$ has units µm². The spread is the population standard deviation over all active cells. Peak spread uses the highest saved step, independent of the 80% event. An intact particle and a cut particle have different capacities. Removing mass can shorten fractional uptake even when internal exchange is blocked. The causal access comparison therefore uses identical solid cells. The 900 s full-cell target remains outside this model.
+
+The CPU implementation eliminates ordinary face and exterior traces and solves the sparse system by factorization or preconditioned conjugate gradients. CUDA uses a separately assembled diagonal-tensor graph, symmetric diagonal scaling and double-precision conjugate gradients with explicit residual replacement. See CPU construction (local), GPU solver (local), field recovery (local) and independent face check (local). The [protocol](../locks/protocol.md) fixes the acceptance rules. No field value is clipped. Event-specific checks do not certify unsampled times.
+
+For a scalar $y$, define a numerical allowance $a_i=|y_{125}-y_{250}|+|y_{\Delta t}-y_{2\Delta t}|$ in the same units, omitting the second term for steady problems. Require both designs to pass, all three gap signs to agree and $|\Delta y|>a_i+a_j$. These are deterministic movement tests, not confidence intervals. Master re-rasterization is assessed separately. An inter-block range summarizes the simulated sample and cannot describe the distribution of experimental lots.
+
+## Learning and selecting a design
+
+The baseline is the 250 nm solution. Fit the residual $r=y_{125}-y_{250}$ and return $\hat y=y_{250}+\hat r$. Standardize columns on the development rows only, drop zero-variance features and use the same predictors for ridge and GP. Geometry inputs are volume fractions of slow axes along $x,y$, boundary area per solid volume, box length, connected grain count, resistance, exposed area per solid volume, slot width and active fraction. Access enters the uptake features through the active exposure. Training and evaluation use one result per active case for each target. The forecast script (local) retains the exact training IDs.
+
+Ridge minimizes $\|r-b-Xw\|_2^2+\|w\|_2^2$. With normalized residuals the GP kernel is $k(d)=(1+s+s^2/3)e^{-s}$, $s=\sqrt5d/3$. The posterior mean and latent variance are $k_*^T(K+0.01I)^{-1}r$ and $k_{**}-k_*^T(K+0.01I)^{-1}k_*$. Restore residual scale before addition and use $\pm1.64485$ posterior standard deviations as a nominal 90% interval. No variance recalibration or architecture tuning used test data.
+
+The primary comparison withholds both entire new blocks. Excluding one length or family from development is paired with a training-row-count control that retains the relevant class. Counts of parent networks are recorded separately. Orientation reassignment on the original small masks is a different task. The prospective update trains on a scored second block before evaluating the third. Within a block and length, compare complete family acquisitions by largest GP uncertainty in scaled time, fastest coarse time and a fixed random permutation. Nomination and order precede references. Cost comparisons are replays on the complete benchmark. Regret uses the fastest qualified outcome within each available group. Close rankings still need the paired test.
+
+The three training families, shared masks and limited blocks cannot support a defensible independent 3D transformer test. No field transformer was fitted. Predictions remain corrections to the numerical model. The 23V physics record (local) separates the 0.66338 eV ordered LiCoO₂ vacancy-path result, the 80 ps zero-hop MD exposure and a reduced phase-field transfer. None sets NMC811 kinetics. The present study uses orientation, interface and accessibility scenarios and leaves experimental parameter identification open.

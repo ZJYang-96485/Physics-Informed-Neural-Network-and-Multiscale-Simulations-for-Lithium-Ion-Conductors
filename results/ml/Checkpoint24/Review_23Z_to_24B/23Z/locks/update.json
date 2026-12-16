@@ -1,0 +1,31 @@
+{
+  "locked": "2026-12-15T22:41:27.975816+00:00",
+  "rows": 141,
+  "targets": [
+    "G",
+    "t80",
+    "sd_peak",
+    "sd_fill80"
+  ],
+  "features": [
+    "coarse",
+    "Mxx",
+    "Myy",
+    "density",
+    "L",
+    "grains",
+    "beta",
+    "exposure",
+    "width",
+    "frac"
+  ],
+  "hashes": {
+    "data/update_train.csv": "88474bb0db6198c14793b768f641d787042b4e3aefeb20a23b305e37c8425229",
+    "data/update_forecast.csv": "f552af83beb549cba9c64e426607c569a91e222dd8f12ffe074acdd48d55c693",
+    "scripts/learn.py": "fba82bfbd592cec2dcd2a754628dcb34d6cfa84d111c56892b642110cab263c1",
+    "locks/protocol.md": "c74abac529753f024fe3b2351119d9add37edce1aa14adbcf7d4ea9209b2bb03",
+    "locks/input.json": "5e2a9db0908e2623bc80c517026944cf5a25b70e5f39018f1be7c4f7ef13a843",
+    "data/update_acquire.csv": "eea5e9c3134e09fcbb09b58799fc54fd71f2a3e0410e93bbe19564a587fa7355"
+  },
+  "reference_already_solved": 0
+}
