@@ -1,0 +1,14 @@
+{
+ "key": "03_Pulses",
+ "section": "Integrated study",
+ "title": "Pulse agreement changes with the state of the cell",
+ "conclusion": "At pulse 12 the mean measured 10 s drop is 81.1 mV. The DFN gives 82.0 mV.",
+ "limitation": "The curves are aligned to measured pulse onsets. A 0.1 s drop at the sampling limit cannot isolate contact resistance.",
+ "caption": "Panels a and b use experiment 5 RPT0, pulse 12 of 25. Markers are subsampled measured steps. Panel c divides the early drop by measured current. Panel d subtracts observed signed voltage change from simulated change. The first pulse lacks a preceding simulated rest sample in this export.",
+ "source": [
+  "results/External_25d.csv.gz",
+  "results/External_pulses.csv",
+  "results/External_aligned_DFN.csv"
+ ],
+ "plot": "plates.py"
+}

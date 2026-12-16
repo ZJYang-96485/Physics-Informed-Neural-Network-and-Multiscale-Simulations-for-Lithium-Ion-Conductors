@@ -1,0 +1,16 @@
+{
+ "key": "09_Deadline",
+ "section": "Cell simulations",
+ "title": "Raising the nominal rate cannot sustain a 15-minute charge",
+ "conclusion": "From 10% SOC, increasing the request from 3.2C to 4C adds only 0.75 percentage points by 900 s.",
+ "limitation": "The 0% start at 4C and the 3C discharge violate the electrolyte bound and are excluded.",
+ "caption": "Panel a shows terminal voltage through the full charge. Panel b compares two starting states with the 80% target. Panel c separates constant-current and constant-voltage capacity for the 10% start. Panel d restarts the simulated cell at the same state for each discharge.",
+ "source": [
+  "results/Rate_curves.csv.gz",
+  "results/Rate_cases.csv",
+  "work/pilot/discharge_curves.csv",
+  "work/pilot/discharge_rates.csv",
+  "results/Failure_audit.csv"
+ ],
+ "plot": "electrofig.py"
+}

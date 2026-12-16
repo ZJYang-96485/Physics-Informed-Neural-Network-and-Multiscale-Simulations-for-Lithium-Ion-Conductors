@@ -1,0 +1,15 @@
+{
+ "key": "09_Rank",
+ "section": "Paired models",
+ "title": "Area and exchange current remain confounded",
+ "conclusion": "At the 1% relative cutoff, voltage under fixed current resolves four combinations of eight varied parameters.",
+ "limitation": "Sensitivity depends on the chosen scaling and the P08 operating point. This is a local numerical diagnostic without experimental error bars.",
+ "caption": "Panels a and b show relative singular values for voltage alone and after adding current and temperature. Panel c differentiates time to 80% against log parameters. Panel d shifts each parameter by \u00b10.1 log units in both twins. The dashed line is the unperturbed paired shift.",
+ "source": [
+  "results/Sensitivity_rank.csv",
+  "results/Sensitivity_pairs.csv",
+  "results/Slope.csv",
+  "results/Perturbed_contrasts.csv"
+ ],
+ "plot": "comparefig.py"
+}

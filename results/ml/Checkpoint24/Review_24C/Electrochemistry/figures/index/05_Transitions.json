@@ -1,0 +1,16 @@
+{
+ "key": "05_Transitions",
+ "section": "Measured cells",
+ "title": "Good voltage predictions can miss controller events",
+ "conclusion": "Unseen-cell cutoff models miss transitions. Reusing earlier measurements can recover the timing.",
+ "limitation": "Every later voltage crossing coincides with the predicted duration by construction. It provides no independent timing evidence.",
+ "caption": "Panels a and b count reached stages for all six held and seven high-temperature cells. A clock always issues its scheduled switch. In c the diagonal marks equal cycle 75 errors using measurements through cycle 4. In d each line connects the same calibrated cell at cycles 125 and 175. Colors follow the temperature key in Figure 4.",
+ "source": [
+  "results/Sun_Time_predictions.csv",
+  "results/Controller_summary.csv",
+  "results/Late_scores.csv",
+  "results/Forward_scores.csv",
+  "results/Forward_events.csv"
+ ],
+ "plot": "curves.py"
+}

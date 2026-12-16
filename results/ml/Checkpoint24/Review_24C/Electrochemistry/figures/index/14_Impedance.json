@@ -1,0 +1,14 @@
+{
+ "key": "14_Impedance",
+ "section": "Cell simulations",
+ "title": "The 1 kHz real part is not a resolved high-frequency intercept",
+ "conclusion": "Extending the calculation to 10 kHz changes the inferred resistance at every state.",
+ "limitation": "These are linearized simulations with assumed double-layer capacitance. No measured spectrum is assigned to the model.",
+ "caption": "Panels a\u2013c show the response from 1 mHz to 1 kHz at 20, 50 and 80% SOC. Panel d extends the real part by one decade. The curves nearly coincide there. The frequency, mesh and drift checks are recorded separately.",
+ "source": [
+  "results/EIS_refinement.csv",
+  "results/EIS_checks.csv",
+  "results/rest_drift.csv"
+ ],
+ "plot": "electrofig.py"
+}

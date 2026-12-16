@@ -1,0 +1,11 @@
+task,unit,pass,withhold
+external voltage,cell,independent tolerance and support,descriptive without independent tolerance
+deadline,cell,80 percent by 900 s on known usable SOC and all limits,unknown or censored
+time resolution,model,5 s with matching events or better,missing event
+voltage resolution,trajectory,maximum difference at most 5 mV on common times,invalid domain
+SOC resolution,model,0.5 percentage point at 900 s or better,missing or invalid
+transport,mesh,steady change below 5 percent,numerical instability
+field,mesh,relative c and J below 10 percent and hot cold IoU at least 0.5 and hot movement below 10 percent,failed local checks
+particle,pair,positive current gap beyond combined numerical movements with g and q at least 0.95,uncertain sign or retention
+historical screen,pair,bath time saving at least 10 percent with g and q at least 0.95,different control law
+project,build,specified and validated cell reaches endpoint,nonidentifiable transfer

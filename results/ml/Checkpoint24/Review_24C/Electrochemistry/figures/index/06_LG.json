@@ -1,0 +1,14 @@
+{
+ "key": "06_LG",
+ "section": "Measured cells",
+ "title": "Discharge exposes systematic error in the reference cell",
+ "conclusion": "The DFN tends to overpredict the measured voltage in the LG discharge tests.",
+ "limitation": "This same-study check uses a prescribed ambient and step-local time. Measured temperature and starting charge vary.",
+ "caption": "LG M50 cell 03 is shown. Panel a compares constant-current voltage. Panel b tests current during the voltage hold. In c the marks are measurements and the curves are simulated values at the same elapsed times. Panel d subtracts measurements on shared support. All three cells are scored separately.",
+ "source": [
+  "results/LG_residuals.csv",
+  "results/LG_weighted.csv",
+  "results/LG_scores.csv"
+ ],
+ "plot": "curves.py"
+}

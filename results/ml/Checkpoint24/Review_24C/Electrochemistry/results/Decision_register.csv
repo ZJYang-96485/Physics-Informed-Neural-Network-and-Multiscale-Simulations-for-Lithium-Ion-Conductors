@@ -1,0 +1,6 @@
+decision,verdict,evidence,boundary,source
+External curve,protocol specific,Voltage and charge errors on distinct measured cell IDs,No matched geometry or independently resolved 900 s SOC,"Cell_means, LG_cells and companion Extra_summary"
+Reference 10%,miss,"16 A to 4.2 V, 64.702% and 2.819 Ah by 900 s",5.153198 Ah operating window,Rate_cases F11
+Reference 0%,miss,"16 A, 60.041% and 3.094 Ah","separate start, one 4C reference failed",Rate_cases F14 and F15
+Particle,retain one test candidate,Full 0.25 µm access passes primary rate and retention in 5/6,"P07 withheld, no promotion from secondary mesh",Particle_pairs and Field_secondary
+Project,withhold all five positions,No matched validated 900 s configuration,"Need usable capacity, wetting and safe operating limits",Protocol.md

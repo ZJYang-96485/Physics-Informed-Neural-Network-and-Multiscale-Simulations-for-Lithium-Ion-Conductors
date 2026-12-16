@@ -1,0 +1,13 @@
+{
+ "key": "08_Access",
+ "section": "Paired models",
+ "title": "A numerical time crossing depends on electrolyte and heat loss",
+ "conclusion": "Multiplying both electrolyte coefficients by 2.5 gives 80.93% for the open case. Doubling heat loss brings it down to 79.78%.",
+ "limitation": "This P07 sensitivity has unresolved primary field convergence. The coefficient changes have no measured support. Negative potentials are warning flags.",
+ "caption": "Panel a outlines time hits in gold. Panel b connects simulated settings at 3.2 nominal C from 10%. Each c and d column changes one input from the joint 2.5\u00d7 case. Temperature held at 25 \u00b0C removes the crossing. The lower diffusion inputs are separate literature scenarios.",
+ "source": [
+  "results/Transport_grid.csv",
+  "results/Transport_brackets.csv"
+ ],
+ "plot": "comparefig.py"
+}

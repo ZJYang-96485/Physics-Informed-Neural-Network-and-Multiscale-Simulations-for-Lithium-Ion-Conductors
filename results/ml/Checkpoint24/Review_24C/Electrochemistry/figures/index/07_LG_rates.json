@@ -1,0 +1,14 @@
+{
+ "key": "07_LG_rates",
+ "section": "Measured cells",
+ "title": "Error depends on what the voltage comparison weights",
+ "conclusion": "Sample spacing changes the apparent voltage error, especially near discharge cutoff.",
+ "limitation": "Four discharge rates on each cell are repeated measures. Charging always uses 1.5 A regardless of the following discharge.",
+ "caption": "Panels a and b integrate absolute errors by time on the common portion of each step. The horizontal labels identify each protocol block by its discharge rate. Panel c shows predicted minus measured time to 2.5 V. Panel d shows sample-averaged temperature errors.",
+ "source": [
+  "results/LG_weighted.csv",
+  "results/LG_scores.csv",
+  "results/LG_steps.csv"
+ ],
+ "plot": "curves.py"
+}

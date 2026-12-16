@@ -1,0 +1,14 @@
+{
+ "key": "06_Taper",
+ "section": "Paired models",
+ "title": "An open slot delays the switch to voltage control",
+ "conclusion": "At 100 s the open twin is 15.9 mV lower. It extends 16 A charging by 18.9 s and adds 0.95 percentage points by 900 s.",
+ "limitation": "P08 is a modeled particle population. The electrode has equal nominal active loading by construction. Wetting and packing are unverified.",
+ "caption": "The DFN uses the particle response at each positive electrode location. Circles mark cutoff in a and the end of common current in b. The fixed-current comparison stops there. Panels c and d follow the two controllers past the 900 s line. Both miss 80%.",
+ "source": [
+  "results/Controlled.csv.gz",
+  "results/Fixed_current.csv.gz",
+  "results/Paired_shifts.csv"
+ ],
+ "plot": "comparefig.py"
+}

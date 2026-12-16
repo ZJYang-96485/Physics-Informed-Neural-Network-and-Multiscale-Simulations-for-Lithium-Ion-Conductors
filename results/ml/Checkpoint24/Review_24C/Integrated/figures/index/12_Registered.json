@@ -1,0 +1,16 @@
+{
+ "key": "12_Registered",
+ "section": "Particle fields",
+ "title": "Linking solid flux to the charging clock",
+ "conclusion": "Local interfacial current from the positive electrode drives an independent 3D calculation.",
+ "limitation": "The assumed diffusion coefficient and active area set the dimensional flux scale. The particle is a numerical reconstruction.",
+ "caption": "Panel a shows a cutaway at x \u2265 2 \u00b5m with subsampled vectors. Panel b uses the same color and plots the section at x = 2.016 \u00b5m. Panels c and d mark 100 s on simulated voltage, current and SOC. The layer is 133.82 \u00b5m from the negative current collector. Flux scale = 63.104 \u00b5mol per square meter per second.",
+ "source": [
+  "results/Layer_section.csv.gz",
+  "results/Layer_arrows.csv.gz",
+  "results/Layer_stats.csv",
+  "results/Layer_history.csv",
+  "results/Controlled.csv.gz"
+ ],
+ "plot": "fluxfig.py"
+}

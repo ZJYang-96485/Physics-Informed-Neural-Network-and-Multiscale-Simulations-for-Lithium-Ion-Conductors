@@ -1,0 +1,26 @@
+name,estimate,units,scope,source,limit
+0.1Cc,4.783208810530744,Ah,Kirkaldy E5 development,median active endpoint,separate branch capacities
+0.1Cd,4.8608469206477976,Ah,Kirkaldy E5 development,median active endpoint,separate branch capacities
+RC R0,0.028664306456468173,ohm,"four E5 cells, 25 °C","25-pulse subset, NNLS and scale profile",effective terms only
+RC Rd,0.02297777612978534,ohm,"four E5 cells, 25 °C","25-pulse subset, NNLS and scale profile",effective terms only
+RC scale,72.67305305376976,s,"four E5 cells, 25 °C","25-pulse subset, NNLS and scale profile",effective terms only
+particle R0,0.02690394714134195,ohm,"four E5 cells, 25 °C","25-pulse subset, NNLS and scale profile",effective terms only
+particle Rd,0.03164505522000628,ohm,"four E5 cells, 25 °C","25-pulse subset, NNLS and scale profile",effective terms only
+particle scale,7937.005259840992,s,"four E5 cells, 25 °C","25-pulse subset, NNLS and scale profile",effective terms only
+xn0,0.04287872259121,1,E5 weighted endpoints,rest plus branch midpoint,"conditional OCP proxy, no measured half-cell link"
+xn1,0.8896788621657,1,E5 weighted endpoints,rest plus branch midpoint,"conditional OCP proxy, no measured half-cell link"
+yp0,0.8940297758651,1,E5 weighted endpoints,rest plus branch midpoint,"conditional OCP proxy, no measured half-cell link"
+yp1,0.2719863305252,1,E5 weighted endpoints,rest plus branch midpoint,"conditional OCP proxy, no measured half-cell link"
+N_over_P,0.7345811795123,1,E5 weighted endpoints,rest plus branch midpoint,"conditional OCP proxy, no measured half-cell link"
+RC origin scale,0.1134325592436,charge fraction,E5 training,offset decay fit,branch-specific discrepancy
+RC voltage offset,0.199735175,V,E5 training,median rest minus pseudo-OCV,no kinetics inferred
+particle origin scale,0.1055198854311,charge fraction,E5 training,offset decay fit,branch-specific discrepancy
+particle voltage offset,0.199735175,V,E5 training,median rest minus pseudo-OCV,no kinetics inferred
+D+,1.48e-15 and 4e-15,m²/s,reference sensitivity,"Chen Table IX, parameter dictionary or 24B hypothesis","measured and tuned scenarios, constant"
+D-,1.3e-14 and 3.3e-14,m²/s,reference sensitivity,"Chen Table IX, parameter dictionary or 24B hypothesis",effective graphite composite
+"i0+, i0-",see parameter_dictionary,A/m²,reference sensitivity,"Chen Table IX, parameter dictionary or 24B hypothesis",area and intrinsic exchange confounded
+electrolyte,Chen functions,m²/s and S/m,reference sensitivity,"Chen Table IX, parameter dictionary or 24B hypothesis","2×, 2.5×, 4× etc hypothetical"
+h,"10, 20",W/m²/K,reference sensitivity,"Chen Table IX, parameter dictionary or 24B hypothesis",fixture unknown
+anisotropy,8,1,reference sensitivity,"Chen Table IX, parameter dictionary or 24B hypothesis",assumed
+normal interface,"0.015, 0.06, 0.15",dimensionless,reference sensitivity,"Chen Table IX, parameter dictionary or 24B hypothesis",no paired jump-flux measurement
+project safety limits,unknown,n/a,reference sensitivity,"Chen Table IX, parameter dictionary or 24B hypothesis",no admissible bound

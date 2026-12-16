@@ -1,0 +1,14 @@
+{
+ "key": "22_Waveform",
+ "section": "Particle fields",
+ "title": "A taper changes the spatial flux pattern",
+ "conclusion": "The same particle receives a smaller net current by the deadline than near the switch.",
+ "limitation": "This one-way replay sets a diffusion time of 900 s by assumption. A two-way cell response is assessed separately.",
+ "caption": "The intact and open P07 twins receive the same unmodified DFN charge history. Columns select the nearest interval end to 100 s, 4.2 V cutoff and 900 s. Color gives dimensionless flux magnitude. Arrows show in-plane components at the section centers. The labels report actual sampled times.",
+ "source": [
+  "results/Maps_stats.csv",
+  "results/Maps_section.csv",
+  "results/Maps_history.csv"
+ ],
+ "plot": "fluxfig.py"
+}

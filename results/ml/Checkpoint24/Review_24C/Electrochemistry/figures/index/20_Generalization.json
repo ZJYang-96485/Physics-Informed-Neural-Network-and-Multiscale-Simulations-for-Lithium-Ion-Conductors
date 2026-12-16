@@ -1,0 +1,15 @@
+{
+ "key": "20_Generalization",
+ "section": "Particle simulations",
+ "title": "Predicting axial transport and choosing a design are separate tests",
+ "conclusion": "The ridge correction changes conductance error, yet both point policies propose full narrow access.",
+ "limitation": "Rotation is a 32\u00b3 sensitivity. The 45\u00b0 calculation uses the full off-diagonal tensor and has no fine-mesh confirmation.",
+ "caption": "Panels a and b show predictions locked before the new fine solves. Panel c first averages errors within each parent. Panel d rotates the lattice while preserving morphology. The separate policy ledger records abstentions and unresolved comparisons.",
+ "source": [
+  "results/Ridge_predictions.csv",
+  "results/Rotation_test.csv",
+  "results/Particle_jobs.csv",
+  "results/Policy_verification.csv"
+ ],
+ "plot": "particlefig.py"
+}

@@ -1,0 +1,15 @@
+{
+ "key": "13_Pulses",
+ "section": "Cell simulations",
+ "title": "Rest relaxation and a swept voltage probe different dynamics",
+ "conclusion": "The simulated 120 s pulses produce an initial voltage shift of about 117 mV in either direction.",
+ "limitation": "One slow falling-sweep peak resolves. No transport coefficient or two-rate peak trend can be inferred.",
+ "caption": "Panels a and b start at 50% SOC with 5 A pulses and 900 s rests. The reported immediate jump is a model step response. The sample period is 1 s. Panels c and d show simulated two-electrode scans after an initial ramp to 4.10 V. A voltage sweep differs from a fixed-voltage charge hold.",
+ "source": [
+  "work/pilot/pulse.csv",
+  "results/Pulse_summary.csv",
+  "work/pilot/voltammetry.csv",
+  "results/CV_peaks.csv"
+ ],
+ "plot": "electrofig.py"
+}

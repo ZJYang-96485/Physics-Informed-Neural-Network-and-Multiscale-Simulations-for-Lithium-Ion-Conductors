@@ -1,0 +1,16 @@
+{
+ "key": "02_Offset",
+ "section": "Integrated study",
+ "title": "A mismatched voltage origin dominates the first minutes",
+ "conclusion": "The pseudo-equilibrium midpoint misses the rested starting voltage by about 200 mV.",
+ "limitation": "Panel d is conditional on measured current. Cells carry no registered geometry labels. The hypothetical particles are sensitivity cases.",
+ "caption": "Panel a shows training data and long-rest proxies. Panel b fits stoichiometric endpoints using the same electrode OCP laws but different constraints. Panel c preserves the initial blind residuals. In d the same recorded current drives four cell models from the same prescribed initial state.",
+ "source": [
+  "results/Endpoint_curves.csv",
+  "results/Endpoint_inputs.csv",
+  "results/RPT_quasistatic.csv",
+  "results/Early_offset.csv",
+  "results/Measured_replay_scores.csv"
+ ],
+ "plot": "plates.py"
+}

@@ -1,0 +1,14 @@
+{
+ "key": "01_Blind",
+ "section": "Integrated study",
+ "title": "The lookup transfers best to unseen slow charge curves",
+ "conclusion": "The matched lookup averages 1.63 mV on four unseen cells over 99.5% of recorded samples.",
+ "limitation": "All four cells come from a single beginning-of-life study at a nominal 25 \u00b0C. This is a low-rate test.",
+ "caption": "Panel a compares measured and predicted voltage for cell E. Panel b shows all supported residuals. Panel c resolves the low-voltage start and panel d shows the four held IDs. Markers in a and c subsample the observations for readability. Models were frozen before retrieving these cells.",
+ "source": [
+  "results/External_0.1Cc.csv.gz",
+  "results/External_scores.csv",
+  "results/RPT_stops.csv"
+ ],
+ "plot": "plates.py"
+}

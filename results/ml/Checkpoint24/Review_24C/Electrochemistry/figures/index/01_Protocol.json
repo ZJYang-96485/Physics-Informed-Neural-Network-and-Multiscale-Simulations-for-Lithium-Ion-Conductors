@@ -1,0 +1,15 @@
+{
+ "key": "01_Protocol",
+ "section": "Measured cells",
+ "title": "The printed rate and the measured current imply different charge",
+ "conclusion": "The six held cells accept about 0.719 Ah from Ch2 over 900 s of recorded active time.",
+ "limitation": "The nominal 1.10 Ah and 8% starting point are assumptions. Undocumented gaps would consume deadline time.",
+ "caption": "Panel a compares currents. Panel b shows the measured plateaus at archived checkpoints. In c the dashed line integrates the printed schedule to 900 s and thin colored traces integrate recorded current. In d open circles assume unit efficiency. Bars span \u00b15% capacity, \u00b12 percentage points at the start and efficiency from 0.98 to 1. They are sensitivity ranges.",
+ "source": [
+  "results/Sun_residuals.csv.gz",
+  "results/Source_rate_audit.csv",
+  "results/Printed_schedule.csv",
+  "results/Sun_Deadline.csv"
+ ],
+ "plot": "curves.py"
+}

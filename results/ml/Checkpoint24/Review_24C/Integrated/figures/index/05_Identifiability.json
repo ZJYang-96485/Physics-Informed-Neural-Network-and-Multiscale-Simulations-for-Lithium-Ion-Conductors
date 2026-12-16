@@ -1,0 +1,13 @@
+{
+ "key": "05_Identifiability",
+ "section": "Integrated study",
+ "title": "Different models allocate polarization differently",
+ "conclusion": "Moving the time-scale ceiling shifts two Sunwoda fit minima from 16,000 to 32,000 s under cell-wise validation.",
+ "limitation": "A fitted scale multiplies an assumed spectrum. It does not directly measure a crystal diffusivity.",
+ "caption": "Panel a measures excess validation error above the best scale in each temperature group. The vertical marks the former ceiling. Panels b and c fit four development cells and show deletion profiles in grey. Panel d pairs resistance terms at the fitted minima.",
+ "source": [
+  "results/Modal_profile_summary.csv",
+  "results/RPT_profile.csv"
+ ],
+ "plot": "plates.py"
+}

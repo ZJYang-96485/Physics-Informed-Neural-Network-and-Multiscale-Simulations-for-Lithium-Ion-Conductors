@@ -1,0 +1,5 @@
+# Secondary time-boundary contrast
+
+The P07 exploration gave 79.47% intact and 80.93% full at a simultaneous 2.5-fold multiplication of electrolyte diffusion and conductivity, 3.2C from 10%. Cooling at twice the reference coefficient removes the crossing in that case. This selects a hypothesis after inspecting P07. P08 is a check on another already seen parent. P13 and P14 have no outcomes yet. Keep all probes separate from the unmodified and geometry-only tests. Do not treat the multiplier as realizable.
+
+Predict the same direction for P13 and P14. Attempt to reproduce the opposite time classes under identical inputs. Require complete events, all bounds, strict numerical margins of at least 0.5 percentage point and 5 s on each side of the target plus each member's measured movements from the 64 to 96 solid mesh, half step and 32 to 40 DFN. On the selected full design, also test twice the cooling coefficient, the lower literature D value and a fixed 25 °C. All remain stress tests even if classes separate.

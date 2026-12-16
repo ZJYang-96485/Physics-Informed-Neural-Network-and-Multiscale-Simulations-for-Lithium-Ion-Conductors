@@ -1,0 +1,15 @@
+{
+ "key": "23_Registered",
+ "section": "Particle fields",
+ "title": "Linking solid flux to the charging clock",
+ "conclusion": "The unmodified reference drives a separate 3D particle calculation at a matched time.",
+ "limitation": "This prescribed waveform has no feedback. Its time mapping and absolute molar flux are unidentified.",
+ "caption": "Panel a shows a cutaway at x \u2265 2 \u00b5m with subsampled vectors. Panel b uses the same color and plots the section at x = 2.016 \u00b5m. Panels c and d mark 99 s on simulated voltage, current and SOC. Flux is dimensionless. Red rings indicate samples, with SOC drawn as a dashed line.",
+ "source": [
+  "results/Maps_section.csv",
+  "results/Maps_arrows.csv",
+  "results/Maps_stats.csv",
+  "work/pilot/fast_curves.csv"
+ ],
+ "plot": "fluxfig.py"
+}

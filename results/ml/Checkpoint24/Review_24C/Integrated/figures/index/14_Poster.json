@@ -1,0 +1,15 @@
+{
+ "key": "14_Poster",
+ "section": "Overview",
+ "title": "A voltage advantage is insufficient for 80% charge in 15 minutes",
+ "conclusion": "The open slot delays taper in two reserved networks. Both miss the target with unchanged electrolyte and with stronger cooling in the stress test.",
+ "limitation": "The measured cell has no registered slot. The 2.5\u00d7 electrolyte coefficients are hypothetical. All time crossings carry anode-potential warnings.",
+ "caption": "Panel a shows an unseen beginning-of-life charge. Panel b maps one modeled local particle in a separate 16 A study. Grey lines in c are prior networks. The two colored lines show new predictions. Panel d starts at 10% on a 5.1532 Ah window. Salt pair means 2.5 times both electrolyte diffusivity and conductivity.",
+ "source": [
+  "results/Displayed_charge.csv",
+  "results/Layer_section.csv.gz",
+  "results/Fixed_current.csv.gz",
+  "results/Coupled_cases.csv"
+ ],
+ "plot": "poster_j.py"
+}

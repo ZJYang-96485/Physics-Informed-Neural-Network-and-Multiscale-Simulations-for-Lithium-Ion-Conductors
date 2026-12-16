@@ -1,0 +1,13 @@
+{
+ "key": "16_Resolution",
+ "section": "Sensitivity and verification",
+ "title": "Event agreement can hide a trajectory error",
+ "conclusion": "At high rates the 20-point voltage differences exceed 5 mV while finer comparisons meet all three numerical targets.",
+ "limitation": "Numerical targets are provisional. Convergence does not validate physical parameters or remove the failed trajectories.",
+ "caption": "Panels a\u2013c compare the full common trajectory, switch and endpoint. Red guides mark numerical thresholds. Scales are linear near zero and logarithmic for larger differences. The tolerance contrast holds the grid fixed. Panel d shows the magnitude of the most negative electrolyte concentration for each excluded case. A small violation still fails the bound.",
+ "source": [
+  "results/Interpolation.csv",
+  "results/Failure_audit.csv"
+ ],
+ "plot": "limits.py"
+}

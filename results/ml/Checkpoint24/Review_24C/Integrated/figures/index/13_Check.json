@@ -1,0 +1,14 @@
+{
+ "key": "13_Check",
+ "section": "Transfer tests",
+ "title": "Direct forcing tests the replacement particle law",
+ "conclusion": "The direct 3D calculation tests the surface lag under a local current history generated outside the fit.",
+ "limitation": "This checks one positive-electrode location. A bath variable outside the physical interval invalidates the original bath interpretation.",
+ "caption": "Panels a and b compare the held P13 history with the model that supplied the current. Open symbols show subsampled direct states. The dotted line is the deadline. Panels c and d show early deviations and the common bath required by the auxiliary boundary calculation. Full solver limits remain in Layer_runs.",
+ "source": [
+  "results/Layer_history.csv",
+  "results/Layer_runs.csv",
+  "results/Layer_tests.csv"
+ ],
+ "plot": "secondfig.py"
+}

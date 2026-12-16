@@ -1,0 +1,14 @@
+{
+ "key": "18_Design",
+ "section": "Particle simulations",
+ "title": "The narrow opening helps only with adequate supply",
+ "conclusion": "Five full-contact pairs clear the fixed-inventory screen. Reducing access can reverse the gain.",
+ "limitation": "The response is a concentration-limited particle current. Full-cell charge also depends on electrolyte, kinetics and heat.",
+ "caption": "Panels a and b compare normalized critical rates. Bars sum grid, time, channel and event movements from each pair. The cross flags a failed vector check. P11 and P12 test another texture. Panel c shows mesh envelopes across parents against both retention screens. Panel d reports raw ratios, including unresolved cases.",
+ "source": [
+  "results/Particle_pairs.csv",
+  "results/Particle_loading.csv",
+  "results/Field_comparisons.csv"
+ ],
+ "plot": "particlefig.py"
+}

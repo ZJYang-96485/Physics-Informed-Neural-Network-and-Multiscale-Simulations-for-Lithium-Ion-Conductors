@@ -1,0 +1,17 @@
+{
+ "utc": "2026-12-16T13:10:20.438095+00:00",
+ "files": {
+  "scripts/fitsun.py": "7ba1fad4dc11955b5cd83064c14155734348f38ccbb2623d8be5e15d0b81d9ea",
+  "scripts/sun.py": "fa98c9a787d45e5d3dc1ffa45b966d2f7bcfcecf509caeca464f85415d311d99",
+  "locks/registration.json": "9235b4c5663e3588ae90db481291f0305ca9f8551e13a6583fd3ec438dcbe974",
+  "locks/development_model.json": "d4b418ef7a4a272b809d977eaa70fc45d9285497b0508e521e4baa7c1b6c9d80",
+  "locks/Development.md": "9ed17638d37d389b2ad292245290514622fc559841d6d7842957dab8154a492e",
+  "results/sun_inventory_dev.csv": "b205e5c56d35cacdf526f191a3b98c2eb46679867a86dcf9a6153cf9b72da065",
+  "results/Cell_paths.csv": "06e5ad2d7b816afcf1f0cb6fe54feae6f8000a3eecaa763963221b8f74fcc951",
+  "results/RC_parameters.csv": "8c637383ae0a55e9d539efdd9151f2a6a2538c5ea3a413e7e132ccf85422ae66",
+  "results/DFN_discrepancy.csv": "713556351cc4dc9e655e36814e8bb2816bcc179f7348cffb731c9435c26e4470",
+  "results/Controller_paths.csv": "04af99f7df28b5163af71212396674953a84c744e08de9faec56fd64936c6d21",
+  "results/Controller_switch.csv": "fec025312a7a0f129d3245ccd87ce69882b4d008b51baa33ee23b7673807af2a"
+ },
+ "note": "Group forecasts for reserved IDs in cells.csv keyed by T_C. DFN voltage outside 2.5\u20134.2 V is diagnostic only."
+}

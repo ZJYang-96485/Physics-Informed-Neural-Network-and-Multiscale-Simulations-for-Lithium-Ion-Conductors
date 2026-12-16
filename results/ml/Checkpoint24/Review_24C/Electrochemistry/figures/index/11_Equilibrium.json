@@ -1,0 +1,14 @@
+{
+ "key": "11_Equilibrium",
+ "section": "Cell simulations",
+ "title": "A finite-rate voltage curve contains a reversible and a kinetic part",
+ "conclusion": "C/5 charge and discharge differ by 0.561 Wh on the matched capacity interval.",
+ "limitation": "The complete simulation ends 0.0665 Ah below its initial inventory. The reported energy comparison trims that unmatched tail.",
+ "caption": "Panel a gives electrode potentials against Li/Li\u207a and their difference. Panels b and c compare voltage and polarization at matched inventory. Panel d tests the open-circuit approximation by following the 30 min rest. The bulk OCV gap falls to 0.061 mV.",
+ "source": [
+  "work/pilot/ocv.csv",
+  "work/pilot/cycle.csv",
+  "results/Matched_cycle.csv"
+ ],
+ "plot": "electrofig.py"
+}

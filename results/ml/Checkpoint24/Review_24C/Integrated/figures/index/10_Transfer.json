@@ -1,0 +1,17 @@
+{
+ "key": "10_Transfer",
+ "section": "Transfer tests",
+ "title": "A voltage correction transfers to 32 more cells",
+ "conclusion": "Correcting the voltage origin lowers early MAE from 172.87 to 8.43 mV. A lookup still reaches 6.74 mV.",
+ "limitation": "All groups come from one study before aging. The fitted voltage correction is empirical. It cannot identify a crystal diffusion coefficient.",
+ "caption": "The E4 G example uses a binary recording verified against 82,030 complete text rows. Panel b plots signed residuals. In c and d each open marker is a cell and each red bar the group-pooled cell mean on a logarithmic axis. The original and corrected models share the particle spectrum. The RC correction uses the same construction.",
+ "source": [
+  "results/Extra_scores.csv",
+  "results/Extra_summary.csv",
+  "results/Extra_differences.csv",
+  "results/Displayed_charge.csv",
+  "results/Anchor_fit.csv",
+  "results/Further_forecasts.csv"
+ ],
+ "plot": "secondfig.py"
+}

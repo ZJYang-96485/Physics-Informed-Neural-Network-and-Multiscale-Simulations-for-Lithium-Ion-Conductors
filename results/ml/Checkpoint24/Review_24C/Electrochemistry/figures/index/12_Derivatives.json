@@ -1,0 +1,15 @@
+{
+ "key": "12_Derivatives",
+ "section": "Cell simulations",
+ "title": "Peak locations can be tested against smoothing choices",
+ "conclusion": "Several full-cell features remain at similar positions across all three filters.",
+ "limitation": "Smoothing sensitivity is numerical. Full-cell peaks cannot establish which electrode or phase is responsible.",
+ "caption": "Panels a and b use separate monotone constant-current branches. Panels c and d show the reciprocal derivative on logarithmic axes. The raw trace is grey. Line keys denote 31, 51 and 81 samples. Open marks denote matched interior peaks. The tables include area and position ranges.",
+ "source": [
+  "results/Derivative_raw.csv",
+  "work/pilot/derivatives.csv",
+  "results/Stable_peaks.csv",
+  "results/Derivative_support.csv"
+ ],
+ "plot": "electrofig.py"
+}

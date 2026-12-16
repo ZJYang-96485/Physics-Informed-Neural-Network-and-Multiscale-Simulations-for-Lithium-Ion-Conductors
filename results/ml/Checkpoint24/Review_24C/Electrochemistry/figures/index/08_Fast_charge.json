@@ -1,0 +1,13 @@
+{
+ "key": "08_Fast_charge",
+ "section": "Cell simulations",
+ "title": "The voltage ceiling curtails the requested current",
+ "conclusion": "At a 3.2C request, the model switches at 227 s and tapers from 16 A to 6.03 A by 900 s.",
+ "limitation": "The effective model omits validated plating and aging kinetics. The plotted temperatures flag extrapolation.",
+ "caption": "Panels a\u2013d use a 10% start and a 5 Ah current rating. Open circles locate switches within the display window. Dotted verticals mark 900 s. SOC is normalized by the 5.1532 Ah window. Only the first 30 min are shown. Full curves extend to the 0.25 A hold cutoff.",
+ "source": [
+  "results/Rate_curves.csv.gz",
+  "results/Rate_cases.csv"
+ ],
+ "plot": "electrofig.py"
+}

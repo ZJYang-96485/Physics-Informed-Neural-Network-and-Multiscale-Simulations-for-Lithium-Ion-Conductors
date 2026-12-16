@@ -1,0 +1,15 @@
+{
+ "key": "15_Attribution",
+ "section": "Sensitivity and verification",
+ "title": "Positive-particle diffusion alone does not close the deficit",
+ "conclusion": "Even 100 times the positive solid diffusivity leaves the reference near 72% SOC.",
+ "limitation": "Multipliers change the cell equations directly. None is an identified consequence of cutting an opening.",
+ "caption": "Panels a and b use the 3.2C reference at 10% initial SOC. The salt pair means electrolyte diffusivity and conductivity. All three adds positive solid diffusion. Panel c extends these contrasts. In d each line connects three negative diffusion scenarios at one cooling coefficient. Every case retains a negative potential warning.",
+ "source": [
+  "work/pilot/sensitivity.csv",
+  "results/DFN_stress.csv",
+  "results/Threshold_trials.csv",
+  "results/Loading_DFN.csv"
+ ],
+ "plot": "limits.py"
+}

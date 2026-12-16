@@ -1,0 +1,13 @@
+{
+ "key": "03_Discharge",
+ "section": "Measured cells",
+ "title": "Discharge is a separate test of the voltage model",
+ "conclusion": "At discharge cutoff the one-RC residual grows much faster than the lookup residual.",
+ "limitation": "These examples use a forecast clock on overlapping support. Neither trace measures absolute state of charge.",
+ "caption": "Panels a and b show cycle 1 in the first reserved ID of each displayed group, with every seventh measurement marked for legibility. Panels c and d use every unique supported time. Positive residuals indicate overprediction. The clock starts at the first sample of the displayed branch. The development protocol sets currents and durations.",
+ "source": [
+  "results/Sun_residuals.csv.gz",
+  "results/Sun_scores.csv"
+ ],
+ "plot": "curves.py"
+}

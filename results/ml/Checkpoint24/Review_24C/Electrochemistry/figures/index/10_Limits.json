@@ -1,0 +1,14 @@
+{
+ "key": "10_Limits",
+ "section": "Cell simulations",
+ "title": "Internal warnings precede the terminal voltage limit",
+ "conclusion": "The minimum anode potential difference becomes negative about 200 s before the voltage hold.",
+ "limitation": "The potential is a warning indicator. It does not demonstrate deposition. The salt and temperature levels are diagnostic markers.",
+ "caption": "At 3.2C, a and b show the minimum negative-electrode surface potential difference and electrolyte concentration. The dashed line marks the switch. In c the shaded band denotes the separator. Positions run from the negative to the positive electrode. Panel d uses 1 s output sampling for warnings and solver detection for the switch.",
+ "source": [
+  "results/Rate_curves.csv.gz",
+  "results/Rate_cases.csv",
+  "work/pilot/through_cell.csv"
+ ],
+ "plot": "electrofig.py"
+}

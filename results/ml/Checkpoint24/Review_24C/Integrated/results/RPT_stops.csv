@@ -1,0 +1,19 @@
+test,model,t_s,Ah,cutoff,status
+0.1Cc,RC,34341,4.769583333333,True,first voltage crossing
+0.1Cc,particle,34290,4.7625,True,first voltage crossing
+0.1Cc,lookup,34426,4.782578801555,False,scheduled duration
+0.1Cc,DFN,35995.00323648,4.999306005067,True,mechanistic controller
+0.1Cd,RC,34998,4.860833333333,False,capacity domain exhausted
+0.1Cd,particle,34998,4.860833333333,False,capacity domain exhausted
+0.1Cd,lookup,35012,4.86134467846,False,scheduled duration
+0.1Cd,DFN,36854.90170556,5.118736347995,True,mechanistic controller
+0.5Cd,RC,6999,4.860416666667,False,capacity domain exhausted
+0.5Cd,particle,6999,4.860416666667,False,capacity domain exhausted
+0.5Cd,DFN,7280.600256442,5.055972400307,True,mechanistic controller
+25d,RC,94839,4.860416666667,False,capacity domain exhausted
+25d,particle,94839,4.860416666667,False,capacity domain exhausted
+25d,lookup,116389,4.823803142281,False,scheduled duration
+25d,DFN,95040,4.999999999999,False,mechanistic controller
+5d,RC,21639,4.860416666667,False,capacity domain exhausted
+5d,particle,21639,4.860416666667,False,capacity domain exhausted
+5d,DFN,21840,5,False,mechanistic controller

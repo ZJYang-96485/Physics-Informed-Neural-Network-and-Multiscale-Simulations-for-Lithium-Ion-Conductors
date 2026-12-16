@@ -1,0 +1,13 @@
+{
+ "key": "17_Loading",
+ "section": "Sensitivity and verification",
+ "title": "Restoring areal capacity changes electrolyte access",
+ "conclusion": "At narrow-slot retention the homogeneous cell controls span \u22120.55 to +0.14 percentage points at 900 s.",
+ "limitation": "These are volume-only cell controls. The measured surface area, pore connectivity, exchange and packing feasibility remain unknown.",
+ "caption": "Panels a and b compare a thicker coating with open or dead-end voids to fixed-thickness repacking with dead-end voids. Panel c expresses electrolyte resistance relative to the unchanged coating. Panel d shows the resulting SOC change at fixed 16 A. Shading gives the provisional \u00b10.5 point resolution.",
+ "source": [
+  "results/Loading_DFN.csv",
+  "results/geometry_new.csv"
+ ],
+ "plot": "limits.py"
+}

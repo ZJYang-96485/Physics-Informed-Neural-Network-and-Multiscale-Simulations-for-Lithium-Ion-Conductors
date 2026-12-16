@@ -1,0 +1,16 @@
+{
+ "key": "11_Robustness",
+ "section": "Transfer tests",
+ "title": "A faster electrolyte does not make the design robust",
+ "conclusion": "The apparent time advantage under enhanced electrolyte transport depends on cooling, solid diffusion and the surface law.",
+ "limitation": "All panels multiply electrolyte diffusivity and conductivity by 2.5. These are sensitivity tests. Error bars omit parameter uncertainty.",
+ "caption": "Panels a and b add absolute grid, step and cell solver movements to 0.5 percentage points or 5 seconds on each side. Only P13 separates both classes after clock alignment. Panel c changes one assumption at a time. Panel d weights the slot area by transfer conductance and recomputes its lag. P13 and P14 were reserved for the coupled test.",
+ "source": [
+  "results/Coupled_cases.csv",
+  "results/Weighted_interface.csv",
+  "results/Decision_margins.csv",
+  "results/Stress_bounds.csv",
+  "results/Stress_clocks.csv"
+ ],
+ "plot": "secondfig.py"
+}

@@ -1,0 +1,15 @@
+{
+ "key": "04_Rate_transfer",
+ "section": "Integrated study",
+ "title": "A distributed response reduces errors on two new protocols",
+ "conclusion": "The particle model lowers C/2 discharge MAE from 31.1 to 24.2 mV across four cells.",
+ "limitation": "Neither empirical model predicts the final discharge cutoff before its capacity domain runs out. A missing cutoff fails the event test.",
+ "caption": "Panels a and b show discharge voltage and residuals at 2.5 A. Panel c shows the longer pulse sequence on the prediction clock. Panel d pairs each cell across the RC and distributed response. Neither protocol was used for fitting. No matched lookup exists for these conditions.",
+ "source": [
+  "results/External_0.5Cd.csv.gz",
+  "results/External_5d.csv.gz",
+  "results/External_scores.csv",
+  "results/External_events.csv"
+ ],
+ "plot": "plates.py"
+}

@@ -1,0 +1,14 @@
+{
+ "key": "04_Transfer",
+ "section": "Measured cells",
+ "title": "A simple voltage lookup beats the transferred cell model",
+ "conclusion": "Mean lookup charge error rises from 2.47 to 18.36 mV at the held temperature.",
+ "limitation": "The transferred DFN uses another cell design and can exceed its reference voltage window. Its errors are diagnostic.",
+ "caption": "Panels a and b show charge and c and d show discharge on a logarithmic scale. Points are individual cells. Thin lines connect models for a cell. Dark bars are arithmetic means across cells. Evaluation uses the shared time support. The development fit adds a voltage offset and a current term to the DFN.",
+ "source": [
+  "results/Sun_scores.csv",
+  "results/Sun_paired.csv",
+  "results/DFN_discrepancy.csv"
+ ],
+ "plot": "curves.py"
+}

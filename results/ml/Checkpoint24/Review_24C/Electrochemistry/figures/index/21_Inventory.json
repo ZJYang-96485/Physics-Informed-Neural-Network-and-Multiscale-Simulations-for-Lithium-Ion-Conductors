@@ -1,0 +1,14 @@
+{
+ "key": "21_Inventory",
+ "section": "Particle fields",
+ "title": "Internal access redistributes lithium at equal removal",
+ "conclusion": "The open twin exposes a second extraction surface and carries less solid at the same lithium removal.",
+ "limitation": "A normalized prescribed flux probes transport in a synthetic grain network. Equal removal per particle is distinct from equal fractional depletion.",
+ "caption": "P07, 128\u00b3 solids at r* = 0.8 and t* = 1. The central section is at x = 2.016 \u00b5m. Color scales span both designs. White lines trace grain contacts and arrows project the vector onto z and y. Grey indicates no active solid. Concentration and flux are dimensionless.",
+ "source": [
+  "results/Maps_stats.csv",
+  "results/Maps_section.csv",
+  "results/Maps_registry.csv"
+ ],
+ "plot": "fluxfig.py"
+}

@@ -1,0 +1,14 @@
+{
+ "key": "19_Response",
+ "section": "Particle simulations",
+ "title": "A compact transient model transfers across input histories",
+ "conclusion": "In the reserved tests the maximum surface-fraction error stays below 0.00036.",
+ "limitation": "The comparison uses the same 32\u00b3 solid for fitting and testing. It checks drive transfer, with spatial fidelity assessed separately.",
+ "caption": "Panel a shows current reversal and a tapered waveform. In b open symbols are the five-mode predictions and lines the direct 3D calculations for P07. Panel c magnifies their residual. Panel d contrasts coarse changes in grey with 64 to 96 changes against the 10% limit.",
+ "source": [
+  "results/ROM_test_reserved.csv",
+  "results/ROM_score_reserved.csv",
+  "results/Field_comparisons.csv"
+ ],
+ "plot": "particlefig.py"
+}

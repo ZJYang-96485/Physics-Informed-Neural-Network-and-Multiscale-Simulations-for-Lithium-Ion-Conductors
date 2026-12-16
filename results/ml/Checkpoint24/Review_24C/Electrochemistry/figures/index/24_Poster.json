@@ -1,0 +1,15 @@
+{
+ "key": "24_Poster",
+ "section": "Overview",
+ "title": "What particle access can change during charging",
+ "conclusion": "Opening the slot raises the supported extraction limit in five of six tests. The unmodified cell misses the 15-minute target.",
+ "limitation": "The measured cell, the simulated reference and the synthetic particles are separate systems. No measured geometry links the three.",
+ "caption": "Panel a shows the held B8T25 comparison. Panel b starts a 5.1532 Ah model window at 10%. Panel c gives the refined equal-removal flux section. Panel d compares paired particle limits to intact. Bars bound numerical changes and open circles mark failed primary field checks.",
+ "source": [
+  "results/Sun_residuals.csv.gz",
+  "results/Rate_curves.csv.gz",
+  "results/Maps_section.csv",
+  "results/Particle_pairs.csv"
+ ],
+ "plot": "poster.py"
+}
