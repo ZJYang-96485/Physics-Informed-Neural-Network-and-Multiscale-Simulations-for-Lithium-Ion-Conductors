@@ -1,0 +1,10 @@
+{
+ "name": "09_Access_and_packing",
+ "caption": "Numerical responses at 16 A and fixed active loading. R and F denote random axes and radial fast-plane textures on the same four networks. Finite supply is a separate wall model on random axes. Penalty 0 to 1 reduces effective through-plane porosity from 33.5% to 31.24% at fixed storage. Values are from the common-clock study when available. Dots require both twins to pass all refinement checks and the sum of both numerical bounds to fall below the absolute effect. Each color scale is symmetric and specific to one endpoint. A longer CC period does not guarantee that both target conditions pass.",
+ "script": "2727cb3f76853092ed8016fc2985ffdc51cc61b8a8860769a2e30a11ba4b7504",
+ "files": {
+  "results/Sign_map.csv": "1d5a26ce5e4445654855ea8d92448cc3e9bddecfc61e45e16b1963208d19313b",
+  "results/Decision_intervals.csv": "c718dd6250ed2f1f56799a8f4f782a125676dc7e16b4e56cfa4e9ea568c6c126",
+  "figures/sources/09_Access_and_packing.csv": "c9a6de5a1bfb9776e0dbb79c3f257d92d7e726acaadc0f3e90e212dbc8866351"
+ }
+}

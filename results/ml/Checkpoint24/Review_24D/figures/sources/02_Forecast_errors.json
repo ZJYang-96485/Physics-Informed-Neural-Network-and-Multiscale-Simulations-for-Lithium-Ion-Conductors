@@ -1,0 +1,10 @@
+{
+ "name": "02_Forecast_errors",
+ "caption": "Each circle averages 2, 2.5 and 3C trials of one held cell. Diamonds give equally weighted means. Above the line training ends at 1.5C. Below it, all rates for development cells are available. The extrapolated rate baseline has the lowest timing error but the largest taper-current error in the new-rate test. Each column has its own units. The range across four cells is descriptive.",
+ "script": "9cdc4e15548cb7e2b3ce9a4823b6bd0220eaf304f59fb10b71b1e69adc3a15fc",
+ "files": {
+  "results/MJ1_scores.csv": "e997b422790e26af7aca69032065affd8b153a9107377a5873b6ef4ddff1acce",
+  "results/MJ1_jackknife.csv": "21d0b2ac40caed85080d6469c5100309a0e058df7fdb582e0cc3b1b429387355",
+  "figures/sources/02_Forecast_errors.csv": "444e516952306306da74f21cef8eeb0fc74c5335d8cad9b9309a8cb2057452b8"
+ }
+}

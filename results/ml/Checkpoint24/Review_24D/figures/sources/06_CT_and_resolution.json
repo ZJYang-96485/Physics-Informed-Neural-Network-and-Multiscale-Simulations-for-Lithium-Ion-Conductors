@@ -1,0 +1,12 @@
+{
+ "name": "06_CT_and_resolution",
+ "caption": "EIL-014, R06. a, Native grey levels at slice 766. b, Central 320 \u00d7 320 pixels sampled every four slices, with the tested contrast threshold range shaded. c, Six-connected dark paths in nested 96\u00b3 cubes after erosion, no change or dilation. Teal gives the five-region mean. d, Steady scalar diffusion in the same regions, each color denotes one center. A disconnected cube has zero conductance. e\u2013f, Independent virtual contrast tests with Gaussian blur and voxel averaging. Error bars span four subvoxel positions. The dashed line gives true width. These images cannot establish real wetting or lattice orientation.",
+ "script": "ac537f2c6aa6f80dd6cc01d4deb15cf44877689441334a09851b19a005d36844",
+ "files": {
+  "results/CT_sections.npz": "da1fe2a51de2d803cf679e6a88a65ece485b742046e807905b508e585f1c99ef",
+  "results/CT_depth.csv": "12168f47c58506ea6b1bea1bb67ddde6a504af3b2514c22d3e8af59735caf79d",
+  "results/CT_injections.csv": "3a8bc36e488741d40cd38d63dd045f1fdf2d23f5056a38ada3754e052176e490",
+  "results/CT_diffusion.csv": "d02d5e8b033db421bd5a5ecb21e29354853ee81bbe8a5ffef3601a21570e70a7",
+  "figures/sources/06_CT_and_resolution.csv": "cd0e68ff030460f0c6cb1ac7fb1910ecf574dbdb72be0533f733ddf001963c77"
+ }
+}

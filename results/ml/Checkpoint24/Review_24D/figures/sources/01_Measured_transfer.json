@@ -1,0 +1,12 @@
+{
+ "name": "01_Measured_transfer",
+ "caption": "At 3C the particle response delays the predicted switch on all four held cells. Panels a\u2013e compare voltage, taper, capacity, midpoint surface temperature and voltage versus capacity. The dashed vertical mark is 900 s. Panel f shows the cell mean and range of errors during the CC interval shared across four cells for each method. The measured 1 h cap censors cutoff. One study, four test cells. No measured SOC is inferred. Display table sampled every 10 s. Scores use original timing.",
+ "script": "9cdc4e15548cb7e2b3ce9a4823b6bd0220eaf304f59fb10b71b1e69adc3a15fc",
+ "files": {
+  "results/MJ1_scores.csv": "e997b422790e26af7aca69032065affd8b153a9107377a5873b6ef4ddff1acce",
+  "results/MJ1_integrity.csv": "38f5eba514098d8b0f52301c6c2c74ad7f927d864fb53a650432cac6fd31a5ca",
+  "results/unseen_rate.csv": "56f895291ebc977ec40b7bb0f47c60c985effc7f85b7b1d3062ac913e548d4b3",
+  "work/MJ1_held.csv.gz": "e35e520725b1c80944c6c17532da62cd9e16591d0d1f59dcedecbb209c3b9aae",
+  "figures/sources/01_Measured_transfer.csv": "c69d23ed2ed7c6dd1ab97a1d6c46952195d2fd04c7ea609f534f1ea67049ebf4"
+ }
+}

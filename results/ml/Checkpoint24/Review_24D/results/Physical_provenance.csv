@@ -1,0 +1,26 @@
+quantity,scale,unit,value_or_control,status,source,permitted_inference
+LCO vacancy barrier,angstrom,eV,0.66338,computed,23V and 24C Methods,Chemistry-specific migration only
+Persistent hops,nm,count,0 over 80 ps,computed,24C Methods,Insufficient to infer D
+LFP mean composition,micrometre,fraction,0.46,computed,24B Mechanism_transfer and 24C Methods,Phase-field morphology only
+LFP conductivity shift,micrometre,percent,-41.39 or -67.06,computed,24C Methods,Conditional mobility dependence
+Local axes,micrometre,unit vector,one NMC811 section,measured,23S grain database,2D map center proxy only
+Random and radial c axes,micrometre,unit vector,three allowed crystal axes,assumed,24D generator guided by R20,Test texture at fixed sites
+Particle skeleton,micrometre,m,4e-6,assumed,24C geometry,Synthetic matched twins
+Slot width,micrometre,m,2.5e-7,assumed,24C design,A geometric contrast
+In-plane diffusion,micrometre,m2 s-1,4e-15,assumed,24C integrated,D0 scale for NMC811
+Anisotropy,micrometre,ratio,8,assumed,24C solver,No independent crystal measurement
+Normal interface resistance,micrometre,dimensionless,0.06,assumed,24C solver,Distinct from tangential sheet
+Tangential sheet,micrometre,dimensionless,0.003,assumed,24C solver,Independent sensitivity
+Wetting and exchange,micrometre,local conductance,unit or reduced,unidentifiable,R08 R09 R10,Area and exchange can compensate
+Effective transport,micrometre,normalized G,reference mesh 96,computed,24D solver,Geometry and contact dependent
+Electrolyte properties,cell,M and K,EC/EMC 3 to 7,measured,R01 R02,Only source compositions within support
+Electrolyte transfer,cell,property laws,Chen2020 or reconstructed R02,assumed,24C solver and 24D graph fit,Cell-specific composition unknown
+Cooling coefficient,cell,W m-2 K-1,10 or 20,assumed,Chen2020 and stress test,Separate co-design sensitivity
+Modeled capacity window,cell,Ah,5.153198325955,computed,R03 plus electrode balance,Reference and equivalent inventory only
+Operating limit,cell,temperature and plating,unresolved,unidentifiable,R16 R17,No empirical safety claim
+Initial charge curves,cell,A V Ah degC,8 IDs with 4 held,measured,R04,One study and protocol
+Charge voltage and time,cell,V s,controller forecasts,computed,24D predictor,Common support and censoring
+X-ray contrast,section,gray levels,one stack,measured,R05 R06,Partial volume and unresolved binder
+Carbon and binder,section,volume fraction,unknown,unidentifiable,R06,Threshold is a phase proxy
+Optical timing,section,min,three prior series,computed,R14 R15 and 23Y,Response proxy only
+Geometric causality,cell,matched usable capacity,no registered comparison,unidentifiable,R04 R06 R15,Requires paired electrodes

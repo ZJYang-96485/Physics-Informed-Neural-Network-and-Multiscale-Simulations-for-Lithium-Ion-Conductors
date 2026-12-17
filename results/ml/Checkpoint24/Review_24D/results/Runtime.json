@@ -1,0 +1,25 @@
+{
+ "start": "2026-12-16T16:43:19-06:00",
+ "at": "2026-12-16T18:06:17.347599-06:00",
+ "elapsed_s": 4978.347599,
+ "sampled_cpu_s": 7571.5,
+ "event_gpu_s": 1958.9501692104338,
+ "largest_single_worker_MB": 1827.250176,
+ "guard_peak_C": 84,
+ "free_GiB": 6.5635986328125,
+ "phases": {
+  "conductance": 330,
+  "kernel": 97,
+  "direct": 36,
+  "control": 9
+ },
+ "tasks": 56,
+ "failed": [
+  "initial",
+  "gcases",
+  "known",
+  "gcases2",
+  "celltest",
+  "cpu_pilot0"
+ ]
+}

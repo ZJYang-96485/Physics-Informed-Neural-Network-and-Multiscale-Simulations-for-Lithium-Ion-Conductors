@@ -1,0 +1,29 @@
+{
+ "utc": "2026-12-16T22:52:21.672504+00:00",
+ "files": {
+  "locks/protocol.json": "5e7ed0c44ce0fae9593e95794fbacfea9f6509212cb38e3019bb3821f924557b",
+  "locks/proposal.json": "a7af929e93f4728ee6256714a719f0b91fc89d3294d3a47b56691ad53de083c2",
+  "results/Feedback.csv": "8ac0d908a6fcd3d3f8d04cf66c287629c79d0e00318da3585aa966db035a0aa6",
+  "scripts/queue.py": "85d41823b20ea024a03db125a7b65efc14a3c975cc0f7afd98d4c23f1e84c102"
+ },
+ "designs": [
+  "4um intact",
+  "4um narrow sealed",
+  "4um narrow full"
+ ],
+ "held": [
+  13,
+  14,
+  15,
+  16
+ ],
+ "textures": {
+  "R": "unbiased Cartesian c-axis",
+  "F": "axial fast-plane radial alignment, smallest absolute radial dot",
+  "S": "permuted F control"
+ },
+ "fit": "D01-08 R only. Linear ridge alpha=1 on standardized coarse G, volume Voigt, pitch-independent c dot, volume and axis/contact flags, additive residual. Calibration D09-12 R max parent error across axes and both masks, empirical 90th order statistic capped at observed maximum, no finite 90% guarantee.",
+ "policy": "One updated high-fidelity geometry per rule. Accept the same synthetic narrow cut with no fill and fully wetted comparisons, test R and F and predeclared nominal and inaccessible-pore scenarios. Mechanical screen first. No primary method preference.",
+ "fix": "A wall registry lookup for rotated steady sealed boundaries failed. Skip unused contact weights only for zero-storage solves. Endmost solid plane on each transverse side serves as contact. Preserve axial convention.",
+ "external": "high held metrics as protocol, 4.1995 V event. Joint skill criterion descriptive only. Report test operating programs independently."
+}

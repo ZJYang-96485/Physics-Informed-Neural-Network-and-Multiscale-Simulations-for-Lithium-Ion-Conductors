@@ -1,0 +1,42 @@
+{
+ "utc": "2026-12-16T22:51:48.642000+00:00",
+ "files": {
+  "results/unseen_rate.csv": "56f895291ebc977ec40b7bb0f47c60c985effc7f85b7b1d3062ac913e548d4b3",
+  "results/unseen_rate_summary.csv": "d68ea0e9f63d4ae1ad7a16db0adb84d9c90c688361b41155e579ca0ef179ecc2",
+  "results/unseen_rate_fit.json": "1eef2af511c0528041f2f39c5e1585448d9beca3acf92cc7b5d02a45dc437e56",
+  "scripts/forecast.py": "ece62148b284fbc0c47c439e57c8cdbc236e8b9866a646270e875e4ff4938883",
+  "scripts/mjread.py": "0e29694acafdf7f17751be71b7a978f1a2ac2e701c2456abb4eb1b8dff960dfc",
+  "locks/protocol.json": "5e7ed0c44ce0fae9593e95794fbacfea9f6509212cb38e3019bb3821f924557b",
+  "work/low1.pkl": "4979dca8bf68f7f6cb5b760fa6ea199f3dbc233d54e2663a761aee76f7463ac4",
+  "work/low2.pkl": "d825ea21b2c0c351d2990ec9e2d0a78a7ce611851bdf8abeb14b8a05c1ea4dea",
+  "work/low3.pkl": "649f4c7d406a47f69cb4a1eb16aba189e6ad90c61b3776b3d86fb5c33c4418f8",
+  "work/low4.pkl": "62ed39a673811454ec885c1b78068ea60c7386140a0f6c13b67323fcbd7b5db6"
+ },
+ "cells": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "held": [
+  5,
+  6,
+  7,
+  8
+ ],
+ "voltage_event_V": 4.1995,
+ "interval": "range of four individual development fits, no nominal calibration",
+ "low_steps": [
+  4,
+  12,
+  16,
+  20,
+  24
+ ],
+ "high_steps": [
+  28,
+  32,
+  36
+ ],
+ "omission": "8 immediate post-conditioning origin differs, omitted"
+}

@@ -1,0 +1,11 @@
+{
+ "name": "04_Clock_audit",
+ "caption": "The supplied capacity-clock pairs imply apparent charge values that violate the 1.5 A integral in blocks B through E. The heat map tests all clock blocks and offsets from \u22125 to +5 rows using a fixed increment tolerance. Labels on the strongest matches are row shifts, with \u22122 assigning time two rows later. Only 85 cycles pass the original 1 mAh check. All 400 pass after this post hoc assignment. The diagnostic used the protocol as a constraint, so it cannot independently validate it.",
+ "script": "7a5cf9ed8207b7527604efcef0f3f8c87fe200913fe5c12daa67a389b9cf5d23",
+ "files": {
+  "results/EIL_clock_audit.csv": "bc0ab73f8d67a1b86ecd8da31cd1e518e551b9ed75a0a30e7a27322951853b30",
+  "results/EIL_clock_search.csv": "f1d3102b9a2be76e3dd03070a8d16c88245aa9a492aa9a42bcdcd6b9a8f7521a",
+  "results/EIL_posthoc_only.csv": "69cc36b15f2d72b1395701734f87109995eb4c5e8d50d63cb86abc3e8769ae4d",
+  "figures/sources/04_Clock_audit.csv": "6c15d9eab5c2a6c588655e42cc06f96a9b12aac4f3830923f3860fd3e20f62bf"
+ }
+}
