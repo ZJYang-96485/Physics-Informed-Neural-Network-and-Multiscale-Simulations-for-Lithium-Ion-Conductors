@@ -1,0 +1,13 @@
+{
+ "utc": "2026-12-17T18:21:24.282770+00:00",
+ "when": "100 s, nominal middle electrode, 10 A",
+ "train": "D01-08 R, unit extraction 100 s scaled to 0.8 reference per normalized time per remaining material volume",
+ "test": "D17-18 R and F trios. 32^3 receives only input current from the DFN. 96^3 held by structure. No refit. Eligibility frozen 64:96 vector and 64 half-step screens.",
+ "targets": [
+  "rms of J",
+  "signed first spatial moment around centroid along each coordinate",
+  "mean solid to surface lag"
+ ],
+ "regression": "standardized linear ridge penalty one, orientation averages and contact descriptors, corrected adds coarse scalar. post-protocol diagnostic. Generated after some D17 fields existed. No fine held metrics used in fitting.",
+ "code": "05f43c25db7489624d46f5bff7cd379ab8e7e7d9c83d1896ba60f0df46382a58"
+}

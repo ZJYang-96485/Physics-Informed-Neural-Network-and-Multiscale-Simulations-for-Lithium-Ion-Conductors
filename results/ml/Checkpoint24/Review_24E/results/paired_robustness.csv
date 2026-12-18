@@ -1,0 +1,13 @@
+metric,comparison,cell_rate_wins,n_cell_rate,cell_wins,n_cell,mean_delta,min_omit,max_omit
+first900_MAE_mV,particle_minus_label,20,20,10,10,-12.931004141947975,-13.021460011927426,-12.820596474246251
+first900_MAE_mV,particle_minus_amp_interp,20,20,10,10,-8.295933526287671,-8.397051544074763,-8.233488222151042
+first900_after60_mV,particle_minus_label,20,20,10,10,-12.63910370369813,-12.73601302456791,-12.520819151261442
+first900_after60_mV,particle_minus_amp_interp,20,20,10,10,-8.106312473145294,-8.214644618241813,-8.039412093802722
+common_MAE_mV,particle_minus_label,13,20,6,10,-0.3628709111991778,-0.6732966714017277,-0.127938633513212
+common_MAE_mV,particle_minus_amp_interp,16,20,9,10,-2.862201291148021,-3.377237140227528,-2.5521734921925376
+abs_switch_s,particle_minus_label,0,20,0,10,156.70008456217778,156.666760624642,157.0
+abs_switch_s,particle_minus_amp_interp,0,20,0,10,118.0,118.0,118.0
+abs_switch_capacity_s,particle_minus_label,0,20,0,10,156.61288809446333,156.5698756605148,157.0
+abs_switch_capacity_s,particle_minus_amp_interp,0,20,0,10,118.0,118.0,118.0
+abs_end_reference_s,particle_minus_label,0,20,0,10,161.70008456217778,161.666760624642,162.0
+abs_end_reference_s,particle_minus_amp_interp,0,20,0,10,122.5,122.5,122.5
