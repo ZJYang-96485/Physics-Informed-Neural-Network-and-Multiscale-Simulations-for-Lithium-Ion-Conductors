@@ -1,0 +1,26 @@
+{
+ "time": "2026-12-19T04:08:32.846263+00:00",
+ "resume_local": "2026-12-18T22:07:58-06:00",
+ "scope": "User requested completion of 24F after the expired window. Original study IDs, outcomes, thresholds, and hardware guards retained. No new models or selection. No commits or pushes.",
+ "hours_limit": 8,
+ "packaging_reserve_hours": 1.5,
+ "unchanged": {
+  "run.py": "4b552e28458ebcd4be1184c64ead2a9ab96e079606604fd86c1b57462b2fbeb9",
+  "resume.py": "b420d0cac27eeb6f153870f748b6403641be46314de47a9e34e29376f25b298d",
+  "continue_20261218.py": "d13f6d3c5db6e9194ab521cda7e3be27d2bd96b7d2f96e38a9b173cd5ab1ec6f",
+  "scripts/common.py": "ce58e19cb7e0ccff3b928c0ca63253f9e9371067e1f396d9e44055d11376d8be",
+  "scripts/graph.py": "e743c7b58463e77730573546f103cbfc0d8de75c7c1169b5a0518005a54ce9be",
+  "scripts/wave.py": "439ade126970d2b921d4759a2fe76ace58c6755ab15e1d4a36b08d65b6e2b853",
+  "scripts/wave_finer.py": "79e892f596ee181c5533de175b8d59d3592180bf878bd7e65ac15f8b15494e95",
+  "scripts/clock32.py": "c4fa01d1e58253fc499111d3dddb4e28f2d55dcc23103067b063e8d3cb6f71a5",
+  "scripts/diagnostic.py": "ce201609fea86f8ef0393df9681430752002bd038e1a2e223f1d6d50a1255d41",
+  "protocol/electrochem.json": "bfb85d096ec43b9f2e1c027d62ce8fed9de46bea307cb8dbdf6b3493ee886469",
+  "protocol/exploratory.json": "9a4281969801b95aab3c8bf9265130ad835d4d9c0e6a59afcc9bc4683417c0b6",
+  "protocol/locked_plan.json": "9b1fdde5f31b2581ccfa8854128fda1f773dbab43af224fc984640f1f116e460",
+  "protocol/optical.json": "0b4688bb810191bac60f43924dd1c188e82cbff221e822662906bce4fbcd77c5",
+  "protocol/profiles.json": "1fd7c6ef5288c86f2a6b159496dc125cf0ef2567278fa4c85a8f100ae58bb31f",
+  "protocol/spatial.json": "20194017a45e19e1038c4f70d328bf9d2b06e5285c0c606c71291a4e8d06819f"
+ },
+ "valid_blocks_at_resume": 22,
+ "interrupted": "waveD20R0_1797569819.json"
+}

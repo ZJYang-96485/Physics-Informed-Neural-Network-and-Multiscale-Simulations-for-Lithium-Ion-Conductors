@@ -1,0 +1,601 @@
+{
+ "time": "2026-12-18T03:17:29.895188+00:00",
+ "launch": "2026-12-17 21:14:07 CST",
+ "end": "2026-12-18 05:14:07 CST",
+ "pack_by": "2026-12-18 03:44:07 CST",
+ "search_by": "2026-12-17 21:44:07 CST",
+ "guard": "24E AC required, >=3GiB both, >=750 MiB RAM available, GPU wait at 78, stop 84 C. No 16 A run.",
+ "seed": 24180019,
+ "brief": "ec31add0d89c143d710629908bbb0d68e7cdd8bd4884f3a2e864b6080ec3d4e1",
+ "specification": "inputs/24F_Overnight.md is incorporated in full, including exact cases, thresholds, split and diagnostics. No inverse design.",
+ "preseen": [
+  {
+   "study": "Kim v1 10.17632/75dyz5mt6d.1",
+   "cell": 1,
+   "particle": null,
+   "electrode": "unindexed commercial",
+   "role": "development up to 1.5C",
+   "seed": null
+  },
+  {
+   "study": "Kim v1 10.17632/75dyz5mt6d.1",
+   "cell": 2,
+   "particle": null,
+   "electrode": "unindexed commercial",
+   "role": "development up to 1.5C",
+   "seed": null
+  },
+  {
+   "study": "Kim v1 10.17632/75dyz5mt6d.1",
+   "cell": 3,
+   "particle": null,
+   "electrode": "unindexed commercial",
+   "role": "development up to 1.5C",
+   "seed": null
+  },
+  {
+   "study": "Kim v1 10.17632/75dyz5mt6d.1",
+   "cell": 4,
+   "particle": null,
+   "electrode": "unindexed commercial",
+   "role": "development up to 1.5C",
+   "seed": null
+  },
+  {
+   "study": "Kim v1 10.17632/75dyz5mt6d.1",
+   "cell": 5,
+   "particle": null,
+   "electrode": "unindexed commercial",
+   "role": "disclosed high-rate replay 2 2.5 3C",
+   "seed": null
+  },
+  {
+   "study": "Kim v1 10.17632/75dyz5mt6d.1",
+   "cell": 6,
+   "particle": null,
+   "electrode": "unindexed commercial",
+   "role": "disclosed high-rate replay 2 2.5 3C",
+   "seed": null
+  },
+  {
+   "study": "Kim v1 10.17632/75dyz5mt6d.1",
+   "cell": 7,
+   "particle": null,
+   "electrode": "unindexed commercial",
+   "role": "disclosed high-rate replay 2 2.5 3C",
+   "seed": null
+  },
+  {
+   "study": "Kim v1 10.17632/75dyz5mt6d.1",
+   "cell": 8,
+   "particle": null,
+   "electrode": "unindexed commercial",
+   "role": "disclosed high-rate replay 2 2.5 3C",
+   "seed": null
+  },
+  {
+   "study": "Schmitt 10.14459/2022mp1690455",
+   "cell": 72,
+   "electrode": "unindexed commercial",
+   "particle": null,
+   "role": "paired historical diagnosis, first period 0.5/1C",
+   "seed": null
+  },
+  {
+   "study": "Schmitt 10.14459/2022mp1690455",
+   "cell": 73,
+   "electrode": "unindexed commercial",
+   "particle": null,
+   "role": "paired historical diagnosis, first period 0.5/1C",
+   "seed": null
+  },
+  {
+   "study": "Schmitt 10.14459/2022mp1690455",
+   "cell": 74,
+   "electrode": "unindexed commercial",
+   "particle": null,
+   "role": "paired historical diagnosis, first period 0.5/1C",
+   "seed": null
+  },
+  {
+   "study": "Schmitt 10.14459/2022mp1690455",
+   "cell": 75,
+   "electrode": "unindexed commercial",
+   "particle": null,
+   "role": "paired historical diagnosis, first period 0.5/1C",
+   "seed": null
+  },
+  {
+   "study": "Schmitt 10.14459/2022mp1690455",
+   "cell": 76,
+   "electrode": "unindexed commercial",
+   "particle": null,
+   "role": "paired historical diagnosis, first period 0.5/1C",
+   "seed": null
+  },
+  {
+   "study": "Schmitt 10.14459/2022mp1690455",
+   "cell": 78,
+   "electrode": "unindexed commercial",
+   "particle": null,
+   "role": "paired historical diagnosis, first period 0.5/1C",
+   "seed": null
+  },
+  {
+   "study": "Schmitt 10.14459/2022mp1690455",
+   "cell": 82,
+   "electrode": "unindexed commercial",
+   "particle": null,
+   "role": "paired historical diagnosis, first period 0.5/1C",
+   "seed": null
+  },
+  {
+   "study": "Schmitt 10.14459/2022mp1690455",
+   "cell": 83,
+   "electrode": "unindexed commercial",
+   "particle": null,
+   "role": "paired historical diagnosis, first period 0.5/1C",
+   "seed": null
+  },
+  {
+   "study": "Schmitt 10.14459/2022mp1690455",
+   "cell": 85,
+   "electrode": "unindexed commercial",
+   "particle": null,
+   "role": "paired historical diagnosis, first period 0.5/1C",
+   "seed": null
+  },
+  {
+   "study": "Schmitt 10.14459/2022mp1690455",
+   "cell": 86,
+   "electrode": "unindexed commercial",
+   "particle": null,
+   "role": "paired historical diagnosis, first period 0.5/1C",
+   "seed": null
+  },
+  {
+   "study": "Xu 10.17863/CAM.89944",
+   "electrode": "3E",
+   "particle": "one published line",
+   "cell": "one unidentified",
+   "role": "disclosed sign/shape diagnostic only",
+   "seed": null
+  }
+ ],
+ "groups": "keep all repeated times, rates, electrodes, masks, resolutions, rotations and textures with parent. Unit of inference is physical cell or parent. No population extrapolation.",
+ "prior": [
+  {
+   "parent": 1,
+   "seed": 24160001,
+   "orientation_seed": 24170001,
+   "role": "training",
+   "specimen": "synthetic D01",
+   "particle": "4 um",
+   "electrode": "synthetic model only",
+   "cell": "M50 model",
+   "study": "24D",
+   "textures": [
+    "R",
+    "F"
+   ],
+   "twins": [
+    "intact",
+    "sealed",
+    "full"
+   ]
+  },
+  {
+   "parent": 2,
+   "seed": 24160002,
+   "orientation_seed": 24170002,
+   "role": "training",
+   "specimen": "synthetic D02",
+   "particle": "4 um",
+   "electrode": "synthetic model only",
+   "cell": "M50 model",
+   "study": "24D",
+   "textures": [
+    "R",
+    "F"
+   ],
+   "twins": [
+    "intact",
+    "sealed",
+    "full"
+   ]
+  },
+  {
+   "parent": 3,
+   "seed": 24160003,
+   "orientation_seed": 24170003,
+   "role": "training",
+   "specimen": "synthetic D03",
+   "particle": "4 um",
+   "electrode": "synthetic model only",
+   "cell": "M50 model",
+   "study": "24D",
+   "textures": [
+    "R",
+    "F"
+   ],
+   "twins": [
+    "intact",
+    "sealed",
+    "full"
+   ]
+  },
+  {
+   "parent": 4,
+   "seed": 24160004,
+   "orientation_seed": 24170004,
+   "role": "training",
+   "specimen": "synthetic D04",
+   "particle": "4 um",
+   "electrode": "synthetic model only",
+   "cell": "M50 model",
+   "study": "24D",
+   "textures": [
+    "R",
+    "F"
+   ],
+   "twins": [
+    "intact",
+    "sealed",
+    "full"
+   ]
+  },
+  {
+   "parent": 5,
+   "seed": 24160005,
+   "orientation_seed": 24170005,
+   "role": "training",
+   "specimen": "synthetic D05",
+   "particle": "4 um",
+   "electrode": "synthetic model only",
+   "cell": "M50 model",
+   "study": "24D",
+   "textures": [
+    "R",
+    "F"
+   ],
+   "twins": [
+    "intact",
+    "sealed",
+    "full"
+   ]
+  },
+  {
+   "parent": 6,
+   "seed": 24160006,
+   "orientation_seed": 24170006,
+   "role": "training",
+   "specimen": "synthetic D06",
+   "particle": "4 um",
+   "electrode": "synthetic model only",
+   "cell": "M50 model",
+   "study": "24D",
+   "textures": [
+    "R",
+    "F"
+   ],
+   "twins": [
+    "intact",
+    "sealed",
+    "full"
+   ]
+  },
+  {
+   "parent": 7,
+   "seed": 24160007,
+   "orientation_seed": 24170007,
+   "role": "training",
+   "specimen": "synthetic D07",
+   "particle": "4 um",
+   "electrode": "synthetic model only",
+   "cell": "M50 model",
+   "study": "24D",
+   "textures": [
+    "R",
+    "F"
+   ],
+   "twins": [
+    "intact",
+    "sealed",
+    "full"
+   ]
+  },
+  {
+   "parent": 8,
+   "seed": 24160008,
+   "orientation_seed": 24170008,
+   "role": "training",
+   "specimen": "synthetic D08",
+   "particle": "4 um",
+   "electrode": "synthetic model only",
+   "cell": "M50 model",
+   "study": "24D",
+   "textures": [
+    "R",
+    "F"
+   ],
+   "twins": [
+    "intact",
+    "sealed",
+    "full"
+   ]
+  },
+  {
+   "parent": 9,
+   "seed": 24160009,
+   "orientation_seed": 24170009,
+   "role": "historical",
+   "specimen": "synthetic D09",
+   "particle": "4 um",
+   "electrode": "synthetic model only",
+   "cell": "M50 model",
+   "study": "24D",
+   "textures": [
+    "R",
+    "F"
+   ],
+   "twins": [
+    "intact",
+    "sealed",
+    "full"
+   ]
+  },
+  {
+   "parent": 10,
+   "seed": 24160010,
+   "orientation_seed": 24170010,
+   "role": "historical",
+   "specimen": "synthetic D10",
+   "particle": "4 um",
+   "electrode": "synthetic model only",
+   "cell": "M50 model",
+   "study": "24D",
+   "textures": [
+    "R",
+    "F"
+   ],
+   "twins": [
+    "intact",
+    "sealed",
+    "full"
+   ]
+  },
+  {
+   "parent": 11,
+   "seed": 24160011,
+   "orientation_seed": 24170011,
+   "role": "historical",
+   "specimen": "synthetic D11",
+   "particle": "4 um",
+   "electrode": "synthetic model only",
+   "cell": "M50 model",
+   "study": "24D",
+   "textures": [
+    "R",
+    "F"
+   ],
+   "twins": [
+    "intact",
+    "sealed",
+    "full"
+   ]
+  },
+  {
+   "parent": 12,
+   "seed": 24160012,
+   "orientation_seed": 24170012,
+   "role": "historical",
+   "specimen": "synthetic D12",
+   "particle": "4 um",
+   "electrode": "synthetic model only",
+   "cell": "M50 model",
+   "study": "24D",
+   "textures": [
+    "R",
+    "F"
+   ],
+   "twins": [
+    "intact",
+    "sealed",
+    "full"
+   ]
+  },
+  {
+   "parent": 13,
+   "seed": 24160013,
+   "orientation_seed": 24170013,
+   "role": "historical",
+   "specimen": "synthetic D13",
+   "particle": "4 um",
+   "electrode": "synthetic model only",
+   "cell": "M50 model",
+   "study": "24D",
+   "textures": [
+    "R",
+    "F"
+   ],
+   "twins": [
+    "intact",
+    "sealed",
+    "full"
+   ]
+  },
+  {
+   "parent": 14,
+   "seed": 24160014,
+   "orientation_seed": 24170014,
+   "role": "historical",
+   "specimen": "synthetic D14",
+   "particle": "4 um",
+   "electrode": "synthetic model only",
+   "cell": "M50 model",
+   "study": "24D",
+   "textures": [
+    "R",
+    "F"
+   ],
+   "twins": [
+    "intact",
+    "sealed",
+    "full"
+   ]
+  },
+  {
+   "parent": 15,
+   "seed": 24160015,
+   "orientation_seed": 24170015,
+   "role": "historical",
+   "specimen": "synthetic D15",
+   "particle": "4 um",
+   "electrode": "synthetic model only",
+   "cell": "M50 model",
+   "study": "24D",
+   "textures": [
+    "R",
+    "F"
+   ],
+   "twins": [
+    "intact",
+    "sealed",
+    "full"
+   ]
+  },
+  {
+   "parent": 16,
+   "seed": 24160016,
+   "orientation_seed": 24170016,
+   "role": "historical",
+   "specimen": "synthetic D16",
+   "particle": "4 um",
+   "electrode": "synthetic model only",
+   "cell": "M50 model",
+   "study": "24D",
+   "textures": [
+    "R",
+    "F"
+   ],
+   "twins": [
+    "intact",
+    "sealed",
+    "full"
+   ]
+  },
+  {
+   "parent": 17,
+   "seed": 24160017,
+   "orientation_seed": 24170017,
+   "role": "new transfer",
+   "specimen": "synthetic D17",
+   "particle": "4 um",
+   "electrode": "synthetic model only",
+   "cell": "M50 model",
+   "study": "24E",
+   "textures": [
+    "R",
+    "F"
+   ],
+   "twins": [
+    "intact",
+    "sealed",
+    "full"
+   ]
+  },
+  {
+   "parent": 18,
+   "seed": 24160018,
+   "orientation_seed": 24170018,
+   "role": "final frozen single evaluation",
+   "specimen": "synthetic D18",
+   "particle": "4 um",
+   "electrode": "synthetic model only",
+   "cell": "M50 model",
+   "study": "24E",
+   "textures": [
+    "R",
+    "F"
+   ],
+   "twins": [
+    "intact",
+    "sealed",
+    "full"
+   ]
+  }
+ ],
+ "gates": {
+  "c": 0.1,
+  "J": 0.1,
+  "component": 0.1,
+  "G": 0.05,
+  "hot_cold_iou": 0.5,
+  "hot_change": 0.1,
+  "mass": 0.001,
+  "current_A": 0.001,
+  "graph": 1e-06,
+  "solids": [
+   -1e-07,
+   1.0000001
+  ],
+  "salt": "positive",
+  "floor": "Absolute allocation 1e-4 dimensionless (0.0063104 umol/m2/s), 10x zero residual if larger. Resolved if fine component RMS >10x allocation. Report conventional and minimum possible movement (subtract two allocations from difference norm, add one to denominator). Direction angles require both magnitudes >10x allocation. No cancellation with mesh uncertainty.",
+  "timeout": "8h from start",
+  "controls": "smooth second order on supported tensor. Slab conductance, covariance and zero-source normalized residual 1e-6. No extrapolation from diagonal to arbitrary tensor."
+ },
+ "eligibility": "All non-overlapping LG MJ1 CC-CV initial charge studies at 2-3C with documented capacity, 4.2 V ceiling, origin and timebase are held by study. Other formats separated. Any fresh indexed optical material must identify crystallography, composition, time, current and geometry before plane registration and scoring. No correction training on these records.",
+ "old_ledger": "1689d1b7dff06a1569e879401832fa5b6a18451c1ec75f40160e4da58fbbfb44",
+ "frozen_inputs": {
+  "Cdiv.json": "6ace1d7f15596a5e401afd8bc47d810bdc9d29157395f814ede65876917ab0d0",
+  "contacts.json": "100326067b3800617cb713aad9e401a3e9b0fc414a50c9a3de3a52c22dde8cd2",
+  "directional.json": "3c6b863d362622b25760352badeb2f466c8875971f3f6337c51e7b14c222105f",
+  "e.json": "bc923d6727d4fb69900cf9fb883388db6432559a140309cbae3a6dcc31a44be9",
+  "extended.json": "cbe54b4d6f94b49204b3e486444979f5b2f6b45c6378f94270766067f2eb23f6",
+  "extra_plan.json": "0cd2898b9005a14f55a3274c290c984bd0065e361a23f620db072b9cf9658824",
+  "followup.json": "9676b7d55a95364d1b75b027a9ca3bf591fcb50bf29e5942e0652c2d970bc4e1",
+  "forecast.json": "490c258b16ec3828f818281efb649a5cb5636438d3d355a0a20b37d1cd73aaa1",
+  "fullwave.json": "cef2ef805e452da67ad2f5fc5f778e8f60fd453300110d37f437ba54d2aae0dd",
+  "g.json": "dc8ca74b8d13a377c839963f910b5762d73a0f28a515f28a17a3e2c092df0c0d",
+  "hardware.json": "dbc137003da2d22ad00c5a6ec149cd7bc9b0a0fd830c693d4b79cc6c38f8ced4",
+  "low_program.json": "3b43c49ce0e782f441f476dbf669b7bb8c69ecf35a94bd2600ef52144a8c6c7f",
+  "optical.json": "b0390cd76c046cf46703c91e4174eb7a52555ed9f72c11c8047e8fdb1c6cf743",
+  "p.json": "64bb0d1690ca2e2b72961ecda96692cac614140795884131930afef2c6216e12",
+  "patch_finer.json": "ffc01cc5d0f71c1400500915691ad50ae5fe768ecd602479c90adc704db464ee",
+  "patch_model.json": "88c897ff0dd0dbbd71a605d3f4b78958e53a166c5a81c08a743b28a828a14309",
+  "plan.json": "8f54aceace2becb8215d0c87e59bddeec92d2dd5f83a33adfcaa9c91906b6fd1",
+  "profiles.json": "d74a7add0dcbc137c1bcc9a08270868b9820e5909e723de9d34b3b234fe1314f",
+  "rest.json": "70e6f7989b1386b9b5c7a74e94a2afa31a962c9cbad1ae01b42061235a562613",
+  "rest_timing.json": "9ea07a8ea57400193edad47a17e821ae0818354cdd968029e6c050777de0f396",
+  "spatial_plan.json": "60bd0cae89b70e50cded9fd8a7c780e9e64b0f79469ace6725de9025b8e0f842",
+  "spatial_scores.json": "eab43b7951af125113265f29476ea875f87aadb85fec0415cc06c3c61fec7d89"
+ },
+ "pulses": "81 archive IDs group every F/D 17 settings 0.1/0.5 together. Disclosed diagnostics. No F-to-D sequence claim. Duplicate clock compared first and last. 2/10 to 1200 s. Diagnostic only.",
+ "optical": "Xu same particle Figure 2. Keep 24E central line operator, edge and center masks, source sign, time, blur and trimmed sensitivities. No independent scoring without new registration. Kuhn paired electrode directions shared source, component checks only.",
+ "split": "Kim 1..4 at <=1.5C development. 5..8 at 2,2.5,3 and Schmitt lower rates retrospective. One RC, empirical rate, frozen particle vs positive fast+slow and initial-polarization ablation. Inner leave-one-development-ID-out. Equal IDs. No held revision. If available untouched studies all held. Freeze independent inputs before outcomes.",
+ "scores": "24E threshold and controller end, 900 s state and current integral, missing events censored. \u22652 s and corresponding mAh improvement vs strongest with no other regression. Joint pass both time and mesh, preserve failures. No sign credit at ties. Uncertainty omit one group and range.",
+ "new": [
+  {
+   "id": 19,
+   "grain": 24160019,
+   "texture": 24170019,
+   "role": "new first"
+  },
+  {
+   "id": 20,
+   "grain": 24160020,
+   "texture": 24170020,
+   "role": "new final"
+  }
+ ],
+ "fresh": "R/F i,b,o using shared prescribed historical depth forcing per matched texture and control from D17 for both held networks, conditional replay only. 100 and 900 s middle first. Training D01-08 only, historical ridge. Coarse and forecasts before any new fine. Final network evaluated last. No rankings.",
+ "physics": "24E graph cardinal 10 A only for particle. Mixed tensors first qualified independently on periodic and inclined cut geometries. No sheet current in inclined check. Salt at all nodes 350..3000 mol/m3, T in 273.15..323.15 K, censor at first exit. No voltages used as proof of plating.",
+ "bands": [
+  0.125,
+  0.25,
+  0.375,
+  0.5
+ ],
+ "zero": "1e-4 dimensionless absolute floor, 10x resolution, unresolved fractions reported",
+ "replay": "file SHA-256, absolute scalar 1e-6 or archived tolerances, analytic 10% per resolved vector component, native GPU versus CPU RMS relative <1e-4"
+}

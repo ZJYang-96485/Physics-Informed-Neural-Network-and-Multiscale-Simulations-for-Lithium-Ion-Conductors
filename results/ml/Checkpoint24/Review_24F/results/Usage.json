@@ -1,0 +1,21 @@
+{
+ "continuation_CST": "2026-12-18 22:07:58",
+ "first_session_to_last_sample_s": 6229.391170978546,
+ "continuation_session_s": 1622.379103422165,
+ "pause_between_sessions_s": 83401.60882902145,
+ "session_wall_s": 7851.770274400711,
+ "interrupted": 1,
+ "launch_CST": "2026-12-17 21:14:07",
+ "through_utc": "2026-12-19T04:35:00.379117+00:00",
+ "elapsed_s": 91253.37912774086,
+ "active_wall_s": 4986.7127096652985,
+ "jobs": 109,
+ "failed": 11,
+ "stopped": 3,
+ "sampled_cpu_s": 4922.890625,
+ "gpu_event_s": 3394.1237137393955,
+ "gpu_records": 369,
+ "peak_C": 76,
+ "monitor_minimum_GiB": 0.3601188659667969,
+ "interpretation": "Elapsed time at release includes preparation and waits. Active wall is the union of supervised intervals. CPU is sampled process-tree user plus system time on all attempts. CUDA events are recorded sections of retained solver metadata, including independent reruns but excluding missing interrupted measurements and setup outside timers. Neither includes all monitoring, browser, report rendering or packaging overhead. Times overlap."
+}

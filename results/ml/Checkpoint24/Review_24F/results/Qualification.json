@@ -1,0 +1,27 @@
+{
+ "networks": 2,
+ "blocks": 36,
+ "clocks": 180,
+ "original": 171,
+ "repeated": 9,
+ "passed_repeat": 9,
+ "combined": 180,
+ "unresolved": 0,
+ "max_time_error_s": 4.822595656150952e-10,
+ "max_charge_error_Ah": 1.3270273768739571e-11,
+ "matches_frozen": 72,
+ "max_mismatch": 4.9780517485942255e-09,
+ "bounds": {
+  "mass": 2.220446049250313e-16,
+  "balance": 1.052374628165717e-11,
+  "local": 8.431506114452346e-10,
+  "flow": 1.68345464513e-11,
+  "grain": 4.310596980802328e-11,
+  "high": 0.794961729609
+ },
+ "min_fill": 0.27157748532,
+ "training_per_loss": [
+  3.945422451624733,
+  4.934356117585215
+ ]
+}

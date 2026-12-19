@@ -1,0 +1,43 @@
+{
+ "time": "2026-12-18T03:26:12.900468+00:00",
+ "inputs": {
+  "1": {
+   "name": "Cell1_Initial.xlsx",
+   "hash": "e7ff49f7220a5e3c39e71efc82c64d9247427f9906aba0ff2e850a5b81f1c8ee",
+   "parser": "c599a34c65de9d50c4b0b4144bdab5ead34ecba28204a5533a59d312cefd655f",
+   "output": "0cd64297e0043e8935cefbf2e261f8e694e06d6a7310bf492deea591a633cfc4",
+   "identical_step_arrays": 9
+  },
+  "2": {
+   "name": "Cell2_Initial.xlsx",
+   "hash": "7d17c526417bcd54ed715eb31f2868d77dd04ddc457ea96652fa8d10947da1b9",
+   "parser": "c599a34c65de9d50c4b0b4144bdab5ead34ecba28204a5533a59d312cefd655f",
+   "output": "bb29e719c501544986fe688c2de8db265dc45ff81a970d04d35c63bf0753a903",
+   "identical_step_arrays": 9
+  },
+  "3": {
+   "name": "Cell3_Initial.xlsx",
+   "hash": "971869dc7af2ecb2d5b4e4ac2488c80bbf19e41a5b15a80ee6af4f5f5b1c6fed",
+   "parser": "c599a34c65de9d50c4b0b4144bdab5ead34ecba28204a5533a59d312cefd655f",
+   "output": "9b4ecac9312de18f1f33cc9ed630afc5f542f2ddfa37586dccf64fddfe976f95",
+   "identical_step_arrays": 9
+  },
+  "4": {
+   "name": "Cell4_Initial.xlsx",
+   "hash": "30139d656142f1531179b45e44c9338747e5354c979e0ed1f118370a4b1084a7",
+   "parser": "c599a34c65de9d50c4b0b4144bdab5ead34ecba28204a5533a59d312cefd655f",
+   "output": "f81081e2b83a80667069cdd2f1670f2e0923734624a70315fdfa1e488370e010",
+   "identical_step_arrays": 9
+  }
+ },
+ "forecasts": {
+  "Issued.csv.gz": "9575b932966eef9940a31afafc9ea054b96818e752d3497d7325d31a48511195",
+  "Kinetics.json": "42750370af45d2d0f2aa2c00281a5799fc896d65a422e7b185b27d944d27c740",
+  "Sensitivity.csv": "f1b0fde90c2fc7e5c6dcfd93a27a8c1b2b9e0f92d6e866a95c50a83c251a4f30",
+  "Development_selection.csv": "d37ac77e33f1b736b4815e5bbdee2f52bef8079330ec6954579ba1ec7c6a2b04"
+ },
+ "source": "3e2d70528ba46c1c18842b8977e65ed294ea607f643a91bd50f19604593c74fa",
+ "step": 1,
+ "criterion": "equal step mean held RMSE at measured development input across four omitted cells. initial, two-mode and combined kept separately. No post-test selection.",
+ "classification": "all retrospective. Schmitt additionally retain exact historical CC-only pilot clocks as separate control."
+}

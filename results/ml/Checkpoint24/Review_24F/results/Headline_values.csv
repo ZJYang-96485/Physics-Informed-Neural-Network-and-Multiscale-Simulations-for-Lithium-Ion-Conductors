@@ -1,0 +1,420 @@
+topic,metric,value,unit,sampling_unit,units_observed,source,checked_value,tol,stage
+Reference,Ah,2.4999999999994595,Ah,model window,1,All_57.csv,2.4999999999994595,1e-08,primary
+Reference,SOC,58.513560741218406,%,model window,1,All_57.csv,58.513560741218406,1e-08,primary
+Reference,short_Ah,1.10723882820054,Ah,model window,1,All_57.csv,1.10723882820054,1e-08,primary
+Reference,short_pp,21.4864392587816,percentage points,model window,1,All_57.csv,21.4864392587816,1e-08,primary
+Kim 2C RC,abs_s,61.75,s,cell ID,4,Cell_errors.csv,61.75,1e-08,primary
+Kim 2C RC,abs_mAh,0.048177937498616825,mAh,cell ID,4,Cell_errors.csv,0.0481779374986168,1e-08,primary
+Kim 2C RC,native,-0.02093599999998638,mAh,cell ID,4,Cell_errors.csv,-0.0209359999999864,1e-08,primary
+Kim 2C RC,shared_CC,-0.02093599999998638,mAh,cell ID,4,Cell_errors.csv,-0.0209359999999864,1e-08,primary
+Kim 2C RC,different,0.0,mAh,cell ID,4,Cell_errors.csv,0.0,1e-08,primary
+Kim 2C RC,shared_CV,0.0,mAh,cell ID,4,Cell_errors.csv,0.0,1e-08,primary
+Kim 2C RC,V900_mV,19.261837515721304,mV,cell ID,4,Cell_errors.csv,19.261837515721304,1e-08,primary
+Kim 2C both,abs_s,65.75,s,cell ID,4,Cell_errors.csv,65.75,1e-08,primary
+Kim 2C both,abs_mAh,0.048177937498616825,mAh,cell ID,4,Cell_errors.csv,0.0481779374986168,1e-08,primary
+Kim 2C both,native,-0.02093599999998638,mAh,cell ID,4,Cell_errors.csv,-0.0209359999999864,1e-08,primary
+Kim 2C both,shared_CC,-0.02093599999998638,mAh,cell ID,4,Cell_errors.csv,-0.0209359999999864,1e-08,primary
+Kim 2C both,different,0.0,mAh,cell ID,4,Cell_errors.csv,0.0,1e-08,primary
+Kim 2C both,shared_CV,0.0,mAh,cell ID,4,Cell_errors.csv,0.0,1e-08,primary
+Kim 2C both,V900_mV,21.807717558661423,mV,cell ID,4,Cell_errors.csv,21.807717558661423,1e-08,primary
+Kim 2C initial,abs_s,63.75,s,cell ID,4,Cell_errors.csv,63.75,1e-08,primary
+Kim 2C initial,abs_mAh,0.048177937498616825,mAh,cell ID,4,Cell_errors.csv,0.0481779374986168,1e-08,primary
+Kim 2C initial,native,-0.02093599999998638,mAh,cell ID,4,Cell_errors.csv,-0.0209359999999864,1e-08,primary
+Kim 2C initial,shared_CC,-0.02093599999998638,mAh,cell ID,4,Cell_errors.csv,-0.0209359999999864,1e-08,primary
+Kim 2C initial,different,0.0,mAh,cell ID,4,Cell_errors.csv,0.0,1e-08,primary
+Kim 2C initial,shared_CV,0.0,mAh,cell ID,4,Cell_errors.csv,0.0,1e-08,primary
+Kim 2C initial,V900_mV,22.45921394672802,mV,cell ID,4,Cell_errors.csv,22.45921394672802,1e-08,primary
+Kim 2C particle,abs_s,65.75,s,cell ID,4,Cell_errors.csv,65.75,1e-08,primary
+Kim 2C particle,abs_mAh,0.048177937498616825,mAh,cell ID,4,Cell_errors.csv,0.0481779374986168,1e-08,primary
+Kim 2C particle,native,-0.02093599999998638,mAh,cell ID,4,Cell_errors.csv,-0.0209359999999864,1e-08,primary
+Kim 2C particle,shared_CC,-0.02093599999998638,mAh,cell ID,4,Cell_errors.csv,-0.0209359999999864,1e-08,primary
+Kim 2C particle,different,0.0,mAh,cell ID,4,Cell_errors.csv,0.0,1e-08,primary
+Kim 2C particle,shared_CV,0.0,mAh,cell ID,4,Cell_errors.csv,0.0,1e-08,primary
+Kim 2C particle,V900_mV,20.87989560962547,mV,cell ID,4,Cell_errors.csv,20.879895609625468,1e-08,primary
+Kim 2C rate,abs_s,7.25,s,cell ID,4,Cell_errors.csv,7.25,1e-08,primary
+Kim 2C rate,abs_mAh,0.048177937498616825,mAh,cell ID,4,Cell_errors.csv,0.0481779374986168,1e-08,primary
+Kim 2C rate,native,-0.02093599999998638,mAh,cell ID,4,Cell_errors.csv,-0.0209359999999864,1e-08,primary
+Kim 2C rate,shared_CC,-0.02093599999998638,mAh,cell ID,4,Cell_errors.csv,-0.0209359999999864,1e-08,primary
+Kim 2C rate,different,0.0,mAh,cell ID,4,Cell_errors.csv,0.0,1e-08,primary
+Kim 2C rate,shared_CV,0.0,mAh,cell ID,4,Cell_errors.csv,0.0,1e-08,primary
+Kim 2C rate,V900_mV,4.889645509045839,mV,cell ID,4,Cell_errors.csv,4.889645509045839,1e-08,primary
+Kim 2C two,abs_s,66.75,s,cell ID,4,Cell_errors.csv,66.75,1e-08,primary
+Kim 2C two,abs_mAh,0.048177937498616825,mAh,cell ID,4,Cell_errors.csv,0.0481779374986168,1e-08,primary
+Kim 2C two,native,-0.02093599999998638,mAh,cell ID,4,Cell_errors.csv,-0.0209359999999864,1e-08,primary
+Kim 2C two,shared_CC,-0.02093599999998638,mAh,cell ID,4,Cell_errors.csv,-0.0209359999999864,1e-08,primary
+Kim 2C two,different,0.0,mAh,cell ID,4,Cell_errors.csv,0.0,1e-08,primary
+Kim 2C two,shared_CV,0.0,mAh,cell ID,4,Cell_errors.csv,0.0,1e-08,primary
+Kim 2C two,V900_mV,18.909574036993956,mV,cell ID,4,Cell_errors.csv,18.90957403699396,1e-08,primary
+Kim 2.5C RC,abs_s,75.0,s,cell ID,4,Cell_errors.csv,75.0,1e-08,primary
+Kim 2.5C RC,abs_mAh,26.671939898328944,mAh,cell ID,4,Cell_errors.csv,26.671939898328944,1e-08,primary
+Kim 2.5C RC,native,26.590879381594036,mAh,cell ID,4,Cell_errors.csv,26.59087938159404,1e-08,primary
+Kim 2.5C RC,shared_CC,-0.010884420138892448,mAh,cell ID,4,Cell_errors.csv,-0.0108844201388924,1e-08,primary
+Kim 2.5C RC,different,15.357074854166665,mAh,cell ID,4,Cell_errors.csv,15.357074854166664,1e-08,primary
+Kim 2.5C RC,shared_CV,11.24468894756626,mAh,cell ID,4,Cell_errors.csv,11.244688947566264,1e-08,primary
+Kim 2.5C RC,V900_mV,35.70325938914122,mV,cell ID,4,Cell_errors.csv,35.70325938914122,1e-08,primary
+Kim 2.5C both,abs_s,79.0,s,cell ID,4,Cell_errors.csv,79.0,1e-08,primary
+Kim 2.5C both,abs_mAh,26.539301695429284,mAh,cell ID,4,Cell_errors.csv,26.539301695429284,1e-08,primary
+Kim 2.5C both,native,26.450506873780387,mAh,cell ID,4,Cell_errors.csv,26.450506873780384,1e-08,primary
+Kim 2.5C both,shared_CC,-0.010884420138892448,mAh,cell ID,4,Cell_errors.csv,-0.0108844201388924,1e-08,primary
+Kim 2.5C both,different,16.867277697916663,mAh,cell ID,4,Cell_errors.csv,16.867277697916666,1e-08,primary
+Kim 2.5C both,shared_CV,9.594113596002611,mAh,cell ID,4,Cell_errors.csv,9.594113596002613,1e-08,primary
+Kim 2.5C both,V900_mV,41.59574446986369,mV,cell ID,4,Cell_errors.csv,41.59574446986369,1e-08,primary
+Kim 2.5C initial,abs_s,77.0,s,cell ID,4,Cell_errors.csv,77.0,1e-08,primary
+Kim 2.5C initial,abs_mAh,26.75958758702912,mAh,cell ID,4,Cell_errors.csv,26.75958758702912,1e-08,primary
+Kim 2.5C initial,native,26.67450253759898,mAh,cell ID,4,Cell_errors.csv,26.67450253759898,1e-08,primary
+Kim 2.5C initial,shared_CC,-0.010884420138892448,mAh,cell ID,4,Cell_errors.csv,-0.0108844201388924,1e-08,primary
+Kim 2.5C initial,different,16.104096527777774,mAh,cell ID,4,Cell_errors.csv,16.104096527777774,1e-08,primary
+Kim 2.5C initial,shared_CV,10.581290429960097,mAh,cell ID,4,Cell_errors.csv,10.581290429960095,1e-08,primary
+Kim 2.5C initial,V900_mV,41.97342524289766,mV,cell ID,4,Cell_errors.csv,41.97342524289766,1e-08,primary
+Kim 2.5C particle,abs_s,75.0,s,cell ID,4,Cell_errors.csv,75.0,1e-08,primary
+Kim 2.5C particle,abs_mAh,26.222700499229145,mAh,cell ID,4,Cell_errors.csv,26.222700499229145,1e-08,primary
+Kim 2.5C particle,native,26.1287892536214,mAh,cell ID,4,Cell_errors.csv,26.1287892536214,1e-08,primary
+Kim 2.5C particle,shared_CC,-0.010884420138892448,mAh,cell ID,4,Cell_errors.csv,-0.0108844201388924,1e-08,primary
+Kim 2.5C particle,different,15.357074854166665,mAh,cell ID,4,Cell_errors.csv,15.357074854166664,1e-08,primary
+Kim 2.5C particle,shared_CV,10.782598819593625,mAh,cell ID,4,Cell_errors.csv,10.782598819593623,1e-08,primary
+Kim 2.5C particle,V900_mV,37.665051496453046,mV,cell ID,4,Cell_errors.csv,37.66505149645304,1e-08,primary
+Kim 2.5C rate,abs_s,10.0,s,cell ID,4,Cell_errors.csv,10.0,1e-08,primary
+Kim 2.5C rate,abs_mAh,4.211374934506629,mAh,cell ID,4,Cell_errors.csv,4.211374934506629,1e-08,primary
+Kim 2.5C rate,native,3.073777241204163,mAh,cell ID,4,Cell_errors.csv,3.073777241204163,1e-08,primary
+Kim 2.5C rate,shared_CC,-0.0353683143787677,mAh,cell ID,4,Cell_errors.csv,-0.0353683143787677,1e-08,primary
+Kim 2.5C rate,different,-0.3078938313279374,mAh,cell ID,4,Cell_errors.csv,-0.3078938313279373,1e-08,primary
+Kim 2.5C rate,shared_CV,3.4170393869108686,mAh,cell ID,4,Cell_errors.csv,3.4170393869108686,1e-08,primary
+Kim 2.5C rate,V900_mV,10.28535244965662,mV,cell ID,4,Cell_errors.csv,10.28535244965662,1e-08,primary
+Kim 2.5C two,abs_s,80.0,s,cell ID,4,Cell_errors.csv,80.0,1e-08,primary
+Kim 2.5C two,abs_mAh,27.087584227729277,mAh,cell ID,4,Cell_errors.csv,27.08758422772928,1e-08,primary
+Kim 2.5C two,native,27.012810309291773,mAh,cell ID,4,Cell_errors.csv,27.012810309291773,1e-08,primary
+Kim 2.5C two,shared_CC,-0.010884420138892448,mAh,cell ID,4,Cell_errors.csv,-0.0108844201388924,1e-08,primary
+Kim 2.5C two,different,17.254958465277774,mAh,cell ID,4,Cell_errors.csv,17.254958465277774,1e-08,primary
+Kim 2.5C two,shared_CV,9.768736264152889,mAh,cell ID,4,Cell_errors.csv,9.768736264152889,1e-08,primary
+Kim 2.5C two,V900_mV,36.34005719735242,mV,cell ID,4,Cell_errors.csv,36.34005719735242,1e-08,primary
+Kim 3C RC,abs_s,87.75,s,cell ID,4,Cell_errors.csv,87.75,1e-08,primary
+Kim 3C RC,abs_mAh,99.04053959286551,mAh,cell ID,4,Cell_errors.csv,99.04053959286551,1e-08,primary
+Kim 3C RC,native,98.41406263567112,mAh,cell ID,4,Cell_errors.csv,98.4140626356711,1e-08,primary
+Kim 3C RC,shared_CC,0.0017119305555582266,mAh,cell ID,4,Cell_errors.csv,0.0017119305555582,1e-08,primary
+Kim 3C RC,different,25.316182544630006,mAh,cell ID,4,Cell_errors.csv,25.316182544630003,1e-08,primary
+Kim 3C RC,shared_CV,73.09616816048555,mAh,cell ID,4,Cell_errors.csv,73.09616816048555,1e-08,primary
+Kim 3C RC,V900_mV,42.83500999622052,mV,cell ID,4,Cell_errors.csv,42.83500999622051,1e-08,primary
+Kim 3C both,abs_s,93.75,s,cell ID,4,Cell_errors.csv,93.75,1e-08,primary
+Kim 3C both,abs_mAh,87.21883454636537,mAh,cell ID,4,Cell_errors.csv,87.21883454636537,1e-08,primary
+Kim 3C both,native,86.54543179710694,mAh,cell ID,4,Cell_errors.csv,86.54543179710696,1e-08,primary
+Kim 3C both,shared_CC,0.0017119305555582266,mAh,cell ID,4,Cell_errors.csv,0.0017119305555582,1e-08,primary
+Kim 3C both,different,28.579183768722363,mAh,cell ID,4,Cell_errors.csv,28.57918376872236,1e-08,primary
+Kim 3C both,shared_CV,57.96453609782904,mAh,cell ID,4,Cell_errors.csv,57.96453609782904,1e-08,primary
+Kim 3C both,V900_mV,50.45769729009825,mV,cell ID,4,Cell_errors.csv,50.45769729009825,1e-08,primary
+Kim 3C initial,abs_s,91.75,s,cell ID,4,Cell_errors.csv,91.75,1e-08,primary
+Kim 3C initial,abs_mAh,88.35564372046532,mAh,cell ID,4,Cell_errors.csv,88.35564372046534,1e-08,primary
+Kim 3C initial,native,87.68170311018466,mAh,cell ID,4,Cell_errors.csv,87.68170311018466,1e-08,primary
+Kim 3C initial,shared_CC,0.0017119305555582266,mAh,cell ID,4,Cell_errors.csv,0.0017119305555582,1e-08,primary
+Kim 3C initial,different,27.475894083333333,mAh,cell ID,4,Cell_errors.csv,27.475894083333333,1e-08,primary
+Kim 3C initial,shared_CV,60.204097096295754,mAh,cell ID,4,Cell_errors.csv,60.20409709629576,1e-08,primary
+Kim 3C initial,V900_mV,50.63369383844725,mV,cell ID,4,Cell_errors.csv,50.63369383844725,1e-08,primary
+Kim 3C particle,abs_s,85.75,s,cell ID,4,Cell_errors.csv,85.75,1e-08,primary
+Kim 3C particle,abs_mAh,85.52628344556544,mAh,cell ID,4,Cell_errors.csv,85.52628344556545,1e-08,primary
+Kim 3C particle,native,84.87464148173052,mAh,cell ID,4,Cell_errors.csv,84.87464148173052,1e-08,primary
+Kim 3C particle,shared_CC,0.0017119305555582266,mAh,cell ID,4,Cell_errors.csv,0.0017119305555582,1e-08,primary
+Kim 3C particle,different,24.268481965277775,mAh,cell ID,4,Cell_errors.csv,24.268481965277772,1e-08,primary
+Kim 3C particle,shared_CV,60.604447585897205,mAh,cell ID,4,Cell_errors.csv,60.6044475858972,1e-08,primary
+Kim 3C particle,V900_mV,46.13678924330563,mV,cell ID,4,Cell_errors.csv,46.13678924330563,1e-08,primary
+Kim 3C rate,abs_s,16.25,s,cell ID,4,Cell_errors.csv,16.25,1e-08,primary
+Kim 3C rate,abs_mAh,25.832255877365377,mAh,cell ID,4,Cell_errors.csv,25.832255877365377,1e-08,primary
+Kim 3C rate,native,25.207354991945657,mAh,cell ID,4,Cell_errors.csv,25.207354991945657,1e-08,primary
+Kim 3C rate,shared_CC,-0.027384382229719423,mAh,cell ID,4,Cell_errors.csv,-0.0273843822297194,1e-08,primary
+Kim 3C rate,different,-0.7496283345063884,mAh,cell ID,4,Cell_errors.csv,-0.7496283345063883,1e-08,primary
+Kim 3C rate,shared_CV,25.98436770868177,mAh,cell ID,4,Cell_errors.csv,25.984367708681766,1e-08,primary
+Kim 3C rate,V900_mV,10.046882709255891,mV,cell ID,4,Cell_errors.csv,10.046882709255891,1e-08,primary
+Kim 3C two,abs_s,92.75,s,cell ID,4,Cell_errors.csv,92.75,1e-08,primary
+Kim 3C two,abs_mAh,102.08946071366532,mAh,cell ID,4,Cell_errors.csv,102.08946071366532,1e-08,primary
+Kim 3C two,native,101.4654843466584,mAh,cell ID,4,Cell_errors.csv,101.4654843466584,1e-08,primary
+Kim 3C two,shared_CC,0.0017119305555582266,mAh,cell ID,4,Cell_errors.csv,0.0017119305555582,1e-08,primary
+Kim 3C two,different,28.028280927083333,mAh,cell ID,4,Cell_errors.csv,28.028280927083333,1e-08,primary
+Kim 3C two,shared_CV,73.4354914890195,mAh,cell ID,4,Cell_errors.csv,73.4354914890195,1e-08,primary
+Kim 3C two,V900_mV,43.68384722420451,mV,cell ID,4,Cell_errors.csv,43.68384722420451,1e-08,primary
+Schmitt 0.5C RC,abs_s,331.6010553763692,s,cell ID,10,Cell_errors.csv,331.6010553763692,1e-08,primary
+Schmitt 0.5C RC,abs_mAh,0.00672794009839435,mAh,cell ID,10,Cell_errors.csv,0.0067279400983943,1e-08,primary
+Schmitt 0.5C RC,native,0.00672793844310726,mAh,cell ID,10,Cell_errors.csv,0.0067279384431073,1e-08,primary
+Schmitt 0.5C RC,shared_CC,0.00672793844310726,mAh,cell ID,10,Cell_errors.csv,0.0067279384431073,1e-08,primary
+Schmitt 0.5C RC,different,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 0.5C RC,shared_CV,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 0.5C RC,V900_mV,26.927823393021356,mV,cell ID,10,Cell_errors.csv,26.92782339302136,1e-08,primary
+Schmitt 0.5C both,abs_s,416.6010553763692,s,cell ID,10,Cell_errors.csv,416.6010553763692,1e-08,primary
+Schmitt 0.5C both,abs_mAh,0.00672794009839435,mAh,cell ID,10,Cell_errors.csv,0.0067279400983943,1e-08,primary
+Schmitt 0.5C both,native,0.00672793844310726,mAh,cell ID,10,Cell_errors.csv,0.0067279384431073,1e-08,primary
+Schmitt 0.5C both,shared_CC,0.00672793844310726,mAh,cell ID,10,Cell_errors.csv,0.0067279384431073,1e-08,primary
+Schmitt 0.5C both,different,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 0.5C both,shared_CV,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 0.5C both,V900_mV,37.547279102808524,mV,cell ID,10,Cell_errors.csv,37.54727910280853,1e-08,primary
+Schmitt 0.5C initial,abs_s,417.6010553763692,s,cell ID,10,Cell_errors.csv,417.6010553763692,1e-08,primary
+Schmitt 0.5C initial,abs_mAh,0.00672794009839435,mAh,cell ID,10,Cell_errors.csv,0.0067279400983943,1e-08,primary
+Schmitt 0.5C initial,native,0.00672793844310726,mAh,cell ID,10,Cell_errors.csv,0.0067279384431073,1e-08,primary
+Schmitt 0.5C initial,shared_CC,0.00672793844310726,mAh,cell ID,10,Cell_errors.csv,0.0067279384431073,1e-08,primary
+Schmitt 0.5C initial,different,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 0.5C initial,shared_CV,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 0.5C initial,V900_mV,37.17932717648612,mV,cell ID,10,Cell_errors.csv,37.17932717648611,1e-08,primary
+Schmitt 0.5C particle,abs_s,334.6010553763692,s,cell ID,10,Cell_errors.csv,334.6010553763692,1e-08,primary
+Schmitt 0.5C particle,abs_mAh,0.00672794009839435,mAh,cell ID,10,Cell_errors.csv,0.0067279400983943,1e-08,primary
+Schmitt 0.5C particle,native,0.00672793844310726,mAh,cell ID,10,Cell_errors.csv,0.0067279384431073,1e-08,primary
+Schmitt 0.5C particle,shared_CC,0.00672793844310726,mAh,cell ID,10,Cell_errors.csv,0.0067279384431073,1e-08,primary
+Schmitt 0.5C particle,different,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 0.5C particle,shared_CV,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 0.5C particle,V900_mV,29.13691271132361,mV,cell ID,10,Cell_errors.csv,29.13691271132361,1e-08,primary
+Schmitt 0.5C rate,abs_s,78.60105537636919,s,cell ID,10,Cell_errors.csv,78.60105537636919,1e-08,primary
+Schmitt 0.5C rate,abs_mAh,0.00672794008840234,mAh,cell ID,10,Cell_errors.csv,0.0067279400884023,1e-08,primary
+Schmitt 0.5C rate,native,0.00672793844310726,mAh,cell ID,10,Cell_errors.csv,0.0067279384431073,1e-08,primary
+Schmitt 0.5C rate,shared_CC,0.00672793844310726,mAh,cell ID,10,Cell_errors.csv,0.0067279384431073,1e-08,primary
+Schmitt 0.5C rate,different,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 0.5C rate,shared_CV,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 0.5C rate,V900_mV,44.72701708679508,mV,cell ID,10,Cell_errors.csv,44.72701708679508,1e-08,primary
+Schmitt 0.5C two,abs_s,327.6010553763692,s,cell ID,10,Cell_errors.csv,327.6010553763692,1e-08,primary
+Schmitt 0.5C two,abs_mAh,0.00672794009839435,mAh,cell ID,10,Cell_errors.csv,0.0067279400983943,1e-08,primary
+Schmitt 0.5C two,native,0.00672793844310726,mAh,cell ID,10,Cell_errors.csv,0.0067279384431073,1e-08,primary
+Schmitt 0.5C two,shared_CC,0.00672793844310726,mAh,cell ID,10,Cell_errors.csv,0.0067279384431073,1e-08,primary
+Schmitt 0.5C two,different,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 0.5C two,shared_CV,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 0.5C two,V900_mV,27.017610519936778,mV,cell ID,10,Cell_errors.csv,27.01761051993677,1e-08,primary
+Schmitt 1C RC,abs_s,90.90103503178071,s,cell ID,10,Cell_errors.csv,90.90103503178072,1e-08,primary
+Schmitt 1C RC,abs_mAh,0.00768401071381537,mAh,cell ID,10,Cell_errors.csv,0.0076840107138154,1e-08,primary
+Schmitt 1C RC,native,0.007684009142550889,mAh,cell ID,10,Cell_errors.csv,0.0076840091425509,1e-08,primary
+Schmitt 1C RC,shared_CC,0.007684009142550889,mAh,cell ID,10,Cell_errors.csv,0.0076840091425509,1e-08,primary
+Schmitt 1C RC,different,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 1C RC,shared_CV,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 1C RC,V900_mV,17.158677025539884,mV,cell ID,10,Cell_errors.csv,17.15867702553988,1e-08,primary
+Schmitt 1C both,abs_s,105.90103503178071,s,cell ID,10,Cell_errors.csv,105.90103503178072,1e-08,primary
+Schmitt 1C both,abs_mAh,0.00768401071381537,mAh,cell ID,10,Cell_errors.csv,0.0076840107138154,1e-08,primary
+Schmitt 1C both,native,0.007684009142550889,mAh,cell ID,10,Cell_errors.csv,0.0076840091425509,1e-08,primary
+Schmitt 1C both,shared_CC,0.007684009142550889,mAh,cell ID,10,Cell_errors.csv,0.0076840091425509,1e-08,primary
+Schmitt 1C both,different,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 1C both,shared_CV,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 1C both,V900_mV,18.78811212650586,mV,cell ID,10,Cell_errors.csv,18.788112126505855,1e-08,primary
+Schmitt 1C initial,abs_s,104.90103503178071,s,cell ID,10,Cell_errors.csv,104.90103503178072,1e-08,primary
+Schmitt 1C initial,abs_mAh,0.00768401071381537,mAh,cell ID,10,Cell_errors.csv,0.0076840107138154,1e-08,primary
+Schmitt 1C initial,native,0.007684009142550889,mAh,cell ID,10,Cell_errors.csv,0.0076840091425509,1e-08,primary
+Schmitt 1C initial,shared_CC,0.007684009142550889,mAh,cell ID,10,Cell_errors.csv,0.0076840091425509,1e-08,primary
+Schmitt 1C initial,different,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 1C initial,shared_CV,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 1C initial,V900_mV,18.608213896649968,mV,cell ID,10,Cell_errors.csv,18.60821389664997,1e-08,primary
+Schmitt 1C particle,abs_s,101.90103503178071,s,cell ID,10,Cell_errors.csv,101.90103503178072,1e-08,primary
+Schmitt 1C particle,abs_mAh,0.00768401071381537,mAh,cell ID,10,Cell_errors.csv,0.0076840107138154,1e-08,primary
+Schmitt 1C particle,native,0.007684009142550889,mAh,cell ID,10,Cell_errors.csv,0.0076840091425509,1e-08,primary
+Schmitt 1C particle,shared_CC,0.007684009142550889,mAh,cell ID,10,Cell_errors.csv,0.0076840091425509,1e-08,primary
+Schmitt 1C particle,different,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 1C particle,shared_CV,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 1C particle,V900_mV,16.652507131474533,mV,cell ID,10,Cell_errors.csv,16.652507131474536,1e-08,primary
+Schmitt 1C rate,abs_s,26.500865907425123,s,cell ID,10,Cell_errors.csv,26.500865907425123,1e-08,primary
+Schmitt 1C rate,abs_mAh,0.00768401071381537,mAh,cell ID,10,Cell_errors.csv,0.0076840107138154,1e-08,primary
+Schmitt 1C rate,native,0.007684009142550889,mAh,cell ID,10,Cell_errors.csv,0.0076840091425509,1e-08,primary
+Schmitt 1C rate,shared_CC,0.007684009142550889,mAh,cell ID,10,Cell_errors.csv,0.0076840091425509,1e-08,primary
+Schmitt 1C rate,different,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 1C rate,shared_CV,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 1C rate,V900_mV,26.642868614595933,mV,cell ID,10,Cell_errors.csv,26.64286861459593,1e-08,primary
+Schmitt 1C two,abs_s,90.90103503178071,s,cell ID,10,Cell_errors.csv,90.90103503178072,1e-08,primary
+Schmitt 1C two,abs_mAh,0.00768401071381537,mAh,cell ID,10,Cell_errors.csv,0.0076840107138154,1e-08,primary
+Schmitt 1C two,native,0.007684009142550889,mAh,cell ID,10,Cell_errors.csv,0.0076840091425509,1e-08,primary
+Schmitt 1C two,shared_CC,0.007684009142550889,mAh,cell ID,10,Cell_errors.csv,0.0076840091425509,1e-08,primary
+Schmitt 1C two,different,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 1C two,shared_CV,0.0,mAh,cell ID,10,Cell_errors.csv,0.0,1e-08,primary
+Schmitt 1C two,V900_mV,16.90205903701709,mV,cell ID,10,Cell_errors.csv,16.90205903701709,1e-08,primary
+F 0.1C 2s origin,fraction,0.8439368602399467,fraction,archive ID,81,Pulse_cells.csv,0.8439368602399466,1e-08,primary
+F 0.1C 2s origin,abs_mV,30.040615831517783,mV,archive ID,81,Pulse_cells.csv,30.040615831517787,1e-08,primary
+F 0.1C 2s origin,model_mV,6.170510264159142,mV,archive ID,81,Pulse_cells.csv,6.170510264159143,1e-08,primary
+Historical cases,initial,50.0,frames,network,2,Historical_frames.csv,50,0.5,primary
+Historical cases,refined,180.0,frames,network,2,Historical_frames.csv,180,0.5,primary
+Slot,wall early,15.017377064970617,%,network,2,Face_balance.csv,,,primary
+Slot,spatial early,55.114433686284634,%,network,2,Redistribution.csv,55.114433686284634,1e-08,primary
+Slot,wall deadline,15.487513870757205,%,network,2,Face_balance.csv,,,primary
+Slot,spatial deadline,39.330247859062375,%,network,2,Redistribution.csv,39.330247859062375,1e-08,primary
+Xu 35 min,calculated,0.005336106725453399,optical signal,particle line,1,Optical_curves.csv,0.0053361067254533,1e-08,primary
+Xu 35 min,observed,-0.035462812405804525,optical signal,particle line,1,Optical_curves.csv,-0.0354628124058045,1e-08,primary
+Inclined interface,largest cut vector error,2.713860062986859e-13,fraction,analytic geometry,1,Interface.csv,,,primary
+Inclined periodic,order,1.9932616409348844,order,analytic transient,1,Transient_mode.csv,1.993261640934859,1e-08,primary
+fresh deadline lag F-R,average MAE,550.9857684254052,mol/m3,network,2,Forward_tests.csv,550.9857684254052,1e-08,primary
+fresh deadline lag F-R,coarse MAE,22.653849095724183,mol/m3,network,2,Forward_tests.csv,22.653849095724205,1e-08,primary
+fresh deadline lag F-R,ridge MAE,118.47650889865876,mol/m3,network,2,Forward_tests.csv,118.47650889865876,1e-08,primary
+fresh deadline lag level,average MAE,18313.105500369464,mol/m3,network,2,Forward_tests.csv,18313.105500369464,1e-08,primary
+fresh deadline lag level,coarse MAE,95.13207218256044,mol/m3,network,2,Forward_tests.csv,95.13207218256044,1e-08,primary
+fresh deadline lag level,ridge MAE,427.159936146879,mol/m3,network,2,Forward_tests.csv,427.159936146879,1e-08,primary
+fresh deadline lag o-b,average MAE,5345.623108649459,mol/m3,network,2,Forward_tests.csv,5345.623108649459,1e-08,primary
+fresh deadline lag o-b,coarse MAE,31.02608175588091,mol/m3,network,2,Forward_tests.csv,31.02608175588091,1e-08,primary
+fresh deadline lag o-b,ridge MAE,123.69578824356188,mol/m3,network,2,Forward_tests.csv,123.69578824356182,1e-08,primary
+fresh deadline moment_x F-R,average MAE,1.4014448371582335,umol/m2/s,network,2,Forward_tests.csv,1.401444837158233,1e-08,primary
+fresh deadline moment_x F-R,coarse MAE,0.003718345326274785,umol/m2/s,network,2,Forward_tests.csv,0.0037183453262747,1e-08,primary
+fresh deadline moment_x F-R,ridge MAE,0.029378946224050535,umol/m2/s,network,2,Forward_tests.csv,0.0293789462240505,1e-08,primary
+fresh deadline moment_x level,average MAE,7.862945182291163,umol/m2/s,network,2,Forward_tests.csv,7.862945182291165,1e-08,primary
+fresh deadline moment_x level,coarse MAE,0.02392440085344303,umol/m2/s,network,2,Forward_tests.csv,0.023924400853443,1e-08,primary
+fresh deadline moment_x level,ridge MAE,0.1460110563904322,umol/m2/s,network,2,Forward_tests.csv,0.1460110563904322,1e-08,primary
+fresh deadline moment_x o-b,average MAE,1.7644689032454604,umol/m2/s,network,2,Forward_tests.csv,1.7644689032454604,1e-08,primary
+fresh deadline moment_x o-b,coarse MAE,0.010450668524119522,umol/m2/s,network,2,Forward_tests.csv,0.0104506685241195,1e-08,primary
+fresh deadline moment_x o-b,ridge MAE,0.012745675201529708,umol/m2/s,network,2,Forward_tests.csv,0.0127456752015297,1e-08,primary
+fresh deadline moment_y F-R,average MAE,1.7070552980833487,umol/m2/s,network,2,Forward_tests.csv,1.7070552980833489,1e-08,primary
+fresh deadline moment_y F-R,coarse MAE,0.010292703302484553,umol/m2/s,network,2,Forward_tests.csv,0.0102927033024845,1e-08,primary
+fresh deadline moment_y F-R,ridge MAE,0.057002956838769395,umol/m2/s,network,2,Forward_tests.csv,0.0570029568387694,1e-08,primary
+fresh deadline moment_y level,average MAE,9.468514852654216,umol/m2/s,network,2,Forward_tests.csv,9.468514852654216,1e-08,primary
+fresh deadline moment_y level,coarse MAE,0.027694921941481803,umol/m2/s,network,2,Forward_tests.csv,0.0276949219414818,1e-08,primary
+fresh deadline moment_y level,ridge MAE,0.30822418281572717,umol/m2/s,network,2,Forward_tests.csv,0.3082241828157271,1e-08,primary
+fresh deadline moment_y o-b,average MAE,1.684144938371055,umol/m2/s,network,2,Forward_tests.csv,1.684144938371055,1e-08,primary
+fresh deadline moment_y o-b,coarse MAE,0.004453264502974896,umol/m2/s,network,2,Forward_tests.csv,0.0044532645029748,1e-08,primary
+fresh deadline moment_y o-b,ridge MAE,0.08860078441637477,umol/m2/s,network,2,Forward_tests.csv,0.0886007844163748,1e-08,primary
+fresh deadline moment_z F-R,average MAE,1.4913406265416107,umol/m2/s,network,2,Forward_tests.csv,1.4913406265416107,1e-08,primary
+fresh deadline moment_z F-R,coarse MAE,0.008421273629024405,umol/m2/s,network,2,Forward_tests.csv,0.0084212736290243,1e-08,primary
+fresh deadline moment_z F-R,ridge MAE,0.05548505131898484,umol/m2/s,network,2,Forward_tests.csv,0.0554850513189848,1e-08,primary
+fresh deadline moment_z level,average MAE,8.551951245993022,umol/m2/s,network,2,Forward_tests.csv,8.551951245993022,1e-08,primary
+fresh deadline moment_z level,coarse MAE,0.019421786732995196,umol/m2/s,network,2,Forward_tests.csv,0.0194217867329951,1e-08,primary
+fresh deadline moment_z level,ridge MAE,0.17553141956475543,umol/m2/s,network,2,Forward_tests.csv,0.1755314195647554,1e-08,primary
+fresh deadline moment_z o-b,average MAE,3.165257865861948,umol/m2/s,network,2,Forward_tests.csv,3.165257865861948,1e-08,primary
+fresh deadline moment_z o-b,coarse MAE,0.00634762726774446,umol/m2/s,network,2,Forward_tests.csv,0.0063476272677444,1e-08,primary
+fresh deadline moment_z o-b,ridge MAE,0.10601375183162072,umol/m2/s,network,2,Forward_tests.csv,0.1060137518316207,1e-08,primary
+fresh deadline rms F-R,average MAE,1.1851603327267999,umol/m2/s,network,2,Forward_tests.csv,1.1851603327268,1e-08,primary
+fresh deadline rms F-R,coarse MAE,0.03751949447704799,umol/m2/s,network,2,Forward_tests.csv,0.0375194944770479,1e-08,primary
+fresh deadline rms F-R,ridge MAE,0.3453571490403924,umol/m2/s,network,2,Forward_tests.csv,0.3453571490403924,1e-08,primary
+fresh deadline rms level,average MAE,71.05046670545102,umol/m2/s,network,2,Forward_tests.csv,71.05046670545102,1e-08,primary
+fresh deadline rms level,coarse MAE,0.1547656086333677,umol/m2/s,network,2,Forward_tests.csv,0.1547656086333677,1e-08,primary
+fresh deadline rms level,ridge MAE,5.02922751559678,umol/m2/s,network,2,Forward_tests.csv,5.029227515596779,1e-08,primary
+fresh deadline rms o-b,average MAE,9.64467317476506,umol/m2/s,network,2,Forward_tests.csv,9.64467317476506,1e-08,primary
+fresh deadline rms o-b,coarse MAE,0.02604640350639359,umol/m2/s,network,2,Forward_tests.csv,0.0260464035063936,1e-08,primary
+fresh deadline rms o-b,ridge MAE,0.6039985534284507,umol/m2/s,network,2,Forward_tests.csv,0.6039985534284509,1e-08,primary
+fresh early lag F-R,average MAE,304.75571588087973,mol/m3,network,2,Forward_tests.csv,304.75571588087973,1e-08,primary
+fresh early lag F-R,coarse MAE,12.092810904518032,mol/m3,network,2,Forward_tests.csv,12.092810904518046,1e-08,primary
+fresh early lag F-R,ridge MAE,18.51132832364135,mol/m3,network,2,Forward_tests.csv,18.51132832364135,1e-08,primary
+fresh early lag level,average MAE,259.87421978157806,mol/m3,network,2,Forward_tests.csv,259.874219781578,1e-08,primary
+fresh early lag level,coarse MAE,107.29044878067234,mol/m3,network,2,Forward_tests.csv,107.29044878067228,1e-08,primary
+fresh early lag level,ridge MAE,19.006661086889192,mol/m3,network,2,Forward_tests.csv,19.00666108688913,1e-08,primary
+fresh early lag o-b,average MAE,0.6695252901813546,mol/m3,network,1,Forward_tests.csv,0.6695252901813546,1e-08,primary
+fresh early lag o-b,coarse MAE,16.703069480061686,mol/m3,network,1,Forward_tests.csv,16.703069480061686,1e-08,primary
+fresh early lag o-b,ridge MAE,13.508768383180495,mol/m3,network,1,Forward_tests.csv,13.508768383180495,1e-08,primary
+fresh early moment_x F-R,average MAE,0.0356064808805893,umol/m2/s,network,2,Forward_tests.csv,0.0356064808805892,1e-08,primary
+fresh early moment_x F-R,coarse MAE,0.0037915145858940062,umol/m2/s,network,2,Forward_tests.csv,0.0037915145858939,1e-08,primary
+fresh early moment_x F-R,ridge MAE,0.003402886727718553,umol/m2/s,network,2,Forward_tests.csv,0.0034028867277185,1e-08,primary
+fresh early moment_x level,average MAE,0.050580425730171075,umol/m2/s,network,2,Forward_tests.csv,0.050580425730171,1e-08,primary
+fresh early moment_x level,coarse MAE,0.01806106855401967,umol/m2/s,network,2,Forward_tests.csv,0.0180610685540196,1e-08,primary
+fresh early moment_x level,ridge MAE,0.009136786722457272,umol/m2/s,network,2,Forward_tests.csv,0.0091367867224572,1e-08,primary
+fresh early moment_x o-b,average MAE,0.015095319228789539,umol/m2/s,network,1,Forward_tests.csv,0.0150953192287894,1e-08,primary
+fresh early moment_x o-b,coarse MAE,0.009724921004986925,umol/m2/s,network,1,Forward_tests.csv,0.0097249210049868,1e-08,primary
+fresh early moment_x o-b,ridge MAE,0.005592783723571526,umol/m2/s,network,1,Forward_tests.csv,0.0055927837235715,1e-08,primary
+fresh early moment_y F-R,average MAE,0.1035146723061354,umol/m2/s,network,2,Forward_tests.csv,0.1035146723061353,1e-08,primary
+fresh early moment_y F-R,coarse MAE,0.01324896560101835,umol/m2/s,network,2,Forward_tests.csv,0.0132489656010183,1e-08,primary
+fresh early moment_y F-R,ridge MAE,0.014434195970309777,umol/m2/s,network,2,Forward_tests.csv,0.0144341959703097,1e-08,primary
+fresh early moment_y level,average MAE,0.07627683457101243,umol/m2/s,network,2,Forward_tests.csv,0.0762768345710124,1e-08,primary
+fresh early moment_y level,coarse MAE,0.020647613107645874,umol/m2/s,network,2,Forward_tests.csv,0.0206476131076458,1e-08,primary
+fresh early moment_y level,ridge MAE,0.006722525391793355,umol/m2/s,network,2,Forward_tests.csv,0.0067225253917933,1e-08,primary
+fresh early moment_y o-b,average MAE,0.03484905438168437,umol/m2/s,network,1,Forward_tests.csv,0.0348490543816844,1e-08,primary
+fresh early moment_y o-b,coarse MAE,0.01002106345116388,umol/m2/s,network,1,Forward_tests.csv,0.0100210634511639,1e-08,primary
+fresh early moment_y o-b,ridge MAE,0.008625973739537496,umol/m2/s,network,1,Forward_tests.csv,0.0086259737395375,1e-08,primary
+fresh early moment_z F-R,average MAE,0.0960511045429702,umol/m2/s,network,2,Forward_tests.csv,0.0960511045429702,1e-08,primary
+fresh early moment_z F-R,coarse MAE,0.010445775546096374,umol/m2/s,network,2,Forward_tests.csv,0.0104457755460963,1e-08,primary
+fresh early moment_z F-R,ridge MAE,0.010778914103749426,umol/m2/s,network,2,Forward_tests.csv,0.0107789141037494,1e-08,primary
+fresh early moment_z level,average MAE,0.12010516546434974,umol/m2/s,network,2,Forward_tests.csv,0.1201051654643497,1e-08,primary
+fresh early moment_z level,coarse MAE,0.009777484908626604,umol/m2/s,network,2,Forward_tests.csv,0.0097774849086266,1e-08,primary
+fresh early moment_z level,ridge MAE,0.00909656963677134,umol/m2/s,network,2,Forward_tests.csv,0.0090965696367713,1e-08,primary
+fresh early moment_z o-b,average MAE,0.046143460387711666,umol/m2/s,network,1,Forward_tests.csv,0.0461434603877116,1e-08,primary
+fresh early moment_z o-b,coarse MAE,0.002845201544630138,umol/m2/s,network,1,Forward_tests.csv,0.00284520154463,1e-08,primary
+fresh early moment_z o-b,ridge MAE,0.003812338554054495,umol/m2/s,network,1,Forward_tests.csv,0.0038123385540544,1e-08,primary
+fresh early rms F-R,average MAE,0.26746627790897104,umol/m2/s,network,2,Forward_tests.csv,0.2674662779089711,1e-08,primary
+fresh early rms F-R,coarse MAE,0.05102630202486093,umol/m2/s,network,2,Forward_tests.csv,0.0510263020248609,1e-08,primary
+fresh early rms F-R,ridge MAE,0.0766976006257658,umol/m2/s,network,2,Forward_tests.csv,0.0766976006257658,1e-08,primary
+fresh early rms level,average MAE,0.3600780516594705,umol/m2/s,network,2,Forward_tests.csv,0.3600780516594705,1e-08,primary
+fresh early rms level,coarse MAE,0.1306828037396325,umol/m2/s,network,2,Forward_tests.csv,0.1306828037396325,1e-08,primary
+fresh early rms level,ridge MAE,0.037590465152832264,umol/m2/s,network,2,Forward_tests.csv,0.0375904651528322,1e-08,primary
+fresh early rms o-b,average MAE,0.029054596042917602,umol/m2/s,network,1,Forward_tests.csv,0.0290545960429176,1e-08,primary
+fresh early rms o-b,coarse MAE,0.046691028517882316,umol/m2/s,network,1,Forward_tests.csv,0.0466910285178823,1e-08,primary
+fresh early rms o-b,ridge MAE,0.031935344886437456,umol/m2/s,network,1,Forward_tests.csv,0.0319353448864374,1e-08,primary
+fresh equal lag F-R,average MAE,273.9729596907067,mol/m3,network,2,Forward_tests.csv,273.9729596907067,1e-08,primary
+fresh equal lag F-R,coarse MAE,11.50726174766685,mol/m3,network,2,Forward_tests.csv,11.50726174766684,1e-08,primary
+fresh equal lag F-R,ridge MAE,24.998012324493875,mol/m3,network,2,Forward_tests.csv,24.998012324493857,1e-08,primary
+fresh equal lag level,average MAE,1010.4681032586232,mol/m3,network,2,Forward_tests.csv,1010.4681032586232,1e-08,primary
+fresh equal lag level,coarse MAE,104.12160591549065,mol/m3,network,2,Forward_tests.csv,104.12160591549063,1e-08,primary
+fresh equal lag level,ridge MAE,25.496289299539733,mol/m3,network,2,Forward_tests.csv,25.496289299539733,1e-08,primary
+fresh equal lag o-b,average MAE,351.8178504800709,mol/m3,network,2,Forward_tests.csv,351.81785048007083,1e-08,primary
+fresh equal lag o-b,coarse MAE,11.858311869945112,mol/m3,network,2,Forward_tests.csv,11.858311869945112,1e-08,primary
+fresh equal lag o-b,ridge MAE,8.568843719976712,mol/m3,network,2,Forward_tests.csv,8.568843719976712,1e-08,primary
+fresh equal moment_x F-R,average MAE,0.07697117706202866,umol/m2/s,network,2,Forward_tests.csv,0.0769711770620286,1e-08,primary
+fresh equal moment_x F-R,coarse MAE,0.003183420964298846,umol/m2/s,network,2,Forward_tests.csv,0.0031834209642988,1e-08,primary
+fresh equal moment_x F-R,ridge MAE,0.0034592839081539033,umol/m2/s,network,2,Forward_tests.csv,0.0034592839081538,1e-08,primary
+fresh equal moment_x level,average MAE,0.2763352994894532,umol/m2/s,network,2,Forward_tests.csv,0.2763352994894532,1e-08,primary
+fresh equal moment_x level,coarse MAE,0.018830740750991972,umol/m2/s,network,2,Forward_tests.csv,0.0188307407509919,1e-08,primary
+fresh equal moment_x level,ridge MAE,0.015637475313613827,umol/m2/s,network,2,Forward_tests.csv,0.0156374753136138,1e-08,primary
+fresh equal moment_x o-b,average MAE,0.02674563055659329,umol/m2/s,network,2,Forward_tests.csv,0.0267456305565933,1e-08,primary
+fresh equal moment_x o-b,coarse MAE,0.012185380077398944,umol/m2/s,network,2,Forward_tests.csv,0.0121853800773989,1e-08,primary
+fresh equal moment_x o-b,ridge MAE,0.007171790131399833,umol/m2/s,network,2,Forward_tests.csv,0.0071717901313998,1e-08,primary
+fresh equal moment_y F-R,average MAE,0.16494738303305356,umol/m2/s,network,2,Forward_tests.csv,0.1649473830330535,1e-08,primary
+fresh equal moment_y F-R,coarse MAE,0.011986308783332329,umol/m2/s,network,2,Forward_tests.csv,0.0119863087833323,1e-08,primary
+fresh equal moment_y F-R,ridge MAE,0.016097237710248884,umol/m2/s,network,2,Forward_tests.csv,0.0160972377102488,1e-08,primary
+fresh equal moment_y level,average MAE,0.3439019781175244,umol/m2/s,network,2,Forward_tests.csv,0.3439019781175244,1e-08,primary
+fresh equal moment_y level,coarse MAE,0.02220978113669595,umol/m2/s,network,2,Forward_tests.csv,0.0222097811366959,1e-08,primary
+fresh equal moment_y level,ridge MAE,0.014738493039669578,umol/m2/s,network,2,Forward_tests.csv,0.0147384930396695,1e-08,primary
+fresh equal moment_y o-b,average MAE,0.05585960616865904,umol/m2/s,network,2,Forward_tests.csv,0.055859606168659,1e-08,primary
+fresh equal moment_y o-b,coarse MAE,0.006884306724087769,umol/m2/s,network,2,Forward_tests.csv,0.0068843067240877,1e-08,primary
+fresh equal moment_y o-b,ridge MAE,0.009811683589192308,umol/m2/s,network,2,Forward_tests.csv,0.0098116835891923,1e-08,primary
+fresh equal moment_z F-R,average MAE,0.13965651034205487,umol/m2/s,network,2,Forward_tests.csv,0.1396565103420548,1e-08,primary
+fresh equal moment_z F-R,coarse MAE,0.00818821991147652,umol/m2/s,network,2,Forward_tests.csv,0.0081882199114765,1e-08,primary
+fresh equal moment_z F-R,ridge MAE,0.011829916719307814,umol/m2/s,network,2,Forward_tests.csv,0.0118299167193078,1e-08,primary
+fresh equal moment_z level,average MAE,0.22028945147426565,umol/m2/s,network,2,Forward_tests.csv,0.2202894514742656,1e-08,primary
+fresh equal moment_z level,coarse MAE,0.012155018514865753,umol/m2/s,network,2,Forward_tests.csv,0.0121550185148657,1e-08,primary
+fresh equal moment_z level,ridge MAE,0.016174858869880796,umol/m2/s,network,2,Forward_tests.csv,0.0161748588698807,1e-08,primary
+fresh equal moment_z o-b,average MAE,0.18972054485656242,umol/m2/s,network,2,Forward_tests.csv,0.1897205448565624,1e-08,primary
+fresh equal moment_z o-b,coarse MAE,0.006321873036517919,umol/m2/s,network,2,Forward_tests.csv,0.0063218730365178,1e-08,primary
+fresh equal moment_z o-b,ridge MAE,0.005585033988775107,umol/m2/s,network,2,Forward_tests.csv,0.0055850339887751,1e-08,primary
+fresh equal rms F-R,average MAE,0.33629193069927604,umol/m2/s,network,2,Forward_tests.csv,0.3362919306992761,1e-08,primary
+fresh equal rms F-R,coarse MAE,0.04281940483869429,umol/m2/s,network,2,Forward_tests.csv,0.0428194048386942,1e-08,primary
+fresh equal rms F-R,ridge MAE,0.09079899252567107,umol/m2/s,network,2,Forward_tests.csv,0.090798992525671,1e-08,primary
+fresh equal rms level,average MAE,2.797293583456711,umol/m2/s,network,2,Forward_tests.csv,2.797293583456711,1e-08,primary
+fresh equal rms level,coarse MAE,0.13017435538667818,umol/m2/s,network,2,Forward_tests.csv,0.1301743553866781,1e-08,primary
+fresh equal rms level,ridge MAE,0.2501289930856118,umol/m2/s,network,2,Forward_tests.csv,0.2501289930856118,1e-08,primary
+fresh equal rms o-b,average MAE,0.4028019390102209,umol/m2/s,network,2,Forward_tests.csv,0.4028019390102209,1e-08,primary
+fresh equal rms o-b,coarse MAE,0.015459395461900172,umol/m2/s,network,2,Forward_tests.csv,0.0154593954619,1e-08,primary
+fresh equal rms o-b,ridge MAE,0.026161307473473006,umol/m2/s,network,2,Forward_tests.csv,0.026161307473473,1e-08,primary
+fresh steady G0 F-R,average MAE,0.023423811693148923,normalized,network,2,Forward_tests.csv,0.0234238116931489,1e-08,primary
+fresh steady G0 F-R,coarse MAE,0.001816684396812783,normalized,network,2,Forward_tests.csv,0.0018166843968127,1e-08,primary
+fresh steady G0 F-R,ridge MAE,0.006158729591726551,normalized,network,2,Forward_tests.csv,0.0061587295917265,1e-08,primary
+fresh steady G0 level,average MAE,0.018555494453441942,normalized,network,2,Forward_tests.csv,0.0185554944534419,1e-08,primary
+fresh steady G0 level,coarse MAE,0.011912250689836569,normalized,network,2,Forward_tests.csv,0.0119122506898365,1e-08,primary
+fresh steady G0 level,ridge MAE,0.007500979783786672,normalized,network,2,Forward_tests.csv,0.0075009797837866,1e-08,primary
+history early lag F-R,average MAE,381.57736975388445,mol/m3,network,2,Forward_tests.csv,381.57736975388445,1e-08,primary
+history early lag F-R,coarse MAE,26.509350421805134,mol/m3,network,2,Forward_tests.csv,26.509350421805152,1e-08,primary
+history early lag F-R,ridge MAE,8.03160310856534,mol/m3,network,2,Forward_tests.csv,8.03160310856534,1e-08,primary
+history early lag level,average MAE,191.68860653290756,mol/m3,network,2,Forward_tests.csv,191.6886065329076,1e-08,primary
+history early lag level,coarse MAE,114.18615196716561,mol/m3,network,2,Forward_tests.csv,114.1861519671656,1e-08,primary
+history early lag level,ridge MAE,16.988284370374895,mol/m3,network,2,Forward_tests.csv,16.988284370374895,1e-08,primary
+history early lag o-b,average MAE,165.01398438905278,mol/m3,network,2,Forward_tests.csv,165.01398438905278,1e-08,primary
+history early lag o-b,coarse MAE,14.82288634211757,mol/m3,network,2,Forward_tests.csv,14.822886342117556,1e-08,primary
+history early lag o-b,ridge MAE,5.523147357296807,mol/m3,network,2,Forward_tests.csv,5.523147357296807,1e-08,primary
+history early moment_x F-R,average MAE,0.015969831058150082,umol/m2/s,network,2,Forward_tests.csv,0.0159698310581501,1e-08,primary
+history early moment_x F-R,coarse MAE,0.004092415860403601,umol/m2/s,network,2,Forward_tests.csv,0.0040924158604036,1e-08,primary
+history early moment_x F-R,ridge MAE,0.004984701890155502,umol/m2/s,network,2,Forward_tests.csv,0.0049847018901554,1e-08,primary
+history early moment_x level,average MAE,0.07486868630455644,umol/m2/s,network,2,Forward_tests.csv,0.0748686863045564,1e-08,primary
+history early moment_x level,coarse MAE,0.013382729123652903,umol/m2/s,network,2,Forward_tests.csv,0.0133827291236529,1e-08,primary
+history early moment_x level,ridge MAE,0.00607848182801891,umol/m2/s,network,2,Forward_tests.csv,0.0060784818280189,1e-08,primary
+history early moment_x o-b,average MAE,0.07965228020066822,umol/m2/s,network,2,Forward_tests.csv,0.0796522802006682,1e-08,primary
+history early moment_x o-b,coarse MAE,0.011364362979695605,umol/m2/s,network,2,Forward_tests.csv,0.0113643629796956,1e-08,primary
+history early moment_x o-b,ridge MAE,0.005785390401844878,umol/m2/s,network,2,Forward_tests.csv,0.0057853904018449,1e-08,primary
+history early moment_y F-R,average MAE,0.16635715060723064,umol/m2/s,network,2,Forward_tests.csv,0.1663571506072306,1e-08,primary
+history early moment_y F-R,coarse MAE,0.024709657916951157,umol/m2/s,network,2,Forward_tests.csv,0.0247096579169511,1e-08,primary
+history early moment_y F-R,ridge MAE,0.02797144840894933,umol/m2/s,network,2,Forward_tests.csv,0.0279714484089493,1e-08,primary
+history early moment_y level,average MAE,0.08734095783994786,umol/m2/s,network,2,Forward_tests.csv,0.0873409578399478,1e-08,primary
+history early moment_y level,coarse MAE,0.026998506262521947,umol/m2/s,network,2,Forward_tests.csv,0.0269985062625219,1e-08,primary
+history early moment_y level,ridge MAE,0.017681342562894803,umol/m2/s,network,2,Forward_tests.csv,0.0176813425628948,1e-08,primary
+history early moment_y o-b,average MAE,0.030206869804366474,umol/m2/s,network,2,Forward_tests.csv,0.0302068698043664,1e-08,primary
+history early moment_y o-b,coarse MAE,0.008114249132399796,umol/m2/s,network,2,Forward_tests.csv,0.0081142491323997,1e-08,primary
+history early moment_y o-b,ridge MAE,0.006937827139136703,umol/m2/s,network,2,Forward_tests.csv,0.0069378271391366,1e-08,primary
+history early moment_z F-R,average MAE,0.3252485469979005,umol/m2/s,network,2,Forward_tests.csv,0.3252485469979005,1e-08,primary
+history early moment_z F-R,coarse MAE,0.02652813389483591,umol/m2/s,network,2,Forward_tests.csv,0.0265281338948359,1e-08,primary
+history early moment_z F-R,ridge MAE,0.016427756214783585,umol/m2/s,network,2,Forward_tests.csv,0.0164277562147835,1e-08,primary
+history early moment_z level,average MAE,0.2109288585624563,umol/m2/s,network,2,Forward_tests.csv,0.2109288585624563,1e-08,primary
+history early moment_z level,coarse MAE,0.02026796934932395,umol/m2/s,network,2,Forward_tests.csv,0.0202679693493239,1e-08,primary
+history early moment_z level,ridge MAE,0.01095455122339244,umol/m2/s,network,2,Forward_tests.csv,0.0109545512233924,1e-08,primary
+history early moment_z o-b,average MAE,0.11411978593551693,umol/m2/s,network,2,Forward_tests.csv,0.1141197859355169,1e-08,primary
+history early moment_z o-b,coarse MAE,0.004682993331108429,umol/m2/s,network,2,Forward_tests.csv,0.0046829933311084,1e-08,primary
+history early moment_z o-b,ridge MAE,0.00621806815645444,umol/m2/s,network,2,Forward_tests.csv,0.0062180681564544,1e-08,primary
+history early rms F-R,average MAE,0.0807621132992622,umol/m2/s,network,2,Forward_tests.csv,0.0807621132992622,1e-08,primary
+history early rms F-R,coarse MAE,0.0684944440159885,umol/m2/s,network,2,Forward_tests.csv,0.0684944440159885,1e-08,primary
+history early rms F-R,ridge MAE,0.091134801091773,umol/m2/s,network,2,Forward_tests.csv,0.091134801091773,1e-08,primary
+history early rms level,average MAE,0.26628307096239506,umol/m2/s,network,2,Forward_tests.csv,0.266283070962395,1e-08,primary
+history early rms level,coarse MAE,0.156502297750519,umol/m2/s,network,2,Forward_tests.csv,0.156502297750519,1e-08,primary
+history early rms level,ridge MAE,0.047169304700232395,umol/m2/s,network,2,Forward_tests.csv,0.0471693047002323,1e-08,primary
+history early rms o-b,average MAE,0.0831276056621425,umol/m2/s,network,2,Forward_tests.csv,0.0831276056621426,1e-08,primary
+history early rms o-b,coarse MAE,0.02699498593992128,umol/m2/s,network,2,Forward_tests.csv,0.0269949859399212,1e-08,primary
+history early rms o-b,ridge MAE,0.014620059890070924,umol/m2/s,network,2,Forward_tests.csv,0.0146200598900709,1e-08,primary
+history steady G0 F-R,average MAE,0.013665621907237427,normalized,network,2,Forward_tests.csv,0.0136656219072374,1e-08,primary
+history steady G0 F-R,coarse MAE,0.0012329624563778266,normalized,network,2,Forward_tests.csv,0.0012329624563778,1e-08,primary
+history steady G0 F-R,ridge MAE,0.008244911926870522,normalized,network,2,Forward_tests.csv,0.0082449119268705,1e-08,primary
+history steady G0 level,average MAE,0.014536909635024284,normalized,network,2,Forward_tests.csv,0.0145369096350242,1e-08,primary
+history steady G0 level,coarse MAE,0.011783891517700151,normalized,network,2,Forward_tests.csv,0.0117838915177001,1e-08,primary
+history steady G0 level,ridge MAE,0.009139272098266107,normalized,network,2,Forward_tests.csv,0.0091392720982661,1e-08,primary

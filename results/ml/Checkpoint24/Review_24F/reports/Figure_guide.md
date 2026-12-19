@@ -1,0 +1,45 @@
+# Discussion figures
+
+Start with the [contact sheets](../figures/Contact_sheets.pdf). Each numbered PDF has a matching editable SVG, a 360 dpi PNG and [source tables or arrays](../figures/data) sharing its prefix. The plotting programs use scripts/style.py. Error ranges describe the stated cells, parents or deterministic perturbations. A frame is a sample of a trajectory.
+
+## Experimental evidence
+
+**[01 | The rate control reaches the voltage limit earlier](../figures/01_Charge.pdf).** Kim cell 5 at 3C, first 1,800 s. Panels a–d show terminal voltage, current, charge and temperature. Panels e and f give prediction minus measurement. The 900 s marker separates the scored deadline from later behavior. The flat voltage segment obscures differences in current. This displayed cell illustrates the error mechanism. It carries the same weight as each of the other three in Figure 2. Source Curves.csv.gz, art_cells.py.
+
+**[02 | The taper dominates the particle-model charge error](../figures/02_Taper.pdf).** Panels a and b show equal-cell MAE with the range of absolute errors over four cells at each rate. Panel c partitions the signed current integral at 3C, with shared CC close to zero. Panel d shows switch residuals by cell. Moving a switch closer to the observation cannot guarantee correct current thereafter. The state errors in b and native integrals in c use different quadrature. Source Cell_errors, art_cells.py.
+
+**[03 | Recovery is both stronger and faster](../figures/03_Recovery.pdf).** Panels a and b show the F series after 0.1C preparation on the native clock. The band in a spans the 10th–90th percentiles of ID-level means. Half-response markers are sampled clocks. Normalization uses the terminal value after scoring. Panel c changes origins and includes the inferred 0.5C clock marked with an asterisk. Panel d shows separate signed electrode responses. The 81 IDs are the sampling units. Source Pulse_curve, Pulse_scores, Nested_pulses and Electrode_rests, art_cells.py.
+
+**[04 | Lower voltage error accompanies worse event timing](../figures/04_Transfer.pdf).** The paired points are first-period Schmitt cell means over the two lower-rate programs for the original rate-label and particle controls. Panel a scores voltage through 900 s. Panel b scores absolute transition error. The ten identifiers recur at both rates. This is a comparison to the archived lower-rate benchmark. Source Original_CC, art_cells.py.
+
+## Numerical evidence
+
+**[05 | Tensor consistency and geometric consistency are separate](../figures/05_Tensor.pdf).** Panels a and b compare periodic vector and divergence error, including the omitted-mixed-term control. Panel c gives the exact midplane concentration for a jump of 0.016. Panel d compares the fitted planar cut with staircase boundaries and the 10% criterion. The cut-cell markers fall close to machine precision on the tested small grids. Extended staircase tests use the same local energy. Source Fourier, Interface and Staircase, art_physics.py.
+
+**[06 | Continuous orientations affect transverse flow](../figures/06_Section.pdf).** Panel a shows the absolute normal projection of the measured grain slow axes with in-plane directors. Panels b and c give computed axial flux with in-plane arrows, retaining and suppressing mixed terms. The 0.1 µm extrusion is synthetic. Each scale bar is 0.2 µm. Source EBSD_patch.npz and Section, art_physics.py.
+
+**[07 | Signed y flux sets the difficult early test](../figures/07_Grid.pdf).** D17F, open, 100 s, middle electrode depth, 10 A. Columns compare successive refinements. Panels a–c show the signed coarse-minus-restricted y difference. Panels d–f show the vector difference magnitude. The percentages quantify volume-wide movement, while each image is a section near the midplane. Source native replay and overlap arrays in metrics, New_numerics and Further_checks, art_physics.py.
+
+**[08 | Wall activation changes all three components](../figures/08_Components.pdf).** At D17F middle depth and 100 s, the rows are blocked, open and open minus blocked. Columns are the signed x, y and z components with identical limits. The blank slot contains no solid sample. The analytical continuous-angle test does not transfer to this cardinal-axis reconstruction. Source 24E refined 128³ arrays, Historical_frames, art_physics.py.
+
+**[09 | Magnitude changes through the interior](../figures/09_Cutaways.pdf).** The same particle, view, cut plane and linear flux scale are used for intact, blocked and open forms at 100 and 900 s. The scale bar is 1 µm. Each color comes from a computed voxel. Compare the last two columns for the isolated activation effect. Colors describe magnitudes and do not encode signs. Source 24E refined 128³ arrays, art_physics.py.
+
+**[10 | A smaller fraction of change stays near the slot](../figures/10_Slot.pdf).** Panel a shows wall throughput. Panel b uses the squared difference within 0.25 µm. Thin traces share two parents. The pre-CV clock is shared within each form triplet. Panel c varies physical distance, including the common-solid reference. Panel d shows the early-to-late decline with the summed numerical sensitivities. These are repeated simulation checks. Source Face_balance, Redistribution and Band_sensitivity, art_analysis.py.
+
+## Transfer and limitations
+
+**[11 | The observed gradient reverses](../figures/11_Optics.pdf).** Centered profiles at 15 and 35 min appear in a and b. Shading identifies the fixed masks. Panel c shows signed edge-minus-center contrast at four measured times. Panel d tests observation assumptions at 35 min. The optical line has a sign inconsistent with the state-dependent model at the final time. No flux vector was measured. Source Optical_curves and Optical_scores, art_analysis.py.
+
+**[12 | The fixed current determines charge through 900 s](../figures/12_Cell.pdf).** D17F coupled-cell histories show a, full-cell SOC, b, voltage and taper onset, c, the returned salt range, and d, minimum modeled negative surface potential difference. The three forms share charge delivery during CC. A negative potential in d is a diagnostic of a modeled state. No plating rate is inferred. Source Core_histories, art_analysis.py.
+
+**[13 | Scalar prediction gains fail to transfer across time](../figures/13_Transfer_ML.pdf).** Panels a and b show parent-wise error on levels and texture changes. Panel c compares the signed texture effect to the numerically qualified reference. Panel d gives equal-parent means and parent ranges at three clocks on two new networks. At 100 s only nine of twelve new levels qualify initially. The same parents recur at every time. Source Forward_tests, ML_by_parent and ML_summary, art_analysis.py.
+
+**[14 | Electrode response spans multiple clocks](../figures/14_Electrodes.pdf).** The upper row shows median changes from the 2 s rest sample by electrode. The lower row summarizes impedance magnitude across frequency from separate releases. Shading spans the interquartile range of 36 records per command and electrode. Positive and negative signs retain the source convention. Source Electrode_rests and Spectra, art_extra.py.
+
+**[15 | Input perturbations alone do not explain the delay](../figures/15_Clock.pdf).** Panels a and b give voltage at matched charge and later taper current for Kim cell 5 at 3C. Lines stop at the shared endpoint. Panels c and d compare four measured endpoints with the common forecast, development-ID omissions and one-factor sensitivity ranges. Model alternatives are repeated calculations. Source Common_Q, Curves, Cell_errors and Sensitivity, art_extra.py.
+
+**[16 | Does the early correction persist through the electrode?](../figures/16_Depth.pdf)** Panel a shows the median and full range of the largest signed-component movement across mesh and time checks, with 12 observations per form and event. Panel b connects each original failure to its own finer test. The horizontal line marks the 10% component limit. Panel c compares the additive ridge correction with the actual difference between the fine and coarse RMS flux. Panel d shows equal-parent error and the two-parent range on the original qualified references. The added projection was motivated by the observed timing failure. All-depth analysis is exploratory. Source Wave_status, Failed_first_tests, Clock_drift and Exploratory_by_clock, art_depth.py.
+
+## Local viewer
+
+Open [Flux_24F.html](../Flux_24F.html) directly in a current desktop browser. Choose the texture, depth, two forms and event. Drag to rotate both views, zoom and switch the quantity. Use the open-minus-blocked mode at a matched clock. The own-switch snapshots carry distinct times and do not support simultaneous subtraction. Playback advances through computed snapshots. No intermediate dynamics are synthesized. The viewer samples every fifth voxel per axis to stay portable. Figure 10 separately reconstructs the earlier stride-four sampling. The viewer contains the 180 historically refined snapshots and their primary and refined status. It does not present the new held networks as independently observed particles.
