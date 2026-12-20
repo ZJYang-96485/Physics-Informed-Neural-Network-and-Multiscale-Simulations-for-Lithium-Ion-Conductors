@@ -1,0 +1,5 @@
+{
+ "time": "2026-12-20T01:41:16.846424+00:00",
+ "explanation": "Early manufactured transient solution has maximum absolute interface error ~6.6e-6 at dt=.01. Retain failures and reduce dt successively to .0025,.00125,.000625 on both junctions, all n. Keep same 1e-6 threshold. Report trace accuracy separately from continuity and law.",
+ "shared": "Also run one implicit step from .5 with dt=.03, both signs and zero. Bulk storage only. Exact same geometry and boundary values. Record current and imbalance at every grain face at n=8 for clean check."
+}

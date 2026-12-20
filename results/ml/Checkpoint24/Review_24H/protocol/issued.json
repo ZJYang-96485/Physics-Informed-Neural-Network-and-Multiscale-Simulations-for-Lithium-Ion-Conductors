@@ -1,0 +1,32 @@
+{
+ "time": "2026-12-20T01:37:51.053539+00:00",
+ "n_core": 144,
+ "n_extra": 72,
+ "issue": "Issued before first fine D27-32 job. N1 secondary.",
+ "files": {
+  "protocol/locked_plan.json": "aeee4100fc4eb8874cc995e966032f403baa36c087743544d73d78ede9c7fa8c",
+  "results/Forecasts.csv": "071ef78dfe3b9a17f25f7e4a56ac942829a1214ba799a420421b5e2147e99101",
+  "results/Predicted_effects.csv": "83df35a17289a3cfe745e6443d6c8a678e4639949fe266eff7c0d574b34e42f2",
+  "results/Waveforms.csv": "1cde5d0bf681cc550d77d3c85589844fa17b830e0b9a9cbc577524564754b67f"
+ },
+ "workflow": {
+  "trajectory.py": "6aed06bdefd933399ba211fd0b52a973abe29d85ba5ec20b8f80a92c0fab31f5",
+  "engine.py": "91ead4e10b123233810413a919d2d50255c8b4800180389ba106e5c48a6d05ce",
+  "surface.py": "422247ab66d7e7c9bad8a30ad27eac6a9cd0d3c1ac61991a353f58ba8cfbbbf7",
+  "suite.py": "dfa2ab4f5cea953396f26fe4f098f2f006eeae54f8800c3a8a86999a53df6eed",
+  "issue.py": "b0eea63f81f76606d2944a20320e0ca33b6dd5c51b89ad6fdd847a0aac00d9ad",
+  "block.py": "fd040e480de03812c119f88d8faae9b3a0bdc94c9a560b1246ee95ce36ed07ca",
+  "measures.py": "1d871d635b951ad05b34e805ffad52d2a661f1f7a37129f27df630fc62dcb7ff",
+  "common.py": "8c7478b904bd12891320ac6520d7961efa4d3b7a36d033c663f06309a3cd0f5b"
+ },
+ "history": "c61668498847fc14640baa45bd55a4bef52ca1c045a2f3b0db47c6909cd820ac",
+ "seedhashes": {
+  "27": "283b93cd732fa06010f515c164581865dd877ed97aedc46f52a1aa26c599ab6e",
+  "28": "c046b598dcaec1e8b7c1bc7c5c8e131c3ad61829e147cb3dd0d51211b09b0e4e",
+  "29": "4d0de0316dddd39f25f034c87c39940db35232d19ef95dbd33f32cb8c8f57211",
+  "30": "8d8e4648aaf6e4cf612704df170a53f97ad1f511ac7dc3f745ab516f8fff05c1",
+  "31": "a983a6ad4f7088f8bb89869dbf3dc1d038f62cae954f92e72378a857d8b09adc",
+  "32": "e11e944199a122329fab2a9c5192a8c75a78a40221fdd3bb88789b6599b7cb9e"
+ },
+ "earlier32": 26
+}

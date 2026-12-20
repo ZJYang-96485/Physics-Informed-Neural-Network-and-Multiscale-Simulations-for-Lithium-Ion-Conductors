@@ -1,0 +1,75 @@
+{
+ "time": "2026-12-20T01:25:04.713157+00:00",
+ "start": 1797729803.0,
+ "science_end": 1797754103.0,
+ "stop": 1797758603.0,
+ "brief": "51d7838c360dfdf010c2a464f580c8730129244a581b488d04ca3dddd34272bc",
+ "slide": "104f08e51d044ac200f703bb4ac23b53506658f8d15de9ad362b97cd782089f1",
+ "prior": "277782ea26285ec158e5588da7a579aa9974448b",
+ "SHA256SUMS.txt": "6418dac8bde44e45855de11dc524b2d41f5e9a68cc07faf0fcc3411837e5264b",
+ "Review.sha256": "ed9fb7d5c3f1fd18f90691b67433a05d7f62fad1082d330a04bdedeb26d5ab69",
+ "historical": {
+  "results/ml/Checkpoint24/24D_Oriented_Transport_and_Fast_Charging/run_20261216_164319/scripts/particle.py": "447ab54ebc1fb8571bb6949c3b0b1ded62e3c2c98ddf9bbe0c2fa997121a2d3c",
+  "results/ml/Checkpoint24/24C_Electrochemical_Curves_and_Fast_Charging/run_20261216_064941/scripts/cudaC.py": "2523903721fca2967dca363bb14519e4314719ab0b34f2abd621d4cb56747bea",
+  "results/ml/Checkpoint24/24C_Electrochemical_Curves_and_Fast_Charging/run_20261216_064941/scripts/controlled.py": "ccf65c5f742cfe0da78545b9e3e24a8e575a6b473b20738cf4744a9a1dddfea5",
+  "results/ml/Checkpoint24/24E_Experimental_Transfer_and_3D_Flux/run_20261217_115949/scripts/direct.py": "2766cac1c1b4ac1d06d5be6f06b55abdde5c81a2cc468170582f53718bff0f6f",
+  "results/ml/Checkpoint24/24E_Experimental_Transfer_and_3D_Flux/run_20261217_115949/scripts/compare.py": "4dc706d640b001b99b7b4c77cdb5b8f735b30e66781a536c3c4d34eac53b97b6"
+ },
+ "parents": [
+  27,
+  28,
+  29,
+  30,
+  31,
+  32
+ ],
+ "centers": [
+  24160027,
+  24160028,
+  24160029,
+  24160030,
+  24160031,
+  24160032
+ ],
+ "orientation": [
+  24170027,
+  24170028,
+  24170029,
+  24170030,
+  24170031,
+  24170032
+ ],
+ "split": "D01-08 development. D09-26 seen. D27-32 six new parents. No fitting. Same geometry within parent and common exterior within block.",
+ "order": "All two-history core first in family order. N1 fresh supplemental only with time. D21 and other prior data remain diagnostic.",
+ "history": "Rb and synthetic N2 at middle, times 100/144/900 s. Normalize Rb native cumulative loss q by q900. N2 loss q*(1.18-.18*q/q900), derivative factor 1.18-.36*q/q900. N1 q*(.75+.25*q/q900). Synthetic replays only. Prior D17 full-cell program unchanged. Four arms identical per-volume command and exterior mask. Endpoint loss tolerance 1e-6.",
+ "primary": "900 s I = (Fo-Ro)-(Fb-Rb) of volume average minus area-weighted exterior trace, no internal walls. Legacy controlled.py surface mean over w>0 (therefore active); reconstruct face u-q/g. Also all active, volume SD, p90-p10, signed vectors and RMS. Check additional exterior quadrature with true curved sidewall normal weights, no changed operator.",
+ "rule": "Only replicate if 6 of 6 new parents strictly positive outside 4-arm radius on BOTH Rb and N2. Incomplete if missing. Texture effect may reverse, show both and magnitude change. Only endorse corroboration by resolved same-direction spread response. No independent count for repeats.",
+ "scores": "Arm radius abs(high-low)+abs(half-low). Sum per contrast. Compare direct 32, zero change for contrasts. RMS only 1.0183748970923594 and exploratory common increment (a-1)*(Mb+Mo)/2 within texture. Mean per family then equal parents, worst and omit-one. No retuning.",
+ "gates": {
+  "c": 0.1,
+  "J": 0.1,
+  "component": 0.1,
+  "G": 0.05,
+  "hot_cold_iou": 0.5,
+  "hot_change": 0.1,
+  "mass": 0.001,
+  "current_A": 0.001,
+  "graph": 1e-06,
+  "solids": [
+   -1e-07,
+   1.0000001
+  ],
+  "salt": "positive",
+  "floor": "Absolute allocation 1e-4 dimensionless (0.0063104 umol/m2/s), 10x zero residual if larger. Resolved if fine component RMS >10x allocation. Report conventional and minimum possible movement (subtract two allocations from difference norm, add one to denominator). Direction angles require both magnitudes >10x allocation. No cancellation with mesh uncertainty.",
+  "timeout": "8h from start",
+  "controls": "smooth second order on supported tensor. Slab conductance, covariance and zero-source normalized residual 1e-6. No extrapolation from diagonal to arbitrary tensor."
+ },
+ "fine": "96/5 vs 128/5, independent 96/2.5. At any failure or marginal component >=.095, vector >=.095 or IoU <.52 repeat all four 128/5,128/2.5,160/5 through last affected event and score entire affected quartet at same high resolution. No substitutions within block. Keep initial passes separately. Conservative gates including all original controls.",
+ "D21": "Reproduce all failed 128/160 comparisons first and test 160/192 and 160 half-step if feasible. Compare D21R,D26F. Equal clocks primary. Shift half y cell. Same loss across wall columns. Legacy all six at 900 from captured references plus fixed-trace replay.",
+ "contact": "D21-26 per texture and mask. x original. +/- y,z exposed outward normal faces, exclude slot, centroid beyond 1.7 and intersect transverse strip [-.5,.5] um at actual face bounds. Unit Dirichlet half-cell with area fraction. 64,96,128. Keep original gate.",
+ "experiment": "Read first 300s high-rate charge per MJ1 file chosen from time, status and I only (first uninterrupted positive 6.9-7.1 A through 300s). Absolute V only on verified origin, history, chemistry, protocol, temperature, capacity. If only measured forcing and unknown inventory, no absolute score. Conditional voltage change diagnostic only if justified, uncertainties and command status explicit. No stitching. Xu sign and operator frozen per 24G.",
+ "optical": "Xu same particle Figure 2. Keep 24E central line operator, edge and center masks, source sign, time, blur and trimmed sensitivities. No independent scoring without new registration. Kuhn paired electrode directions shared source, component checks only.",
+ "gain": 1.0183748970923594,
+ "role": "Forward validation only. No modifications to archives, publishing, search for optimal designs or hardware changes.",
+ "review_note": "Public copy. Workstation roots and Git bookkeeping hashes omitted. See issued.json for the original plan digest."
+}

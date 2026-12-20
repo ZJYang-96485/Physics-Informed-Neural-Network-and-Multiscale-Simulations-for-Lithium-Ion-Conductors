@@ -1,0 +1,9 @@
+{
+ "time": "2026-12-20T01:30:28.439237+00:00",
+ "sha": "b74bf519935c58534442879ab1c9ca11eb5c2c53c9f5867bfbbf8ac376d0b78a",
+ "source": "9575b932966eef9940a31afafc9ea054b96818e752d3497d7325d31a48511195",
+ "selector": "5b16cedc2a24c605dfa961fe2fc8ba6304d8943587df2fa1d9ed81638ec7cfd0",
+ "code": "c6ed8bfe1309c2115b4237ae53959392ecc8f31489411be0b0f574c39e33fffc",
+ "timing": "Native 10 to 300 seconds, right-hold delivered charge, reference 10 s. Evaluate conditional change residual only where both source curves cover Q. No absolute test. Temperature columns are model trace only. Prior MJ80 scripts in 24G did not select the voltage column.",
+ "known": "Every selected step immediately follows a discharge step. No common measured inventory, health, temperature or polarization. Offset diagnostics are different positions on archived charging curves, not fitted initial conditions."
+}

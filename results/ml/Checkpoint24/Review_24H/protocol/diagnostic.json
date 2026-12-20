@@ -1,0 +1,7 @@
+{
+ "time": "2026-12-20T01:28:48.026932+00:00",
+ "basis": "Input-only inspection revealed an inactive sentinel I=0 at step entry and native 10s samples. Preserve strict initial selection. Diagnostic only, before reading any voltages.",
+ "select": "First uninterrupted 6.9 to 7.1 A charge with active observations every <=10.1 s through t=300. Require first active stamp <=10.1. Preserve pre-step sentinel separately. No absolute validation for unknown inventory. No extrapolation to first unstamped active second.",
+ "model": "Use exact archived 2C empirical and particle 24F voltage responses to 7A. Evaluate changes from first measured active timestamp (10s) by integrating measured current between active points onto each model charge clock, no voltage fitting. Nominal model zero-origin assumed fully discharged and rested, sensitivity to fixed initial charge offsets +0.7 and +1.4 Ah. Synthetic voltage change comparisons conditional on assumed initial states and polarization. No support or superiority claim. Show per-file signed error at 100s and 300s plus trapezoid MAE through each time. IDs grouped by reported program and filename, no pooling as independent beyond evidence. Temperature missing if no channel.",
+ "forecasts": "9575b932966eef9940a31afafc9ea054b96818e752d3497d7325d31a48511195"
+}

@@ -1,0 +1,5 @@
+{
+ "time": "2026-12-20T01:43:58.325231+00:00",
+ "reason": "Shared conducting sheet changes weak Jy by 39-53% in 3D while dominant x stabilizes. Check whether this is a persistent failure under grid refinement.",
+ "test": "Use exact thickness symmetry of the aligned unit cube with identical x,y operator and sheet edges scaled by n. Validate full state vs 3D production n=4,8,16. Extend n through 256 (512 if needed), compare conservative restriction and report 1e-4 floor and raw movement explicitly. Retain all coarse failures. Positive sign, tau=.003 steady and one step."
+}

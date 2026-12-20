@@ -1,0 +1,20 @@
+test,denominator,first,final,unit,role,usable
+Historical 24G W,504,453,479,individual events,archived,
+core,144,107,144,individual events,complete quartet required,144
+extra,72,50,72,individual events,complete quartet required,72
+seen,144,131,131,individual events,complete quartet required,112
+Unchanged D21 operator,25,0,18,historical rejections,160 to 192,
+Altered D21 operator,25,0,25,historical rejections,128 to 160 with different boundary law,
+D21 shift subset,6,0,0,historical rejections,half cell y shift,
+Transverse original,48,0,0,directions,64/96/128,
+Transverse fixed patch,48,34,48,directions,64/96/128 then 96/128/160,
+Axial,24,24,24,directions,original contacts,
+Rotated planes cut,24,24,24,transient runs,analytical,
+Rotated planes stair,24,0,0,transient runs,analytical,
+Junction steady,72,72,72,runs,analytical only,
+Junction transient,6,0,6,geometries,"0.01 to 0.000625, solution checks only",
+Shared junction,72,72,72,runs,balance and dissipation only,
+Projected law on new parents,72,72,72,events,Rb separate operator,
+Equal inventory,12,12,12,paired quartets,inventory-matched diagnostics,
+MJ1 absolute,80,0,0,files,no verified initial state,
+MJ1 relative,80,80,80,files,10 to 300 s diagnostic coverage only,

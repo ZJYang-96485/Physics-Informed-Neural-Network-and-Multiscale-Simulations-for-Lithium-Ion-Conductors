@@ -1,0 +1,7 @@
+{
+ "time": "2026-12-20T01:39:08.536854+00:00",
+ "geometry": "unit centered cube, m.x=d, right split at b.x=e. A on left, B lower, C upper. d=.031+delta, e=-.043-.6delta; fixed delta=0,.021. m,b=x,y or (2,-1,2)/3,(1,2,0)/sqrt(5); l=m cross b. n 4,8,16. Split A conformingly with perfect fictitious trace. Orient AB,AC along m and BC along b.",
+ "solution": "g=m+.5b+.4l. D=I-.875 aa^T, unit a parallel to m+2b-l in A, g cross l in B, g cross (m+l) in C. gA=g+m*(1-m.DA.g)/(m.DA.m), others g. c=.5-a(t)*(g_i dot (x-d m-e b)+[0,R,1.5R]_i). R=0 or .4, actual jumps AB R, AC 1.5R, BC R times q. All faces exact Dirichlet. Steady amplitude 0,+/-.04. Also transient amplitude .04 exp(-t) with exact dc/dt volume forcing t=0..0.04 dt=.01,.005 at base placement positive finite R. No sheets.",
+ "criteria": "Original accuracy for resolved entries, analytical steady c,J,trace,jump,normal,integral errors <1e-6 absolute. net storage and local residual <1e-6; no hot/cold credit on flat or tied deciles. Retain placement and temporal checks.",
+ "shared": "After isolated sheet gates and no-sheet test: aligned m=x,b=y, d=e=0, unit cube, n=4,8,16. slow axes A=x,B=y,C=z. R=.06 each, tau=0 then .003. x Dirichlet .7 to .3, reversed, .5 equilibrium, other sides insulated including sheet edges. Zero sheet storage. Independent hybrid poly FV vs exact production make graph. finite sheet divergence + T line balance, positive energy, no imposed normal continuity at tau>0. Compare G at both mesh transitions, concentration, vectors and nondegenerate deciles."
+}

@@ -1,0 +1,9 @@
+scope,task,decision,evidence
+Slide 11 objective,Quantitative mapping from structure and loading to a transport response,Forward simulation supported within cardinal synthetic networks,Decision.csv
+Physical inputs,"Geometry, occupancy, grain orientation, jump and sheet law",Scenario coefficients. No measured 3D kinetics,Provenance.csv
+Predictive modeling,"Coarse physics, fixed RMS calibration, paired offset",Signed interaction replicated with systematic magnitude bias,MAE.csv
+Simulation check,"Same solid, four arms, two histories and three clocks",Six new independent parents. N1 is supplementary,Certificates.csv
+Failure analysis,"Geometry, projection, component stability, contact law",Separate correction from original admissions,Register.csv
+Experiment,"Archived current, conditional voltage and one optical line",Absolute validation deferred. Terminal sign fails,Voltage_summary.csv
+Charge target,10 to 80 percent in 900 seconds,Charge deficit of 1.10724 Ah at 10 A,Accounting.json
+Five candidates,Preserved for future independent verification,"No ranking, acquisition policy, design search or hardware test",../reports/Measurements.md
