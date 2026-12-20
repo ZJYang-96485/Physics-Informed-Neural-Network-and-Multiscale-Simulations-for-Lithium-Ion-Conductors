@@ -1,0 +1,26 @@
+{
+ "origin": "2026-12-19 12:51:07 CST",
+ "asof": "2026-12-20T00:11:07.838318+00:00",
+ "elapsed_s": 19200.838335990906,
+ "guarded_s": 18986.710001707077,
+ "monitored_jobs": 116,
+ "successful": 110,
+ "CPU_s": 16233.8125,
+ "GPU_s": 14446.15306588745,
+ "GPU_records": 1212,
+ "peak_C": 75,
+ "min_free_GiB": 3.9897422790527344,
+ "min_RAM_MiB": 788.65625,
+ "power_interruptions": 0,
+ "guard_stops": 0,
+ "fine_s": 13174.136415481567,
+ "coarse_s": 816.0532977581024,
+ "failed": [
+  "diagnose_1797725231",
+  "fig_context_1797725248",
+  "freshD21R1_1797707342",
+  "offset21_1797721294",
+  "test_cross_1797707787",
+  "test_score_1797707785"
+ ]
+}

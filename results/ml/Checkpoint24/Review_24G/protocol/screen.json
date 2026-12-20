@@ -1,0 +1,13 @@
+{
+ "time": "2026-12-19T18:58:58.760766+00:00",
+ "source": "10.17632/h2y7mj4kt7.2",
+ "sha": "8477c38e1c54feb15473d31da34bb997a7a3c87436902dd73132b2414607710c",
+ "decision": "Protocol F is 2C over 35% SOC per study, expected to terminate before 900 s. Check time/current/type columns for potential sustained 2C charges. No experimental outcomes used in selection. Require 4.2 V CC-CV with known starting state, capacity, synchronized clocks and complete 900 s. Never align a 35% subcycle by fitting the starting voltage.",
+ "control": {
+  "Issued.csv.gz": "9575b932966eef9940a31afafc9ea054b96818e752d3497d7325d31a48511195",
+  "Kinetics.json": "42750370af45d2d0f2aa2c00281a5799fc896d65a422e7b185b27d944d27c740",
+  "Sensitivity.csv": "f1b0fde90c2fc7e5c6dcfd93a27a8c1b2b9e0f92d6e866a95c50a83c251a4f30",
+  "Development_selection.csv": "d37ac77e33f1b736b4815e5bbdee2f52bef8079330ec6954579ba1ec7c6a2b04"
+ },
+ "other": "No external score unless eligibility fixed. Other studies under same rules. New forecasts inherit archived coefficients. All Kim 3C models compared from latest predicted or measured threshold until first program end. Also 900-s truncated comparison on same window."
+}

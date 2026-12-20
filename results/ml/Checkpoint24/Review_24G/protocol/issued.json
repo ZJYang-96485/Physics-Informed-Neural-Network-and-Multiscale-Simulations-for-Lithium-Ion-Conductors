@@ -1,0 +1,34 @@
+{
+ "time": "2026-12-19T19:08:59.702101+00:00",
+ "files": {
+  "protocol/locked_plan.json": "6875f227175ba6f3ed3bb83a4cad0ab8084ed61d0a73156a118891dbfeb9ff70",
+  "results/Splits.csv": "f24fc800a8aae3f267a2695599981089e3c9ea83b021f73eaa62e26adb6ec767",
+  "results/Calibration.json": "38434468062ce6d4c2e86f816642b75084c62b65a0e3e6b552b988b06435f4b3",
+  "results/Forecasts.csv": "8c5d6142f7c447d43c8b29ee65758da9e2da8a11b11e43ced8ccfb6806c0a581",
+  "results/Forecast_G.csv": "5636df262b515ae0c8e713922421b60e71ca804f621df8acb7e79c26257e7507",
+  "results/Input.csv": "7fc37e9c66a20b7b9cdfa0e482395906e421f5be616ccaace1be38fda8a4072c",
+  "scripts/common.py": "783763d7f4c5b5507ced3939e3e2a08e66602c05f977d41c1c92a25b9443ebcf",
+  "scripts/splits.py": "64f5a8988593aa2005a0052d1a2c01acaec3d2fcd4568bff7f255b5c4d7165c2",
+  "scripts/engine.py": "91ead4e10b123233810413a919d2d50255c8b4800180389ba106e5c48a6d05ce",
+  "scripts/trajectory.py": "230227979d0ed991be77cbd604bff6b41b35201d02571970964b7d2b6586e7c7",
+  "scripts/forecast.py": "b6fb0b95ddc4d0b94edb7ec0e8300e2609d525b200d1b744aae3b8498b019695",
+  "scripts/fine.py": "f89531bf02929a66033faf92e1bf67261febd30fff38898232826ee510515a69"
+ },
+ "n": 504,
+ "read_only": "No fine D21-26 runs have been initiated.",
+ "historical": {
+  "D:\\Research\\Cathode-Archive\\results\\ml\\Checkpoint24\\24D_Oriented_Transport_and_Fast_Charging\\run_20261216_164319\\scripts\\particle.py": "447ab54ebc1fb8571bb6949c3b0b1ded62e3c2c98ddf9bbe0c2fa997121a2d3c",
+  "D:\\Research\\Cathode-Archive\\results\\ml\\Checkpoint24\\24C_Electrochemical_Curves_and_Fast_Charging\\run_20261216_064941\\scripts\\cudaC.py": "2523903721fca2967dca363bb14519e4314719ab0b34f2abd621d4cb56747bea",
+  "D:\\Research\\Cathode-Archive\\results\\ml\\Checkpoint24\\24C_Electrochemical_Curves_and_Fast_Charging\\run_20261216_064941\\scripts\\controlled.py": "ccf65c5f742cfe0da78545b9e3e24a8e575a6b473b20738cf4744a9a1dddfea5",
+  "D:\\Research\\Cathode-Archive\\results\\ml\\Checkpoint24\\24E_Experimental_Transfer_and_3D_Flux\\run_20261217_115949\\scripts\\direct.py": "2766cac1c1b4ac1d06d5be6f06b55abdde5c81a2cc468170582f53718bff0f6f",
+  "D:\\Research\\Cathode-Archive\\results\\ml\\Checkpoint24\\24E_Experimental_Transfer_and_3D_Flux\\run_20261217_115949\\scripts\\compare.py": "4dc706d640b001b99b7b4c77cdb5b8f735b30e66781a536c3c4d34eac53b97b6"
+ },
+ "inputs": {
+  "D17F_b_core10.npz": "016994b1f88e9d3d7dcfa649d900b9d16c4320ab2a560d3ea2d3a0a0781bf1b8",
+  "D17F_i_core10.npz": "881bf25dc2d02c5711528462e2e7373af7dcf572ce2e37b04081112fa9770e47",
+  "D17F_o_core10.npz": "80f8a0f0b1bc036ab7b2aeae4c2000280345425b620c3a470530b7b5edda024a",
+  "D17R_b_core10.npz": "c61668498847fc14640baa45bd55a4bef52ca1c045a2f3b0db47c6909cd820ac",
+  "D17R_i_core10.npz": "8a10498704bd6c2975d87fd003d3f4f46278753bc71a3112fc621252babdb1df",
+  "D17R_o_core10.npz": "816ea05a34148f5d616066aa13eb2de0b589aaf8323dc843ab802882f865a48a"
+ }
+}
