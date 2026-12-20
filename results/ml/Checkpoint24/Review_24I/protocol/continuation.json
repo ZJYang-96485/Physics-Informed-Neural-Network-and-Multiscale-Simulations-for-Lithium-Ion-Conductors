@@ -1,0 +1,11 @@
+{
+ "time": "2026-12-20T07:44:01.647738+00:00",
+ "seal": "a811182bacb0f1b23a13efe03badb14e70b7fec7c43391ca452d743b1fd919e4",
+ "reference": "49205db04b86cbd03221623570050bd62a8bf736a76f798b525dc92a74079563",
+ "shared": "3be92e440857facde5a9d27eeb7c05505846738437fb2fbb2fe770d3baba7ec5",
+ "purpose": "Weak transverse component of invariant T extrusion. Reproduce 24H direct operator on small n, compare previous reported native and restricted data, continue paired grids through 2048 and 4096 if capacity permits. Both steady and step=.03. No changes to sheet, side resistance or original gates. Separate from D21 or any production observation.",
+ "floor": 0.0001,
+ "resolved": "Jy_ref > .001",
+ "criterion": "Jy movement <.1 plus resolved reference. Half width T is split at zero sheet storage. Fix edge clique resistance as in 24H. Check local equations at 1e-6 and cross direct states at 1e-8 on n32-128 before extension.",
+ "budget": "Do not start n4096 with <8 GiB available RAM or insufficient time. Limit CPU arithmetic threads to one."
+}

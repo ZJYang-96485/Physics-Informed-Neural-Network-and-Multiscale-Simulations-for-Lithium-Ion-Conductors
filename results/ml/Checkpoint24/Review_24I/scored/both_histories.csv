@@ -1,0 +1,13 @@
+cohort,kind,baseline,challenger,status
+core,interaction,physics,ridge,fail
+core,interaction,physics,slope,fail
+core,interaction,slope,ridge,fail
+core,level,physics,ridge,pass
+core,level,physics,slope,pass
+core,level,slope,ridge,fail
+repeat,interaction,physics,ridge,fail
+repeat,interaction,physics,slope,fail
+repeat,interaction,slope,ridge,fail
+repeat,level,physics,ridge,pass
+repeat,level,physics,slope,pass
+repeat,level,slope,ridge,fail

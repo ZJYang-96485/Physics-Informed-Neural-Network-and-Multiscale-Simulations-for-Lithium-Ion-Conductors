@@ -1,0 +1,22 @@
+{
+ "time": "2026-12-20T07:41:47.548392+00:00",
+ "seal": "a811182bacb0f1b23a13efe03badb14e70b7fec7c43391ca452d743b1fd919e4",
+ "files": {
+  "protocol/NCA_design.json": "6136214a27de45eb8e22806ab312f5b7683de9c2ddfcee5a8fd8dcb477a6ab4f",
+  "results/NCA_split.csv": "d34b797874d379435b98865bfee5c4332708052d3c3b74c125d00fc9ea73e7ff",
+  "results/NCA_development_ids.csv": "e7d02cac00d53d5bc89cf7a8ab14ccedd7692d8435802879cf97b83a1fc95314",
+  "results/NCA_lowrate.csv": "7b5b053279f5e44c741eaca938ef350f75f42487138757ced8972cd8c445f328",
+  "results/NCA_candidate.csv": "2c4fc32f503d664f91b0426b59a0cb1d913596191e30185c45d7b029a972f8b3",
+  "results/NCA_forecasts.csv": "84cda060da578b9c9ffa9447b6808d203d706c00567905c91c0ce8f1a321aad6",
+  "results/NCA_model.json": "96b322048047ffd370cb4e85b0c48d486863adf33b5d09ff85a485903334674f",
+  "scripts/nca_files.py": "6eb68dbb198edda6183e1a053c85ed8738886433a68f57d8b393adc35c1294d1",
+  "scripts/nca_curves.py": "a9b5c4cf0c3a6fbdf49473bfe45d35227b621f55670344d7eeddc6854f5d494f",
+  "scripts/nca_score.py": "2f58c73a78f0a8287fffcb0cc2691b7fd9e774544e085f4a16790415c7e177e2",
+  "scripts/nca_issue.py": "068085e42f8b1f16d7d8f892cd4f0b3580e3cbd162bf648095997c7d484d6b28",
+  "scripts/rangefile.py": "b14105606568d7695265a09d2ac4a2373e22c24f1b3f4a70e5ab1635938ca764"
+ },
+ "nominal": "D1 VTC6, first fast after reference, commanded 9A/4.2V/1200 s. NCA+graphite-Si. All test files receive identical predictions at 10 s intervals. Development Fast 01-08, others held. No test adjustment. No taper replay.",
+ "limits": "Development reveals a timer reset and changed tester channels after the RPT. No proven intervening rest, no measured T(t), no logged command series, no verified initial SOC or batch. Restrict to conditional file transfer. C/5 discharge capacity is an operational denominator with uncertain cell linkage. Do not claim an absolute 10%-start or transfer from the cathode solver.",
+ "endpoints": "Time-weighted V,I,Q errors (10 to 900 and 10 to 1200 if complete, no t=0 rest point), V(Q) on common positive charge support. Report measured capacity and quadrature check on raw 10 s grid. First sampled I < 8.91 A with V >= 4.19 V after 0 s is a taper proxy. Fractional replenishment uses Q900 divided by 3 Ah, also bracket with reference capacity. No cell temperature. Exclude exact duplicate test hashes, invalid schedule or missing contiguous data per frozen parser. Report overlap and censoring. No substitution.",
+ "separate_source": "10.17632/npjy7vdgky.1"
+}

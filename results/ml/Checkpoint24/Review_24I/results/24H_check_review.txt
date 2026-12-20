@@ -1,0 +1,35 @@
+Verified 188 files
+Forecast issue bec7b6f0ec6e14a32f4a256ce22772ee0e23bf1046b3274b7c19af11dc37d78a
+core 144 initial, final, usable 107 144 144
+extra 72 initial, final, usable 50 72 72
+seen 144 initial, final, usable 131 131 112
+D27 Rb   I  226.48   allowance  47.65   forecast  237.99
+D28 Rb   I  291.10   allowance  28.39   forecast  311.88
+D29 Rb   I  109.59   allowance  49.55   forecast  135.26
+D30 Rb   I  163.17   allowance  66.07   forecast  176.95
+D31 Rb   I  213.07   allowance  52.07   forecast  242.36
+D32 Rb   I  108.38   allowance  38.64   forecast  126.36
+Rb   mean 185.30   positive 6/6   MAE 19.83   bias +19.83 mol/m3
+D27 N2   I  207.20   allowance  40.10   forecast  214.99
+D28 N2   I  255.04   allowance  25.98   forecast  272.71
+D29 N2   I   92.06   allowance  46.02   forecast  115.65
+D30 N2   I  154.59   allowance  60.50   forecast  165.56
+D31 N2   I  192.75   allowance  46.58   forecast  218.38
+D32 N2   I   94.24   allowance  36.90   forecast  110.84
+N2   mean 165.98   positive 6/6   MAE 17.04   bias +17.04 mol/m3
+D27 N1   I  253.27   allowance  68.07   forecast  269.93
+D28 N1   I  341.18   allowance  42.75   forecast  366.28
+D29 N1   I  133.94   allowance  64.71   forecast  162.50
+D30 N1   I  175.08   allowance  83.87   forecast  192.76
+D31 N1   I  241.29   allowance  70.33   forecast  275.66
+D32 N1   I  128.95   allowance 106.44   forecast  147.91
+N1   mean 212.28   positive 6/6   MAE 23.56   bias +23.56 mol/m3
+Shared.csv physical 72 of 72
+Junction.csv analytic 72 of 84
+Patch.csv G_passes 58 of 72
+Face balance at n=8 4.139e-16
+sequence particle 72 files. Conditional voltage change MAE 22.99 mV
+sequence rate 72 files. Conditional voltage change MAE 29.37 mV
+dynamic particle 8 files. Conditional voltage change MAE 14.96 mV
+dynamic rate 8 files. Conditional voltage change MAE 26.2 mV
+

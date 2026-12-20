@@ -1,0 +1,9 @@
+{
+ "time": "2026-12-20T13:25:50.815450+00:00",
+ "seal": "a811182bacb0f1b23a13efe03badb14e70b7fec7c43391ca452d743b1fd919e4",
+ "reason": "C free space crossed the 3 GiB guard during D43 F Rb open on the half step. Monitor terminated job, status 15. No other 24I worker was active. C continued to lose 10 MiB/s during idle, then recovered to 7.173 GiB. Largest reported writer during external activity was MsMpEng. Cause unproven. No system service changes.",
+ "confirmed": "2026-12-20 07:25:20 CST 7.173 GiB after external low of 2.274 GiB at 07:25:15, no scientific execution below guard after termination. Temporarily moved 24 current-run checkpoints and four witnesses to D with SHA verification. Restored all, preserving the uncompleted arm separately.",
+ "receipt": "1e2aa73f025d23d2150e080a2cb18e16d2c6d357eb21a8507b3f5739bd746aa7",
+ "old": "2026-12-20T13:23:07.794333+00:00",
+ "action": "Resume queue with existing elapsed time, initial seal, and unchanged blocks. Rerun incomplete arm and compare completed grids."
+}

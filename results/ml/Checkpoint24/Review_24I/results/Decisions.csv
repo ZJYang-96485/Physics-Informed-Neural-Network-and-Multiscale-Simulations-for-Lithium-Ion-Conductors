@@ -1,0 +1,14 @@
+scope,question,decision,basis,source
+Original requirement,10% to 80% in 900 s,blocked at 10 A for 5.153198326 Ah,2.5 of 3.60724 Ah,Cell_qualification.csv
+Network transfer,random and tangential-preference slow axes,forward only,"12 networks, 120 trajectories",Lineage.csv
+DFT,Li0.75CoO2 single vacancy path,specific structural example,0.66338 eV,Provenance.csv
+Molecular dynamics,earlier 80 ps control,diffusivity unresolved,0 persistent hops,Provenance.csv
+Phase field,LiFePO4 variable mobility,sensitivity example,separate inherited laws,Provenance.csv
+Microscopy,NMC811 Site5 EBSD,2D measured section only,50 nm pitch,Provenance.csv
+Concentration gap,primary and repeat tests at 900 s,"slope passes versus coarse, ridge fails versus slope",6+6 separate networks,../scored/by_history.csv
+Interaction,wall times orientation,gain unproven and all-positive claim fails,4/6 and 5/6 resolved positive on both histories,Wall.csv
+Memory,signed differences at fixed inventory,resolved on these simulations,48/48 across 12 networks,Persistence.csv
+Quarter strength,full wall area at 0.25 rate,resolved negative curvature,24/24 on six networks,Quarter.csv
+3C current and voltage,VTC6 protocol file transfer,conditional only,"35 held, 8 development",NCA_scores.csv
+Direct measurement,indexed particle and complete reference cell,missing,0 fully qualified new specimens,Evidence.csv
+Inverse design,"material ranking, GP acquisition, transformer training, hardware",deferred,none,../Acquisition.pdf

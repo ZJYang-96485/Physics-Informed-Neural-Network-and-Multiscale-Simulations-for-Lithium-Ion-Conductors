@@ -1,0 +1,12 @@
+{
+ "binary_n": 96,
+ "coarse_mean_s": 4.219265793760617,
+ "weak_mean_s": 3.947766979535421,
+ "all_coarse_job_s": 525.3530628681183,
+ "all_models_s_for_480": 0.0006885599996894598,
+ "binary_five_grid_wall_s": 15421.57267165184,
+ "binary_five_grid_mean_s": 160.64138199637333,
+ "binary_arm_with_checks_s": 184.7284603243073,
+ "weak_arm_with_checks_s": 182.63489399353662,
+ "unit": "one complete trajectory at five clocks. Includes all five fine solves and their 20 refinement comparisons in arm cost. Excludes cross-arm summary and retries."
+}

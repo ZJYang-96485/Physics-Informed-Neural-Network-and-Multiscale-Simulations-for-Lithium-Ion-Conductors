@@ -1,0 +1,153 @@
+{
+  "time": "2026-12-20T07:36:47.420561+00:00",
+  "clock": {
+    "origin": "2026-12-20T01:17:10.436-06:00",
+    "utc": "2026-12-20T07:17:10.436Z",
+    "epoch": 1797751030.436,
+    "monotonic": 530407.94,
+    "verify_min": 630,
+    "limit_min": 720,
+    "zip": "19b3b6c29765bbae7198aaa347ff11e9211fad51b7919fc7f46a9b26e22c8e58"
+  },
+  "test": "24I. Forward particle prediction at fixed imposed middle-layer loss. Any prior fine D33-44 exposure invalidates prospective status. No earlier such files located.",
+  "controls": "All D01-D32 seen. Rb plus mirror and zero on D27-28. Initial fill 0.7949617296261753. Exact 800 s knot with interval commands and clipped last steps, including 144.",
+  "registry": "15dd6d66bf36ce2ff635fe051fbd0552ed797ef5302bca67d49c254275ef158a",
+  "cohorts": [
+    [
+      "core",
+      "D33"
+    ],
+    [
+      "core",
+      "D34"
+    ],
+    [
+      "core",
+      "D35"
+    ],
+    [
+      "core",
+      "D36"
+    ],
+    [
+      "core",
+      "D37"
+    ],
+    [
+      "core",
+      "D38"
+    ],
+    [
+      "weak",
+      "D33"
+    ],
+    [
+      "weak",
+      "D34"
+    ],
+    [
+      "weak",
+      "D35"
+    ],
+    [
+      "weak",
+      "D36"
+    ],
+    [
+      "weak",
+      "D37"
+    ],
+    [
+      "weak",
+      "D38"
+    ],
+    [
+      "repeat",
+      "D39"
+    ],
+    [
+      "repeat",
+      "D40"
+    ],
+    [
+      "repeat",
+      "D41"
+    ],
+    [
+      "repeat",
+      "D42"
+    ],
+    [
+      "repeat",
+      "D43"
+    ],
+    [
+      "repeat",
+      "D44"
+    ]
+  ],
+  "ordering": "R then F, within texture Rb then M, B before O, or P only in weak. Separate replacements prohibited. Core and repeat 48 paths each, weak 24. Five states per path. Lower grids are sensitivity calculations.",
+  "grid": [
+    [
+      96,
+      5
+    ],
+    [
+      96,
+      2.5
+    ],
+    [
+      128,
+      5
+    ],
+    [
+      128,
+      2.5
+    ],
+    [
+      160,
+      5
+    ]
+  ],
+  "events": {
+    "early": 100.0,
+    "equal": 144.0,
+    "join": 800.0,
+    "tail": 850.0,
+    "deadline": 900.0
+  },
+  "gates": {
+    "c": 0.1,
+    "J": 0.1,
+    "component": 0.1,
+    "G": 0.05,
+    "hot_cold_iou": 0.5,
+    "hot_change": 0.1,
+    "mass": 0.001,
+    "current_A": 0.001,
+    "graph": 1e-06,
+    "solids": [
+      -1e-07,
+      1.0000001
+    ],
+    "salt": "positive",
+    "floor": "Absolute allocation 1e-4 dimensionless (0.0063104 umol/m2/s), 10x zero residual if larger. Resolved if fine component RMS >10x allocation. Report conventional and minimum possible movement (subtract two allocations from difference norm, add one to denominator). Direction angles require both magnitudes >10x allocation. No cancellation with mesh uncertainty.",
+    "timeout": "12 h total, 10.5 h science",
+    "controls": "smooth second order on supported tensor. Slab conductance, covariance and zero-source normalized residual 1e-6. No extrapolation from diagonal to arbitrary tensor."
+  },
+  "refinement": "Always compute the higher pair to permit coherent sensitivity. Use W=96/128 unless any state at that clock fails or is marginal (>=9.5 percent vector or axis, IoU <0.52), then use Q=128/160. Link 800-900 as a single family. Link both histories, both assignments and both walls, add P only in weak analysis. Keep each primary independent of weak. No fallback after Q failure. Compare exact common volume on restriction and log both discarded fractions. No threshold on the fraction beyond inherited support rules.",
+  "memory": "Ordered active voxels. Compare signed M-Rb by wall, O-B by history and their difference. Weighted RMS of native high difference must exceed the RMS of contrast mesh difference plus contrast time difference plus 1e-4 in solver units. Require all contributing states, inventory match and equal forcing for residual claims. Also show restricted high norm. Persistence only at resolved 800 s denominator, test decay of concentration RMS within summed allowances. Flux at join is not evidence. D33R preselected, show largest challenge or rejection separately.",
+  "features": "32^3 5s bulk minus geometric exterior trace, eta binary, v0-v2 v1-v2. Use kit frozen model. Flux benchmark only 1.0183748970923594 times J RMS. SD and P90-P10 separate.",
+  "weak": "Full wall mask eta=.25 on internal faces only. Freeze coarse P and 0.75 coarse B+0.25 coarse O. Fine interpolation with same weights diagnostic. C=P-.75B-.25O. Ratio (P-B)/(O-B) range by all 8 corners of the uncertainty box only for resolved denominator. Never use ridge on P.",
+  "score": "Kit score. M at 900 primary, Rb control, pass both. Six complete matched parents, mean positive gain and positive mean endpoint floor, >=5 strict wins per history. Level and interaction separate. Slope vs coarse, ridge vs slope and coarse. Signed replication I>allowance on both histories of all six networks. Omit-one summaries descriptive. Missing or failed state stays unadmitted.",
+  "hardware": "AC. Launch below 78 C and stop at 84 C. 750 MiB minimum free RAM and 3 GiB disk minimum. 255 s per arm or rolling observed x1.30 if larger plus 180 s binary overhead. Serial. Partial temporary fields regenerated on recovery only in this run. Verify original clock and frozen inputs and use next unfinished receipt.",
+  "prior": {
+    "archive/results/ml/Checkpoint24/24D_Oriented_Transport_and_Fast_Charging/run_20261216_164319/scripts/particle.py": "447ab54ebc1fb8571bb6949c3b0b1ded62e3c2c98ddf9bbe0c2fa997121a2d3c",
+    "archive/results/ml/Checkpoint24/24C_Electrochemical_Curves_and_Fast_Charging/run_20261216_064941/scripts/cudaC.py": "2523903721fca2967dca363bb14519e4314719ab0b34f2abd621d4cb56747bea",
+    "archive/results/ml/Checkpoint24/24C_Electrochemical_Curves_and_Fast_Charging/run_20261216_064941/scripts/controlled.py": "ccf65c5f742cfe0da78545b9e3e24a8e575a6b473b20738cf4744a9a1dddfea5",
+    "archive/results/ml/Checkpoint24/24E_Experimental_Transfer_and_3D_Flux/run_20261217_115949/scripts/direct.py": "2766cac1c1b4ac1d06d5be6f06b55abdde5c81a2cc468170582f53718bff0f6f",
+    "archive/results/ml/Checkpoint24/24E_Experimental_Transfer_and_3D_Flux/run_20261217_115949/scripts/compare.py": "4dc706d640b001b99b7b4c77cdb5b8f735b30e66781a536c3c4d34eac53b97b6"
+  },
+  "native_record_sha256": "195df792c1d5b2431c46bc43f22596aa5c3c833be80f9a2baade405c18f1dd21",
+  "review_copy": "Workstation roots and local repository metadata omitted. The SHA-256 above identifies the original local record."
+}

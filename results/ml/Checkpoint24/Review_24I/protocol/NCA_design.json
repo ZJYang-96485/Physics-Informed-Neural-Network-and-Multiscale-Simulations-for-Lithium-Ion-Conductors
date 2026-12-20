@@ -1,0 +1,12 @@
+{
+ "time": "2026-12-20T07:38:21.882866+00:00",
+ "scope": "Additional independent-file 3C curve challenge for a separate cell system. Restricted to Jeong D1 fast-start VTC6 25 C, 3 Ah nominal. No data sharing or parameter transfer to reference or particle scores. Cannot pass full experimental gate if cell T, lot, command log or initial inventory are unavailable.",
+ "split": "d34b797874d379435b98865bfee5c4332708052d3c3b74c125d00fc9ea73e7ff",
+ "metadata": "9896a72b20e64298cf73198f84aa5387c1fe5a172410371f01d27e9b48a5b26b",
+ "input": "f3f15c61beb0f0723e11e5d5db91f5e398a5d55a7114601daf0adaeb3bd4119b",
+ "archive": "47bbad6f3d663158576c0b0a7014f9792b64cac5c211011f0b73e05ec293b102",
+ "preparation": "Only first scheduled fast charge after initial 0.2C reference cycle ending at low cutoff, recorded rest preceding. Restrict to singular intact uninterrupted raw program and stated command (3C,4.2V,1200s). Require 900 s support. No substitution of later trace. Voltage cutoff and nominal rates from experiment description. No joined pieces. Keep every ID with its preparation and report missing fields and censoring.",
+ "access": "Only listed 01-08 development files may be used to build both curves. All other D1 fast files held unseen except header, protocol, central directory and prior metadata. For held cells, allow only reference preparation and protocol information prior to first fast charge. Lock predictions for all before measured fast-charge columns. First-pass outcome exclusions limited to support, protocol and duplicate screening. No selection by model accuracy. No empirical resolution of missing physics.",
+ "targets": "V(t), I(t), Q(t), V(Q), cc-cv transition and 900s fraction of reference discharge capacity replenished from operational discharge endpoint. Use time or charge integration and bias on shared support. No extrapolation to absolute SOC. Cell temperature not in data header. Compare diffusion-based reduced cell forecast to development mean. Report held unit dispersion, common environmental and batch confounding and test pair losses.",
+ "existing": "a811182bacb0f1b23a13efe03badb14e70b7fec7c43391ca452d743b1fd919e4"
+}

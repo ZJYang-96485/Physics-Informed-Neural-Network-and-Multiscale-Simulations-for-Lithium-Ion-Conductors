@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>24I · Signed flux at matched inventory</title>
+<style>
+*{box-sizing:border-box}body{font:16px Arial,sans-serif;color:#162f45;margin:0 auto;max-width:1130px;background:#fff;padding:35px 4vw}header{border-top:4px solid #00746d;padding-top:21px}small{font-weight:bold;color:#00746d;letter-spacing:.11em}h1{margin:11px 0;font-size:clamp(24px,3.2vw,39px);letter-spacing:-.025em}p{line-height:1.5;color:#455e70;margin:.5em 0 1em}main{display:grid;grid-template-columns:1.85fr 1fr;align-items:center;gap:3%}canvas{width:100%;display:block;touch-action:none;cursor:grab;outline-offset:3px}canvas:active{cursor:grabbing}aside{padding:15px 0 15px 26px;border-left:1px solid #dce5e8}label{display:block;margin-top:17px;font-size:15px;font-weight:bold}select,button{font:inherit;color:#162f45;border:1px solid #b6c6d0;background:#fff;border-radius:4px;padding:10px;margin:6px 0}select{width:100%}button{cursor:pointer;padding:8px 13px}button:hover,button:focus{background:#e8f6f5}#scale{height:15px;margin-top:12px}.ticks{display:flex;justify-content:space-between;margin:6px 0;font-variant-numeric:tabular-nums;font-size:14px}.unit{text-align:center}footer{border-top:1px solid #cad5dd;padding-top:10px;margin-top:16px;font-size:14px}#hint{font-size:14px;color:#516978}#caption{margin-top:0;font-size:14px}@media(max-width:720px){main{display:block}body{padding:22px}aside{border:none;padding:0}canvas{max-height:64vh;object-fit:contain}}
+</style></head>
+<body>
+<header><small>SENIOR DESIGN &nbsp; / &nbsp; 24I &nbsp; / &nbsp; SIMULATED FIELDS</small>
+<h1>Does earlier loading leave a spatial trace?</h1>
+<p>Subtract the reference field (Rb) from the modified history (M) at the same voxels. The applied rates match after 800 s. Compare 850 and 900 s to test persistence.</p></header>
+<main><section><canvas width="1040" height="896" id="scene" aria-label="Rotatable half-particle with signed differences" tabindex="0"></canvas>
+<div id="hint">Drag or use the arrow keys to rotate. The cut removes x ≥ 0. White space inside the section is the slot.</div></section>
+<aside><small id="series"></small>
+<label>Network and time<select id="sample"></select></label>
+<label>Wall condition<select id="wall"><option>Blocked</option><option>Open</option><option>Open minus blocked</option></select></label>
+<label>Signed component<select id="axis"><option>ΔJₓ</option><option>ΔJᵧ</option><option selected>ΔJ𝓏</option><option>Δc</option></select></label>
+<div id="scale"></div><div class="ticks"><span id="lo"></span><span>0</span><span id="hi"></span></div><div class="unit" id="unit"></div><br>
+<button id="reset">Reset view</button> <button id="face">Section</button>
+<p id="caption"></p></aside></main>
+<footer><p>Colors show signed changes in fixed specimen coordinates. Blue indicates a decrease and red an increase. The display saturates beyond the scale limits. Numerical tests use unrounded whole-volume fields. These nine-grain networks use assumed material coefficients.</p></footer>
+<script>
+const source=__PAYLOAD__,lut=__COLORS__.map(a=>'rgb('+a.join(',')+')'),$=s=>document.getElementById(s);
+const canvas=$('scene'),ctx=canvas.getContext('2d',{alpha:false});
+$('scale').style.background='linear-gradient(90deg,'+lut.join(',')+')';
+const bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+let az=-.57,el=.345,frame=-1,raw,ix,fld,N,nshow=0;
+source.forEach((d,i)=>$('sample').add(new Option(d.p+'    ·    '+d.clock+' s'+(i===3?'    ·    contrast case':''),i)));
+function paint(){
+ let i=$('sample').selectedIndex,k=($('axis').selectedIndex+1)%4,w=$('wall').selectedIndex,s=source[i],h=4/s.n;
+ if(i!==frame){let g=s.grid?s:source[0];raw=bytes(g.grid);ix=new Uint32Array(bytes(g.map).buffer);fld=new Int16Array(bytes(s.values).buffer);N=fld.length/2;frame=i}
+ let bound=k?1:500,quant=k?8000:32;
+ $('lo').textContent='−'+bound;$('hi').textContent='+'+bound;$('unit').textContent=k?'µmol m⁻² s⁻¹':'mol m⁻³';
+ $('series').textContent=s.n+'³ GRID   /   '+(i===3?'COMPARISON':'D33R SERIES');
+ $('caption').textContent=s.clock===800?'The preceding step still differs at this clock.':(s.clock-800)+' s of identical imposed forcing.';
+ const sin=Math.sin(az),cos=Math.cos(az),ss=Math.sin(el),cc=Math.cos(el);
+ const u=[-sin,cos,0],v=[-cos*ss,-sin*ss,cc],normal=[cos*cc,sin*cc,ss],sc=161;
+ let depth=new Float32Array(ix.length),order=[];
+ for(let j=0;j<ix.length;j++){
+  let a=4*j,f=raw[a+3]-3,b=Math.abs(f)-1;
+  if(f*normal[b]<1e-7)continue;
+  depth[j]=raw[a]*normal[0]+raw[a+1]*normal[1]+raw[a+2]*normal[2]+.5*Math.abs(normal[b]);
+  order.push(j)
+ }
+ order.sort((a,b)=>depth[a]-depth[b]);ctx.fillStyle='#ffffff';ctx.fillRect(0,0,1040,896);
+ let tile=[0,1,2].map(b=>{let a=(b+1)%3,c=(b+2)%3,f=.53*h*sc;return [[1,1],[1,-1],[-1,-1],[-1,1]].map(([m,n])=>[f*(m*u[a]+n*u[c]),-f*(m*v[a]+n*v[c])])});
+ for(const j of order){
+  let a=j*4,f=raw[a+3]-3,b=Math.abs(f)-1;
+  let x=(raw[a]+.5)*h-1,y=(raw[a+1]+.5)*h-2,z=(raw[a+2]+.5)*h-2,d=.5*h*Math.sign(f);
+  let X=520+sc*(u[0]*x+u[1]*y+u[2]*z+u[b]*d),Y=430-sc*(v[0]*x+v[1]*y+v[2]*z+v[b]*d);
+  let idx=ix[j]*4+k,A=fld[idx],B=fld[N+idx],y0=w==2?B-A:w?B:A;
+  ctx.fillStyle=lut[Math.min(256,Math.max(0,128+Math.round(128*y0/(quant*bound))))];
+  let box=tile[b];ctx.beginPath();ctx.moveTo(X+box[0][0],Y+box[0][1]);for(let l=1;l<4;l++)ctx.lineTo(X+box[l][0],Y+box[l][1]);ctx.closePath();ctx.fill()
+ }
+ ctx.font='bold 25px Arial';ctx.fillStyle=ctx.strokeStyle='#162f45';ctx.textAlign='center';ctx.lineWidth=5;
+ ctx.beginPath();ctx.moveTo(830,850);ctx.lineTo(830+sc,850);ctx.stroke();ctx.fillText('1 µm',830+sc/2,831);
+ ctx.lineWidth=3;
+ for(let a=0;a<3;a++){if(Math.abs(normal[a])>.99)continue;ctx.beginPath();ctx.moveTo(95,792);ctx.lineTo(95+59*u[a],792-59*v[a]);ctx.stroke();ctx.fillText('xyz'[a],95+80*u[a],799-80*v[a])}
+ canvas.dataset.faces=String(order.length);canvas.dataset.drawn=String(++nshow)
+}
+let start=null,pending=false;
+function refresh(){if(!pending){pending=true;requestAnimationFrame(()=>{pending=false;paint()})}}
+function view(a,b){az=a;el=Math.max(-1.55,Math.min(1.55,b));refresh()}
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);start=[e.clientX,e.clientY,az,el]};
+canvas.onpointermove=e=>{if(start)view(start[2]-(e.clientX-start[0])*.01,start[3]+(e.clientY-start[1])*.01)};
+canvas.onpointerup=canvas.onpointercancel=()=>{start=null};
+canvas.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();view(az+(e.key==='ArrowLeft'?.15:e.key==='ArrowRight'?-.15:0),el+(e.key==='ArrowUp'?.15:e.key==='ArrowDown'?-.15:0))}};
+$('face').onclick=()=>view(0,0);$('reset').onclick=()=>view(-.57,.345);
+['axis','wall','sample'].forEach(k=>$(k).onchange=refresh);paint();
+</script></body></html>
