@@ -1,0 +1,43 @@
+test,maximum,limit,passed
+constant anisotropic concentration r4 slow0,5.551115123125783e-17,2e-13,True
+constant anisotropic vector r4 slow0,4.0766001685454967e-17,2e-12,True
+constant anisotropic concentration r4 slow1,5.551115123125783e-17,2e-13,True
+constant anisotropic vector r4 slow1,1.1709383462843448e-17,2e-12,True
+constant anisotropic concentration r4 slow2,5.551115123125783e-17,2e-13,True
+constant anisotropic vector r4 slow2,2.688821387764051e-17,2e-12,True
+layer interface jump r4,8.239936510889834e-18,1e-11,True
+sheet including tangential conductance r4,6.43258914893759e-16,1e-11,True
+sheet residual r4,1.232432938255007e-19,1e-11,True
+constant null space r4,2.3852447794681098e-18,1e-12,True
+symmetry r4,0.0,1e-13,True
+seam KKT means r4,2.1760371282653068e-14,1e-10,True
+seam KKT flux r4,1.4287770200250206e-12,1e-09,True
+constant anisotropic concentration r5 slow0,5.551115123125783e-17,2e-13,True
+constant anisotropic vector r5 slow0,9.128982292327947e-17,2e-12,True
+constant anisotropic concentration r5 slow1,5.551115123125783e-17,2e-13,True
+constant anisotropic vector r5 slow1,1.97758476261356e-16,2e-12,True
+constant anisotropic concentration r5 slow2,5.551115123125783e-17,2e-13,True
+constant anisotropic vector r5 slow2,1.0278236595162582e-16,2e-12,True
+layer interface jump r5,4.336808689942018e-19,1e-11,True
+sheet including tangential conductance r5,9.095414332124877e-16,1e-11,True
+sheet residual r5,1.0566736016997397e-19,1e-11,True
+constant null space r5,4.228388472693467e-18,1e-12,True
+symmetry r5,0.0,1e-13,True
+seam KKT means r5,1.8818280267396403e-14,1e-10,True
+seam KKT flux r5,1.286332151906322e-12,1e-09,True
+overlap identity 3,1.1102230246251565e-16,1e-12,True
+overlap identity 4,1.1102230246251565e-16,1e-12,True
+overlap identity 7,3.3306690738754696e-16,1e-12,True
+zero-sum correction bases 128,3.197442310920451e-14,1e-10,True
+parent overlap 128,0.0,0,True
+patch parent overlap 128,0.0,0,True
+held label poisoning 128,0.0,0,True
+nonfinite metric 128,0.0,0,True
+zero-sum correction bases 160,1.3877787807814457e-13,1e-10,True
+parent overlap 160,0.0,0,True
+patch parent overlap 160,0.0,0,True
+held label poisoning 160,0.0,0,True
+nonfinite metric 160,0.0,0,True
+reference table discrepancy,1.113154013410167e-10,1e-05,True
+codec roundtrip failures,0.0,0,True
+D45R registration bound replay,6.973541993859911e-09,2e-05,True
