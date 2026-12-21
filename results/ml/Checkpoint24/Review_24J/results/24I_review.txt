@@ -1,0 +1,48 @@
+ method    mae  common_pct  texture_pct  wall_pct  interaction_pct
+physics 95.390      87.029       11.750     0.983            0.238
+  slope 30.519      34.311       62.120     2.555            1.015
+  ridge 31.177      37.550       59.623     1.802            1.025
+resolved direction counts by network {1: 9, 0: 2, -1: 1}
+resolved attenuation counts {1: 10, 0: 2}
+cohort hist  method    mae  low_mae  half_mae  wins_vs_slope  min_gain_vs_slope
+  core    M physics 18.883   15.258    15.249              1             -5.261
+  core    M   slope 14.786   11.693    11.697              0              0.000
+  core    M  paired 12.001    9.667     9.703              4             -8.532
+  core   Rb physics 19.792   16.021    16.004              1             -5.484
+  core   Rb   slope 15.538   12.344    12.307              0              0.000
+  core   Rb  paired 12.783   10.272    10.302              4             -8.867
+repeat    M physics 16.438   15.740    15.652              1             -5.795
+repeat    M   slope 10.672    9.974     9.886              0              0.000
+repeat    M  paired  5.159    7.267     7.291              5             -9.452
+repeat   Rb physics 17.138   16.434    16.337              1             -5.997
+repeat   Rb   slope 11.173   10.470    10.373              0              0.000
+repeat   Rb  paired  5.726    7.758     7.765              4             -9.786
+Median summed arm radius vs coherent movement 60.22792232390384 4.612893169295148
+             n  minimum_margin       drop      floor
+grid                                                
+registered  24         0.02381  31.930649  47.556969
+uniform160  24         0.02381  31.906964  47.477397
+        memory_pct_Rb  copy_Rb_error_pct_M
+min          1.839549             1.860550
+median       2.420166             2.461311
+max          3.084105             3.156963
+                       id      obs_s  pred_s  taper_error_s  current_fixed_A  current_aligned_A  V_mae_mV  abs_Q900_mAh
+cutoff_A method                                                                                                        
+8.550    mean    28.14286  864.85714   880.0       15.14286          0.21462            0.06782   6.04847       5.61607
+         sphere  28.14286  864.85714   870.0        6.28571          0.17691            0.10069  14.18074       3.98625
+8.820    mean    28.14286  858.28571   870.0       11.71429          0.21462            0.06269   6.04847       5.61607
+         sphere  28.14286  858.28571   870.0       11.71429          0.17691            0.11745  14.18074       3.98625
+8.900    mean    28.14286  857.14286   870.0       12.85714          0.21462            0.05955   6.04847       5.61607
+         sphere  28.14286  857.14286   870.0       12.85714          0.17691            0.12922  14.18074       3.98625
+8.910    mean    28.14286  857.14286   870.0       12.85714          0.21462            0.05955   6.04847       5.61607
+         sphere  28.14286  857.14286   860.0        4.57143          0.17691            0.12337  14.18074       3.98625
+8.955    mean    28.14286  856.57143   870.0       13.42857          0.21462            0.06464   6.04847       5.61607
+         sphere  28.14286  856.57143   860.0        5.14286          0.17691            0.11946  14.18074       3.98625
+V_mae_mV sphere wins 0
+current_fixed_A sphere wins 33
+current_aligned_A sphere wins 7
+O minus B           t80    t_neg  min_mV  max_temp  v900_mV
+min  -28.2110  44.3930 -5.1997    0.0891 -24.5168
+mean -20.8312  64.9824 -3.9282    0.1685 -19.7060
+max  -13.0130  82.3860 -2.5004    0.2227 -13.0657
+

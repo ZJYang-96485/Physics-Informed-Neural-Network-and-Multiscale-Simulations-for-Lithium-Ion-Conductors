@@ -1,0 +1,12 @@
+{
+ "time": "2026-12-20T19:52:41.346619+00:00",
+ "scope": "Same nominal 3C within program. First fast charge in D1 slow-start after initial slow block, D2 fast-start higher discharge cutoff, D3 fast-start 25R. Distinct development means and sphere calibration. One record per program file. D1Fast entirely seen. D2Slow and D3Slow reserved. Files only, no established independent serials. No pooling.",
+ "split": "b9ae8f54fcdf4caed4c3298e35c9d00d0fd9b11e085c01c63e2f8338acf0c69c",
+ "metadata": "0487d7fb842a7f3017ce69a2a9977d8e0599269bc8c271143cf53e2385b6bdfd",
+ "archive": "9896a72b20e64298cf73198f84aa5387c1fe5a172410371f01d27e9b48a5b26b",
+ "roster": "47bbad6f3d663158576c0b0a7014f9792b64cac5c211011f0b73e05ec293b102",
+ "eligibility": "First uninterrupted 3C segment using command from program. Require prior diagnostic, traceable preparation, monotone 10 s clock with at least 900 s including CV if reached, voltage current and delivered charge, no stitching. Full qualification also needs serials, independent SOC, command, temperature, rest and controller state. Keep aliases grouped. Development can define support and filters before issue. No use of held voltage to choose start.",
+ "metrics": "Trapezoidal V(t), I(t), Q(t), T if matched, V(Q), charge and nominal fraction at 900. First I < 99% rated after V>=4.19 V. Also .995, .98 and .95. Fixed 10:900 and to program end, current integrated on common 300 s and own-threshold 300 s where observed. Censor otherwise.",
+ "particle": "Indexed layered particle, verified grain axes and access, registered quantitative Li response, known temperature, current history and preparation, independent specimen IDs. D33R projection frozen on all natural networks. Single-crystal observations can test only a measured projection under matching inputs.",
+ "prior": "D01-44, 24I D1Fast, Xu, Pandya and earlier 24H ledgers seen."
+}

@@ -1,0 +1,27 @@
+{
+ "time": "2026-12-20T19:59:05.327823+00:00",
+ "files": {
+  "scripts/cell_models.py": "a62892fb6678466cb8ad3ba1582e4db14befd234e23ffccf72b70d93c8f59b7f",
+  "scripts/acquire.py": "3e79deba47af0f8fae438e3a76cbe4532cf6147b6f9202fd2c076ac6e1c44dbd",
+  "scripts/rangefile.py": "b14105606568d7695265a09d2ac4a2373e22c24f1b3f4a70e5ab1635938ca764",
+  "scripts/intake.py": "a18ee966d939e59b616a6999e128ee01e72771ebc0079f947307678fc64850bb",
+  "scripts/cell_lock.py": "6b9a495efbe0f4a51033aff1bbfecb4ca4332bfca4be5f8af75a2980fbffeaf6",
+  "protocol/eligibility.json": "f291d717997e75b0c930a28f437bacae46e15b6ba12c17d5049ec6fc953dff46",
+  "results/Programs.csv": "b9ae8f54fcdf4caed4c3298e35c9d00d0fd9b11e085c01c63e2f8338acf0c69c",
+  "results/Cell_models.csv": "bfce635388e3fa7e3912789a0fe1ca860329e16c092bbc244ba8f7a313af0c3c",
+  "results/Cell_OCV.csv": "f6a215b594d60d7d626e99e717e42a2c778f871a87511b05b02119d67e889af5",
+  "results/Cell_numeric.csv": "23bc66695a04e47bb92d7681a645ab8b8e93d69769e7b34d684601d9a6ab3635",
+  "results/Cell_forecasts.csv": "68ace744d07a7a664d463175a470bb43d058e8a5c0fe2e27ec4e645e24c78c82",
+  "results/Issued_charge.csv": "0509dfd4811e6e6a48d6851578ee3c46cd51251c2504720f2cf18045012be0f0",
+  "results/development_ID.csv": "2a1bc75fcbfa500481e8a1f3a1384144be3daf1a1914752147ac23ebff66a0bf",
+  "results/development_measured.csv": "69288d483b7acc9d0ec7f3923f8c6a3fc35689b89d976885997106c84441894d",
+  "results/Access_development.csv": "0c79e5f045a0b44f39daa530be00fe622b1295038dea98c56e85b2f414804ca6"
+ },
+ "roles": {
+  "D1Slow": 37,
+  "D2Fast": 4,
+  "D3Fast": 12
+ },
+ "scope": "Conditional only, program-file transport proxy. No absolute SOC, T, plating or wall validation. Independent program means and effective sphere, all parameters from development. D2 sphere hit two bounds. D2 first fast cycle follows 2.5 V low-rate preparation, no inference from later 3.2 V cutoff. D1 slow file 03 development conflicts with workbook. Whole nominal sequence required. Drop isolated terminal clock fault and truncate reference and forecasts to shared supported steps. See fixed parser and data hashes.",
+ "metric": "MAE and bias on 10:900 s and 10:shared end, V(Q) over common charge, I(t), Q(t), Q900, nominal fraction, charge at transition. At V>=4.19, first I below 0.99 of 3C and variants 0.995 0.98 0.95. Show preceding stamp brackets or censor. I MAE at fixed 870:1170 (D2 720:1020) versus within-trace aligned 0:300 s for complete pairs. Track common support, never tune. Channel overlap sensitivity. Reject exact preparation or outcome duplicates and failed continuity. No true channel command metadata."
+}

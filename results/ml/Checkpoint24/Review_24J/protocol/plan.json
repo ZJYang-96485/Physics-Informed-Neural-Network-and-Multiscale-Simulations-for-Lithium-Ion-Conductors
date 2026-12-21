@@ -1,0 +1,143 @@
+{
+ "time": "2026-12-20T20:06:55.948705+00:00",
+ "clock": {
+  "epoch": 1797796157.692229,
+  "monotonic": 575535.3714677426,
+  "origin": "2026-12-20T13:49:17.692229-06:00",
+  "utc": "2026-12-20T19:49:17.692229Z",
+  "verify_min": 630,
+  "limit_min": 720,
+  "zip": "9f8820b2844c274b8b34d97b4b3455ed9dd681365ff6a2cbedf43f9298e442cf",
+  "calibration": "calibrated monotonic clock to first brief read"
+ },
+ "geometry": [
+  {
+   "parent": "D45",
+   "cohort": "natural",
+   "order": "1",
+   "W": "True",
+   "direction": "0",
+   "R": "r110221100",
+   "F": "f111112012"
+  },
+  {
+   "parent": "D46",
+   "cohort": "natural",
+   "order": "2",
+   "W": "True",
+   "direction": "0",
+   "R": "r002211102",
+   "F": "f010212201"
+  },
+  {
+   "parent": "D47",
+   "cohort": "natural",
+   "order": "3",
+   "W": "True",
+   "direction": "0",
+   "R": "r121222020",
+   "F": "f121010001"
+  },
+  {
+   "parent": "D48",
+   "cohort": "natural",
+   "order": "4",
+   "W": "False",
+   "direction": "0",
+   "R": "r101000021",
+   "F": "f022110121"
+  },
+  {
+   "parent": "D49",
+   "cohort": "natural",
+   "order": "5",
+   "W": "False",
+   "direction": "0",
+   "R": "r021220220",
+   "F": "f201020212"
+  },
+  {
+   "parent": "D50",
+   "cohort": "natural",
+   "order": "6",
+   "W": "False",
+   "direction": "0",
+   "R": "r200222011",
+   "F": "f201222201"
+  },
+  {
+   "parent": "D51",
+   "cohort": "mechanism",
+   "order": "1",
+   "W": "False",
+   "direction": "1",
+   "R": "r021202201",
+   "F": "f021021022"
+  },
+  {
+   "parent": "D52",
+   "cohort": "mechanism",
+   "order": "2",
+   "W": "False",
+   "direction": "-1",
+   "R": "r020202000",
+   "F": "f000000222"
+  },
+  {
+   "parent": "D53",
+   "cohort": "mechanism",
+   "order": "3",
+   "W": "False",
+   "direction": "1",
+   "R": "r021200100",
+   "F": "f000200121"
+  },
+  {
+   "parent": "D54",
+   "cohort": "mechanism",
+   "order": "4",
+   "W": "False",
+   "direction": "-1",
+   "R": "r021011221",
+   "F": "f022012111"
+  },
+  {
+   "parent": "D55",
+   "cohort": "mechanism",
+   "order": "5",
+   "W": "False",
+   "direction": "1",
+   "R": "r100000211",
+   "F": "f102010010"
+  },
+  {
+   "parent": "D56",
+   "cohort": "mechanism",
+   "order": "6",
+   "W": "False",
+   "direction": "-1",
+   "R": "r010002112",
+   "F": "f002211001"
+  }
+ ],
+ "objective": "Test forward prediction of gap levels and paired changes. Scalar gaps and prescribed transient flux are proxies. No inverse design, ranking five candidates, hardware or new material optimization.",
+ "source": "07a6775f20055b1aa34cfb2572955f5f1e22c946",
+ "exposure": "D01-44 seen. Geometry and coarse outputs D45-56 issued before any new fine outcome. D57-110 screened only. Predictions made from 32 cubed. High grid geometry never a regression input.",
+ "assignment": "R random. Natural F minimum absolute projection of slow axis on local radius. Selected F is the deterministic count-conserving alternate from challenge.choose on 32,96. Surface normals on all selected faces of actual cut raster. Exclude none by behavior at later grids. Predicted signs are sign dE and negative sign dS at 32. Treat absolute feature changes below 1e-12 as zero or abstention. Include every resolved reference in the denominator. A gain crossing zero is ambiguous if either order or a tie is possible somewhere in its closed reference interval.",
+ "trajectory": "Loop in locked parent order, R then F. Rb B,O then M B,O. In the same resident texture, append W B,O on D45-47 after primary arms to share Rb without storing or repeating full grids. Forecast runtime fits all 108 arms with margin. W scored separately. Never let W change a binary admission. At each clock, the eight primary arms share high n=128 (low 96) unless any fails or triggers marginal at low, then use 160 (low 128). Any late trigger propagates to all 800,850,900. For W versus Rb use the same rule with that pair alone. First step after join matches. Compare using 5 s with 2.5 s controls at low.",
+ "admission": "Per-arm original occupancy, trace, local and global residual, hot/cold decile, vector, component floors and movements from 24I. A comparison requires all its contributors. A parent level or interaction comparison requires all four within-history arms. Keep incomplete cases. Main decisions at 900 s. Full grid results distinguished from per-comparison resolution.",
+ "targets": "Exterior gap L and absolute RMS flux separately. I=FO-RO-FB+RB, TB=FB-RB, TO=FO-RO, delta_R=RO-RB, delta_F=FO-FB, A=abs(TB)-abs(TO). Preserve high, low, half-step alternatives on common mesh. a=|high-low|+|half-low| per arm, propagate by sum of absolute coefficients incl Lipschitz bound for A. Sign unresolved on zero in interval.",
+ "transfer": "Weight arms equally per network then networks equally. Separate history and cohort. All six required. Lower mean MAE and >=5 strict wins and positive mean of lesser pointwise gains at interval endpoints on both histories. I challenger against direct and slope independently, no additional wrong signs on resolved references (count and individual transitions recorded). Zero I baseline also reported. No claims from pointwise MAE alone.",
+ "field": "At 800,850,900 evaluate D=M-Rb (W-Rb separately) in B and O, also O-B of D. Exact three-way solid intersection of coarse, high and low by product overlaps into 32 cells. Compute weighted signed 3-vectors before norms. Near/far by 32-cell center at 0.25 um. Native diagnostic via exact high subcell squared variation and separately native norm, high-to-low restriction allowance and full support checks. No interpolation of reference images. Angle only for both norms >0.063104 umol/m2/s. Directional goal for each qualified contributing set requires (err+a)/(ref-a)<0.1, ref>a. a=RMS contrast mesh change+RMS step change+0.0063104 umol/m2/s. Never transfer total-field acceptance to difference. Quantify native B minus O reduction against summed allowances. Oracle mapping diagnostic only.",
+ "projection": "All natural R at 900 s, also F separately, M minus Rb at fixed 160 with 128 lower controls. D33R x-integrated concentration blurred numerator and path length separately, then divide, 100 nm FWHM, minimum 50% path, near <=250 nm versus far >=750 nm in yz projected slot box. Relative z displacement 0 and +/-5,10,25 nm linear interpolation on M. Precision target abs(signal)/3, additionally report after numerical allowance. Require all contributors on 160 grid, same sign across shifts and allowance for robustness. Independent analytic fiducial phantom with known subpixel displacement. No image-based wall inference without registered preparation and access.",
+ "extension": "In each cohort choose earliest locked complete 900 s parent with I interval touching zero on either history. If none, earliest complete whose individual candidate gain interval touches zero against either slope or physics. Run both full histories and four arms at 160,160 half and 192 if capacity. Preserve registered result.",
+ "measurements": "5f308415936cdd152a38bb1238040fd978a00e28a9ec34ef1d4fa7f7ef68094c",
+ "monitor": "3 GiB free, AC, launch <78 C, stop >=84 C or <750 MiB memory. Keep active arms in memory through one texture. Save bounded sections, D45R witness and all summaries. No on-disk full mesh cache.",
+ "cost": {
+  "pilot": 207.25309944152832,
+  "primary_arms": 96,
+  "W_arms": 12,
+  "nominal_s": 22680,
+  "reserve_s": 5400
+ }
+}
