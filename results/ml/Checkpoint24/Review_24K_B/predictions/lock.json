@@ -1,0 +1,43 @@
+{
+ "utc": "2026-12-27T10:33:47.675147+00:00",
+ "cases": [
+  "D111F",
+  "D111R",
+  "D112F",
+  "D112R"
+ ],
+ "natural": [
+  24160111,
+  24160112
+ ],
+ "orientation": [
+  24170111,
+  24170112
+ ],
+ "order": "F then R, Rb then M, B then O. Both parents issued together. No substitutions.",
+ "primary": "H at 900 s. B blocks slot, O connected. J units micromol m^-2 s^-1. Same wall and mask, eight-arm qualification. Secondary absolute J(M,O).",
+ "registration": "32-bin true joint volume includes 64. Also original. 128 high escalates uniformly to 160 if any of eight fails or is marginal, coupled late times. Report both grids and failures. No additional resolutions.",
+ "rule": "Conservative <0.1 global and near. Positive room, valid reference. Separate native 128 equal GB bins 5/10/20 with fractional cutoff ties. No full-field claim from reduced support.",
+ "operators": "32 coarse, reduced K16, 64 direct, centered gradients and same-grain slopes, constant, linear and frozen transfers with conditional child storage from prior coarse state. Same compatible cell map. Keep incompatible seams as failures.",
+ "limits": "No outcome-based replacement. No tuning. Predictive value requires conductance and balance, advantage over linear on same support.",
+ "hash": {
+  "src\\admission.py": "dbf2ca50459fc0b7164321b478b9cba0d7a98144613920b7310b4bb1e804d744",
+  "src\\detail.py": "acf64e16b47a70b09c9b1eefb93bf8adf7933384abede3e914afa91e4b167c55",
+  "src\\children.py": "b12298151366e1a17220af5ecb36e18ebab10767b83bbab5b24eaa6395e80255",
+  "src\\forecast.py": "55da60478088ab27a5d9d75e2e434ba5380d94dd863ffb024025b43bd06ac4fb",
+  "src\\solve.py": "b019c49f4a8edbffc396c599f76b6c34e4029c200b53c9a1c93bd9973a9c3162",
+  "src\\native.py": "fa7bd38662c5dcf026cd4a4c9c168ef03a1fde2170b1df12f05f58614ca42f30",
+  "src\\grid.py": "53617c4dd3afbe4cf0822dd5bd02b7a9d643fb71b4e6a8a43b3309aa4b3ea729",
+  "src\\lib.py": "e563cc36d5fb87f8111137794717ccc87ae74eb1817bc523f9733d2d122c6c4c",
+  "src\\balance.py": "3157ecf077cc4b9c701fda8832504b709e6b2afd5b7167b653623857cddd0f84",
+  "src\\registered.py": "9e0d222275d53fff9c2183febe3ca01c8a70debc56cab8df3224d9efa0f81883",
+  "src\\prep.py": "707bc59e5362c9de2ad9a20a85fdebacf0dd1ed2a554ba528255bdbb1c7981a9",
+  "src\\faces.py": "f4112faf01bdb1607ea975112745adb376b93454a42cd62db1dd8b722ce339db",
+  "src\\extension.py": "498665133a18f7672f414580ebed5adc7acde82e491556586eff933866e19892",
+  "results\\Drive.csv": "a5ff53d173e1bd012ab82d15b7b359de586c816248ba6b4f2a9e3c306a7dba42",
+  "logs\\solver.json": "97ccbd0b42846db5201ac5828e17cd0653bffd8743e226c1d3fe1558f23eb627",
+  "Windows_24K_B_8h\\derived\\transfer_control.json": "fd6cdbb673a1c843eea48b0a8bb6b0505db31ce391c46c53ed999069aab13f43",
+  "logs\\exposure.json": "099967633412b70e23b692e1b0c68582002432f9d0551d0b42a4e1d08374e6db",
+  "logs\\prior_ids.json": "c413375fea815c8e0ceeb266253e22c3ee540fc9c630c9681dabe9c7e610b85a"
+ }
+}
