@@ -1,0 +1,30 @@
+{
+ "case": "D113F",
+ "grid": 128,
+ "near": {
+  "p": "D113F",
+  "t": "900",
+  "upper": "128",
+  "admitted": "True",
+  "marginal": "False",
+  "selected": "True",
+  "support": "common",
+  "region": "near",
+  "variable": "H",
+  "method": "direct64",
+  "vol": "4.3828125",
+  "bins": "2248",
+  "R": "0.15116479541580974",
+  "e": "0.008070122386040888",
+  "mesh": "0.005703978649844531",
+  "step": "0.0017882498190155737",
+  "floor": "0.0063104",
+  "a": "0.013802628468860104",
+  "room": "-6.641177416514057e-05",
+  "relative": "0.05338625546935292",
+  "conservative": "0.1592341715411961",
+  "decision": "unresolved",
+  "parent": "D113"
+ },
+ "digest": "9e05227187005d8bf522bca72ac3035d88c7f37bfa7cda603289d7971d10da9e"
+}

@@ -1,0 +1,19 @@
+# Failed experiments, controls and recovery
+
+Scientific failures stay in the tables and denominators. A completed task indicates the computation was checked. It does not imply a favorable result.
+
+| Event | Evidence and action |
+|---|---|
+| Initial pilot monitoring | The first wrapper used the same keyword twice when logging startup. Its stale job record says active. That process exited and its telemetry CSV is empty. Its result is excluded. After correcting the event logger the complete three-wall probe was repeated under monitoring. Only the repeated receipt is counted. |
+| Reversed analytic drive | The first ±0.0012 exchange on the synthetic two-end slab would require a bath occupancy of 1.342 in reverse. It was rejected. The symmetric ±0.0004 sign check stays within bounds. Original D17R schedules and limits were unchanged. |
+| Lineage preflight | Natural F axes disagree with deliberately modified or absent F labels on D51–D110 in the prior mechanism cohort. Both the recorded axes and natural regeneration were screened. Geometry and R matched. D113–D118 in 23D refer to unrelated stereology or CT geometry. One additional search match was a decimal substring. |
+| Shared-interface faults | Artificial loop, stale neighbor, reversed normal and missing area all rejected. Neither conservation alone nor apparently plausible vectors qualify the face law. |
+| Fixed-current child reconstruction | All 24 re-equilibrated development arms were incompatible with fixed original totals. The first coupled log printed an array where the case label belonged. The per-arm receipt filenames, digests and outcomes were correct. The logging variable was renamed. No predictor replacement. |
+| Historical child profiles | All 72 archived and 144 new candidate profiles failed interface qualification. The restricted accuracy tables are retained, without learned model promotion. |
+| Cohort preflight | An input size read from CSV required explicit numeric conversion. The first preflight stopped before any new forecast or outcome. The corrected budget supported all six parents including the geometric replication. |
+| Fresh reference screening | 28 small-pair y-component failures at early clocks. Original global trigger retained. D114 required the larger late pair. Four primary near regions had nonpositive room even for zero forecast error. No exclusions. |
+| Projection | D116R reverses sign at opposite ±25 nm shifts. Two exposed quarter-law margins are nonpositive. At 32³ a shift can invalidate edge paths. The optional 32³ comparison records 48 missing pairs per case and clock and uses only the nominal pair. This leaves all mandated 160/128 screens intact. |
+| Grain-sum diagnostic | A secondary grain sum divided by one maximum face current crossed 10⁻⁶ in 91 steps from 83 solves. Individual cell and sheet limits held. The first tighter diagnostic stalled at D113R with four in-place PCG restarts. It was retained. Accumulating the correction separately with up to twelve explicit residual replacements met the same tighter 2 × 10⁻¹⁴ tolerance. The largest rechecked ratio was 5.21 × 10⁻⁸ or smaller. Maximum occupancy displacement was 2.87 × 10⁻¹² and component displacement 6.08 × 10⁻⁹ µmol m⁻² s⁻¹ or smaller. Scores were never replaced. |
+| Packaging checks | The stale pilot record was identified explicitly before summarizing job exits. An initial check expected early events in the camera-only table. The corrected audit requires 216 late events and separately checks the full 360-event solver replay. A missing minus glyph in the first decision render was corrected to mol/m³. |
+
+The log files for the failed wrapper attempts were kept. `results/jobs.csv` contains measured closed jobs. `results/grain_flags.csv`, `grain_retests.csv` and `grain_timings.csv` separate the investigation from campaign trajectories. The monitor sampled AC, disk, RAM and GPU state. No fan, clock or power change was made. No solver tolerance was relaxed.

@@ -1,0 +1,249 @@
+{
+ "utc": "2026-12-27T17:19:35.888254+00:00",
+ "elapsed": 10276.940106499998,
+ "history_seconds": [
+  1261.0606485000608,
+  1283.2172480000008,
+  1326.0517046999448
+ ],
+ "measured_development": [
+  {
+   "coupled": 27.594494400007534,
+   "fix": 165.2625268999982,
+   "retro": 125.15967090000049
+  },
+  {
+   "coupled": 26.521857599989744,
+   "fix": 166.1624456999998,
+   "retro": 123.66073859999597
+  },
+  {
+   "coupled": 26.254182899996522,
+   "fix": 165.11465719999978,
+   "retro": 124.16165639999963
+  },
+  {
+   "coupled": 26.06363170000259,
+   "fix": 165.9275237999973,
+   "retro": 126.324741000004
+  },
+  {
+   "coupled": 26.163233400002355,
+   "fix": 164.36910630000057,
+   "retro": 123.89820399999735
+  },
+  {
+   "coupled": 26.084085399998003,
+   "fix": 164.69142609999108,
+   "retro": 124.3431402999995
+  },
+  {
+   "coupled": 25.861432299992885,
+   "fix": 165.76959460000216,
+   "retro": 123.97728449999704
+  },
+  {
+   "coupled": 26.337547000002814,
+   "fix": 165.58460309999646,
+   "retro": 127.57820750000246
+  },
+  {
+   "coupled": 26.40947560001223,
+   "fix": 165.78746639999736,
+   "retro": 124.55836599999748
+  },
+  {
+   "coupled": 25.821667899988825,
+   "fix": 166.48979110000073,
+   "retro": 124.63230050000129
+  },
+  {
+   "coupled": 26.29757539999264,
+   "fix": 165.35405910000554,
+   "retro": 124.39856179998606
+  },
+  {
+   "coupled": 25.968247600001632,
+   "fix": 166.14299769999343,
+   "retro": 129.57311069998832
+  },
+  {
+   "coupled": 26.24606109999877,
+   "fix": 166.19443730000057,
+   "retro": 123.59588549999171
+  },
+  {
+   "coupled": 26.387212000001455,
+   "fix": 165.2720801999967,
+   "retro": 124.57314290000068
+  },
+  {
+   "coupled": 25.84700830001384,
+   "fix": 165.70563419999962,
+   "retro": 124.02394929999718
+  },
+  {
+   "coupled": 26.339266700000735,
+   "fix": 166.08632550000038,
+   "retro": 126.73914859999786
+  },
+  {
+   "coupled": 26.004299699998228,
+   "fix": 165.81949599999643,
+   "retro": 124.76146369999333
+  },
+  {
+   "coupled": 26.087025800006813,
+   "fix": 166.31331880000653,
+   "retro": 124.67586849999498
+  },
+  {
+   "coupled": 25.881408499990357,
+   "fix": 165.65766840000288,
+   "retro": 124.95504830000573
+  },
+  {
+   "coupled": 26.050129299997934,
+   "fix": 165.65538200001174,
+   "retro": 127.78099240000302
+  },
+  {
+   "coupled": 25.892746899990016,
+   "fix": 164.9859335999936,
+   "retro": 123.5938668000017
+  },
+  {
+   "coupled": 25.972584699993604,
+   "fix": 164.32219040000928,
+   "retro": 124.29958330000227
+  },
+  {
+   "coupled": 26.408133199991425,
+   "fix": 164.1148167000065,
+   "retro": 123.72050739999395
+  },
+  {
+   "coupled": 26.173053300008178,
+   "fix": 165.13089149999723,
+   "retro": 126.1697845000017
+  }
+ ],
+ "time_budget_s": 35023.060032700014,
+ "parent_seconds": 4203.545822000015,
+ "allowance": 1.25,
+ "available_MiB": 4374.67578125,
+ "peak_extra_MiB_per_parent": 507.06275177001953,
+ "post_hold_MiB": 720,
+ "resource": {
+  "utc": "2026-12-27T17:19:35.877342+00:00",
+  "tag": "prospective choice",
+  "pid": 3868,
+  "elapsed": 10276.929,
+  "c": 10090.67578125,
+  "d": 5186.14453125,
+  "free_ram": 15828.85,
+  "rss_max": 70.887,
+  "cpu_s": 0.375,
+  "ac": true,
+  "remaining_forecast": 3950
+ },
+ "used": 1158.189908027649,
+ "parents": [
+  "D113",
+  "D114",
+  "D115",
+  "D116",
+  "D117",
+  "D118"
+ ],
+ "cases": [
+  "D113F",
+  "D113R",
+  "D114F",
+  "D114R",
+  "D115F",
+  "D115R",
+  "D116F",
+  "D116R",
+  "D117F",
+  "D117R",
+  "D118F",
+  "D118R"
+ ],
+ "development": [
+  "D112F",
+  "D111R",
+  "D48F",
+  "D48R",
+  "D112R",
+  "D111F"
+ ],
+ "units": "parents, each two textures x two wall laws x two histories",
+ "frozen": {
+  "src/base.py": "54a5f1cedc7d9eba274ceae1ddda783c37b3d06157dfe525713fed2010c3df62",
+  "src/prep.py": "9484ed496467ec6cbf508cae57888d81d3bb6e8bf7410429862770d19af7e8bd",
+  "src/plan.py": "f2298164326bd1e9069a26daccab64e3077a80a6d6d8b3729604d504c7036116",
+  "src/accumulator.py": "d5e67c6f2d4df4919e3eef894a0791e038c40c3cd565ac45d76ec066019b62bc",
+  "src/enable_stream.py": "76e4dd2cdf809a712cf7b476b0a6b507d35b6c90bbf38c7164e384ab8626b236",
+  "src/streaming.py": "2029c90e098d4337816f481e04bad778c413bb7dfe226d61ba1d79332082a7a3",
+  "src/prospective.py": "6636a06c4e247ba7b3a3fd05d13091d180c1e74d6f20015996f7eeb582ae51e4",
+  "src/nested.py": "d9ffd41e93f095de0ef182017d2d19ac9f333b5da47a52d5dab588185221cc73",
+  "src/workers.py": "12c09636b3c8bf87a855d357265872dbe63433cffc620960422b838f9433a285",
+  "src/gpu24.py": "4e45d2c104a369aaf7488917ed43bb4be042e8b87fcf2033704fc34b39163029",
+  "src/native.py": "28a884026aad1cb4957f231885cc8ea6500390a1e20e3e969fe38cb476a94a7c",
+  "src/watch.py": "819a9b25db7a52d4a610ada1d2f32f50703a864da3f10b1d656884710b6ee9d5",
+  "src/grid.py": "53617c4dd3afbe4cf0822dd5bd02b7a9d643fb71b4e6a8a43b3309aa4b3ea729",
+  "src/admission.py": "f7da1661364b23a0e8e074758a92caf6bd84641f44254abc0c6a75a1156fe17f",
+  "src/lib.py": "b5c0cb7d2a33f66d3689076803edf48d14d90c0cee04494ad15e6c08cf24dc8a",
+  "src/detail.py": "802fa4ad38636fdbfb12854c00a9691559c1f17ee72c8b0753d6b3f39a24923a",
+  "src/registered.py": "9e0d222275d53fff9c2183febe3ca01c8a70debc56cab8df3224d9efa0f81883",
+  "src/children.py": "ddb924144724524fb9e9d662e5b1debaa761892c07ef958bf74752456caa62e5",
+  "src/freeze.py": "2df90c031d0176855bc2836f4d1aeabb6ea5a1ec1cbb469433e63a44cea595da",
+  "src/forecast.py": "17169eecdb38b8c86f768a391741502ffecdcff451ae5a920dd15b488a1f6574",
+  "src/balance.py": "3157ecf077cc4b9c701fda8832504b709e6b2afd5b7167b653623857cddd0f84",
+  "src/spatial.py": "0b78f3d195a541c0b6725aa1758a37d59090b78593c330e73d8bdabf5fbed692",
+  "results/Drive.csv": "a5ff53d173e1bd012ab82d15b7b359de586c816248ba6b4f2a9e3c306a7dba42",
+  "results/forcing.csv": "6607df1f174274bb71badb5b3e50babbb6fc3349da233aa33369ae36c7c75c30",
+  "logs/solver.json": "97ccbd0b42846db5201ac5828e17cd0653bffd8743e226c1d3fe1558f23eb627",
+  "results/lineage.csv": "594dc7d7e2ea77207b8c10d971fdcf2d173f880b68c16091a1cecc37a2c5ff8d",
+  "logs/exposure.json": "70207e5fca3750696135cd7031d9e65ca2d01a75fee49f4487adfd66cb7215d9",
+  "protocol/transfer_control.json": "fd6cdbb673a1c843eea48b0a8bb6b0505db31ce391c46c53ed999069aab13f43",
+  "24L_Windows_15h/START_HERE.md": "a26c540977f2c25a871b987fe4c44e9fad84e4716c0d6618ec18f8492396784b",
+  "protocol/development.json": "a9d11be97c22b05841b483b67accca37a1c2bb266b74f27cc8c02683f2f613eb"
+ },
+ "retention": "Bounded 128 native field reduction via named memory and verified digests. Full 128 M/Rb x B/O retained D113F. Full signed registrations kept in all cases.",
+ "statement": "First unexposed 24J natural seeds. No replacement. Equal parent weight. All projections use fixed physical window and full offset grid. Primary direct64, diagnostic direct32, zero, reduced, centered gradients, same-grain gradients, fixed child transfer. Frozen donors failed. No new learned residual. No fitted coefficients. Same masks, rule, escalation and fixed pairs as 24K-B.",
+ "forecast_events": [
+  100,
+  144,
+  800,
+  850,
+  900
+ ],
+ "controls": [
+  [
+   96,
+   5
+  ],
+  [
+   96,
+   2.5
+  ],
+  [
+   128,
+   5
+  ],
+  [
+   128,
+   2.5
+  ],
+  [
+   160,
+   5
+  ]
+ ],
+ "expected": 336,
+ "nested_trajectories": 288,
+ "replication": "Secondary prediction from 64 on frozen 32 geometry vs both fixed and native references. Crossed with standard direct64 on both. Retain 900 registered, both mesh controls and all admission events. Identical paired weights. Pass on one geometry cannot qualify the other.",
+ "threshold": "admitted & R>a & e<0.1R-1.1a with a=m+s+0.0063104. Strictly both regions. Both textures for parent. Retain failures."
+}
