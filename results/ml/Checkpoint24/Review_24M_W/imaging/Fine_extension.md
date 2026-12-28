@@ -1,0 +1,11 @@
+# Added D116R sensitivity | CPU-only, exploratory
+
+Decision basis — 32³ trajectories completed, and the 64³ B/Rb timing pilot took 61.41 s and 178 MiB peak, which supports a larger CPU test. The historical primary offsets and past failure are known. This separate analysis is fixed before opening the new 32³ or 64³ quarter-exchange projection contrasts, and before any new fine Q solution. The original primary test and acceptance limits stand.
+
+## Scope
+
+For D116R only, compute Q × Rb and M at 128³/5 s, 128³/2.5 s and 160³/5 s. Use identical legacy masks, initial state, contact and surface laws, equal inventory forcing, path definitions, fiducials, 100 nm blur and clocks. Compare Q−B with O−B using the existing 24L-W B and O projections for the same mesh and time steps. Do not rescale any O result. Report nominal ratios, absolute contrast, signed lag, margin under common and independent offsets, and the original two thickness screens. Use the original 800,850 and 900 s clocks with 900 s primary. Preserve all results. Require a positive signed margin to label a sign-stable numerical sensitivity at each radius. This test does not qualify a 3D vector field. It deliberately omits full admission of Q, using numerical sensitivities at the projection level. No causal claim, aggregate qualification or independent validation.
+
+## Safeguards
+
+Verify the original source hashes. Calibrate a single-thread, memory-bounded CPU solver against the archived B/O snapshots and direct 64³ CPU Q implementation first. Use double precision for the solve, verify local mass, contact and sheet laws, inventory, relative balance and occupancy at every time step under the original protocol. Convert to the archived camera precision only after verification. Save compact projections plus traces. Do not retain full fields per time step. One worker, peak memory below 3.5 GiB, AC, ≥3.4 GiB free on C and D, ≤100 MiB overall local imaging artifacts. Job cap 17:11 UTC, which is earlier than the global 22:40 UTC stop. Reassess resource needs after each simulation and withhold fine-grid results if infeasible. Preserve all failures and do not replace D116R. Keep the earlier protocol's paired 32³ and 64³ results regardless of fine-grid feasibility.

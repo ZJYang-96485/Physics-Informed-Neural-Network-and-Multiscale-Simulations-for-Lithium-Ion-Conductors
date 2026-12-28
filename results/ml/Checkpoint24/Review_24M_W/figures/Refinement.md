@@ -1,0 +1,1 @@
+**Sensitivity to the mesh used for evaluation.** a, mean and range over worst-placement errors per arm and waveform. Counts include the absolute switch criterion. b, the nominal F minus R contrasts for each held network. The unresolved count comes from both placements and their numerical envelopes. Source tables are results/resolution_changes.csv and sign_changes.csv.
