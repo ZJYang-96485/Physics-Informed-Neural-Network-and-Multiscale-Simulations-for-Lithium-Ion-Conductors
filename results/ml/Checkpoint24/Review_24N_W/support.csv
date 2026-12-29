@@ -1,0 +1,10 @@
+question,domain,evidence,status,detail
+Surface history,D48 4 drives and two placements,16 waveform and 12 recovery checks,restricted pass,numerics/paired/summary.csv
+General replacement,old short doublet and prefixes,1 of 8 old cases outside and 33 prefix misses,hold,numerics/regression.csv
+Spatial transport,D48 curved interfaces,oblique boundary sensitivity only,no validated native vectors,tensor/README.md
+Positive electrode,2327 voltage at 2 to 120 s,12 chronological rests from one working electrode,empirical only,electrode/FINDINGS.md
+Conditional voltage,36 pulse sequence,matched current and unassigned geometry,scenario only,physical/results/summary.csv
+Independent link,registered texture wetting history loading and material,zero matched electrodes,unsupported,electrode/lineage.md
+Free forecast,MJ1 240-900 s,same-rate comparison on four reused evaluation cells,3C descriptive only,cell/FINDINGS.md
+D48 support,MJ1 current and capacity,all 12 current demands outside at onset,no transfer,cell/scores/support.csv
+Charge target,10 to 80 percent of 5.1532 Ah,2.5 Ah ceiling below 3.60724 Ah,infeasible,DECISION.md

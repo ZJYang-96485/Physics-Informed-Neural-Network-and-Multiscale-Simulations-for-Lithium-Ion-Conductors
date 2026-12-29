@@ -1,0 +1,11 @@
+# Independent numerical score and design contrasts
+
+The analysis covers four prescribed schedules on one simulated parent D48. Rows, arms, clocks and placement shifts are repeated evaluations. All intervals are deterministic numerical allowances in mol/m³. There is no inference across experimental specimens here.
+
+## Conventions
+
+All arm histories use a uniform time step within each waveform. For a direct 64³ lag $d$, 48³ lag $g$, 48³ half-step lag $h$ and predicted lag $p$, the allowance at one tick is $a=|d-g|+|h-g|+0.01$. The full-history gate uses $u=\mathrm{RMS}(d-g)+\mathrm{RMS}(h-g)+0.01$, $R=\mathrm{RMS}(d)$ and $e=\mathrm{RMS}(p-d)$. A resolved waveform requires $R>11u$. It passes only if $(e+u)/(R-u)<0.10$ and every $|p-d|+a<631.04$ mol/m³. Both placements must pass.
+
+The contrast definitions are FB − RB, FO − RO, FO − FB, RO − RB and (FO − RO) − (FB − RB). The `matched_end-flat` rows give earlier-history sensitivity at the same end current and inventory. `ramp-flat` is an additional diagnostic. History differences include each arm and the differences of the corresponding paired contrasts. Before 240 s the drives need not share inventory. The `inventory_fixed` flag only marks comparisons made at equal inventory by construction.
+
+A linear contrast $Y=\sum_i b_i d_i$ receives allowance $A=\sum_i |b_i|a_i$. During the long rest the bulk inventory stays fixed, so $c_s(t)-c_s(242)=d(242)-d(t)$. Both endpoint allowances add to the recovery allowance. Signs refer to lag for `lag` rows and surface recovery for `recovery` rows. Error is prediction minus direct. A sign is resolved when $|Y|>A$. A prediction within $[Y-A,Y+A]$ is eligible for `inside` only on a resolved reference. The `inside` indicator in the detailed table records arithmetic containment even for unresolved rows. Use `flag` for scientific classification. A strict opposite sign is a reversal. A zero prediction of a resolved sign is recorded separately. At the case level missing takes precedence, then unresolved, outside and finally inside. Only two individually resolved, inside placements count as a recovery success. A generalized substitution also needs independent regression and conservation checks outside this script.

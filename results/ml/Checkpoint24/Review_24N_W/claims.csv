@@ -1,0 +1,8 @@
+story_role,owner,version,claim,population,effect,uncertainty,source,replay,status,displaces,reason
+observable,Mac,24M,Voltage limit and taper,4 MJ1 cells at 3 rates,3C proxy at 584-602 s,cell range and 2 s sampling,EKim_curves.csv.gz,poster.py,KEEP,,Measured question
+mechanism,Windows,24M,Wall access modifies F minus R,6 simulated networks,see panel c,22 of 24 resolved signs,Wfresh64_signs.csv,poster.py,KEEP,,Design contrast
+predictor,Windows,24M,16 cube ridge changes two errors in opposite directions,6 simulated networks,5.71 to 3.47 percent and 3.26 to 4.83 mol per m3,network means shown,Wfresh64_scores.csv + Wfresh64_signs.csv,poster.py,KEEP,,Design selection
+connection,Both,24M-I,Assigned microstructure predicts measured taper,unknown,unknown,unknown,pending,pending,DEFER,,No matched evidence yet
+surface,Windows,24N,Specific D48 surface forecasts,1 exposed structure,16/16 waveforms and 12/12 recovery,2 placements and 1 older short failure,numerics/paired/summary.csv,verify.py,HOLD,,Limited transfer
+electrode,Windows,24N,Electrical control has lower endpoint error,12 pulses of 1 reused electrode,0.263 vs 0.983 mV,timing and noise sensitivity only,electrode/results/scores/paired.csv,electrode/verify.py,HOLD,,No independent replication
+forecast,Windows,24N,3C same-rate mean beats new area model,4 reused evaluation cells,55.65 mAh and 0.652 A lower MAE,paired cell bootstrap,cell/scores/paired.csv,cell/verify.py,HOLD,,Seen rate and no structural attribution

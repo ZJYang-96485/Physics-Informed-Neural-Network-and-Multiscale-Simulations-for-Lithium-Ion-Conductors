@@ -1,0 +1,24 @@
+{
+ "utc": "2026-12-29T05:32:49.340190+00:00",
+ "methods": [
+  "zero",
+  "v1",
+  "FAST1",
+  "refit",
+  "sphere_export",
+  "sphere_fit"
+ ],
+ "solver": "07317474f695407ff6b223a6efa648bf1911a5d5e627b5f32e23f6cb52add28e",
+ "commands": {
+  "flat": "e17491e808182120da5f90caab587d3826e71d5dd7df5e6131c9068ff620572f",
+  "ramp": "87ff48f5bda5439b2baf3c30546a9d75a84104b84427dab5d1e4ec6bf18d8782",
+  "matched_end": "32ffcb43798aa00d15db39636db9aef382da35a2ad57e67aad098b27afc8144b",
+  "short": "e724bde9f58c9560f2db3825462e934b35fc69a273f7bee7ccd70ba41c7b7eea"
+ },
+ "predictions": {
+  "model.json": "6234bdbfab1a25c87c5dfd9113a34226a4e043fa355d871ff691963a1727fac6",
+  "predictions.csv": "63639b8f62036581f1b146c6d6dbe7a1b3202f789429581853894268f052ed99",
+  "calibration.csv": "e6390c6b1009fe58944c93b92760f330687a628268f81df62596678d8ee7ba6a",
+  "fit.csv": "a576265cefb4862deac7ce4e77f5f89d725bf3869226fa48689936b065de13aa"
+ }
+}

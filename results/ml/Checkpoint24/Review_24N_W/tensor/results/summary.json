@@ -1,0 +1,128 @@
+{
+  "parent": "D48",
+  "drive": "Pulse25",
+  "shift": 0,
+  "source_sha256": "d2d344951e8d5508ad23c93873448440d4fba30d3ca9908db6233ff600f2a393",
+  "prior_sha256": "7d6b1de54df8ef76501e82717e9b546c67ea24a8ca02a7042fe7f495dc88277f",
+  "inputs": {
+    "32_FB_original.json": "4d2bba73f7ec23b89a79ab72f7e39d6408b6218440477ea298d91af595def6f0",
+    "32_FB_arc_skew.json": "0b039a3f54b98d0fb1d7005b107354d4d9c4887fcb4bfe6d8ae5e137918a4658",
+    "32_FB_arc_tensor.json": "5a9e74dd11d7fe721f6b9f06744ca7aff633717df30818533c8119b396e3a051",
+    "32_FO_original.json": "0b42210e8b751eff2d94393d0bd69ceb29fd4f8ac868b03dc53abbd6267a471e",
+    "32_FO_arc_skew.json": "d5f6e2285f50480f21d950019ffa218ffbd97e72ef03c340cfbb5362cd7a22c6",
+    "32_FO_arc_tensor.json": "5d00471a82621b40adb0fb0f6245b6c86f82cd5dd87ea912e325c9eb8cd6f0c8",
+    "32_RB_original.json": "0b0bcc73707059e06862c90f61e7f2c7624ec59611317e70d62e24f6bb13b465",
+    "32_RB_arc_skew.json": "2cfe73c84adb1e300c6c60bec61fcdf8394b5f16c9dbfa4f81bd8e935c462cb7",
+    "32_RB_arc_tensor.json": "2cd7bca2fa9298a62bdde60c7633cf59a5965f2e7698f1aa18f60750598d24d1",
+    "32_RO_original.json": "e57dd047ec1a1fc1d744a6e508c225f0ee6064368aa38197d359d317c3c4ee1e",
+    "32_RO_arc_skew.json": "34b2a73ffe174723ae8bb7d4a9126fd94542841ba7a6953ab877163f9228c7e6",
+    "32_RO_arc_tensor.json": "d7d67d38422055ff5c022a53ad2a7fb3c1cf548dbbb9c832362b243c7502eed2",
+    "48_FB_original.json": "dfef5e4a17bde457960ebc78176e0ee7acd61f947e251c6f4c064c1b2a8ad369",
+    "48_FB_arc_skew.json": "d8b30b260d80c1fe0a51fa19ee262645fa0122551fa44b4b46299643bab39b40",
+    "48_FB_arc_tensor.json": "ae022604f7de0edf881a293d89c71e96a500209b2e5a5ee9d5cc90f1ad9c7d60",
+    "48_FO_original.json": "afec37f5db9999a642d148573615b8e34b6214fb8b7b07e4d62bc59721203d30",
+    "48_FO_arc_skew.json": "c61e5ce63cb867f4fa3026ecfa7af394cf3aabae54ee55fb2f4776969ef7f091",
+    "48_FO_arc_tensor.json": "fdb17a0ebb2939c70c1d5efaf4f263cd383f97a9977eb3517d8323174241fc43",
+    "48_RB_original.json": "84fbab5602c58ff07995a313f03449b6475143ac6a72799996c967b958611ad6",
+    "48_RB_arc_skew.json": "86204a28aa0cc96aca32eec2956966017c585f61f594c61bff4503f98503d79e",
+    "48_RB_arc_tensor.json": "57a8b381ed63118d1b01b88db54cfd1c6e9d04507077c24f8a6849fa3bc42c36",
+    "48_RO_original.json": "fb210ba737f399c3ec9f79a281deb47a7294645bfbe24b58407bacf40f6c5f38",
+    "48_RO_arc_skew.json": "cb8568fe7d0a93e947d17946733805d07fc892bdcd5d486976ae0bc04f1f884f",
+    "48_RO_arc_tensor.json": "e028de97ee1e867574447bef0e4312af3682770a92df4b8cab902509ebfc2afc"
+  },
+  "steps": 10800,
+  "bounds": [
+    0.6480618564065113,
+    0.794961729623182
+  ],
+  "max_defects": {
+    "local": 3.141628279277753e-11,
+    "sheet": 3.280092888973515e-11,
+    "jump": 7.839530352176385e-16,
+    "law": 3.683638331395968e-10,
+    "robin": 5.163721313794145e-16,
+    "inventory": 8.814418459793455e-14,
+    "max_integral": 8.837375276016246e-14,
+    "balance": 6.4537359009996316e-12,
+    "rate": 1.5313372050784998e-13
+  },
+  "per_arm_max_change": 5.791060121206101,
+  "pointwise_reproduction_48_rows": 1800,
+  "pointwise_reproduction_48_max": 7.275957614183426e-12,
+  "corrected_stencil_min_area": 0.9885138498402234,
+  "metrics": [
+    {
+      "n": 32,
+      "stop_s": 120,
+      "mean_abs_delta": 3.2977551615113043,
+      "delta_total": [
+        2.433099802256038,
+        4.314529391886026
+      ],
+      "delta_tensor": [
+        2.7602941669974825,
+        4.178895577657386
+      ],
+      "worst_fraction_of_old_halfspan": 0.2313665800171615,
+      "v1_abs_mean_original": 13.587630154192539,
+      "v1_abs_mean_variant": 10.289874992681234
+    },
+    {
+      "n": 32,
+      "stop_s": 720,
+      "mean_abs_delta": 0.9854504480135802,
+      "delta_total": [
+        0.5039333304957836,
+        1.4359481012361357
+      ],
+      "delta_tensor": [
+        0.446360204667144,
+        1.446546259096067
+      ],
+      "worst_fraction_of_old_halfspan": 0.4848713493283692,
+      "v1_abs_mean_original": 1.4816142763861038,
+      "v1_abs_mean_variant": 0.9748685166114299
+    },
+    {
+      "n": 48,
+      "stop_s": 120,
+      "mean_abs_delta": 2.5538052649935707,
+      "delta_total": [
+        1.9817392503973679,
+        3.2706168710865313
+      ],
+      "delta_tensor": [
+        2.178534571416094,
+        3.1525329155119834
+      ],
+      "worst_fraction_of_old_halfspan": 0.17538678527322218,
+      "v1_abs_mean_original": 14.788012543825516,
+      "v1_abs_mean_variant": 17.341817808819087
+    },
+    {
+      "n": 48,
+      "stop_s": 720,
+      "mean_abs_delta": 0.6851908957560227,
+      "delta_total": [
+        0.31417370587587357,
+        1.0524043196128332
+      ],
+      "delta_tensor": [
+        0.30373447207239224,
+        1.0318485715833958
+      ],
+      "worst_fraction_of_old_halfspan": 0.3558145913378124,
+      "v1_abs_mean_original": 0.47042604086983175,
+      "v1_abs_mean_variant": 0.6252775734140172
+    }
+  ],
+  "tables": {
+    "affine.csv": "bdfe82483bf3a56bda5c44ff5df38b7b572fe2a5c9fc34d8cf25fe9dd06a11f7",
+    "audit.csv": "2fcc62ddbc55471a066c34461e3f9b1e30d67d12d9168e1d2e817f33cea5300c",
+    "contrasts.csv": "fe122926f62850d3870178b05299c8192acaf2fb447111b0b9aa8e85f1aeb9c7",
+    "geometry.csv": "96446413ee8264fe7e1a30a38e81c7f79d4620398c076111e8ef6ab4a2d7e2e4",
+    "lag900.csv": "456de48aff52ffa521ced918a870c3b2b7b15f3ddcb8da4dafcb1ffeec2ece17",
+    "mesh.csv": "edd584368597c7101d0ccd7ba0db29e67f0f70092964fdc6d248f25f889a12b2",
+    "recovery.csv": "6482578ee79bd9d2c96ab861c26ddfe209416138107a76f8ac40fc59fbbd8420"
+  }
+}

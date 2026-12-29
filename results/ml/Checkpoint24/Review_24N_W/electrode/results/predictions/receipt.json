@@ -1,0 +1,72 @@
+{
+ "excluded": [],
+ "fields": {
+  "candidate_predictions.csv.gz": "e3b5db590c49d2c49984ed89d53a61d07fac2b5d29522e552502b2ab2c23b2db",
+  "electrical.csv": "841b8d7787198195a7c6636481ebfd7ef4c2425d0870e7ff0e8398d448db79ee",
+  "extrapolation.csv": "c0dd1553b58339e57b25a7d20bf38512e2406706c271e862309707d2843b9054",
+  "fit.json": "caced94bc48832fd8336b698923e539d2522cbaf4ecfa75cae1b92eaf5c9a88e",
+  "forcing.csv": "5a92d8929fb138032c1d7abcf1226d090b20f9a7e1c527da3db99833d39302f7",
+  "numerical_spread.csv": "b8fcad4cc57e59119f0ce438f3d83ab3de9c0dcc8550905a583c8cfc70b387b6",
+  "templates.csv": "f99605a0b45890df1ccd3c2f0e6180c68cd02dad1bc46027427762fa48afbe4a"
+ },
+ "frozen_predictions": "19\u201336",
+ "models": [
+  "RC1",
+  "RC1_circuit",
+  "RC1_endpoint",
+  "RC2",
+  "RC2_circuit",
+  "RC2_endpoint",
+  "direct3D",
+  "direct3D_endpoint",
+  "direct3D_matched_end",
+  "direct3D_ramp",
+  "empirical",
+  "persist",
+  "sphereA",
+  "sphereA_endpoint",
+  "sphereA_matched_end",
+  "sphereA_ramp",
+  "sphereV",
+  "sphereV_endpoint",
+  "sphereV_matched_end",
+  "sphereV_ramp",
+  "zero"
+ ],
+ "particles": {
+  "FB": "c82eb522a907071be4a3749014d7a346108f3ce6f2e66cb42dcf3c71146c7519",
+  "FO": "bbfa9e53eabeafd6f331a38df78c017713fe70ea166b2be840c369c0234eed79",
+  "RB": "d6074e944cb7fc99ee94b6dc4ee03db673062951fc43c251e1a2f50b7198418b",
+  "RO": "54b48d47781de89ae647016104a19b194c3a8e1936713284d1d483457e1d783c"
+ },
+ "primary": [
+  "empirical",
+  "RC1",
+  "RC2",
+  "sphereA",
+  "sphereV",
+  "direct3D"
+ ],
+ "provenance": {
+  "code": {
+   "e_causal.py": "4330c677a364720b36c408c0fa7631a60577eae3cdba3cbda1bdcf8ee1f64b1e",
+   "e_input.py": "d962affeacbe167daad02b9a2794b819149c96cb936d05dd3b06614757ff74a1",
+   "e_metrics.py": "fc2976eacfe2247dea5dd63402b5f4617a86a2250790f0b57242f7855f9aeb0d",
+   "e_models.py": "cc18aedb197afe6b350080af1847739feb5ccb908bc653c0cb3edf6c0211d401",
+   "e_run.py": "f59abc8cbdcd01623a34d169d717e270e4035344c882d52c4f266a128663e169",
+   "e_test.py": "5db25d73bb1e95542c11c158ea3c60f2875245b6d48b7c3b3f58d6c60995c2f2"
+  },
+  "history": "65a430e166111c210c3e8cfe38abf20265d9c50f74b3c5908a4a1d177dfdcd09",
+  "member": "8692c4acc8cd7235ae3138f85622356866cddaa85bd352e9b10fc747444ad190",
+  "plan": "a957eea2ce80b0fd9dadb57dbe921eb5292bdf2b214d81d85d9342bd6ca1378b"
+ },
+ "rest_voltage_pulses": "1\u201318",
+ "stage": "fit",
+ "templates": {
+  "flat": "23c723a2901dd16af41cd7ad85d7fd823b674604b6254a0902c56bb6b4f1b05f",
+  "matched_end": "5154a397e1c77b1e523b46a12a7e99df132a9dec4bf9c71034172a193a9e302f",
+  "ramp": "b26c9c2e55d32d5a501e87bfb97862eb3553f5d2dfe2e293f84e0eca7f0b0260"
+ },
+ "utc": "2026-12-29T06:04:26.048415+00:00",
+ "wall_s": 3.472285199997714
+}

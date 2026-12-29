@@ -1,0 +1,48 @@
+{
+ "elapsed_s": 26992.034372,
+ "jobs_count": 299,
+ "failed_attempts": [
+  "preliminary_obs"
+ ],
+ "gpu_event_s": 0,
+ "cpu_h_including_scans": 56.622981770833334,
+ "cpu_scope": "Sampled solver, analysis and verification child trees plus two main-process integrity scans. Excludes interactive coordination, storage work, unpacking, and unsampled activity.",
+ "archive_sha256": "4bcbc5431de8bf0b5841ba8528372008c358fc1652cb87a79887713e3255a9f8",
+ "archive_files": 257,
+ "clean_replay": {
+  "package_sha256": "aa8e4f5fb859760dac535d1bebff854ef742c86f3d2e4ac56d8f474f15e909fb",
+  "python": "3.13.5",
+  "pair": true,
+  "parquet": true,
+  "book": true,
+  "pair_metrics": [
+   {
+    "arm": "FB",
+    "mesh": 48,
+    "steps": 450,
+    "max_lag_difference_mol_m3": 4.240519047016278e-11,
+    "low": 0.713575961894767,
+    "high": 0.7949617296229268,
+    "inventory": 2.9153346278876675e-15,
+    "bath": 5.641795595213842e-14,
+    "residual": 7.730827307294552e-12,
+    "elapsed_s": 14.62995710002724
+   },
+   {
+    "arm": "FO",
+    "mesh": 48,
+    "steps": 450,
+    "max_lag_difference_mol_m3": 2.5693225325085223e-11,
+    "low": 0.7247103258581101,
+    "high": 0.7949617286583782,
+    "inventory": 4.841800992504094e-15,
+    "bath": 4.9046192184566063e-14,
+    "residual": 7.731442353689433e-12,
+    "elapsed_s": 13.717548499989789
+   }
+  ],
+  "status": "pass"
+ },
+ "scope": "Verification of the complete local archive. This GitHub subset has a separate manifest and a table-level check.",
+ "failed_attempt_note": "The preliminary interaction ordering assertion was corrected and rerun. Independent reconstruction checked 720 contrasts."
+}

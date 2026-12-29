@@ -1,0 +1,21 @@
+{
+ "native_columns": [
+  "clock_s",
+  "I_A",
+  "V_V",
+  "Q_Ah",
+  "T_C",
+  "E_Wh"
+ ],
+ "DOI": "10.17632/75dyz5mt6d.1",
+ "license": "CC BY 4.0",
+ "record_worksheet": 5,
+ "temperature_worksheet": 9,
+ "program_worksheet": 2,
+ "metadata": "4c6449d118aca4e361a3b92e98f1e41e32db8b017ce00d555e9b1d3ed5d7044d",
+ "acquisition": "0fd7175f91e4c1562de3ffb5cddbfb5ab5e9f08ef032ec25756f078c3eb418eb",
+ "visible_manifest": "ef5aaca16266ead22002f326fccee6de7e88ffe2ef47b46eae0cba1d534843de",
+ "reserved_manifest": "df606e6dcb5ce98a913b90afc39068d1c2a7f8f6626c44deba016dad9eebdb36",
+ "archived_step_clock": "hh:mm:ss, duplicate last, positive charge",
+ "usage": "Derived metrics only. Raw workbooks, prefixes and outcomes remain outside packet."
+}

@@ -1,0 +1,12 @@
+source,identifier,scope,provenance,restriction
+24N Windows kit,c9e75ee0ac17c4bc3a7ff719fd5011a5b2a2b77129697e8c41cd14259067d226,original 15-file assignment and scoring kit,checks/lock.json,local
+24M-I Windows,d886e375228169cf8b226955fa4983860dd1c87a,previous numerical evidence and poster,checks/source_inputs.csv,project history
+MI_W.zip,c422a948a0d24c92a27fe7a76f451354fea0e0ccb9591743f8a49bd757adc20a,59000400 bytes and direct solver,checks/old_replay.csv,local
+24M-I Mac,161feedbf7728ab70aa7ebbecb0ca1f585d8f45e,review tables and arithmetic only,checks/source_inputs.csv,no per-cell forecasts
+Kuhn et al.,https://zenodo.org/records/15537295,2327 charge Parquet v1.0.0,electrode/lineage.csv,CC BY 4.0
+Kuhn et al.,https://zenodo.org/records/15537435,derived OCV for sensitivity only,electrode/lineage.csv,shared parent
+Kuhn et al.,https://zenodo.org/records/15537438,OCV workflow,electrode/lineage.csv,shared parent
+Kuhn et al.,https://zenodo.org/records/15496570,MJ1 parameter context,electrode/lineage.md,no executable parameter imports
+Kuhn et al.,https://zenodo.org/records/15537285,GITT-EIS eligibility metadata and byte ranges only,electrode/lineage.csv,excluded
+Kim et al.,https://doi.org/10.17632/75dyz5mt6d.1,eight native MJ1 initial workbooks,cell/metadata/books.csv,CC BY 4.0
+24E cells,project export at 2 s,clock alignment check only,cell/scores/native.csv,prior exposure
