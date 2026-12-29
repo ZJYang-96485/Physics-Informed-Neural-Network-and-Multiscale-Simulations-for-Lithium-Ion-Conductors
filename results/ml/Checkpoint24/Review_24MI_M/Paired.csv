@@ -1,0 +1,13 @@
+rate_C,model,comparator,endpoint,cells,model_wins,mean_gain,lower_95,upper_95
+2.5,sphere_shared_offset,area_only,charge_MAE_mAh,4,2,0.319585535,-1.21583597,1.85500704
+2.5,sphere_shared_offset,area_only,taper_MAE_A,4,2,-0.00657169692,-0.0511189815,0.0319178639
+2.5,sphere_shared_offset,area_only,switch_MAE_s,4,3,2.14888711,-2.05519379,4.28676722
+2.5,sphere_shared_offset,rate_rule,charge_MAE_mAh,4,3,2.01808959,-2.06483847,5.29324377
+2.5,sphere_shared_offset,rate_rule,taper_MAE_A,4,3,0.0448428743,-0.079082535,0.146086161
+2.5,sphere_shared_offset,rate_rule,switch_MAE_s,4,3,4.77632522,-2.75964016,12.9579204
+3.0,sphere_shared_offset,area_only,charge_MAE_mAh,4,2,-0.689439875,-3.84205256,2.46317281
+3.0,sphere_shared_offset,area_only,taper_MAE_A,4,0,-0.0181195533,-0.027084841,-0.0119827682
+3.0,sphere_shared_offset,area_only,switch_MAE_s,4,4,2.47678004,2.40728942,2.54627066
+3.0,sphere_shared_offset,rate_rule,charge_MAE_mAh,4,3,19.4362789,2.41992584,32.3736948
+3.0,sphere_shared_offset,rate_rule,taper_MAE_A,4,4,0.125072125,0.043533188,0.191849849
+3.0,sphere_shared_offset,rate_rule,switch_MAE_s,4,1,-4.09798854,-14.3244191,11.0955124
