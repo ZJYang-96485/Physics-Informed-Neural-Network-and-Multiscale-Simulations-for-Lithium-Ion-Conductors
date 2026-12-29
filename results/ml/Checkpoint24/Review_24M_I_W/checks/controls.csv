@@ -1,0 +1,58 @@
+check,error,limit,passed
+tensor spectrum,1.942890293094024e-16,1e-12,True
+normal rank-one constitutive law,0.0,1e-13,True
+manufactured oblique tangential omission detected,0.0,1.0,True
+slab beta=0.0 rotated=0,3.552713678800501e-15,1e-12,True
+slab beta=0.0 rotated=1,6.439293542825908e-15,1e-12,True
+slab beta=0.06 rotated=0,4.3298697960381105e-15,1e-12,True
+slab beta=0.06 rotated=1,5.440092820663267e-15,1e-12,True
+plane junction acceptance,0.0,1.0,True
+inclined junction acceptance,0.0,1.0,True
+cycle rejection,0.0,1.0,True
+stale_neighbor rejection,0.0,1.0,True
+reversed rejection,0.0,1.0,True
+missing_area rejection,0.0,1.0,True
+B equilibrium,0.0,1e-12,True
+B direct sparse versus iterative,4.052708391100168e-09,1e-06,True
+B relax and massless lateral exchange,0.0,1.0,True
+B net rest,2.086005940248126e-27,1e-20,True
+B local return,0.0,1.0,True
+dry wall zero,0.0,1e-30,True
+O equilibrium,0.0,1e-12,True
+O direct sparse versus iterative,3.761670086532831e-09,1e-06,True
+O relax and massless lateral exchange,0.0,1.0,True
+O net rest,4.345045865957333e-27,1e-20,True
+O local return,0.0,1.0,True
+Q equilibrium,0.0,1e-12,True
+Q direct sparse versus iterative,3.790773916989565e-09,1e-06,True
+Q relax and massless lateral exchange,0.0,1.0,True
+Q net rest,1.5430119306122991e-27,1e-20,True
+Q local return,0.0,1.0,True
+gapped,0.0,1.0,True
+duplicated,0.0,1.0,True
+temperature,0.0,1.0,True
+particle,0.0,1.0,True
+negative,0.0,1.0,True
+magnitude,0.0,1.0,True
+depth,0.0,1.0,True
+nonfinite,0.0,1.0,True
+non-equilibrium,0.0,1.0,True
+bad sign,0.0,1.0,True
+unbracketed,0.0,1.0,True
+incomplete depth,0.0,1.0,True
+FB historic concentration,7.275957614183426e-12,1e-07,True
+FB historic current,2.5849394142282115e-26,1e-21,True
+FB portable state 0.64,0.0,1e-08,True
+FB portable state 0,0.0,1e-08,True
+FO historic concentration,7.275957614183426e-12,1e-07,True
+FO historic current,4.52364397489937e-26,1e-21,True
+FO portable state 0.64,0.0,1e-08,True
+FO portable state 0,0.0,1e-08,True
+RB historic concentration,7.275957614183426e-12,1e-07,True
+RB historic current,6.462348535570529e-26,1e-21,True
+RB portable state 0.64,0.0,1e-08,True
+RB portable state 0,0.0,1e-08,True
+RO historic concentration,7.275957614183426e-12,1e-07,True
+RO historic current,3.877409121342317e-26,1e-21,True
+RO portable state 0.64,0.0,1e-08,True
+RO portable state 0,0.0,1e-08,True

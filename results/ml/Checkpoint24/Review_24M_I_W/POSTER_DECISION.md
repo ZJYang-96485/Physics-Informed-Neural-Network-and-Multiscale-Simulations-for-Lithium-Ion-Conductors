@@ -1,0 +1,3 @@
+# KEEP · panels c–e
+
+Wetting changes the simulated effect of orientation. On six previously studied networks, ridge lowered mean curve error from 5.71% to 3.47% but increased observed error in the orientation difference from 3.26 to 4.83 mol/m³. Each method used 48 histories and 24 paired contrasts. Two signs remain unresolved and the paired interval for the error increase includes zero. No native flux view qualified for panel c. **The next question is whether the predicted surface difference changes measured current taper on the same specimen.** Retain the [original evidence figure](poster/24MI_Poster_Evidence.pdf), [caption](poster/24MI_Poster_Story.md) and [claim register](claims.csv). Joint interpretation awaits the Mac packet.

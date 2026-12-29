@@ -1,0 +1,25 @@
+check,decision,scope,interpretation,evidence
+preservation,pass,134683/134683,No protected changes in two read-only snapshots,run.json
+pinned import,pass,13/13,Exact versioned objects including W archive,scripts/kit/source_ledger.csv
+original Windows,numerical pass,840/840,Tiny roundoff. Direct CSV bytes differ,checks/legacy.csv
+geometry regeneration,Windows pass,464/464,16 geometries. Native Mac regeneration untested,checks/geometry_comparison.csv
+controls,pass,57/57,Faults must be rejected,checks/controls.csv
+oblique full tensor,limitation detected,1,Two-point normal closure omits tangential term,checks/oblique.json
+common software,pass,3600/3600,Both references compared locally. Synthetic only,checks/clean_replay.csv
+conservation,pass,89256/89256,200 groups. Maximum storage closure under 4e-14,checks/physics.csv
+aggregate lag,pass,8/8,Both placements and both reference ladders pass,checks/rescored.csv
+paired access,resolved,2/2 placements,64-cube comparison. Same one parent,checks/interaction.csv
+controller,software only,4/4 arms,"Re-solved toy controller, no cell-level qualification",results/feedback.csv
+short transient v1,fail,0/8,"24 second waveform, both placements",FAST1/scores.csv
+short transient FAST1,fail,0/8,No promotion,FAST1/contrasts.csv
+multi-depth,plumbing pass,3/5 direct,"First, middle and last checked, two reduced. Short accuracy fails",checks/layers.json
+out of support,rejected,1,Invalid temperature or clock,checks/rejection.json
+native vector,unresolved,0/24,Pulse25 96 cube subset. No spatial promotion,spatial/summary.csv
+historical lag,retrospective,6 parents,Separate network and contrast scores,history/by_network.csv
+poster evidence,keep,8250/8250,All displayed source values agree. No new panel,history/poster_checks.csv
+electrode relaxation,excluded,0/36,Record 2327. No compatible initial condition,eligibility/GITT_support.csv
+historical full-cell,excluded,0/12,Each peak exceeds J3 conditional ceiling,eligibility/historical.csv
+independent full-cell,unsupported,0 eligible,No complete qualified case,ELIGIBILITY.md
+registered microstructure,unassigned,0,"No assigned orientation, access and spatial lithium",sources.csv
+clean direct replay,pass,2/2,Four placement tests at both wall conditions,checks/clean_replay.csv
+Mac joint replay,pending,unknown,Need MI_M and physical review,REPLAY.md

@@ -1,0 +1,206 @@
+{
+ "status": "development",
+ "direct_depths": [
+  "d0",
+  "d2",
+  "d4"
+ ],
+ "reduced_only": [
+  "d1",
+  "d3"
+ ],
+ "grids": [
+  {
+   "n": 32,
+   "sub": 1,
+   "shift": 0.0,
+   "depth": "d0",
+   "digest": "91f39bc055230d94e2de332c490c6f2d43dfadb92b1fd1539f31100f5376e1f5"
+  },
+  {
+   "n": 32,
+   "sub": 2,
+   "shift": 0.0,
+   "depth": "d0",
+   "digest": "91f39bc055230d94e2de332c490c6f2d43dfadb92b1fd1539f31100f5376e1f5"
+  },
+  {
+   "n": 48,
+   "sub": 1,
+   "shift": 0.0,
+   "depth": "d0",
+   "digest": "5a4612a566a55fdebd70af1de11f052d9941e4eca33ed4a61b2ebd0fc41e0e33"
+  },
+  {
+   "n": 32,
+   "sub": 1,
+   "shift": 0.5,
+   "depth": "d0",
+   "digest": "11f940b7d016ba67ccc93bc808e5475745db87663759fd31d9b23ff518e89e45"
+  },
+  {
+   "n": 32,
+   "sub": 2,
+   "shift": 0.5,
+   "depth": "d0",
+   "digest": "11f940b7d016ba67ccc93bc808e5475745db87663759fd31d9b23ff518e89e45"
+  },
+  {
+   "n": 48,
+   "sub": 1,
+   "shift": 0.5,
+   "depth": "d0",
+   "digest": "6ba77068596152df1f0c952d1f46d28a20bfa1cb9b14c8932806193712f75b8c"
+  },
+  {
+   "n": 32,
+   "sub": 1,
+   "shift": 0.0,
+   "depth": "d2",
+   "digest": "91f39bc055230d94e2de332c490c6f2d43dfadb92b1fd1539f31100f5376e1f5"
+  },
+  {
+   "n": 32,
+   "sub": 2,
+   "shift": 0.0,
+   "depth": "d2",
+   "digest": "91f39bc055230d94e2de332c490c6f2d43dfadb92b1fd1539f31100f5376e1f5"
+  },
+  {
+   "n": 48,
+   "sub": 1,
+   "shift": 0.0,
+   "depth": "d2",
+   "digest": "5a4612a566a55fdebd70af1de11f052d9941e4eca33ed4a61b2ebd0fc41e0e33"
+  },
+  {
+   "n": 32,
+   "sub": 1,
+   "shift": 0.5,
+   "depth": "d2",
+   "digest": "11f940b7d016ba67ccc93bc808e5475745db87663759fd31d9b23ff518e89e45"
+  },
+  {
+   "n": 32,
+   "sub": 2,
+   "shift": 0.5,
+   "depth": "d2",
+   "digest": "11f940b7d016ba67ccc93bc808e5475745db87663759fd31d9b23ff518e89e45"
+  },
+  {
+   "n": 48,
+   "sub": 1,
+   "shift": 0.5,
+   "depth": "d2",
+   "digest": "6ba77068596152df1f0c952d1f46d28a20bfa1cb9b14c8932806193712f75b8c"
+  },
+  {
+   "n": 32,
+   "sub": 1,
+   "shift": 0.0,
+   "depth": "d4",
+   "digest": "91f39bc055230d94e2de332c490c6f2d43dfadb92b1fd1539f31100f5376e1f5"
+  },
+  {
+   "n": 32,
+   "sub": 2,
+   "shift": 0.0,
+   "depth": "d4",
+   "digest": "91f39bc055230d94e2de332c490c6f2d43dfadb92b1fd1539f31100f5376e1f5"
+  },
+  {
+   "n": 48,
+   "sub": 1,
+   "shift": 0.0,
+   "depth": "d4",
+   "digest": "5a4612a566a55fdebd70af1de11f052d9941e4eca33ed4a61b2ebd0fc41e0e33"
+  },
+  {
+   "n": 32,
+   "sub": 1,
+   "shift": 0.5,
+   "depth": "d4",
+   "digest": "11f940b7d016ba67ccc93bc808e5475745db87663759fd31d9b23ff518e89e45"
+  },
+  {
+   "n": 32,
+   "sub": 2,
+   "shift": 0.5,
+   "depth": "d4",
+   "digest": "11f940b7d016ba67ccc93bc808e5475745db87663759fd31d9b23ff518e89e45"
+  },
+  {
+   "n": 48,
+   "sub": 1,
+   "shift": 0.5,
+   "depth": "d4",
+   "digest": "6ba77068596152df1f0c952d1f46d28a20bfa1cb9b14c8932806193712f75b8c"
+  }
+ ],
+ "tests": [
+  {
+   "depth": "d0",
+   "placement": 0.0,
+   "R": 45.526278001500465,
+   "e": 7.1480961410693205,
+   "u": 7.799956018404619,
+   "guarded": 0.39622341574065345,
+   "max_surface_allowance": 20.894442540147573,
+   "status": "unresolved"
+  },
+  {
+   "depth": "d0",
+   "placement": 0.5,
+   "R": 45.4585318947136,
+   "e": 7.231145076987987,
+   "u": 2.107899617627486,
+   "guarded": 0.21543041483046194,
+   "max_surface_allowance": 13.763581884993764,
+   "status": "fail"
+  },
+  {
+   "depth": "d2",
+   "placement": 0.0,
+   "R": 60.70170400200286,
+   "e": 9.53079485475856,
+   "u": 10.396608024540656,
+   "guarded": 0.39613089871107954,
+   "max_surface_allowance": 27.85592338686343,
+   "status": "unresolved"
+  },
+  {
+   "depth": "d2",
+   "placement": 0.5,
+   "R": 60.61137585961814,
+   "e": 9.6415267693182,
+   "u": 2.807199490172289,
+   "guarded": 0.2153603258686104,
+   "max_surface_allowance": 18.34810918000381,
+   "status": "fail"
+  },
+  {
+   "depth": "d4",
+   "placement": 0.0,
+   "R": 75.87713000249772,
+   "e": 11.913493568452276,
+   "u": 12.993260030677435,
+   "guarded": 0.3960753943784153,
+   "max_surface_allowance": 34.817404233601124,
+   "status": "unresolved"
+  },
+  {
+   "depth": "d4",
+   "placement": 0.5,
+   "R": 75.76421982452206,
+   "e": 12.0519084616488,
+   "u": 3.506499362711552,
+   "guarded": 0.2153182763713567,
+   "max_surface_allowance": 22.932636475013858,
+   "status": "fail"
+  }
+ ],
+ "particle": "bbfa9e53eabeafd6f331a38df78c017713fe70ea166b2be840c369c0234eed79",
+ "initial": "b19c780631bb351bd8b6a24de4233fabff29bd25c2b5e02e19d57337625223b0",
+ "drive": "23b098ea1722bfa349378b014aaaf88f97f6b4d350fbc878d5431aad2ecf89a7",
+ "meaning": "Direct 32 nominal. Reference 48 with 32 half-step. Same outward SI current. Unknown physical preparation and chemistry require separate review."
+}

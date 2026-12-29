@@ -1,0 +1,55 @@
+{
+ "utc": "2026-12-28T15:32:58.916507+00:00",
+ "elapsed_s": 4479.927623900003,
+ "resources": {
+  "C": 4891,
+  "D": 5175,
+  "ram": 16049
+ },
+ "block": "closed",
+ "status": "Windows complete. Mac integration pending.",
+ "started": "2026-12-28T14:18:19+00:00",
+ "deadline": "2026-12-29T05:18:19+00:00",
+ "wall_s": 4479.857832400012,
+ "cpu_h_observed_min": 3.7104644097222224,
+ "cpu_h_at_report": 3.6734331597222223,
+ "cpu_h_accounting": "Worker samples, protection scans, seal process, local verification wrapper and final direct replay process tree. Excludes unmetered analysis, child processes during preflight, gaps in sampling and some QA scripts.",
+ "cuda_event_s": 0,
+ "protected_records": 134683,
+ "protected_changed": 0,
+ "checkout_states_and_inputs_rechecked": true,
+ "archive_sha256": "c422a948a0d24c92a27fe7a76f451354fea0e0ccb9591743f8a49bd757adc20a",
+ "archive_size": 59000400,
+ "verified_files": 414,
+ "complete_manifests": true,
+ "recomputed_files_matching": 29,
+ "legacy_validation": 4,
+ "exact_windows_arrays": 464,
+ "extracted_independent_intervals": 3600,
+ "archived_vector_replays": 16,
+ "direct_fresh_pair": "Pulse25 FB and FO both placements",
+ "direct_nominal_max_cs_difference": 0.0,
+ "max_fractional_inventory_difference": 8.614617204380331e-15,
+ "direct_s": 134.08477410001797,
+ "disk_reserve_MiB": {
+  "C": 4608,
+  "D": 3380
+ },
+ "disk_before_free_B": {
+  "C": 6323347456,
+  "D": 5427347456
+ },
+ "workdir_bytes": 1000068732,
+ "at_close_MiB": {
+  "C": 4891,
+  "D": 5175,
+  "ram": 16049
+ },
+ "archive": "MI_W.zip",
+ "decision": "MI_W/Decision.pdf",
+ "report": "MI_W/REPORT.md",
+ "scripts": "MI_W/scripts",
+ "poster": "KEEP",
+ "exclusions": "MI_W/exclusions.csv",
+ "joint_review": "No MI_M in local inputs. No scientific assignment of measurements to D48."
+}
