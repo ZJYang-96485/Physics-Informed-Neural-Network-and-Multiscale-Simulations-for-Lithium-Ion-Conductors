@@ -1,0 +1,21 @@
+{
+ "locked_forecasts": "7154484fc4c04edc75ef882722935a13cc5c314ebc051788f7fd27f7a80fa245",
+ "scorer": "e6cb26f019504f1bd7e10c8dc233b7fef651f6cb6fa45f4a7f6ebf03627d924b",
+ "reader": "5a40b0241b773fa83b0c266032c7d2cfe3534ff5d24adeb63fd0a1f248a58003",
+ "native": "6f1460aaf3aa007d0580a2e5add7a1b98c036f51de2a0f4a53b550852593eaf6",
+ "scores": 204,
+ "distinct_cells": 4,
+ "new_cells": 0,
+ "plateau": "first V >= 4.1995",
+ "proxy": "first I < 0.99 * command after 5 s",
+ "gain": "reference loss minus BE37 loss",
+ "resampling": {
+  "seed": 240301,
+  "n": 10000,
+  "unit": "cell keeping all steps together",
+  "quantiles": [
+   0.025,
+   0.975
+  ]
+ }
+}

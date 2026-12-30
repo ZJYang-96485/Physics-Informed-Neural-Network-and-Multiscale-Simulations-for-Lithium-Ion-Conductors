@@ -1,0 +1,27 @@
+{
+ "script_and_plan": {
+  "plan.json": "4716738a5e1603bbe57a2968cd9f9981271cefbdbd4ae12eb26fba0a17514f3e",
+  "PLAN.md": "7f18bfa737eae9507e96f5042110615a2ce1f7f2be569544ffd5bf0af54466cb",
+  "records.py": "5a40b0241b773fa83b0c266032c7d2cfe3534ff5d24adeb63fd0a1f248a58003",
+  "model.py": "02208d54692353194d071581b4b6b4a5aa21e095cc6dc8a746eacae31a2ae4e3",
+  "predict.py": "c4853e4536c48eff0f822e2dcc23a3d5242f13eb0cc39b33de7002cb4e5c746b"
+ },
+ "source_pins": {
+  "kit_events_with_workbook_hashes": "ca16a399c9b8382e5f0c37de8fea935fd60e1dbdca1717e8dbedefe53bd858b0",
+  "parameters": "1c540050335ca10ef823669fd0782df5a5e9f4718af3f0b856e2402f2ef59407",
+  "model": "6234bdbfab1a25c87c5dfd9113a34226a4e043fa355d871ff691963a1727fac6",
+  "legacy_predictions": "31138844109cd6fb21ec0f540ce61235e5c513b555e581f3004a32b553108323",
+  "legacy_scores": "3b377a354635b7be02350799982efcf9fc304636b3c9c5fd78dafa418fa1d40f"
+ },
+ "sha256_input_table": "ad80d2e0e5d7896f62dbfd87f2c3e31dbe172623b0c0c68330196ee6e7787f09",
+ "raw_reference_sha256": "c6174fad956c97f5f24748f75b8abfa68264eb3d931aa5badcc555ad35c766d4",
+ "columns": [
+  "t_s",
+  "I_A",
+  "V_V",
+  "counter_Ah",
+  "T1_C",
+  "counter_Wh"
+ ],
+ "missing_240_rejected": true
+}

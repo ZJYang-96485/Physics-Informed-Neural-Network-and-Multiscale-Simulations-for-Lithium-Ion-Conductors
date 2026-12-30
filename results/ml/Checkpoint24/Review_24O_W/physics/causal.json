@@ -1,0 +1,152 @@
+{
+ "production_suffix": {
+  "robin": {
+   "rows": 936,
+   "n_common": 35,
+   "early_peak": 0.0,
+   "rest_change_peak": 0.0,
+   "positive_control": 2.8197811046302587e-06
+  },
+  "coupled": {
+   "rows": 936,
+   "n_common": 35,
+   "early_peak": 0.0,
+   "rest_change_peak": 0.0,
+   "positive_control": 1.1479102113084051e-08
+  }
+ },
+ "forcing": "0becdb29ad3f92261918fb0374007912bb1063ae912252942ed82bdc6efb8cb1",
+ "history": {
+  "base": {
+   "steps": 11740,
+   "signed_total_C": 40.20652167889846,
+   "max_event_error_C": 0.0
+  },
+  "half": {
+   "steps": 23480,
+   "signed_total_C": 40.20652167889846,
+   "max_event_error_C": 0.0
+  }
+ },
+ "secondary_parents": {
+  "48": {
+   "center_sha256": "f636ef6c13b83c84fde5c4fc1c4962f994153c016ce7b89ef82372cee6c688f7",
+   "axes": {
+    "F": [
+     0,
+     2,
+     2,
+     1,
+     1,
+     0,
+     1,
+     2,
+     1
+    ],
+    "R": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1
+    ]
+   },
+   "grains": [
+    3973,
+    2876,
+    2898,
+    3742,
+    2521,
+    3938,
+    3160,
+    549,
+    3383
+   ],
+   "geometry": "91f39bc055230d94e2de332c490c6f2d43dfadb92b1fd1539f31100f5376e1f5"
+  },
+  "57": {
+   "center_sha256": "221bec0f3fddd95d5a6b5659328b5155a8fca957d44b1627eba4509575134215",
+   "axes": {
+    "F": [
+     1,
+     0,
+     2,
+     0,
+     2,
+     1,
+     2,
+     1,
+     1
+    ],
+    "R": [
+     0,
+     2,
+     0,
+     2,
+     0,
+     1,
+     0,
+     2,
+     2
+    ]
+   },
+   "grains": [
+    2958,
+    2411,
+    3289,
+    5319,
+    1292,
+    1955,
+    3638,
+    2430,
+    3748
+   ],
+   "geometry": "b1bf0bae7404e37888b4f67607108d8ecad18829e4ea238b5b09928f8454fae4"
+  },
+  "240415": {
+   "center_sha256": "c55d19aada973b1a576ac1befc2ca20b0027871ecd7ce6c4f3ef2dd046979cfc",
+   "axes": {
+    "F": [
+     1,
+     2,
+     1,
+     1,
+     2,
+     0,
+     0,
+     2,
+     1
+    ],
+    "R": [
+     0,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   "grains": [
+    2289,
+    2123,
+    2432,
+    4451,
+    2595,
+    4031,
+    3690,
+    3005,
+    2424
+   ],
+   "geometry": "0dd787b57baeb6b673c79697971efd79d405b01e0b0ca5aa4d1a7f9d07fb74d2"
+  }
+ },
+ "root_sensitivity_mV": 0.0006566923939212011,
+ "script": "44ac1dd2410b03690a76b920c3defac57535c6843d43d9822afc58e71c8c8391"
+}

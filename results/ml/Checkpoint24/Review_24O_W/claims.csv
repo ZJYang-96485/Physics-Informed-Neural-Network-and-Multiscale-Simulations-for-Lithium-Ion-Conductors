@@ -1,0 +1,24 @@
+claim,evidence,calculation,qualification
+Power of signed flux,physics/maps.csv and physics/facets.npz,physics/run_particle.py and figures/plates.py,simulated outer face on D48
+Two-facet and tangent tests,physics/manufactured.json,physics/kinetics.py,solver verification
+Signed forcing and admissibility,physics/causal.json and physics/numerics.csv,physics/tests.py and physics/reduce_o.py,112 complete numerical histories
+Order and access contrasts,physics/paired/contrasts.csv and physics/paired/laws.csv,physics/paired.py,one parent and finite sensitivity
+Mean A minus B recovery,physics/paired/history.csv,physics/paired.py,uncertainty is numerical
+Prior waveform qualification,physics/anchors.csv and physics/prior_wave.csv,physics/legacy.py and physics/diagnostics.py,only old linear histories
+24N drop reconciliation,physics/bridge.csv,physics/diagnostics.py,placement and clock dependences
+Reduction limitations,physics/lag.csv.gz and physics/lag_errors.csv,physics/diagnostics.py,event RMS only
+Proposed instrument budget,physics/design.csv and scoring/final/timing.csv,physics/diagnostics.py,planning estimate only
+Protocol and input identity,protocol.json and sources.csv and lock.json,scoring/ELIGIBILITY.md,retrospective analysis
+36 interventions,electrode/chronology.json and scoring/final/events.csv,electrode/e24.py,single electrode
+Gain and conditioning,electrode/development.json and electrode/model.json,electrode/efit.py,development only
+No suffix inputs,electrode/tests.json and cell/checks/leakage.csv,electrode/eleak.py and cell/stress.py,within audited clock
+Matched models and ablations,scoring/final/summary.csv.gz and scoring/final/errors.csv,scoring/score.py and scoring/verify_scores.py,12 later pulses
+Screen and sensitivity,scoring/final/guards.csv and scoring/final/screen.csv,scoring/score.py,scenario envelope
+Direct prescribed drops,physics/physical.csv.gz and electrode/spread.json,physics/reduce_o.py,no assigned arm
+Charging and recovery figures,scoring/final/load.csv.gz and scoring/final/rest.csv.gz,figures/plates.py,display coordinates
+Electrical equivalence,cell/forecast/rc_identity.csv and cell/forecast/profile.csv,cell/model.py,filter only
+Free taper,cell/scores/per_case.csv and cell/scores/paired.csv,cell/score.py and cell/verify.py,four evaluation cells
+Taper accounting,cell/decomposition/summary.csv and cell/decomposition/voltage.csv,cell/decompose.py,post-score substitution
+MJ1 figure,cell/scores/plot.csv and cell/scores/per_case.csv,figures/plot.py,3C measured program
+Applicability,cell/scores/domain.csv and cell/checks/predicted_support.csv,cell/score.py and cell/stress.py,all twelve outside prior physical ceiling
+Resources and exclusions,jobs.csv and EXECUTION.md,coordinator logs,measured child CPU only

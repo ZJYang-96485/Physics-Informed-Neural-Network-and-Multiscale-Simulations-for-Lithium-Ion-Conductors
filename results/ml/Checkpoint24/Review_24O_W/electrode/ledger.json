@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "doi": "10.5281/zenodo.15537295",
+  "attribution": "Kuhn et al., 2327 charge v1.0.0 (CC BY 4.0), rescaled with derived differences",
+  "sha256": {
+    "charge.parquet": "8692c4acc8cd7235ae3138f85622356866cddaa85bd352e9b10fc747444ad190",
+    "charge.json": "57d9f53fe2574188b575b56fdda09ac7dbe971b41e16655f287fe2a363eef9c7",
+    "chronology/forcing.csv": "5a92d8929fb138032c1d7abcf1226d090b20f9a7e1c527da3db99833d39302f7",
+    "causal_regression.json": "89823b21a84f506a78f05c640e2e72c2342c01f89328d5c728e150af94163f68",
+    "lineage.csv": "5915b252eb83760466b16ac54c675f5c0b637fe727a5d773efe6129e00a5a85e",
+    "lineage.md": "21aff017eb9d72e256c7a53224e759dfb4b1d2669f095208cc6926676acda4d4"
+  },
+  "records": 1,
+  "row_count": 1375794,
+  "groups": 76,
+  "reference": "working electrode vs Li metal",
+  "extract_A_per_recorded_A": -1,
+  "inventory": {
+    "x0": 0.7949617296261753,
+    "C_mol_m3": 63104,
+    "F_C_mol": 96485.33212,
+    "disk_radius_m": 0.009,
+    "coating_m": 0.000074,
+    "solids": 0.77,
+    "active": 0.92
+  },
+  "anchor_s": 5,
+  "training": [
+    1,
+    18
+  ],
+  "diagnostics": [
+    19,
+    24
+  ],
+  "evaluation": [
+    [
+      25,
+      26
+    ],
+    [
+      27,
+      36
+    ]
+  ],
+  "blocked": [
+    [
+      6,
+      10
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      14,
+      18
+    ]
+  ],
+  "taus_s": [
+    1,
+    3,
+    10,
+    30,
+    100,
+    300
+  ],
+  "tie_mV2": 1e-10,
+  "minimum_singular_ratio": 1e-10,
+  "denominator_min_mV": 1e-10,
+  "load_weight": 0.5,
+  "rest_weight": 0.5,
+  "matched": [
+    "B",
+    "RC",
+    "sphereA",
+    "sphereV",
+    "m37",
+    "robin",
+    "coupled"
+  ],
+  "secondary": [
+    "continuous",
+    "slope",
+    "state",
+    "shape",
+    "unit",
+    "absolute",
+    "prefix",
+    "uniform",
+    "current",
+    "RC1_24N",
+    "RC2_24N"
+  ],
+  "nonnegative": true,
+  "ridge": 0,
+  "physical_nominal_K": 298.15,
+  "rest": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1,
+    1.25,
+    1.5,
+    1.75,
+    "2:120:1"
+  ],
+  "exposure": "24N and coarse benchmarks exposed. Held anchors only to condition same pulse. Held targets independent scorer only.",
+  "seed": 240415
+}

@@ -1,0 +1,204 @@
+{
+  "version": "24O MJ1 1",
+  "data": {
+    "source": "Dain Kim et al., Mendeley Data v1, DOI 10.17632/75dyz5mt6d.1, CC BY 4.0 (derived data)",
+    "step_clock": "native elapsed step seconds, last duplicate, positive charging, explicit 240 and 900 endpoints; gaps >2s forbidden, no extrapolation",
+    "excluded": [
+      "step 8",
+      "aging data",
+      "24E resampled",
+      "physical D48 mapping",
+      "any held data after 240 s for prediction"
+    ],
+    "prior_exposure": "24N cells, this kit, and prior 24M summaries. No independent new cohort.",
+    "development": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "exposed_evaluation": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "regimes": {
+      "all": {
+        "train": [
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36
+        ],
+        "test": [
+          28,
+          32,
+          36
+        ]
+      },
+      "lower": {
+        "train": [
+          12,
+          16,
+          20,
+          24,
+          28,
+          32
+        ],
+        "test": [
+          36
+        ]
+      }
+    },
+    "program_A": {
+      "4": 0.175,
+      "8": 1.75,
+      "12": 1.1667,
+      "16": 1.75,
+      "20": 3.5,
+      "24": 5.25,
+      "28": 7,
+      "32": 8.75,
+      "36": 10.5
+    },
+    "test_cutoff_A": 0.175,
+    "voltage_V": 4.2,
+    "prefix_end_s": 240,
+    "horizon_s": 900
+  },
+  "sha256": {
+    "kit_events_with_workbook_hashes": "ca16a399c9b8382e5f0c37de8fea935fd60e1dbdca1717e8dbedefe53bd858b0",
+    "parameters": "1c540050335ca10ef823669fd0782df5a5e9f4718af3f0b856e2402f2ef59407",
+    "model": "6234bdbfab1a25c87c5dfd9113a34226a4e043fa355d871ff691963a1727fac6",
+    "legacy_predictions": "31138844109cd6fb21ec0f540ce61235e5c513b555e581f3004a32b553108323",
+    "legacy_scores": "3b377a354635b7be02350799982efcf9fc304636b3c9c5fd78dafa418fa1d40f"
+  },
+  "fit": {
+    "specification": "24N cell README/forecast fixed definitions",
+    "reference": "step4 development median at 0 to 3000 mAh by 1 mAh, Gaussian sigma 3 mAh, nondecreasing",
+    "x": "(Q-Q0) / 3 Ah",
+    "regressors": [
+      "1",
+      "x",
+      "I(1-x)",
+      "Ix",
+      "asinh(I/3.5)",
+      "T-25"
+    ],
+    "lo": [
+      -0.4,
+      -0.5,
+      0.001,
+      0.001,
+      0,
+      -0.015
+    ],
+    "hi": [
+      0.4,
+      0.5,
+      0.2,
+      0.2,
+      0.7,
+      0.015
+    ],
+    "gain_bounds_ohm": [
+      0,
+      0.2
+    ],
+    "gain_profile_mohm": [
+      0,
+      0.01,
+      0.1,
+      0.5,
+      1,
+      2,
+      5,
+      10,
+      20,
+      50,
+      100,
+      200
+    ],
+    "loss": "bounded LS 5:5:900 s voltage, 20 s thermal changes",
+    "thermal": [
+      "I_mid^2",
+      "I_mid",
+      "25-T_mid"
+    ],
+    "thermal_lo": [
+      0,
+      0,
+      0.000001
+    ],
+    "thermal_hi": [
+      0.005,
+      0.02,
+      0.01
+    ],
+    "offset": "median area measured minus predicted 180:240 s within each regime",
+    "memory": "zero at step origin, mean adjacent I, one gain except two electrical, 1 s calibration and prefix",
+    "area": "no memory",
+    "electrical": "20 and 200 s exponential",
+    "sphere": "64 tan roots and instantaneous tail using 24N solver parameters geometric mean omega",
+    "kernel": "mean of separately unit-normalized 7 weights, exponential",
+    "be37": "mean of separately unit-normalized 37 weights, backward Euler",
+    "exp37": "sensitivity same weights exponential, refit",
+    "rc37": "identity check with independent branch recurrence, both fitted and 1 mOhm nonzero probe",
+    "rate": "development mean same-step trajectory with charge and work relative to 240 s, all regime only"
+  },
+  "forecast": {
+    "integration_s": [
+      1,
+      0.5
+    ],
+    "half": "suffix only; score integer grid",
+    "root": "copy previous state per trial then commit once, Brent bracket [0,command], absolute tolerance 1e-10 A",
+    "charge": "trapezoid, compare native counter",
+    "energy": "terminal IV trapezoid, compare native counter",
+    "thermal": "analytic using midpoint current, compare T1",
+    "seed": 240415,
+    "suffix_test": "exact digest match after removing or scrambling all fields beyond 240",
+    "criteria": {
+      "charge_residual_Ah": 1e-9,
+      "energy_residual_Wh": 1e-9,
+      "thermal_residual_K": 1e-9,
+      "root_residual_V": 1e-8,
+      "rc_max_abs_SI_or_native_units": 1e-8,
+      "legacy_max_abs_SI_or_native_units": 1e-8,
+      "legacy_scores_abs": 1e-7
+    }
+  },
+  "score": {
+    "primary": [
+      "absolute Q(900)-Q(240) error mAh",
+      "trapezoidal |I error| A from observed first native V >=4.1995 through 900, undefined if no positive taper duration"
+    ],
+    "sensitivity": [
+      "0.5 s",
+      "exp37",
+      "1 percent current drop below command after 5 s"
+    ],
+    "diagnostics": [
+      "phase decomposition and counter residual",
+      "age-aligned taper only on common support",
+      "suffix I,V,T,energy and endpoint errors",
+      "onset proxy, miss, censor, false",
+      "D48 all-active upper bound, temperature and calibration departures"
+    ],
+    "paired": "control error minus be37 error by cell and rate. Every area/sphere/electrical/kernel and eligible rate control required.",
+    "bootstrap": {
+      "seed": 240301,
+      "n": 10000,
+      "unit": "cell keeping all steps together",
+      "quantiles": [
+        0.025,
+        0.975
+      ]
+    },
+    "win": "All four paired cells on both metrics, lower bounds above maximum absolute cell-level paired gain shift under suffix half-step (rate held fixed), every comparator. 3C transfer independent test of rule under lower regime. RC identity never evidence of mechanism."
+  }
+}

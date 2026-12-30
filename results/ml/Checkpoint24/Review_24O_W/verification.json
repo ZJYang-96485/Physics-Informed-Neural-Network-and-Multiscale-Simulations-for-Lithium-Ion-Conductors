@@ -1,0 +1,43 @@
+{
+  "source_review_sha256": "7843146cc11d62fffa4068cfa77e750f6b55edcad12253fc7537da4d34a93dcc",
+  "reproduction_sha256": "2f7394dd048f299e5d51cecf39b53a8b1da48b9646dbb79680f42a8013c23143",
+  "native_checks": "Both archives verified after fresh extraction on Windows. Native inputs and full solver arrays remain local. Portable script checks derived tables.",
+  "production_wall_s": 14733.730009,
+  "additional_closeout_s": 1170.0227881000028,
+  "worker_CPU_hours": 29.69565972222222,
+  "protected_inputs_unchanged": 287,
+  "audit": {
+    "reviewVerify": {
+      "wall_s": 2.566653999965638,
+      "outcome": "pass",
+      "details": [
+        "Verified source and table values for 120 simulations, 1080 events and 3024 paired records.",
+        "Tables pass 2232 predictions 128016 paired gains and all guard summaries",
+        "204 forecast checks, charge and censor ledgers, paired whole-cell intervals passed."
+      ]
+    },
+    "reproduceVerify": {
+      "wall_s": 43.44405089999782,
+      "outcome": "pass",
+      "details": [
+        "Verified source and table values for 120 simulations, 1080 events and 3024 paired records.",
+        "Tables pass 2232 predictions 128016 paired gains and all guard summaries",
+        "204 forecast checks, charge and censor ledgers, paired whole-cell intervals passed.",
+        "Two-face check 4",
+        "{'mV': np.float64(6.957634468562901e-11), 'lag': np.float64(4.3769716739916475e-09), 'particle_A': np.float64(4.05003102190371e-28)} 6.497726634013183e-16",
+        "{'mV': np.float64(4.9112713895738125e-11), 'lag': np.float64(3.0956073260313133e-09), 'particle_A': np.float64(4.65729389739602e-28)} 8.449425947570403e-16",
+        "Tables pass 2232 predictions 128016 paired gains and all guard summaries",
+        "Native replay pass 2232 pulse-model rows, all four scores and biases. Max difference mV {'Q': 4.9965365178650245e-11, 'T': 4.990852175978944e-11, 'Y': 8.162359677044151e-13, 'D': 9.512390874988341e-13}",
+        "204 forecast checks, charge and censor ledgers, paired whole-cell intervals passed.",
+        "Independent free replay all_c5s36_be37_main onset_s 587 Q_abs_mAh 62.98772236791139 taper_MAE_A 0.7241143839120372",
+        "Independent free replay lower_c5s36_be37_main onset_s 587 Q_abs_mAh 83.29832356638845 taper_MAE_A 0.9577187427444107",
+        "PASS independent D48 pair and native electrode and terminal replay"
+      ]
+    },
+    "postVerify": {
+      "wall_s": 2.731899500009604,
+      "outcome": "pass",
+      "details": []
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+    "jobs":  [
+                 {
+                     "name":  "cDecompose",
+                     "start":  "2026-12-29T13:40:53.273700+00:00",
+                     "end":  "2026-12-29T13:41:00.459244+00:00",
+                     "wall_s":  7.167707499989774,
+                     "cpu_s":  5.546875,
+                     "peak_MiB":  165.68,
+                     "status":  "pass",
+                     "exit":  0,
+                     "source":  "d9040b97c18630459c81228da300b758237178ccba20f4b1cdb0775855cf8bf3"
+                 },
+                 {
+                     "name":  "cFreeze",
+                     "start":  "2026-12-29T13:34:33.724017+00:00",
+                     "end":  "2026-12-29T13:34:53.552802+00:00",
+                     "wall_s":  18.233187299978454,
+                     "cpu_s":  16.0,
+                     "peak_MiB":  164.31,
+                     "status":  "pass",
+                     "exit":  0,
+                     "source":  "c4853e4536c48eff0f822e2dcc23a3d5242f13eb0cc39b33de7002cb4e5c746b"
+                 },
+                 {
+                     "name":  "cIndependent",
+                     "start":  "2026-12-29T13:38:15.188765+00:00",
+                     "end":  "2026-12-29T13:38:17.522864+00:00",
+                     "wall_s":  2.327387400029693,
+                     "cpu_s":  2.046875,
+                     "peak_MiB":  76.67,
+                     "status":  "pass",
+                     "exit":  0,
+                     "source":  "27b79cac8dfd30c727f1d7689fbf15f0be7ff912f1f2c2843df8a514932207aa"
+                 },
+                 {
+                     "name":  "cReplay",
+                     "start":  "2026-12-29T13:41:26.048818+00:00",
+                     "end":  "2026-12-29T13:42:26.387313+00:00",
+                     "wall_s":  60.330482799967285,
+                     "cpu_s":  57.921875,
+                     "peak_MiB":  171.17,
+                     "status":  "pass",
+                     "exit":  0,
+                     "source":  "884d6de1552ea83e187fb8f49d2a8b509dec6e48ddf9be51c16027dbd0548992"
+                 },
+                 {
+                     "name":  "cScore",
+                     "start":  "2026-12-29T13:36:43.802468+00:00",
+                     "end":  "2026-12-29T13:36:48.993885+00:00",
+                     "wall_s":  5.184316800034139,
+                     "cpu_s":  3.96875,
+                     "peak_MiB":  100.84,
+                     "status":  "pass",
+                     "exit":  0,
+                     "source":  "e6cb26f019504f1bd7e10c8dc233b7fef651f6cb6fa45f4a7f6ebf03627d924b"
+                 },
+                 {
+                     "name":  "cStress",
+                     "start":  "2026-12-29T13:39:12.372756+00:00",
+                     "end":  "2026-12-29T13:39:32.674857+00:00",
+                     "wall_s":  20.29551220004214,
+                     "cpu_s":  18.734375,
+                     "peak_MiB":  166.41,
+                     "status":  "pass",
+                     "exit":  0,
+                     "source":  "2dbc3fada849a02aea1468e18e0c16174158b589769a13f144ca0cbe5d51427f"
+                 }
+             ],
+    "replay":  [
+                   {
+                       "name":  "forecast",
+                       "original_manifest_sha256":  "7154484fc4c04edc75ef882722935a13cc5c314ebc051788f7fd27f7a80fa245",
+                       "replay_manifest_sha256":  "7154484fc4c04edc75ef882722935a13cc5c314ebc051788f7fd27f7a80fa245"
+                   },
+                   {
+                       "name":  "scores",
+                       "original_manifest_sha256":  "63ae06fca2e380edd952c31f80b7a67c68988de6e8dfc7aba484b52ddbef0930",
+                       "replay_manifest_sha256":  "63ae06fca2e380edd952c31f80b7a67c68988de6e8dfc7aba484b52ddbef0930"
+                   },
+                   {
+                       "name":  "checks",
+                       "original_manifest_sha256":  "79745881e383aaa34ae15ffec82bd16227a7f7d31f5a36e70aa606706ea06498",
+                       "replay_manifest_sha256":  "79745881e383aaa34ae15ffec82bd16227a7f7d31f5a36e70aa606706ea06498"
+                   },
+                   {
+                       "name":  "decomposition",
+                       "original_manifest_sha256":  "ff388abba612fb336509fdbdb4480ef85a57ebdc706019512fb33552f35436b0",
+                       "replay_manifest_sha256":  "ff388abba612fb336509fdbdb4480ef85a57ebdc706019512fb33552f35436b0"
+                   }
+               ],
+    "independent":  [
+                        "204 forecast checks, charge and censor ledgers, paired whole-cell intervals passed.",
+                        "all maximum channel deviations [1.864286502950563e-11, 1.0302869668521453e-12, 6.719069745031447e-13, 2.326316916878568e-11, 3.0802027595200343e-12]",
+                        "Independent free replay all_c5s36_be37_main onset_s 587 Q_abs_mAh 62.98772236791139 taper_MAE_A 0.7241143839120372",
+                        "lower maximum channel deviations [2.566657997249422e-11, 1.667110893777135e-12, 6.004086117172847e-13, 2.291500322826323e-11, 2.8137492336099967e-12]",
+                        "Independent free replay lower_c5s36_be37_main onset_s 587 Q_abs_mAh 83.29832356638845 taper_MAE_A 0.9577187427444107"
+                    ],
+    "note":  "Draft serialization included redundant PowerShell provider metadata. Final receipt retains only check results and sanitized timing metadata."
+}

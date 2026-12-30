@@ -1,0 +1,84 @@
+{
+ "ledger": {
+  "complete_jobs": 319,
+  "failed": [
+   "eAudit",
+   "sSynthetic",
+   "manufact",
+   "manufact2",
+   "eReduced",
+   "eReducedVerify"
+  ],
+  "last": "2026-12-29T17:34:00.730009+00:00",
+  "cpu_hours": 29.650746527777777,
+  "minimum_free_MiB": {
+   "C": 16101,
+   "D": 186087
+  },
+  "min_available_RAM_MiB": 13571,
+  "largest_worker_sample_MiB": 249.59,
+  "peak_tree_MiB": 70,
+  "samples": 10934
+ },
+ "closeout": {
+  "complete_jobs": 25,
+  "failed": [
+   "eFinal",
+   "reduce",
+   "dryZip",
+   "dryZip2",
+   "dryZip3",
+   "dryZip4"
+  ],
+  "last": "2026-12-30T09:38:27.528730+00:00",
+  "cpu_hours": 0.03169270833333333,
+  "minimum_free_MiB": {
+   "C": 14467,
+   "D": 185984
+  },
+  "min_available_RAM_MiB": 14492,
+  "largest_worker_sample_MiB": 750.78,
+  "peak_tree_MiB": 86,
+  "samples": 56
+ },
+ "start": "2026-12-29T13:28:27+00:00",
+ "deadline": "2026-12-30T04:28:27+00:00",
+ "resumed": "2026-12-30T09:20:24+00:00",
+ "launch": {
+  "available_for_phase_MiB": 192,
+  "cap_MiB": 256,
+  "floor_MiB": {
+   "C": 12288,
+   "D": 162560
+  },
+  "free_MiB": {
+   "C": 16149,
+   "D": 186212
+  },
+  "margin_MiB": 128,
+  "mode": "compact",
+  "protected_finish_MiB": 64,
+  "run_MiB": 0,
+  "status": "OK",
+  "target": "D"
+ },
+ "protected": 287,
+ "git": [
+  {
+   "head": "33cc58912ee826a71eff970a8995e92d24bee163",
+   "index": "70e75212b2c43ac484bc2187f532dab4f44fb520b189b09f9b123ac457f6786f",
+   "status_sha256": "0d4e1eda023928bc92739af04f5f039284b34353707e83872ce90ac3901604a2",
+   "entries": 151775,
+   "refs": "439327e59db140bdf94e1a397a38379f21a53670c2d19234c4463d3c7e8d8164"
+  },
+  {
+   "head": "b288b667a06f5d1f59ddb075b4635fe751951726",
+   "index": "f42e606db1bd49f0ebe534e8cc6d20971ff22f53aee61734269d843d7af6f4c0",
+   "status_sha256": "2f415b763ae09998d88a09c80bf3c38eb1772de62ef4c6a0c3ea3d24bcdbd7d8",
+   "entries": 12,
+   "refs": "eb66d6a1e395d756a50829e8c1462ab6ec7caabbfb13c7f2e98efaa562a521c3"
+  }
+ ],
+ "ledger_sha256": "e03a4b1f7191dffc91946021dab9cc8d42f622167928901179d9c872c88857ed",
+ "note": "Through pre-package audit. Closure outside ZIP records packaging and verification separately."
+}

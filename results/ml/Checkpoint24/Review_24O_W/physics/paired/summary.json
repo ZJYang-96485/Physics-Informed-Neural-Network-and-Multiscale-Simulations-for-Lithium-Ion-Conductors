@@ -1,0 +1,173 @@
+{
+ "algebraic_floor": {
+  "lag": 0.0001,
+  "mV": 1e-06
+ },
+ "arm_weights": {
+  "F-R": [
+   0.5,
+   0.5,
+   -0.5,
+   -0.5
+  ],
+  "F-R_B": [
+   1,
+   0,
+   -1,
+   0
+  ],
+  "F-R_O": [
+   0,
+   1,
+   0,
+   -1
+  ],
+  "FB": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "FO": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "O-B": [
+   -0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "O-B_F": [
+   -1,
+   1,
+   0,
+   0
+  ],
+  "O-B_R": [
+   0,
+   0,
+   -1,
+   1
+  ],
+  "RB": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "RO": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "interaction": [
+   -1,
+   1,
+   1,
+   -1
+  ],
+  "mean": [
+   0.25,
+   0.25,
+   0.25,
+   0.25
+  ]
+ },
+ "available_n_d_sub": [
+  [
+   48,
+   0,
+   1
+  ],
+  [
+   48,
+   1,
+   1
+  ],
+  [
+   32,
+   0,
+   1
+  ],
+  [
+   32,
+   1,
+   1
+  ],
+  [
+   32,
+   0,
+   2
+  ]
+ ],
+ "event_rows": 1080,
+ "geometry_index_sha256": "8fe79e53f0c1e9a74407a32a92691863a83c3f2535c1bea078dd134d6d9ea074",
+ "high": 0.7949617296261796,
+ "history_records": 60,
+ "history_weights": {
+  "A": [
+   1,
+   0
+  ],
+  "A-B": [
+   1,
+   -1
+  ],
+  "B": [
+   0,
+   1
+  ]
+ },
+ "law_pairs": 630,
+ "low": 0.7893238172443289,
+ "maximum": {
+  "audit_balance": 1.1077027333047144e-10,
+  "audit_bounds": 0.0,
+  "audit_cg_steps": 38813,
+  "audit_event_current": 1.6675065248971262e-15,
+  "audit_fixed_current_A": 1.3519430903886587e-27,
+  "audit_high": 0.7949617296261796,
+  "audit_immobile": 0.0,
+  "audit_integral": 1.7926849241178822e-14,
+  "audit_inventory": 1.7905489019038506e-14,
+  "audit_jump": 7.492789775137537e-16,
+  "audit_kinetic": 1.9993557464405958e-08,
+  "audit_law": 0.0,
+  "audit_local": 1.7030160985177333e-09,
+  "audit_low": 0.7921467866930848,
+  "audit_max_abs_flux": 0.07776502408359347,
+  "audit_net_extraction": 0.0017544924977105942,
+  "audit_net_storage": 0.0017544924977263069,
+  "audit_rate": 1.77050098333489e-11,
+  "audit_rejected": 0,
+  "audit_sheet": 1.4216757821004552e-09,
+  "audit_steps": 1440,
+  "audit_trace_current_A": 5.8245088191669394e-24,
+  "audit_worst_outer": 3.0,
+  "final_net_error": 1.605248052538588e-14,
+  "max_current_abs_A": 2.4233807008389483e-27,
+  "max_inventory_error": 1.1275702593849246e-17
+ },
+ "paired_records": 3024,
+ "parent": 48,
+ "peak_abs_rest_current_A": 6.0628585485389405e-28,
+ "placement_id": {
+  "0": 0.0,
+  "1": 0.5
+ },
+ "rejected": 0,
+ "sensitivity": "32/48 mesh, two placements, half time only at 32 shift0, algebraic floor proxy",
+ "signed_rest_events": 720,
+ "source": {
+  "features.py": "6dce94c3d73fdf194a4a87d417a932da9e9de0b171053647e85e5c255413a1c0",
+  "kinetics.py": "2cea58881c55104301ce7fd9a0aac8a1c3709cd0cf5e40a63dd3f31c1a287862",
+  "legacy.py": "9dfacb5f86ea404e422c731426ec2a066d42c1401bac4bfaa23238d1d33d90f4",
+  "run_particle.py": "4193f0924f27426a27b0f5ba6a1aab67b5999e5daa2c3102a35bded343d91cc2"
+ },
+ "source_cases": 120,
+ "total_steps": 103680
+}

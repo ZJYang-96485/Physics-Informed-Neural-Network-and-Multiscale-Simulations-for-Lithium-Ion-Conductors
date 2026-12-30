@@ -1,0 +1,18 @@
+{
+ "script": "2dbc3fada849a02aea1468e18e0c16174158b589769a13f144ca0cbe5d51427f",
+ "score_manifest": "63ae06fca2e380edd952c31f80b7a67c68988de6e8dfc7aba484b52ddbef0930",
+ "forecast_manifest": "7154484fc4c04edc75ef882722935a13cc5c314ebc051788f7fd27f7a80fa245",
+ "cases": 204,
+ "seed": 240415,
+ "from_s": 241,
+ "to_s": 3600,
+ "fields": [
+  "t_s",
+  "I_A",
+  "V_V",
+  "Q_Ah",
+  "T1_C",
+  "E_Wh"
+ ],
+ "equality": "float64 payload and controller diagnostics"
+}
