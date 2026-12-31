@@ -1,0 +1,411 @@
+{
+ "extra": 0,
+ "extra_tau_s": 1.0,
+ "historical": {
+  "RC1_24N": {
+   "coef": [
+    4.070198310546173
+   ],
+   "poles": [
+    3
+   ],
+   "tau_s": [
+    30.0
+   ],
+   "train_rms_mV": 0.8766503943050657
+  },
+  "RC2_24N": {
+   "coef": [
+    2.770888953564695,
+    2.173707254136177
+   ],
+   "poles": [
+    3,
+    4
+   ],
+   "tau_s": [
+    30.0,
+    100.0
+   ],
+   "train_rms_mV": 0.8681260607859174
+  }
+ },
+ "matched": {
+  "B": {
+   "coef": [
+    5.805785359816788,
+    5.842800276378832
+   ],
+   "feature": "B",
+   "law": "constant",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "B_slope": {
+   "coef": [
+    6.205391949514422,
+    5.846177161282602
+   ],
+   "feature": "B",
+   "law": "affine",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "RC": {
+   "coef": [
+    5.805785359816779,
+    5.84280027637883,
+    0.0
+   ],
+   "feature": "RC",
+   "law": "constant",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "RC_slope": {
+   "coef": [
+    6.205391949514437,
+    5.846177161282593,
+    0.0
+   ],
+   "feature": "RC",
+   "law": "affine",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "RC_state": {
+   "coef": [
+    0.0,
+    2.121355822500917,
+    11.821290440542757,
+    0.0
+   ],
+   "feature": "RC",
+   "law": "affine",
+   "poles": [
+    1
+   ],
+   "state": true
+  },
+  "RC_unit": {
+   "coef": [
+    5.0633654083679245,
+    5.585423998011327,
+    1.0
+   ],
+   "feature": "RC",
+   "law": "constant",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "coupled": {
+   "coef": [
+    5.460846259326891,
+    0.3181979624526144,
+    4.449909121961747
+   ],
+   "feature": "coupled",
+   "law": "constant",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "coupled_slope": {
+   "coef": [
+    5.8315476139255376,
+    0.0,
+    4.715633494488104
+   ],
+   "feature": "coupled",
+   "law": "affine",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "coupled_state": {
+   "coef": [
+    4.831790542115122,
+    0.0,
+    6.350303593788693,
+    0.0
+   ],
+   "feature": "coupled",
+   "law": "affine",
+   "poles": [
+    1
+   ],
+   "state": true
+  },
+  "coupled_unit": {
+   "coef": [
+    5.728269372178433,
+    4.601291256192209,
+    1.0
+   ],
+   "feature": "coupled",
+   "law": "constant",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "current": {
+   "coef": [
+    11.636646386294563
+   ],
+   "feature": "current",
+   "law": "constant",
+   "poles": [],
+   "state": false
+  },
+  "m37": {
+   "coef": [
+    5.58906471254446,
+    3.8223934428708106,
+    1.3275911990164753
+   ],
+   "feature": "m37",
+   "law": "constant",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "m37_slope": {
+   "coef": [
+    5.895319148640421,
+    2.955482556704375,
+    1.8994494833593025
+   ],
+   "feature": "m37",
+   "law": "affine",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "m37_state": {
+   "coef": [
+    5.008012097421292,
+    0.0,
+    4.858320732429078,
+    0.0
+   ],
+   "feature": "m37",
+   "law": "affine",
+   "poles": [
+    1
+   ],
+   "state": true
+  },
+  "m37_unit": {
+   "coef": [
+    5.642541849741635,
+    4.320941111445516,
+    1.0
+   ],
+   "feature": "m37",
+   "law": "constant",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "robin": {
+   "coef": [
+    5.4408129208345795,
+    3.9777018687891545,
+    1.3002957513114166
+   ],
+   "feature": "robin",
+   "law": "constant",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "robin_slope": {
+   "coef": [
+    5.67605516126584,
+    3.1411367379721815,
+    1.8858804207021933
+   ],
+   "feature": "robin",
+   "law": "affine",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "robin_state": {
+   "coef": [
+    4.4794633713546945,
+    0.0,
+    5.131378479365738,
+    0.0
+   ],
+   "feature": "robin",
+   "law": "affine",
+   "poles": [
+    1
+   ],
+   "state": true
+  },
+  "robin_unit": {
+   "coef": [
+    5.525101185763227,
+    4.4084355130481585,
+    1.0
+   ],
+   "feature": "robin",
+   "law": "constant",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "sphereA": {
+   "coef": [
+    6.636850628330314,
+    0.0,
+    7.7168754140639475
+   ],
+   "feature": "sphereA",
+   "law": "constant",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "sphereA_slope": {
+   "coef": [
+    7.016051607551043,
+    0.0,
+    7.753571573965057
+   ],
+   "feature": "sphereA",
+   "law": "affine",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "sphereA_state": {
+   "coef": [
+    6.27749149621389,
+    0.0,
+    10.314297180811698,
+    0.0
+   ],
+   "feature": "sphereA",
+   "law": "affine",
+   "poles": [
+    1
+   ],
+   "state": true
+  },
+  "sphereA_unit": {
+   "coef": [
+    5.9268310279208345,
+    5.072275939656551,
+    1.0
+   ],
+   "feature": "sphereA",
+   "law": "constant",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "sphereV": {
+   "coef": [
+    6.486613287137434,
+    0.0,
+    5.045655301160463
+   ],
+   "feature": "sphereV",
+   "law": "constant",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "sphereV_slope": {
+   "coef": [
+    6.851341332421505,
+    0.0,
+    5.083128631746589
+   ],
+   "feature": "sphereV",
+   "law": "affine",
+   "poles": [
+    1
+   ],
+   "state": false
+  },
+  "sphereV_state": {
+   "coef": [
+    6.072629705657461,
+    0.0,
+    6.782345613425911,
+    0.0
+   ],
+   "feature": "sphereV",
+   "law": "affine",
+   "poles": [
+    1
+   ],
+   "state": true
+  },
+  "sphereV_unit": {
+   "coef": [
+    5.944093092140629,
+    4.681432722937111,
+    1.0
+   ],
+   "feature": "sphereV",
+   "law": "constant",
+   "poles": [
+    1
+   ],
+   "state": false
+  }
+ },
+ "origin_excess": {
+  "coupled": 0.0,
+  "m37": 0.0,
+  "robin": 2.2737367544323206e-13,
+  "sphereA": 0.0,
+  "sphereV": 0.0
+ },
+ "origin_mV": 3564.0936687654544,
+ "poles": [
+  1
+ ],
+ "slopes": {
+  "affine": [
+   1229.3957381325993,
+   112.97710407554136
+  ],
+  "constant": [
+   1083.4116573032659,
+   1083.4116573032659
+  ]
+ },
+ "sphere": "sphereA",
+ "taus_s": [
+  3.0
+ ]
+}

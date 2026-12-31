@@ -1,0 +1,95 @@
+{
+ "error": null,
+ "first": 0,
+ "last": 1375793,
+ "md5": "5dfc30192e168ac0fd15b4deb129f5ba",
+ "n": 1375794,
+ "offset": 0,
+ "origin": "Zenodo CSV, HTTP gzip with contiguous range continuation if needed",
+ "sha256": "b85e04cdac0da494bf8e2d4f9eaab1a2272b71e617be1d61f6e993a16172017a",
+ "size": 272569809,
+ "structured": {
+  "Ah_Ah": {
+   "changes_within_pause": 0,
+   "decreases": 36,
+   "increases": 48348
+  },
+  "Ah_Set": {
+   "changes_within_pause": 35,
+   "decreases": 71,
+   "increases": 48348
+  },
+  "Ah_Step": {
+   "changes_within_pause": 0,
+   "decreases": 72,
+   "increases": 48348
+  },
+  "DataSet_first_gaps_row_group_stride_s": [
+   [
+    1444,
+    2,
+    2.0,
+    0.10492214083477336
+   ]
+  ],
+  "DataSet_minus_id_min_max": [
+   2.0,
+   3.0
+  ],
+  "DataSet_nonunit_steps": 1,
+  "DataSet_nonunit_steps_during_load": 0,
+  "Wh_Wh": {
+   "changes_within_pause": 0,
+   "decreases": 36,
+   "increases": 48348
+  },
+  "command_disagreement": 0,
+  "compared": 1375794,
+  "field_order": [
+   "time_s",
+   "current_A",
+   "potential_V",
+   "temperature_C"
+  ],
+  "first_outside": null,
+  "max_abs": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "nonfinite_by_col": {
+   "1": 0,
+   "10": 0,
+   "11": 0,
+   "12": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0
+  },
+  "outside_tolerance": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "unequal": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "verified_md5": true,
+ "invalid": 0,
+ "nonsequential": 0,
+ "repeated": 0,
+ "excerpt_sha256": "742e0dda2c84e532796405d22169276f726496b9a9d7449d0dd4cc38673c2ee2",
+ "consistent_with_earlier_selection": true,
+ "counters_match_sparse": true,
+ "downward_counter_steps_at_charge_start": 36
+}

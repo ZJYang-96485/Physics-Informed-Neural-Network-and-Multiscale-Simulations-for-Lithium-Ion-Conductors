@@ -1,0 +1,22 @@
+{
+ "decoded": {
+  "blinding.csv": "5c8406c4e955f2a9472fa4c8fd8ce918d8df6aa42fefd963d84e34aef597bcc2",
+  "coordinates.csv": "1e72d855a09b27768020e64c307af5a0c5c9f575c70a95539514fb055d75db28",
+  "examples.csv.gz": "616c24a9abc9360c1e403cb9dc9253b1f20711edcc0265babf8ff1fb1b1c3a27",
+  "rates.csv.gz": "b8833203e833afd12b598ea1d1e74b75b604ad428cac40a4c26099232d288dd3",
+  "signals.csv": "d8e3fa7cb1ccf4fa4a581779da195163533eeb03918a58f79874d29fe04eb2d1",
+  "summary.csv.gz": "09a40e95ee99e67a647f18d04557361d0109114b21d081856543974f8453a31c",
+  "wilson.csv.gz": "fcb66f358ad5ee4d6358ae3968ea417590c291bd9d61378052fed24680c9f372"
+ },
+ "draws": 4096,
+ "lock": "f669233d7f41fbd09ea325e2da5f8f9c288b446892ee006d3889ac6adba65e19",
+ "mode": "final",
+ "parent_csv_sha256": "a9ff11f5bcc03b2c441e4952986e94c78c99e05e0d487e307feaa8a54059c5e0",
+ "seed": 240416,
+ "source": {
+  "blind.py": "540a7588cd3a786cf94550edc5702f9aad7ac8e4e0877d913a77250d1430193e",
+  "challenge.py": "4ad6cfc77dbad459d147181220e0d67ad877e51882cfb70e01f4f6ef3c997d83",
+  "inject.py": "f033c9926b7a318babf0ebd784a40f01b6364dcdd292a347198d07d3ad6a8e3f",
+  "study.py": "d0eecb621600840fa1a8f82be18d78a4a15ce4dfa5ad9d57d704cdf2c917ffc3"
+ }
+}

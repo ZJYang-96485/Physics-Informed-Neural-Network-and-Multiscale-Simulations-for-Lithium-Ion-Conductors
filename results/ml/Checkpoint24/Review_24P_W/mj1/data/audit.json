@@ -1,0 +1,28 @@
+{
+ "trigger": "audit before fit",
+ "quarantined": [],
+ "steps": 48,
+ "evaluations": 12,
+ "tested_60s_windows": 580,
+ "cross_step_pairs": 163836,
+ "positive_affine_or_exact_pairs": 0,
+ "defects": 15,
+ "missed": 1,
+ "clean": 2,
+ "clean_false_alerts": 1,
+ "locked_plan": "c7124fcd1251336a011402d29678774ea7a6c8015d36a74ccaa57ad089954b3d",
+ "legacy_pins": {
+  "forecast/inputs.csv": "ad80d2e0e5d7896f62dbfd87f2c3e31dbe172623b0c0c68330196ee6e7787f09",
+  "forecast/basis.json": "e8500a8bc8f9e51fcb8e8169df5d098ca40c407bfa78b2c9f9597bc56c7cfd40",
+  "plan.json": "4716738a5e1603bbe57a2968cd9f9981271cefbdbd4ae12eb26fba0a17514f3e",
+  "forecast/controller.csv": "e39ceca6f84584c7dcb529b8eee34dc3aacfd5b1f1b4b41be00f08068a691306",
+  "forecast/predictions.npz": "1a2d46d89bee0265b23849a7b9b99d1bce5bdf1ae8b07d03085ddb25f5c06aeb",
+  "scores/per_case.csv": "eb04f82b28fcedfd4651eabb387179ee13015fd145c2bb0c2369da9ec1e91e77"
+ },
+ "method": {
+  "common.py": "ced752679bef5a6c1f07c9f0194847d7523b90cf769c030f49194544d13f81bb",
+  "quality.py": "967210b51625730594d03d66b5d100dbe662ce78a3adef2a98082b37bc5845ab",
+  "workbook.py": "29caa168588c42ba09fd7c9d66aef2316bc98b6cd00b9d3a656eb6b26f7c501c",
+  "audit.py": "9c0335854d8c410aa161450d7a0855534961ea6e05ba4bc9e07b2917deeb4ec3"
+ }
+}

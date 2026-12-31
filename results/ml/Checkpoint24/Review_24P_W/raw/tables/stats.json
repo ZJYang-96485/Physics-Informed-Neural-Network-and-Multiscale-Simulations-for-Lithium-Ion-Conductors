@@ -1,0 +1,99 @@
+{
+ "boundaries": {
+  "off_counter_Wh": 0.0,
+  "off_counter_mAh": 0.0,
+  "off_integral_mAh": 0.0004481320602526674,
+  "off_linear_Wh": 1.74730078412548e-06,
+  "on_counter_Wh": 5.700308586146299e-08,
+  "on_counter_mAh": 1.4725917937114424e-05,
+  "on_integral_mAh": 7.335902901008253e-06,
+  "on_linear_Wh": 2.8392131515924942e-08,
+  "pre_counter_Wh": -2.4257179047632978e-08,
+  "pre_counter_mAh": -6.253317475645566e-06,
+  "pre_integral_mAh": -3.1266587389565675e-06,
+  "pre_linear_Wh": -1.2128444834482267e-08
+ },
+ "counter_excluded_pulses": [],
+ "max_Q_reproduction_mV": 4.517843876783445e-10,
+ "max_abs_Q_effect_mV": 5.489145742387791e-06,
+ "nominal": "50b3ee441c9d1e89dd67a064cc9f5943fb6a647f06e48c0d4dcb4cef235af55b",
+ "sustained": {
+  "counter_Wh": 0.04337377770404659,
+  "counter_mAh": 11.168027544889673,
+  "decreases_Wh": 0,
+  "decreases_mAh": 0,
+  "equivalent_seconds_min_max": [
+   -0.0020413299227859103,
+   0.0015864399546692647
+  ],
+  "flat_Wh": 0,
+  "flat_mAh": 0,
+  "integral_mAh": 11.168025902834046,
+  "linear_Wh": 0.043373767530472195,
+  "outside_sample_bounds": [
+   18,
+   26
+  ],
+  "power_trap_Wh": 0.043373767530531494,
+  "resid_Wh": 1.0173574385274192e-08,
+  "resid_mAh": 1.6420556270685394e-06,
+  "worst_max_incr_diff_set_mAh": [
+   25,
+   3.191891195797325e-15
+  ],
+  "worst_max_incr_diff_step_mAh": [
+   25,
+   3.191891195797325e-15
+  ],
+  "worst_resid_Wh": [
+   11,
+   -2.0256761164294534e-09
+  ],
+  "worst_resid_mAh": [
+   11,
+   -5.670230889265326e-07
+  ]
+ },
+ "transition": {
+  "counter_Wh": 0.0433738104499534,
+  "counter_mAh": 11.168036017490135,
+  "decreases_Wh": 36,
+  "decreases_mAh": 36,
+  "equivalent_seconds_min_max": [
+   -0.0633827721773075,
+   -0.05949480188780736
+  ],
+  "flat_Wh": 36,
+  "flat_mAh": 36,
+  "integral_mAh": 11.168478244138461,
+  "linear_Wh": 0.043375531094943014,
+  "outside_sample_bounds": [],
+  "power_trap_Wh": 0.04337553155067949,
+  "resid_Wh": -1.7206449896088453e-06,
+  "resid_mAh": -0.00044222664832603564,
+  "worst_max_incr_diff_set_mAh": [
+   25,
+   3.191891195797325e-15
+  ],
+  "worst_max_incr_diff_step_mAh": [
+   11,
+   0.5583994632947037
+  ],
+  "worst_resid_Wh": [
+   24,
+   -7.125535035059846e-08
+  ],
+  "worst_resid_mAh": [
+   11,
+   -1.7603325338955145e-05
+  ]
+ },
+ "whole": {
+  "counter_Wh": 0.0433738104499534,
+  "counter_mAh": 11.168036017490135,
+  "outside_Wh": 0.0,
+  "outside_mAh": 0.0,
+  "resid_Wh": -1.7206449896139953e-06,
+  "resid_mAh": -0.0004422266483263826
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "payload": {
+  "components.csv.gz": "ce99db17efc274d870e17efdd39999fc2c3d1efaa9978958fd69919d4b568d98",
+  "initial.csv": "db707dba67c43a1d84fdb90d908fefc951cad47df70e8aca7d2fbad7cdfa9d47"
+ },
+ "plan_sha256": "465797991562d37f17d22904706b61c97996f2f0fd760e04905037550067c6f8",
+ "stats": {
+  "phase_index": {
+   "load": "native Charge row",
+   "pause": "fixed_rest.csv.gz row per pulse"
+  },
+  "rows": 7087,
+  "unit": "mV"
+ },
+ "utc": "2026-12-30T10:25:01.909427+00:00"
+}

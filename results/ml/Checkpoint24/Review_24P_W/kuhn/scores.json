@@ -1,0 +1,114 @@
+{
+ "payload": {
+  "case.csv.gz": "0be289e5eae934936456a419c3205147ee558060ba54f55ccec223389142218c",
+  "decision.csv": "37f6d6900cdc2b0a96481a191f67a06ea01653bc94766c8b3eddfb6f6fb8b0ad",
+  "late.csv.gz": "e7b0c9501de23745390cb023c4827f5c403afd12840cba0d2a66580bdb172191",
+  "paired.csv.gz": "1728ac9aa4ec46158513a1005cf31c93e9bcfc2779b7ade1c1c442fef6eeb47c",
+  "sensitivity.csv.gz": "7f0ecdbc23301659a1ef8c030b7055f8f9f3eaa28bb7f88d61ead6b8fed96780",
+  "summary.csv.gz": "25901ddf7d4b9aab046cefb31a3e9a41c0da7bd56714f3c6adc476c54b8c9e4e"
+ },
+ "plan_sha256": "465797991562d37f17d22904706b61c97996f2f0fd760e04905037550067c6f8",
+ "stats": {
+  "comparison_count": 3672,
+  "max_error_mV": 4.9965365178650245e-11,
+  "max_gain_or_guard_mV": 2.120970066243899e-12,
+  "numerical": [
+   "time",
+   "mesh",
+   "placement"
+  ],
+  "observations": [
+   "timing",
+   "step",
+   "jitter",
+   "drift"
+  ],
+  "other_physical": [
+   "slope",
+   "exchange",
+   "diffusion",
+   "loading",
+   "state_D",
+   "state_i0"
+  ],
+  "paired": 3456,
+  "replayed_24O_rows": 2232,
+  "required_controls": 4,
+  "screen": [
+   {
+    "branch": "load",
+    "clears": 0,
+    "mode": "fixed",
+    "model": "coupled"
+   },
+   {
+    "branch": "load",
+    "clears": 0,
+    "mode": "secant",
+    "model": "coupled"
+   },
+   {
+    "branch": "load",
+    "clears": 0,
+    "mode": "fixed",
+    "model": "robin"
+   },
+   {
+    "branch": "load",
+    "clears": 0,
+    "mode": "secant",
+    "model": "robin"
+   },
+   {
+    "branch": "load",
+    "clears": 0,
+    "mode": "fixed",
+    "model": "m37"
+   },
+   {
+    "branch": "load",
+    "clears": 0,
+    "mode": "secant",
+    "model": "m37"
+   },
+   {
+    "branch": "rest",
+    "clears": 0,
+    "mode": "fixed",
+    "model": "coupled"
+   },
+   {
+    "branch": "rest",
+    "clears": 0,
+    "mode": "secant",
+    "model": "coupled"
+   },
+   {
+    "branch": "rest",
+    "clears": 0,
+    "mode": "fixed",
+    "model": "robin"
+   },
+   {
+    "branch": "rest",
+    "clears": 0,
+    "mode": "secant",
+    "model": "robin"
+   },
+   {
+    "branch": "rest",
+    "clears": 0,
+    "mode": "fixed",
+    "model": "m37"
+   },
+   {
+    "branch": "rest",
+    "clears": 0,
+    "mode": "secant",
+    "model": "m37"
+   }
+  ],
+  "withheld_independent_transfer": true
+ },
+ "utc": "2026-12-30T10:23:18.928578+00:00"
+}

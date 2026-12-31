@@ -1,0 +1,7 @@
+# Secondary diagnostic after inspecting the 48³ results
+
+The first two parents both gave negative blocked F−R under A. The third, 240416, reversed that sign on the 48³ grid. This triggered a **post hoc, mechanistic** decomposition before its 64³ result. The prespecified tests, decision gates, parents and observation challenge are unchanged.
+
+Use every one of the four planned grain networks, both access states, A, nominal 32³ placement zero, 0.5 s through the last load. For the grains whose F and R axes differ, start at R and replace the axis by its F value in every possible subset. This enumerates the finite differences needed for a Shapley attribution of a fixed intervention over every possible ordering. The only response of interest is the change in terminal voltage, expressed in µV, from the all-R to the all-F endpoint. No search for improved designs. No selection of a preferred subset or parent. Cases do not supply extra independent networks. Apply the original local, sheet, kinetic, inventory, current and bounds checks through load. Reuse the four D48 endpoints.
+
+Compare signed contributions, positive and negative totals and additivity, both wall conditions and the numerical 64³ endpoint checks. Compute the area-weighted change in projection on the slow axis at the wet surface as a geometry-only interpretation aid. Report competing contributions and failures of a surface-only interpretation. Do not attach the fine-mesh uncertainty to individual grain contributions or reinterpret this calculation as experimental or predictive validation.

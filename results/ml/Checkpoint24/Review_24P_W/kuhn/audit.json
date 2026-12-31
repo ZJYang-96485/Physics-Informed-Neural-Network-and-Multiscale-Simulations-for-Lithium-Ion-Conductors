@@ -1,0 +1,38 @@
+{
+ "payload": {
+  "events.csv.gz": "da4033306c466e9dd1582a72a3deafab1f6680a59367980c22458d4ec5d78155",
+  "excerpts.csv.gz": "a95599a1f9faa0a85e22ab9f6f49fef17cedc6a70d9c679deb43e41f25a648b4",
+  "fixtures.csv": "1e7ff2e02e174d0efd6186fa80bb0b5efff256435ef273635ae392efb949f515",
+  "groups.csv.gz": "a6c7c5f93442c3e40736226e9cba24c73b8db8aa57ef42739b109a2115fb6269",
+  "increments.csv.gz": "394c0710cdfb4a378682994edc5db9de5e0b17104b05270286304528fbaf4eb0",
+  "pairs.csv.gz": "d694e1b4f28468fb3d34c664466361a03baef10d8f5058377b9ae55da8287403"
+ },
+ "plan_sha256": "465797991562d37f17d22904706b61c97996f2f0fd760e04905037550067c6f8",
+ "stats": {
+  "command_sha256": "57d9f53fe2574188b575b56fdda09ac7dbe971b41e16655f287fe2a363eef9c7",
+  "confirmed_hard_failures": 0,
+  "eligible": 36,
+  "energy_Wh": 0.04337553109494301,
+  "excerpt_rows": 7354,
+  "fixture_false_alarms": 0,
+  "fixture_misses": [
+   "unreferenced_constant_offset",
+   "requantized_interpolation"
+  ],
+  "groups": 76,
+  "mismatch_Wh": 4.336808689942018e-19,
+  "mismatch_mAh": 1.1102230246251565e-16,
+  "native_sha256": "8692c4acc8cd7235ae3138f85622356866cddaa85bd352e9b10fc747444ad190",
+  "net_mAh": 11.168478244138456,
+  "pulses": 36,
+  "repeatability": "Unknown. No matched independent specimen.",
+  "rows": 1375794,
+  "uniqueness": {
+   "affine": 0,
+   "exact": 0,
+   "offset_uV": 0
+  },
+  "warning_groups": []
+ },
+ "utc": "2026-12-30T10:20:21.522961+00:00"
+}

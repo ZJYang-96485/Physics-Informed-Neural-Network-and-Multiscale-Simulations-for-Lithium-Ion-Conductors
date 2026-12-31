@@ -1,0 +1,17 @@
+{
+ "score_scripts": {
+  "metrics.py": "5fcbb36d151483bc2c06022810000dc068bf12e50bfb3992af2b4b376d92175c",
+  "score.py": "f8b6bfbeb061b417c3b3fdf89f311bb06bc70c7e7376cda6693f20cf19af2541"
+ },
+ "freeze": "d168e52b4323a81d3e38cf4a907c7a4564c471cabd0b0688f42bd5d6e703815b",
+ "cases": 1008,
+ "leak_tests": 204,
+ "historical_cases": 204,
+ "historical_metrics": 9216,
+ "max_abs_error": 0.0,
+ "independent_cells": 4,
+ "unseen_cells": 0,
+ "bootstrap_seed": 240301,
+ "draws": 10000,
+ "leak_seed": 240416
+}

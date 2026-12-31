@@ -1,0 +1,16 @@
+synthetic_fixture,target,observed,missed,extra,clean_false_alarm
+clean_constant_current,,,,,0
+clean_quantized,,,,,0
+sign_flip,polarity|level,level|polarity,,,0
+duplicate,exact|offset|affine,affine|exact|offset,,,0
+rescaled,affine,affine,,,0
+shifted_copy,offset|affine,affine|offset,,,0
+unreferenced_constant_offset,offset,,offset,,0
+broken_clock,clock,clock,,,0
+missing_rows,gap,gap,,,0
+missing_temperature,nonfinite,nonfinite,,,0
+frozen_temperature,frozen_temperature,frozen_temperature,,,0
+frozen_voltage,frozen_voltage,frozen_voltage,,,0
+step,voltage_step,voltage_step,,,0
+piecewise_interpolation,linear_voltage,linear_voltage,,,0
+requantized_interpolation,linear_voltage,,linear_voltage,,0

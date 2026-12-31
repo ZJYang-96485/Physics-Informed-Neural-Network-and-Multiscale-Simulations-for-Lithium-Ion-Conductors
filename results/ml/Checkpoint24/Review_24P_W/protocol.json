@@ -1,0 +1,85 @@
+{
+ "arm": [
+  "FB",
+  "FO",
+  "RB",
+  "RO"
+ ],
+ "grid": [
+  32,
+  48,
+  64
+ ],
+ "placement": [
+  0,
+  0.5
+ ],
+ "dt_s": [
+  0.5,
+  0.25
+ ],
+ "loads_mA": {
+  "A": [
+   1,
+   0.25,
+   0.5
+  ],
+  "B": [
+   0.25,
+   1,
+   0.5
+  ]
+ },
+ "duration_s": [
+  90,
+  90,
+  60
+ ],
+ "recovery_s": [
+  2,
+  10,
+  30,
+  60,
+  120
+ ],
+ "full_kinetics": [
+  "robin",
+  "coupled",
+  "tangent"
+ ],
+ "numerical": {
+  "reference": 64,
+  "coarse": 48,
+  "rms": 0.1,
+  "guard": 11,
+  "tick": 631.04,
+  "point_floor": 0.01
+ },
+ "limits": {
+  "local": 1e-06,
+  "inventory": 1e-06,
+  "rate": 0.001,
+  "balance": 0.001,
+  "low": -1e-07,
+  "high": 1.0000001
+ },
+ "roles": [
+  "1-18 development",
+  "19-24 diagnostic",
+  "25-36 evaluation"
+ ],
+ "seed": 240415,
+ "bootstrap_seed": 240301,
+ "source_hashes": {
+  "Cell1_Initial.xlsx": "e7ff49f7220a5e3c39e71efc82c64d9247427f9906aba0ff2e850a5b81f1c8ee",
+  "Cell2_Initial.xlsx": "7d17c526417bcd54ed715eb31f2868d77dd04ddc457ea96652fa8d10947da1b9",
+  "Cell3_Initial.xlsx": "971869dc7af2ecb2d5b4e4ac2488c80bbf19e41a5b15a80ee6af4f5f5b1c6fed",
+  "Cell4_Initial.xlsx": "30139d656142f1531179b45e44c9338747e5354c979e0ed1f118370a4b1084a7",
+  "Cell5_Initial.xlsx": "bbd391fd7e5341969caf964b15b9cb2aeab5292e647c5cc13c30d909beff0b2f",
+  "Cell6_Initial.xlsx": "662f4349e99dfcf7e025735fc39b58af6c386403ab37c8bb84af3f18acc1a52d",
+  "Cell7_Initial.xlsx": "da5cd6464b8c2972777d0183116bdec0a0c8c46484650ef3daf183eb8de7cf2c",
+  "Cell8_Initial.xlsx": "7e2118c1482ab3451626fef3c963854df0c9901712fc1605a4011d2b008bff93",
+  "18650-LG-3500-MJ1-Cathode GITT_ch ohne EIS(2327).parquet": "8692c4acc8cd7235ae3138f85622356866cddaa85bd352e9b10fc747444ad190",
+  "18650-LG-3500-MJ1-Cathode GITT_ch ohne EIS(2327).json": "57d9f53fe2574188b575b56fdda09ac7dbe971b41e16655f287fe2a363eef9c7"
+ }
+}

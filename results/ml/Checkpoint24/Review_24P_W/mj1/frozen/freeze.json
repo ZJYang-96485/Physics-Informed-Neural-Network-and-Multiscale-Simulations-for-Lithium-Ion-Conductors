@@ -1,0 +1,54 @@
+{
+ "status": "frozen before scoring",
+ "cases": 1008,
+ "historical_replays": 204,
+ "max_abs_historical": 0.0,
+ "max_abs_rc": 4.997868785494575e-11,
+ "source": "3b748e14757bc0ab57f7eea4756797d232e188cee1cb15f1603bfa30515d44f4",
+ "scripts": {
+  "common.py": "ced752679bef5a6c1f07c9f0194847d7523b90cf769c030f49194544d13f81bb",
+  "models.py": "9c0ad26c5ac8d3abc30d62d299cff9a843435d3bc04d9d6bfbc88d3aea682998",
+  "forecast.py": "9c49097fc5ceefb9d9ffef1444d1c2126a4a3c4aeb173a52456ade3587075544",
+  "PLAN.md": "c7124fcd1251336a011402d29678774ea7a6c8015d36a74ccaa57ad089954b3d"
+ },
+ "versions": {
+  "python": "3.13.5",
+  "numpy": "2.1.3"
+ },
+ "variants": {
+  "main": [
+   false,
+   1.0,
+   0.0
+  ],
+  "half": [
+   false,
+   0.5,
+   0.0
+  ],
+  "sensor_lo": [
+   false,
+   1.0,
+   -0.0001
+  ],
+  "sensor_hi": [
+   false,
+   1.0,
+   0.0001
+  ],
+  "trim": [
+   true,
+   1.0,
+   0.0
+  ]
+ },
+ "seed": 240416,
+ "prediction_columns": [
+  "I_A",
+  "V_V",
+  "added_Ah",
+  "T1_C",
+  "added_Wh"
+ ],
+ "prediction_format": "SHA-256 little-endian row-major float64 on seconds 240:900 inclusive"
+}
