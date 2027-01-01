@@ -1,0 +1,128 @@
+{
+ "first_utc": "2026-12-31T05:18:16+00:00",
+ "production_stop_utc": "2026-12-31 17:56:29.624155+00:00",
+ "as_of_utc": "2026-12-31 18:08:12.078118+00:00",
+ "deadline_utc": "2026-12-31T20:18:16+00:00",
+ "elapsed_s": 46196.2,
+ "initial_MiB": {
+  "C": 14344,
+  "D": 185840
+ },
+ "min_free_MiB": {
+  "C": 12088,
+  "D": 185783
+ },
+ "latest_free_MiB": {
+  "C": 12561,
+  "D": 187562
+ },
+ "min_available_ram_MiB": 10607,
+ "physical_ram_MiB": 32175,
+ "highwater_MiB": 40,
+ "max_worker_sample_MiB": 616.69,
+ "resource_samples": 36163,
+ "GPU_temperature_proxy_C": [
+  47.0,
+  55.0
+ ],
+ "thermal_ticks": 819,
+ "jobs": 1437,
+ "sampled_CPU_h": 95.1031,
+ "interruptions": [
+  {
+   "observed_elapsed_s": 23330.71,
+   "C_MiB": 12088,
+   "D_MiB": 185817,
+   "shortfall_MiB": {
+    "C": 328,
+    "D": 0
+   },
+   "prior": "sham240416",
+   "interrupted": "q_240420_BR_A_64_1_1_base_1798717490930371800",
+   "reported_in_chat": true,
+   "prior_coordinator_sha256": "0e161381ea69dbbfd591aa579c554c4d0f6e63bcf4421af793bad58e57bd5e57",
+   "recheck": {
+    "status": "OK",
+    "free_MiB": {
+     "C": 14290,
+     "D": 185817
+    },
+    "floor_MiB": {
+     "C": 12288,
+     "D": 162560
+    },
+    "margin_MiB": 128,
+    "run_MiB": 17,
+    "target": "D",
+    "mode": "compact",
+    "cap_MiB": 256,
+    "protected_finish_MiB": 64,
+    "available_for_phase_MiB": 175,
+    "ram": 15792,
+    "ac": true,
+    "elapsed": 23731.32
+   },
+   "recheck_utc": "2026-12-31 11:53:47.251700+00:00",
+   "notes": "One interrupted attempt, no final receipt or completed case. Seven in-flight sibling workers passed subsequent storage checks and completed. No new admissions. No files were flushed by the interrupted worker. No deletion or reserve reduction. Transient system-space cause unknown."
+  },
+  {
+   "observed_elapsed_s": 45111.03,
+   "C_MiB": 12343,
+   "D_MiB": 185819,
+   "shortfall_MiB": {
+    "C": 73,
+    "D": 0
+   },
+   "prior": "sham240418",
+   "interrupted": [
+    "q_240419_HR_B_64_1_1_base_1798738898028302400",
+    "q_240419_YF_B_64_1_1_base_1798738978331557200"
+   ],
+   "reported_in_chat": true,
+   "recheck": {
+    "status": "OK",
+    "free_MiB": {
+     "C": 12504,
+     "D": 187604
+    },
+    "floor_MiB": {
+     "C": 12288,
+     "D": 162560
+    },
+    "margin_MiB": 128,
+    "run_MiB": 23,
+    "target": "D",
+    "mode": "compact",
+    "cap_MiB": 256,
+    "protected_finish_MiB": 64,
+    "available_for_phase_MiB": 169,
+    "ram": 11139,
+    "ac": true,
+    "elapsed": 45207.47
+   },
+   "recheck_utc": "2026-12-31 17:51:43.354553+00:00",
+   "notes": "Coordinator paused at free-space margin with two cases outstanding. No output or exit receipts for these interrupted attempts. No underlying cause inferred."
+  }
+ ],
+ "fail": [
+  "eLock",
+  "eBridge",
+  "previewSurface",
+  "provFirst"
+ ],
+ "number_physics": 1333,
+ "numerical_seconds": 338941.34,
+ "protection": {
+  "count": 1067,
+  "roles": [
+   "archive",
+   "working checkout"
+  ],
+  "git_head_refs_index_status_unchanged": true,
+  "inputs_digest": "91717465f50044b03a289a14858b4fa37491483c57ee71e5a462fa18e95fd3a8",
+  "commit": "48927dfea110fa1304e17f8770af935e157cba44",
+  "git_files": 198,
+  "match": true,
+  "schedule_sha256": "2f875c4ab633b40048b19c1fc203fd4e81ceb0b71f31b137290cc28fb353d8d4"
+ }
+}

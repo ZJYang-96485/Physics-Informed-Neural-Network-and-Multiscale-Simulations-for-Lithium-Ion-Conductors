@@ -1,0 +1,17 @@
+{
+ "utc": "2026-12-31T05:27:22.560521+00:00",
+ "original_plan": "9cb6d7e752e0453a4ff9d3dcf1421185a8abfec1c5cedc47daa8882fde0ac791",
+ "prior_attempts": [
+  "eLock had a missing import path before lock, fixed for eLock2",
+  "eBridge replayed 5 steady fields and completed 27 of 33 settings. At thin/full the independent internal face residual had no interior z faces (one layer): ValueError on empty maximum. No extension run yet."
+ ],
+ "changes": [
+  "pulse.py interior pair residual max() becomes max(initial=0.) for the nonnegative absolute error. No internal pairs yield 0, exterior faces still checked.",
+  "campaign.py guard reads this file after checking original plan hash, updating only these two code hashes. No model or endpoint change."
+ ],
+ "retry": "Entire reference suite. Preserve original steady.csv and grains.csv and check identity.",
+ "approved_fix_sha256": {
+  "pulse.py": "e534619f7b3de7e77697c38e0287833dbfeb5af23ca0d5250b2d0d7519d33c5b",
+  "campaign.py": "1417afc1a22065e744a0b05f329277b00c77c11c04a0e90357b511cf5b52a25c"
+ }
+}

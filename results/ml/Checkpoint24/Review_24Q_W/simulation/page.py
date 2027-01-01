@@ -1,0 +1,57 @@
+"""Typeset the executive sheet, regenerating its numerical forest from paired results."""
+from visual import *
+def report():
+    fig=plt.figure(figsize=(8.5,11))
+    def t(x,y,s,sz=10,col=ink,bold=False,**kwargs):
+        return fig.text(x,y,s,fontsize=sz,color=col,weight='bold'if bold else 'normal',**kwargs)
+    def rule(y):fig.add_artist(mpl.lines.Line2D([.065,.935],[y,y],color=gray,lw=1.05,transform=fig.transFigure))
+    def sect(y,n,s):
+        t(.066,y,n,10,teal,True);t(.115,y,s,12.2,ink,True)
+    t(.065,.952,'ILLINOIS    /    MATERIALS SCIENCE & ENGINEERING',9,blue,True)
+    t(.935,.952,'SENIOR DESIGN     •     24Q WINDOWS',9,blue,True,ha='right')
+    rule(.935)
+    t(.065,.89,'Where lithium exits changes predicted voltage',19,ink,True)
+    t(.065,.859,'Equal-area simulations support a location effect. Existing experiments cannot validate it.',10.4,slate)
+    sect(.809,'01','A distributed exchange narrowed the orientation gap in 15 of 16 cases')
+    t(.065,.777,'F and R assign slow diffusion axes to the same grains. Moving 14.978 µm² of activity from')
+    t(.065,.756,'the exterior to the slot lowered both potentials on eight networks under two histories.')
+    t(.065,.735,'Total active area stayed at 74.843 µm². The F–R gap depended on which faces lost access.')
+    raw=readcsv(ROOT/'margins.csv.gz')
+    ax=fig.add_axes([.195,.528,.473,.151])
+    ax.axvspan(-68,0,color='#f7efeb');ax.axvline(0,lw=.9,color=ink)
+    for j,p in enumerate([48,240416,240418,240419]):
+        for k,(m,col,mk) in enumerate([('S',teal,'o'),('P',rust,'D')]):
+            z=next(r for r in raw if int(r['parent'])==p and r['history']=='B' and r['mask']==m)
+            y=3-j+.155-.31*k
+            ax.plot([float(z[q])for q in ['lower','upper']],[y,y],lw=1.45,color=col)
+            ax.plot(float(z['S0']),y,mk,color=col,ms=5)
+    ax.set_ylim(-.45,3.45);ax.set_xlim(-68,240)
+    ax.set_yticks(range(4),['D240419','D240418','D240416','D48']);ax.tick_params(axis='y',length=0,pad=7)
+    ax.tick_params(labelsize=8.6);ax.set_xticks([-50,0,50,100,150,200])
+    ax.set_xlabel('Reduction in |F − R| at 240 s (µV)',size=9,labelpad=4)
+    t(.065,.697,'History B',9,ink,True)
+    t(.20,.697,'●  Distributed exterior loss',8.6,teal,True)
+    t(.46,.697,'◆  +x cap loss',8.6,rust,True)
+    t(.703,.663,'A counterexample',9.9,rust,True)
+    for j,s in enumerate(['On unseen D240419,','the distributed swap','narrowed the gap by','31.7 µV. Blocking the','+x cap instead widened','it by 30.6 µV.']):t(.703,.635-.020*j,s,9.3)
+    t(.065,.464,'Shown are the two priority networks and first two unseen draws. Bars span numerical allowances.',8.7,slate)
+    rule(.443)
+    sect(.412,'02','The same side of a measured section can give opposite responses')
+    t(.065,.382,'Moving a wet half-face from lower to upper shifted predicted potential by −886 µV and')
+    t(.065,.361,'+162 µV in two NMC811 windows under history A. Both derive from one 2D section. Depth,')
+    t(.065,.340,'access, grain-boundary resistance and diffusion scales remain assumptions.')
+    sect(.294,'03','Detectability depends on the instrument and specimen')
+    t(.065,.264,'Balanced channels with ±5 µV read error passed the simulated detection gate in 16 of 16')
+    t(.065,.243,'cases. With 191 µV rounding, none passed. A moving channel fault defeated balancing alone.')
+    t(.065,.222,'A witness reduced the false-call limit from 69.7% to 2.93% but left specimen drift intact.')
+    sect(.176,'04','Require paired evidence before claiming experimental transfer')
+    t(.065,.146,'Pulse weighting reversed the Kuhn conclusion. The MJ1 model ranking changed with the')
+    t(.065,.125,'excluded rate. Neither dataset pairs voltage with a measured 3D grain map and wet surface.')
+    rule(.102)
+    t(.065,.072,'24R',10,teal,True)
+    t(.13,.072,'Qualify drift and repeatability, then test mapped specimens against matched shams.',9.3,ink,True)
+    t(.065,.039,'Evidence     04_location.pdf    /    Site5.pdf    /    05_detection.pdf    /    experiments.pdf',8.5,slate)
+    return fig
+if __name__=='__main__':
+    target=Path(sys.argv[1]);assert not target.exists()
+    report().savefig(target,dpi=320,metadata={'CreationDate':None})

@@ -1,0 +1,29 @@
+# Failed attempts, omissions and limits
+
+## Scientific failures retained
+
+- D240416 A did not establish distributed shrinkage. Its numerical range crosses zero. The post-swap preference remained unresolved for six distributed comparisons. All values and both placements remain in [margins](simulation/margins.csv.gz).
+- Removing a localized +x cap instead produced qualified gap growth in D240416 A and B and D240419 B. Four negative-cap results and one positive-cap result were unresolved. The deterministic placement and mesh envelopes do not include constitutive, geometric or experimental uncertainty.
+- Exterior-only shams constrain attribution. Observing a change at equal area does not isolate internal wetting. Removing a different exterior can change the outcome even with the slot blocked.
+- A weak z component in the rotated-tensor extension changed by up to 38.61% relative to the finer field. A two-dimensional orientation section cannot determine true depth, tilt or contact connectivity. No pointwise field validation is claimed.
+- The synthetic observer failed on rounding, specimen drift and combined stresses. Balanced channels alone failed with a moving channel step. Ideal witness subtraction carries extra read noise and leaves specimen drift. The incorrect calls, ties and abstentions remain in [the signal table](detection/signals.csv.gz).
+- Pulse 26 reversed the pooled reference-update verdict. Retain the pulse. Holding out 2.5C gave an unfavorable MJ1 result for the 37-mode model. Neither source supports a claim of experimental validation of the particle. All those comparisons were exposed before this campaign.
+
+## Computational repairs and bounds
+
+| Event | Effect and disposition |
+|---|---|
+| eLock | The first EBSD registration helper lacked an import path. It failed before locking or running evaluation. The corrected registration preceded the numerical extension. |
+| eBridge | Five steady fields and 27 pulse settings completed before a one-layer diagnostic tried to take the maximum of an empty array of internal z-face residuals. The empty nonnegative maximum now starts at zero. Actual exterior faces remain checked. The full reference suite was rerun. See [repair record](ebsd/repair.json). |
+| Configuration parsing | Before fresh network evaluation, a dry check found underscores inside configuration names. Only the count of string splits changed. [Exact original and new hashes](parser_update.json) permit reversal in memory. No physical law or acceptance gate changed. |
+| previewSurface | The plot preview read a memory buffer at its end. Rewinding the buffer resolved the plotting failure. No numerical result changed. |
+| provFirst | The first ledger reduction looked only for names starting with `q_` and missed the already verified D48 swap pilot named `qPilot`. The script now checks its initial job arguments and reports the corresponding canonical name `q_48_SF_A_32_0_1_base`. The completed-case checksums and job census then matched. |
+| Three interrupted case attempts | Free-space pauses affected one D240420 attempt and two D240419 attempts. They had no terminal resource receipt. Those fields are blank in [jobs](provenance/jobs.csv.gz). Each missing case was recomputed after a successful live recheck. No failed or interrupted attempt was scored as a completed case. |
+
+**Storage events.** Compact mode reserved 12,288 MiB on C and 162,560 MiB on D, with another 128 MiB of margin per volume. The C free-space requirement including margin was 12,416 MiB. A first observed dip to 12,088 MiB went 328 MiB below that threshold and 200 MiB below the reserve itself. D was at 185,817 MiB. A second observed dip to 12,343 MiB was 73 MiB below threshold but above the underlying reserve. D was at 185,819 MiB. The cause is unknown. It would be incorrect to claim uninterrupted free-space compliance. The run tree stayed on D. There was no cleanup, disk change or override.
+
+Admission stopped at each event. The first event interrupted one worker. Seven siblings whose own later checks were clear finished their in-flight cases. No further case was admitted until the restart. The main scheduler and verification controller gained a shared in-memory Windows stop signal. The separate last-block wrapper initially relied on the original per-process checks. Its two interrupted cases resumed under the shared signal. Subsequent admission used new successful volume, power, RAM and free-space checks. At the first restart 63/72 completed D240420 cases revalidated. At the second 70/72 D240419 exterior-only cases revalidated. No partial case was accepted. See [observations](provenance/runtime.json). The original deadline and floors never moved.
+
+**Time allocation.** Candidate and comparison order was fixed in advance. The scheduler deferred five optional exterior-only groups on its initial estimate. After three complete sham blocks each took less than 3,200 s, the next block in that same order, D240419, fit the remaining time with 110% of its 3,427 s conservative forecast plus 480 s of queue contingency. The earlier queue contingency was 1,800 s. [Admission record](provenance/admission.json) preserves the earlier estimates. The separate two-hour finish reserve remained intact. This was an operational decision made after outcomes were available. It completed the first two unseen sham sets. The analysis does not claim independent preregistration of this timing decision.
+
+Four optional sham groups were never launched. D240415, D240417, D240420 and D240421 lack H/L/Y refinements, 72 arms each or 288 total. They have all required distributed and localized area-matched runs. None of the primary results depends on a missing sham. Other omissions include full transient 3D arrays, full archives, duplicated environments, native workbooks, proprietary software, user paths and verbose system logs. The release includes the data needed to re-integrate individual numerical cases.

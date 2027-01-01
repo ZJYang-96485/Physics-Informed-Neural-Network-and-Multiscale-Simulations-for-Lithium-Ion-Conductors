@@ -1,0 +1,26 @@
+{
+ "UTC": "2026-12-31 05:26:27.137718+00:00",
+ "exposed": "24P, 32-grid summary, kit detector and single adapter time pilot",
+ "pin": "48927dfea110fa1304e17f8770af935e157cba44",
+ "initial_plan_sha256": "dc9a736d489a3b8d816b8b386d10fd0fd4f5249280494e407f6a6938cf99604f",
+ "original_inputs": {
+  "24Q_Windows_15h.zip": "6559be5486ea9860e861317eed7c53f856da5229eb29087b18d18bdd8470e6b2",
+  "24Q_EBSD_Bridge.zip": "f700a012e37ae0f540439afe5b1ff461d45cb14399533bb2e13897015a91ec23"
+ },
+ "simulation": {
+  "plan.json": "dc9a736d489a3b8d816b8b386d10fd0fd4f5249280494e407f6a6938cf99604f",
+  "detection/plan.json": "b927f53e53a5eba11687f5f826a127f2ae70a463e355b76daeeb7dfca7aaeeb7",
+  "simulation/exposure.py": "b4ecbaf2d7ef3a992d8b03534c79630fb52df77c7c4f460e9828be82b6fa0e9e",
+  "simulation/fv.py": "1be0a95d7421a2c098ea20b7fe3a02a8e26f9ea29c2722772fe09d926497e9ac",
+  "simulation/independent.py": "90a3419ed79009080ae578a684a11e738757095184544e3d0387a5e27c29739f",
+  "simulation/location.py": "2dee53b4ffcde381a00df4c66b2d5b177a68243657213f94d180837c76b8c130",
+  "simulation/shape.py": "94f09e94e17b82fdab840b18f179817072765adacaf509304b6ea59cf7f7e78e",
+  "simulation/solver.py": "9a4bd9a28c56f5a61e8c2769a618fe53d47a3ab804e79c155cf98fbe1926a16f",
+  "simulation/sphere.py": "12a24f25a440dcf7715976b245a2fe4527da6fa38063972d173fdb5faac08d22",
+  "simulation/protocol.json": "c5adf780fe3adff8f83693c93c2ca942fdbd934ac45b0e5734ac019b209ea409",
+  "simulation/exposure.json": "6f0d596a4c062381ee44f876c18d43cb50f60df20403cdd93b2c798371ea3a5c"
+ },
+ "pilot_adapter": "92c8c2999b50981c4462494ee07832389c5d581997585c103e9d6c71aab78b53",
+ "scheduling_wrapper": "8e5d1046ac52d8f6364005643f15a4d7ca160f62dc4de954e3e3e1d6b0f54e0d",
+ "reserved_finish_hours": 2
+}

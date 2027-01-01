@@ -1,0 +1,41 @@
+{
+ "source_sha256": {
+  "results/ml/Checkpoint23/23S_Experimental_Assimilation_and_Physical_Parameterization/data/EBSD_Full_Field.npz": "4c7611f1407fd5dbefeb3414cd585882f5547be854ac584fb68ed3ab0fa8a967",
+  "results/ml/Checkpoint23/23S_Experimental_Assimilation_and_Physical_Parameterization/sources/Site5_Native_Orientation_Channels.npz": "1b195cc23369d915f5ee118bfc07856b32ddacf90e7aa398b5f3744362188f32",
+  "results/ml/Checkpoint23/23S_Experimental_Assimilation_and_Physical_Parameterization/sources/Site5_Orientation_Provenance.json": "52c6290d7260d951afc6aee10d6c1687b52522aa6aa1273826d68f3d54301b93",
+  "results/ml/Checkpoint23/23S_Experimental_Assimilation_and_Physical_Parameterization/scripts/ebsd23s.py": "eda3865a411169a3420d13306a28815cc86f55a5f029bc306b528d6214ec5f57"
+ },
+ "commit": "c6d238e9e673965a8b028e5a1d8188564b5eda97",
+ "section": "results/ml/Checkpoint24/Review_24F/figures/data/06_Section.npz",
+ "section_sha256": "ead9588f53cf97cd2d8d3024bc7b72c10423d57a501cb2e4ab9f6c4b5b6e81e8",
+ "native_sha256": "8f671cfb663f57e7649ccb96fcf2c5fa9a4c664196d9937a52ea1b8360871afd",
+ "native_sha_source": "23S provenance receipt only",
+ "specimen": "BIL-BV-BIL-2-specimen1-site5",
+ "counts": "all multigrain, excluding first four grain IDs, equal pair >= floor(N/5) each, triple with min >= floor(N/12) & such an equal pair",
+ "census": {
+  "16": [
+   196,
+   128,
+   0,
+   0
+  ],
+  "15": [
+   288,
+   201,
+   0,
+   0
+  ],
+  "14": [
+   388,
+   279,
+   1,
+   0
+  ],
+  "8": [
+   1513,
+   1166,
+   18,
+   1
+  ]
+ }
+}

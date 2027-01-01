@@ -1,0 +1,20 @@
+{
+ "utc": "2026-12-31 05:32:22.566948+00:00",
+ "reason": "Scheduling dry run found an underscore in optional constitutive names such as exchange_lo. Limit each split to six delimiters. No solver equations, data, evaluation sets or decision rules changed.",
+ "patches": [
+  {
+   "path": "simulation/location.py",
+   "before": "2dee53b4ffcde381a00df4c66b2d5b177a68243657213f94d180837c76b8c130",
+   "after": "1c047c949671d0a5d0b19414bc324a341a3745c9230b099ca83e858ac6e9dac0",
+   "replace": "=a.split('_')",
+   "by": "=a.split('_',6)"
+  },
+  {
+   "path": "detection/study.py",
+   "before": "5655c94b0a26fc6f52fe09d4868aad0cd2850662fcc478c7824e4f750540c92c",
+   "after": "4f88764d83695f9efe1f9ef74e25732e901285e0537660b8559ea2685250dfea",
+   "replace": "=k.split('_')",
+   "by": "=k.split('_',6)"
+  }
+ ]
+}

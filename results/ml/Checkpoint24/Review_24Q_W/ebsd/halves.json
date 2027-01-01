@@ -1,0 +1,24 @@
+{
+ "utc": "2026-12-31T05:36:42.211772+00:00",
+ "production_end": "2026-12-31T18:18:16Z",
+ "deadline": "2026-12-31T20:18:16Z",
+ "role": "Supplement after bridge replay and during fixed \u00b1x extension. No half-face simulation exposure. Same-face masks inform an exterior location question, never the particle slot.",
+ "seeds": [],
+ "hashes": {
+  "halves.py": "93dfd33f4d552449d64aa3601d0bc6f7c819a1692beb4105a07ca4e882c32517",
+  "plan.json": "9cb6d7e752e0453a4ff9d3dcf1421185a8abfec1c5cedc47daa8882fde0ac791",
+  "repair.json": "dcba5b3de5d68a6e938511f9ca0b9ccbe2fd610d705c805c471f1d31c1b6f018",
+  "campaign.py": "1417afc1a22065e744a0b05f329277b00c77c11c04a0e90357b511cf5b52a25c",
+  "pulse.py": "e534619f7b3de7e77697c38e0287833dbfeb5af23ca0d5250b2d0d7519d33c5b",
+  "bridge.py": "b64f221cd1920d8adb0350ceadac8d7347e009d1054990491b6d735bd53d9adc",
+  "sources.py": "3a91d4afb0aa4d47d6b833690e4d7d1f07af79cb6ecd60decb937d7d26f526c0",
+  "texture.py": "b150fecfd0b11a94c257f1395fc78e5d44e383e83b1cbfcfb559e5b407087d27",
+  "site.npz": "fd048502809b4c7f5b8912f2df7d5693ed0197c617674dd2802a2f8167af5165",
+  "volume.py": "faa2a9b10e8afe66f05a2f6ef516e0077f7a3bc64100bd55ac5170ac079be4bc"
+ },
+ "design": "Original 16\u00b2 and balanced 14\u00b2, both A/B. Sole wet area +x at y below L/2 vs above. Exact half on 50 or 25 nm. dt=.5 or .25 on 50 nm, .5 on 25 nm. 0.10 um depth. All bridge constants, same X0 and current per active volume as preregistered. Masks, geometry and history held across textures.",
+ "models": "Each window: ordered measured grain rotations, ordered with zero contact resistance, finite contact isotropic, zero-contact isotropic, native pixel poles. Balanced also frozen 98+98 swap. 132 runs.",
+ "outcome": "Upper minus lower at 240 s loaded, uV. Tensor increment at finite contact = ordered minus isotropic. Interaction subtracts same increment at zero contact. Balanced assignment: ordered minus permuted on each mask, signed upper minus lower and magnitude reduction |lower| - |upper|.",
+ "screen": "At fine, sign consistency across base, half-step and fine, and magnitude strictly above sum over arms of |base-fine| + |base-half_step| + .001 uV. No pseudo-replication or continuum claim.",
+ "checks": "Same numerical guards as the main EBSD lock, plus exact matched areas and volume, each zero-contact isotropic differencing residual below 1e-6 uV. List wet area shares. Fail incomplete families; stop on manager hold and archive exceptions before correction."
+}

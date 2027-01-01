@@ -1,0 +1,98 @@
+{
+ "history": "All outcomes previously exposed, retrospective diagnostics only. No search or tuning on evaluation records.",
+ "commit": "48927dfea110fa1304e17f8770af935e157cba44",
+ "manifest_sha256": "062d787c709463a0ac5d0f4d633d371730fbb4f2f9632f9eb7388a3dc206f942",
+ "external": {
+  "parquet": "8692c4acc8cd7235ae3138f85622356866cddaa85bd352e9b10fc747444ad190",
+  "metadata": "57d9f53fe2574188b575b56fdda09ac7dbe971b41e16655f287fe2a363eef9c7",
+  "nominal": "50b3ee441c9d1e89dd67a064cc9f5943fb6a647f06e48c0d4dcb4cef235af55b"
+ },
+ "deadline": "2026-12-31T20:18:16Z",
+ "stop_production_by": "2026-12-31T18:18:16Z",
+ "pulse": {
+  "calibration": [
+   1,
+   18
+  ],
+  "diagnostic": [
+   19,
+   24
+  ],
+  "evaluation": [
+   25,
+   36
+  ],
+  "fixed_mV_mAh": 48.02116104430518,
+  "guard": [
+   "step",
+   "jitter",
+   "timing",
+   "drift",
+   "temperature",
+   "time",
+   "mesh",
+   "placement"
+  ],
+  "models": "Frozen 24O seven models, fixed and prior secant. Direct 2327 native loaded residual replay. Prior five-second pause medians only. Integrate signed current including reversal for predictor. Charge-weighted sustained MAE with exact sign crossings. Signed error is forecast minus observation.",
+  "summary": "Coupled and area sphere. Equal pulse, pooled sustained mAh, raw counter weights and reweighted scores. Omit 25 and 26 jointly, omit 27 through 36 jointly, omit each pulse separately in aggregation only. Keep all anchors and history. Sum 24P gain stresses on matching weights. No iid intervals.",
+  "tolerance_mV": 2e-07
+ },
+ "mj1": {
+  "development": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "evaluation": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "regimes": {
+   "all": [
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36
+   ],
+   "omit25": [
+    12,
+    16,
+    20,
+    24,
+    28,
+    36
+   ],
+   "omit3": [
+    12,
+    16,
+    20,
+    24,
+    28,
+    32
+   ]
+  },
+  "test_steps": [
+   32,
+   36
+  ],
+  "models": "24P quadratic law, fit on specified development steps with original C/20 references. No memory, electrical, sphere, seven, BE37, exp37. Same-rate template only with development data at target. No selection.",
+  "endpoint": "Only observed through 240 s. Keep original shared prefix offset. Forecast through 900 s closed-loop at 1 s except template. Absolute charge increment error mAh, current MAE A over measured >=4.1995 V onset through 900. Preserve signs of biases. Undefined taper ineligible.",
+  "checks": "Poison suffix on every main trajectory. Independent RC recurrence on BE37. Compare each historical overlap. Whole-cell leave-one-out, also omit cells 5 and 6 together for 2.5C late flags. No error-based deletion.",
+  "sensitivities": "Half step, +/-0.1 mV offset, integrated charge, 2 s grid, 1% drop and device log. Omit C/20 curves 1 and 4. Where 2.5C in training, omit 13 ramp voltage rows, thermal or voltage blocks 2+3, all six dynamic pairs, or 2+3 plus C/20 cuts. 24P reference/thermal definitions.",
+  "bootstrap_seed": 240301,
+  "leak_seed": 240416,
+  "criterion": "Control minus BE37. 10000 paired whole-cell resamples. Report stable only when lower 2.5th percentile exceeds maximum paired half-step change and all omitted-cell and challenge means positive. Descriptive. No unique physical identification."
+ },
+ "failure": "Inputs, window, pin or replay discrepancy stops the affected run. Preserve attempt log, diagnose before retry. No replacements. Report unavailable pair if unsupported. Preserve exposure and all valid cases. No inferences from incomplete comparisons.",
+ "code": {
+  "evidence.py": "d58d934d22717c5e6e522c00c14a20fc79427182156256d74c9dc4c3f39c8e83",
+  "extract.py": "497b3e1e28a5c2280cc71089fdac01816fa14773c0f4da10e458af14be0bf349"
+ },
+ "locked_utc": "2026-12-31T05:24:30.581115+00:00"
+}
