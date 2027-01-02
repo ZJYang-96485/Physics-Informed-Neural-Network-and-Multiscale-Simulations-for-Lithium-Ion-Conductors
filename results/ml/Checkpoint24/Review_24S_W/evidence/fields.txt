@@ -1,0 +1,58 @@
+{
+  "self_test": "PASS nested volumes, signed errors, angular cutoff, area tail and cancellation",
+  "historical": {
+    "scope": "24Q Site 5 history A, 240 s. Tensor approximation on one z slice. Flux units umol/(m2 s). This test does not measure mesh convergence.",
+    "nearest_vs_full": {
+      "vector_rms_error": 0.037957020008352535,
+      "reference_rms": 0.18268586278265592,
+      "vector_error_pct": 20.777207075684103,
+      "xyz_rms_error": [
+        0.021629966348362062,
+        0.030973486204321502,
+        0.003677373523848917
+      ],
+      "xyz_reference_rms": [
+        0.17871166850700448,
+        0.03771923811600679,
+        0.0036773735238489155
+      ],
+      "xyz_error_pct": [
+        12.103275924321801,
+        82.11588502679056,
+        100.00000000000003
+      ],
+      "xyz_squared_error_share_pct": [
+        32.47337815469302,
+        66.58799867167862,
+        0.9386231736283552
+      ],
+      "mean_angle_deg": 8.866409292063103,
+      "angle_cutoff": 0.0018268586278265592,
+      "angular_volume_pct": 100.0
+    },
+    "full_load": {
+      "area_m2": 7.999999999999999e-14,
+      "current_A": 2.398859512128661e-15,
+      "outward_A": 2.398859512128661e-15,
+      "inward_signed_A": 0.0,
+      "mean_A_m2": 0.029985743901608266,
+      "top5_A_m2": 0.037177850452331344
+    },
+    "nearest_load": {
+      "area_m2": 7.999999999999999e-14,
+      "current_A": 2.3988595121286613e-15,
+      "outward_A": 2.3988595121286613e-15,
+      "inward_signed_A": 0.0,
+      "mean_A_m2": 0.02998574390160827,
+      "top5_A_m2": 0.030788569323937146
+    },
+    "full_rest": {
+      "area_m2": 7.999999999999999e-14,
+      "current_A": 7.395570986446986e-31,
+      "outward_A": 1.45284980333156e-16,
+      "inward_signed_A": -1.4528498033315527e-16,
+      "mean_A_m2": 9.244463733058734e-18,
+      "top5_A_m2": 0.007308475301581597
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "admission": {
+    "ac_online": true,
+    "available_RAM_pct": 35.917,
+    "free_MiB": {
+      "C": 15609,
+      "D": 185491
+    }
+  },
+  "attempt_hashes": {
+    "exposure_attempt1.py": "0233ec1edabd51c8a0358377accee5b2d813d01d982d7015e7e81ca42d2297e7",
+    "path_screen_attempt1.py": "c41cab0fea44b409ae3ab2c9c3557268ef52fde8055aecdf847435e70c565081",
+    "plates_attempt1.py": "7c86260429574238b675cfc9f0be726ab995c5379ada0725e25763ee8cc899dc",
+    "plates_attempt2.py": "d75ac6314fc2e4ce3e638b5fe8d0316dcb1abef4e53e2c2569a61120585612a5",
+    "postmortem_attempt1.py": "7e2c623a1e5152e647afb17d91f80865ae12315bb9cd3c67d8c371961338010c",
+    "reduce_attempt1.py": "af90f09cb190c63b6e9e2ad9c34f9d219218f63273b8da602a09f7caba506d8d"
+  },
+  "began_utc": "2027-01-02T08:01:30Z",
+  "closing": {
+    "ac_online": true,
+    "available_RAM_pct": 26.891,
+    "available_for_phase_MiB": 238,
+    "cap_MiB": 256,
+    "floor_MiB": {
+      "C": 12288,
+      "D": 162560
+    },
+    "free_MiB": {
+      "C": 15462,
+      "D": 185474
+    },
+    "margin_MiB": 128,
+    "mode": "compact",
+    "protected_finish_MiB": 0,
+    "resource_ok": true,
+    "run_MiB": 18,
+    "status": "OK",
+    "target": "D"
+  },
+  "deadline_utc": "2027-01-02T23:01:30Z",
+  "draft_replay": {
+    "accepted_receipts": 83,
+    "checks_s": 13.121634599985555,
+    "first_held": "2027-01-02T08:14:53.181+00:00",
+    "full_geometry_check": true,
+    "last_train": "2027-01-02T08:14:51.147+00:00",
+    "lock": "3a00b604ee9a7deae39ff5efb5671dd15ab624dbc5a2a5f6c9e70d8150313d9d",
+    "maximum_event_delta": 0.0,
+    "new_integrations": 8,
+    "replay_s": 13.473925700061955,
+    "seed": 24530100,
+    "verified_files": null
+  },
+  "holds": "See FAILURES.md for rejected snapshots. The log covers admitted supervised jobs up to review freeze. Working set and CPU are sampled sums for live processes. Do not total these columns.",
+  "panel_elapsed_s": 388.916,
+  "production_closed": "2027-01-02T08:36:20Z",
+  "production_cutoff_utc": "2027-01-02T21:01:30Z",
+  "seconds_until_snapshot": 2687.557657099911,
+  "snapshot": "2027-01-02T08:46:17.539+00:00",
+  "solver": "CPU single worker and one numerical thread"
+}

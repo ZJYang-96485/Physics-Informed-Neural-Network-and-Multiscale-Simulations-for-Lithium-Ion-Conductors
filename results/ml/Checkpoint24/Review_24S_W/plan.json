@@ -1,0 +1,150 @@
+{
+  "title": "24S Foundations | protocol before any new transport labels",
+  "scope": "Windows, material and particle only. No optimization, inverse design, cell translation or experimental fitting. No network.",
+  "start_utc": "2027-01-02T08:01:30Z",
+  "production_stop": "2027-01-02T21:01:30Z",
+  "end_utc": "2027-01-02T23:01:30Z",
+  "kit_sha256": "b739a964b96168237e3232130c93fcd3c770ed7ff137f1d97f8fff618b5296c5",
+  "guard": "256 MiB inclusive on D, 192 production, 64 protected. One coordinator, AC, 25% available physical RAM, C >=12416 MiB, D admission >=162944, volume token. Check each write batch, long steps every 5 s. Hard resource hold stops work.",
+  "sampling": "Site 5 = one NMC811 measured 2D section. 24Q/R, 240700 through 240703, historical comparisons and all kit examples exposed. Sole synthetic development case for supplemental mesh is 240700 power. Fresh labels are history-matched transport under full rotated tensors. Parent retained across all data. Separate shifted 8 uniform. No surrogate tuning. Exposure search covers local selected Q, R, P, O, M, 23/24 code, tables, manifests with file caps and literal seed/hash checks. See exposure.json. Cannot prove absence outside searched set.",
+  "geometry": "Compare nine archived controls, 800 uniform and power matched sites, x weight .45, 80 of 800 boosted by .35\u00b2 \u00b5m\u00b2, seeds and masks per kit. Match 4 \u00b5m envelope including .25 \u00b5m slot. Primary four-neighbour ideal sections across three axes, phases \u00b1.25. Train first eight and 240700 before main panel, all blind power seeds paired with uniform only after lock. Include eight-neighbour, symmetry and mask stress tests, moment aspect, contacts, texture. Gate pooled Q50 \u00b110% and Q10/Q90 \u00b115% on same >=6/8 at both placements. No certification of 3D or texture from sizes alone.",
+  "fields": "Site original/near/balanced/triple, +x face, both A and B. Separately synthetic crops x,y=[34,46),z=[50,52), random archived c-poles, 12\u00d712\u00d72, 50 nm. Use 24Q chemistry and loading unchanged 298.15 K X=0.7949617296261753 D=4e\u221215 m\u00b2/s r=8, 48 nm, no lateral sheet. 50 to 25 nm fixed repeated labels. Coarse .5 vs .25 s. Third mesh 16.67 nm and fine half-step on triple and 240700 power history A after estimating RAM. Project onto native cells and faces. Absolute component and field screens in kit docs/CRITERIA.md, applied to every arm separately at 240 and 242, diagnostic zero and 360. Compute native integrated current and occupancy/face/source tests every solve. For any weak component >10% relative retain unresolved even if small absolute impact. No exclusions for poor predictions.",
+  "sensitivity": "History A on original window. 48 and 240 nm by r=1 and 8. D0=2,8 \u00d710\u207b\u00b9\u2075 at r=8 with equivalent length scaled to 24 and 96 nm keeping physical resistance 1.2e7 s/m fixed. Zero resistance homogeneous, nearest and diagonal, orientation shuffle and rigid rotation. \u00b1\u00bc spatial sampling on development and subset training fixed first two seeds both histories if feasible. Depth sensitivity and component localization scoped to development only. Third mesh checks never tune production.",
+  "ML": "All prescribed panel seeds in splits, AB common inventory, A\u2212B at 240 s for surface lag and upper-5% outward current, secondary potential and native Jz RMS. Raw, training mean residual, scalar residual ridge, geometric residual ridge from supplied panel.py with unpenalized intercept and alpha 1, train z scores. Supplementary literal direct ridge fits y with same scalar and augmented inputs, separate lock before any held fine solves. Primary model only per supplied script. All predictions frozen before either blind fine cohort. Strongest aggregate control among raw, offset and scalar. Require >=10% gain and >=6/8 lower paired error separately per cohort and metric. Compare absolute gain to median allowance. Signs only for resolved contrasts. No tuning, no incomplete-panel claims. Measure generation + coarse + inference vs direct fine only and separate training, within-process warm repeated inferences.",
+  "atomistic": "DFT parent mean eV sampled span, 5 composition folds seed 240901; archive ridge and training mean/median. Additional fixed unit ridge, training-only standardized parent-mean geometry (verified endpoints and planned periodic hop, direction relative lattice, local distances, bottleneck, chemistry), plus composition and space group. No identifiers, energy features or image-derived paths. Verify endpoint MIC against archived declarations. If incomplete, identical subset for all methods with exclusions. Require both controls overall and better control on 4/5. No transfer as directional barrier. Li0.75CoO2 23V rep 272\u2013275 at 1 fs, host-drift corrected directional MSD, four blocks, residence and persistent hop stress tests against archive. Periodic 23V LFP 48\u00b3 native all nine frames to 24\u00b3 and 16\u00b3 by volume mean, compare extrema, mean within 1e-12 and lifting errors. 48\u00b3 half timestep separate. No materials substitution.",
+  "retention": "Only Site 5 original A and power 240700 A development are eligible for detailed histories at level 1. Retain summary event scores for every other solve, no dense time-dependent fields. Use figures for technical review, no poster edit.",
+  "order": "Read-only provenance and supplied historical checks, geometry fingerprint freeze, development and exposure regressions with training morphology, guarded panel, complementary atomistic and EBSD analyses and sensitivity tests, final replay. Use single coordinator. Numeric or solver failures retained and investigated. No replacement for held outcomes.",
+  "splits": {
+    "blind": [
+      24530100,
+      24530101,
+      24530102,
+      24530103,
+      24530104,
+      24530105,
+      24530106,
+      24530107
+    ],
+    "shift": [
+      24530200,
+      24530201,
+      24530202,
+      24530203,
+      24530204,
+      24530205,
+      24530206,
+      24530207
+    ],
+    "train": [
+      24530000,
+      24530001,
+      24530002,
+      24530003,
+      24530004,
+      24530005,
+      24530006,
+      24530007,
+      24530008,
+      24530009,
+      24530010,
+      24530011,
+      24530012,
+      24530013,
+      24530014,
+      24530015,
+      24530016,
+      24530017,
+      24530018,
+      24530019,
+      24530020,
+      24530021,
+      24530022,
+      24530023
+    ]
+  },
+  "frozen_utc": "2027-01-02T08:09:39.490472+00:00",
+  "inputs": {
+    "commit": "34e0a78a895d91b573b60d5147d531b34d6bc1b8",
+    "root": "results/ml/Checkpoint24/Review_24Q_W",
+    "sha256": {
+      "simulation/shape.py": "94f09e94e17b82fdab840b18f179817072765adacaf509304b6ea59cf7f7e78e",
+      "simulation/grains.csv": "d6342928effae9d97000dc01fd430ad73ea57acddc5e5dd9e552d0426e2a1bc3",
+      "ebsd/stereology.csv": "103798ca98badd7855bab594b816cc7d7c11390e5a249556abebc52397ee1eb1"
+    },
+    "screen_sha256": {
+      "materials/profiles.csv.gz": "033416c6754af0294f80ef6c7145a16706ca7dcf005b30da4f0cb324c6889505"
+    },
+    "review_24r": {
+      "commit": "e9a457a8dae3268ca7245216079fd5f54a60c947",
+      "root": "results/ml/Checkpoint24/Review_24R_W"
+    },
+    "repository": "ZJYang-96485/Physics-Informed-Neural-Network-and-Multiscale-Simulations-for-Lithium-Ion-Conductors",
+    "manifests": {
+      "24Q": {
+        "sha256": "ad6801d1818251c5d26fa122af03d38a70a9f518db57ec9d5dca04bbbe64e9e0",
+        "count": 149
+      },
+      "24R": {
+        "sha256": "239f4c86305e52976aa84a7a46516d5064158a772d363c39488b3339d15887ea",
+        "count": 21
+      }
+    },
+    "solver": {
+      "ebsd/pulse.py": "e534619f7b3de7e77697c38e0287833dbfeb5af23ca0d5250b2d0d7519d33c5b",
+      "ebsd/sources.py": "3a91d4afb0aa4d47d6b833690e4d7d1f07af79cb6ecd60decb937d7d26f526c0",
+      "ebsd/texture.py": "b150fecfd0b11a94c257f1395fc78e5d44e383e83b1cbfcfb559e5b407087d27",
+      "ebsd/volume.py": "faa2a9b10e8afe66f05a2f6ef516e0077f7a3bc64100bd55ac5170ac079be4bc",
+      "ebsd/bridge.py": "b64f221cd1920d8adb0350ceadac8d7347e009d1054990491b6d735bd53d9adc",
+      "ebsd/site.npz": "fd048502809b4c7f5b8912f2df7d5693ed0197c617674dd2802a2f8167af5165",
+      "ebsd/section.npz": "64763ccc2f10ca88018597633b5e5f57fa58edb7e915ce12c143429fd592abdc",
+      "ebsd/summary.csv": "bb0f48ed3cd59ec69d20d27452ce8ce1e5b20a3a3dd0e58d616ac2320baa37da"
+    }
+  },
+  "kit": {
+    "MESSAGE_FOR_CODEX.md": "9f64be37c79651dbb3364cf5b825775bf5356605a19b3e2f1075ee52c09c592b",
+    "START_HERE.md": "9c137d3e35ea60d13cee4afbc1b41d981b4540fadae2bcc7eb5854c79deba434",
+    "docs/CRITERIA.md": "2bf2bc4081d97fd72260ac5cf97b33467e94cb50381493955d6ae58ae22fa79c",
+    "docs/SCIENCE.md": "d6c733cf4111809aa1346b5053362e13c59a657180c3042131d1ec7d00d727ef",
+    "docs/TOOLS.md": "2eb6ff594e44c163e6efd8c78087b6979f3dec7f7bc286aff2c94bc4477f5cc4",
+    "docs/WINDOWS.md": "832c9bea6fcab46070cd6fcb144e66e321813f559b363af52d456466eb1d8306",
+    "inputs.json": "568ea8d6319c02d8177aedea70a2b1ccd64bc47e0464f44d84a00a40d8569eb9",
+    "tests/test_workflow.py": "cef49e2f6b84cb9cf686d37a369288d8443eff005dc718c0fe283a05e716ca73",
+    "tools/fields.py": "de28628ed76c78eb67de26cf4836e10a869996dc4bea8d1f560d4b1c1b3681cd",
+    "tools/guarded_job.py": "0ace15990670663dac0c7bc1520483d36d1bd9e2b15168447e2efee6440949eb",
+    "tools/morphology.py": "7ad0c96aeb1413e2a8c7b24ad3acfb08c83eced8d6a216be13620de070d3d3cd",
+    "tools/paired_ml.py": "7f0a58810d9c41b061e580761f1bc2e660154329f45c3e6c6ad847cbcd4f8639",
+    "tools/panel.py": "93461400eabe824dd67dd168ad2a60752cc11f2b43197c79608997875c0c9070",
+    "tools/pulse24s.py": "0a5616acec6e4442e0dc694d603bcf84cbd184969b51977e3814b4ff951b7940",
+    "tools/remap.py": "94a70cba304a96c0de65746cf8790ff728f3851545add19f241491d5cbb0615c",
+    "tools/report.py": "ceced1b304cf32d73405a1602d936446e10177c700089dfa096115b411e15bc0",
+    "tools/run_panel.py": "dc7b3e6669cf884f956c4e4ed610d7fd01c8a7182931785ad4532e47b223c99c",
+    "tools/screen.py": "b194bc5f87c4f0905ac7659a7579d0a6b382a42e6854dd827e9a02797312bc4a",
+    "tools/sections.py": "865b86fee539c4832ff4a1fb4b691af2af70535c4c4c87a63bca457cfb217079",
+    "tools/space_guard.py": "89983067ffd912ec6ff9b56135a0f493f53d661abee6495bbd27624ed52f71f6",
+    "tools/verify.py": "e6d0f59dfed7abebb5d50f95b5afc311a29060d7d179b2e06a419861202aa669",
+    "SHA256SUMS.txt": "6026cfbb10af721441b1d96212c14030606e295c2b0009788c52a41a53825ccd"
+  },
+  "analysis_before_panel": {
+    "common24.py": "ce5200bafb9f73a1a10d5c1c5190c90c20c0ace556b3d88d582f50cd7846218b",
+    "exposure.py": "5d2b320c50c985bd0bc1f61dce75442f3c4806aaaca0f2eec4f48080ab2206c6",
+    "lock_extra.py": "7506403becbc8b67d92d746f340128905aab285844a0e65529fb6e9006e9a965",
+    "morph_check.py": "ce1a04a38a9dfee86ff1889904b4740ac8b4687c302223e08ea4d41e781b2a26",
+    "site_map.py": "5e9f80c8bb06a4533a23a7ccec8f8d0f95498db6a09b33c65f97fc85bc2eb208",
+    "worker24.py": "cec67e2b0cececf43807b54ed7355937feab19198d74fe816e2e75558fedd0af"
+  },
+  "coordinator": {
+    "control.py": "195a46b140e2fb118047f6dcae60b9d851652fcb592db562f1ddf112679e44ab",
+    "instrument.py": "2cd2494be4e8281be97ce683817355a07f0d67f84298401ba80fc908f6708909"
+  },
+  "exposure_sha": "62e6c134814d0835b02aeeb753f63fbfd3805848230d6b1ff09a519dcbfad800",
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+    "processor": "AMD64",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.0",
+    "threads": 1
+  },
+  "pre_label_DFT": "Fixed unit-penalty ridge on train-z-scored composition, space group and mean of planned endpoint features. Length, three squared cosines to lattice vectors, volume per site, Li fraction, endpoint non-Li mean/min/max distances (ranks 1 to 6), counts <3 A, midpoint nearest 4 and O fraction, point-segment clearance. Explicit edge if confirmed, periodic MIC if it matches declared length, otherwise exclude with reason. Never substitute an energy."
+}
